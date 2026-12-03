@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Associated Press",
+    "category": "Top Stories",
+    "url": "https://rsshub.app/apnews/topics/apf-topnews"
+  },
+  {
+    "name": "BBC News",
+    "category": "World",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+  },
+  {
+    "name": "BBC US & Canada",
+    "category": "U.S. News",
+    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"
+  },
+  {
+    "name": "NPR News",
+    "category": "U.S. News",
+    "url": "https://feeds.npr.org/1001/rss.xml"
+  },
+  {
+    "name": "NPR Politics",
+    "category": "Politics",
+    "url": "https://feeds.npr.org/1014/rss.xml"
+  },
+  {
+    "name": "The Guardian - World",
+    "category": "World",
+    "url": "https://www.theguardian.com/world/rss"
+  },
+  {
+    "name": "The Guardian - US",
+    "category": "U.S. News",
+    "url": "https://www.theguardian.com/us-news/rss"
+  },
+  {
+    "name": "The Guardian - Business",
+    "category": "Business",
+    "url": "https://www.theguardian.com/business/rss"
+  },
+  {
+    "name": "CNBC Top News",
+    "category": "Business",
+    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+  },
+  {
+    "name": "CNBC Technology",
+    "category": "Technology",
+    "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html"
+  },
+  {
+    "name": "Ars Technica",
+    "category": "Technology",
+    "url": "https://feeds.arstechnica.com/arstechnica/index"
+  },
+  {
+    "name": "The Verge",
+    "category": "Technology",
+    "url": "https://www.theverge.com/rss/index.xml"
+  },
+  {
+    "name": "ScienceDaily Health",
+    "category": "Health",
+    "url": "https://www.sciencedaily.com/rss/health_medicine.xml"
+  },
+  {
+    "name": "Medical Xpress",
+    "category": "Health",
+    "url": "https://medicalxpress.com/rss-feed/"
+  },
+  {
+    "name": "ESPN Top Headlines",
+    "category": "Sports",
+    "url": "https://www.espn.com/espn/rss/news"
+  },
+  {
+    "name": "Variety",
+    "category": "Entertainment",
+    "url": "https://variety.com/feed/"
+  },
+  {
+    "name": "Politico",
+    "category": "Politics",
+    "url": "https://rss.politico.com/politics-news.xml"
+  },
+  {
+    "name": "The Hill",
+    "category": "Politics",
+    "url": "https://thehill.com/feed/"
+  }
+]

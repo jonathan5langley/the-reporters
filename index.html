@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The news. All in one place. Independent news headlines from trusted publishers.">
+<title>The Reporters | The News. All in One Place.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topline"><div class="wrap topline-inner"><span>INDEPENDENT NEWS. MULTIPLE PERSPECTIVES.</span><span id="updated">LATEST HEADLINES</span></div></div>
+<header class="masthead wrap">
+  <a class="brand" href="#"><span class="brand-name">THE REPORTERS</span><span class="tagline">THE NEWS. ALL IN ONE PLACE.</span></a>
+  <div class="masthead-note">A clearer view of the stories shaping our world.</div>
+</header>
+<nav class="nav"><div class="wrap nav-inner" id="nav">
+  <button class="nav-item active" data-category="All">Top Stories</button>
+  <button class="nav-item" data-category="U.S. News">U.S.</button>
+  <button class="nav-item" data-category="Politics">Politics</button>
+  <button class="nav-item" data-category="World">World</button>
+  <button class="nav-item" data-category="Business">Business</button>
+  <button class="nav-item" data-category="Technology">Technology</button>
+  <button class="nav-item" data-category="Health">Health</button>
+  <button class="nav-item" data-category="Entertainment">Entertainment</button>
+  <button class="nav-item" data-category="Sports">Sports</button>
+</div></nav>
+<main class="wrap">
+  <section class="breaking"><span class="breaking-label">THE LATEST</span><div id="ticker">Headlines from multiple publishers, in one place.</div></section>
+  <section class="section-head"><div><p class="eyebrow">A DAILY BRIEFING</p><h1 id="section-title">Top Stories</h1></div><div class="tools"><input id="search" type="search" placeholder="Search headlines…" aria-label="Search headlines"><select id="sort" aria-label="Sort stories"><option value="new">Newest first</option><option value="source">Publisher A–Z</option></select></div></section>
+  <section id="lead" class="lead-grid"><div class="empty">Your latest headlines will appear here when the RSS update workflow runs.</div></section>
+  <section class="story-section"><div class="section-rule"><h2>MORE STORIES</h2><span id="count"></span></div><div id="stories" class="story-grid"></div></section>
+  <section class="sources"><h2>OUR SOURCES</h2><p>Headlines and brief descriptions are provided for discovery. Reporting remains the property of the original publishers. Select a story to read it at its source.</p><div id="source-list" class="source-list"></div></section>
+</main>
+<footer><div class="wrap footer-inner"><div><strong>THE REPORTERS</strong><p>THE NEWS. ALL IN ONE PLACE.</p></div><div class="footer-small">Headlines are attributed to their publishers. Full articles remain on the original publisher's website.</div></div></footer>
+<script src="app.js"></script>
+</body></html>
