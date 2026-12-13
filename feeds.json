@@ -125,29 +125,9 @@
     "url": "https://www.nytimes.com/athletic/rss/news/"
   },
   {
-    "name": "Wall Street Journal - Markets",
-    "category": "Business",
-    "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
-  },
-  {
     "name": "MarketWatch",
     "category": "Business",
     "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"
-  },
-  {
-    "name": "Bloomberg - Business",
-    "category": "Business",
-    "url": "https://feeds.bloomberg.com/business/news.rss"
-  },
-  {
-    "name": "Bloomberg - Markets",
-    "category": "Business",
-    "url": "https://feeds.bloomberg.com/markets/news.rss"
-  },
-  {
-    "name": "Financial Times",
-    "category": "Business",
-    "url": "https://www.ft.com/rss/home"
   },
   {
     "name": "Business Insider",
@@ -205,8 +185,33 @@
     "url": "https://www.hollywoodreporter.com/feed/"
   },
   {
-    "name": "Financial Times - Opinion",
-    "category": "Opinion",
-    "url": "https://www.ft.com/opinion?format=rss"
+    "name": "Forbes - Business",
+    "category": "Business",
+    "url": "https://www.forbes.com/business/feed/"
+  },
+  {
+    "name": "Fast Company",
+    "category": "Business",
+    "url": "https://www.fastcompany.com/latest/rss"
+  },
+  {
+    "name": "Entrepreneur",
+    "category": "Business",
+    "url": "https://www.entrepreneur.com/rss-feed/latest"
+  },
+  {
+    "name": "Inc.",
+    "category": "Business",
+    "url": "https://www.inc.com/rss"
+  },
+  {
+    "name": "Yahoo Finance",
+    "category": "Business",
+    "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC&region=US&lang=en-US"
+  },
+  {
+    "name": "Reuters - Business",
+    "category": "Business",
+    "url": "https://news.google.com/rss/search?q=when%3A7d+site%3Areuters.com%2Fbusiness&ceid=US%3Aen&hl=en-US&gl=US"
   }
 ]
