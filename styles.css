@@ -25,39 +25,39 @@
 @media(max-width:480px){.front-section .story-grid{grid-template-columns:1fr}.lead-card:first-child .story-image{height:205px}}
 
 
-/* Selected newspaper color direction: bright white, navy identity, vivid section labels */
-body{background:#fff;color:#172033}
-.topline{background:#f5f7fa;color:#34445b;border-bottom:1px solid #e5eaf0}
+/* Selected RED newspaper color direction */
+body{background:#fff;color:#20202a}
+.topline{background:#fff7f7;color:#63343a;border-bottom:1px solid #f0dfe0}
 .topline-inner{height:34px}
-.masthead{height:142px;padding-top:12px;padding-bottom:12px}
+.masthead{height:142px;padding-top:12px;padding-bottom:12px;background:#fff}
 .brand{padding:12px 0}
-.brand-name{color:#123b70;font-family:"DM Sans",Arial,sans-serif;font-size:48px;font-weight:800;letter-spacing:-2.4px}
-.tagline{color:#4b6380;letter-spacing:3.2px}
-.masthead-note{color:#64748b}
-.nav{background:#173d6d;border-top:0;border-bottom:0}
+.brand-name{color:#a51f2b;font-family:"DM Sans",Arial,sans-serif;font-size:48px;font-weight:800;letter-spacing:-2.4px}
+.tagline{color:#8d4650;letter-spacing:3.2px}
+.masthead-note{color:#74666a}
+.nav{background:#a51f2b;border-top:0;border-bottom:0}
 .nav-inner{scrollbar-width:thin}
-.nav-item{color:#f4f7fb;padding:16px 18px;border-bottom:3px solid transparent}
-.nav-item:hover,.nav-item.active{color:#fff;background:#214f86;border-bottom-color:#e34b50}
-.breaking{background:#f0f3f7;color:#1e293b;border:1px solid #e0e6ee;min-height:46px}
-.breaking-label{background:#d9343b;color:#fff}
+.nav-item{color:#fff7f7;padding:16px 18px;border-bottom:3px solid transparent}
+.nav-item:hover,.nav-item.active{color:#fff;background:#811923;border-bottom-color:#fff}
+.breaking{background:#fff1f1;color:#35252a;border:1px solid #f0d4d6;min-height:46px}
+.breaking-label{background:#761923;color:#fff}
 .breaking #ticker{font-weight:600}
-.section-head{border-bottom-color:#173d6d}
-.eyebrow{color:#d9343b}
-.section-head h1{color:#173d6d}
-.category{display:inline-block;width:max-content;padding:4px 7px;border-radius:2px;background:#e9eef5;color:#36516f;font-size:9px;letter-spacing:1px}
+.section-head{border-bottom-color:#a51f2b}
+.eyebrow{color:#b32635}
+.section-head h1{color:#81202b}
+.category{display:inline-block;width:max-content;padding:4px 7px;border-radius:2px;background:#f1eeee;color:#51464a;font-size:9px;letter-spacing:1px}
 .category-u-s-news{background:#e5edf8;color:#174a83}
 .category-opinion{background:#eee8fa;color:#6841a5}
-.category-politics{background:#e7edfb;color:#344fa1}
+.category-politics{background:#f9e5e7;color:#a32432}
 .category-business{background:#e2f2ef;color:#167466}
 .category-world{background:#e5f0f7;color:#27627d}
 .category-health{background:#e4f3e9;color:#287545}
 .category-technology{background:#e7efff;color:#315db1}
 .category-entertainment{background:#f9e9ef;color:#a33e6c}
 .category-sports{background:#fff0df;color:#a85a13}
-.story-title{color:#172033}
-.story-card a:hover,.lead-card a:hover{color:#1e5b98}
-.front-section-heading{border-bottom-color:#173d6d}
-.front-section-heading h2{color:#173d6d}
-.sources{border-top-color:#173d6d}
+.story-title{color:#20202a}
+.story-card a:hover,.lead-card a:hover{color:#b32635}
+.front-section-heading{border-bottom-color:#a51f2b}
+.front-section-heading h2{color:#81202b}
+.sources{border-top-color:#a51f2b}
 @media(max-width:760px){.masthead{height:112px}.brand-name{font-size:37px}}
 @media(max-width:480px){.masthead{height:102px}.brand-name{font-size:31px}.tagline{font-size:8px}}
