@@ -152,9 +152,17 @@ for feed in feeds:
     statuses.append(status)
 
 articles.sort(key=lambda a: a.get("published") or "", reverse=True)
+balanced = []
+category_counts = {}
+for article in articles:
+    category = article["category"]
+    if category_counts.get(category, 0) >= 75:
+        continue
+    balanced.append(article)
+    category_counts[category] = category_counts.get(category, 0) + 1
 out = {
     "updated_at": datetime.now(timezone.utc).isoformat(),
-    "articles": articles[:400],
+    "articles": balanced,
     "feed_status": statuses
 }
 (ROOT / "data/articles.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
