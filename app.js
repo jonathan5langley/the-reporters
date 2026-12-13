@@ -23,7 +23,6 @@ function chooseLeads(rows){
  for(const a of candidates){if(out.length===3)break;if(!out.includes(a))out.push(a)}
  return out;
 }
-function section(category,items){return items.length?`<section class="front-section"><div class="front-section-heading"><h2>${esc(category)}</h2><span>${items.length} STORIES</span></div><div class="story-grid">${items.map(a=>card(a)).join("")}</div></section>`:""}
 function render(){
  const q=document.querySelector("#search").value.toLowerCase(),sort=document.querySelector("#sort").value;
  let rows=all.filter(a=>(active==="All"||a.category===active)&&(`${a.title} ${a.source} ${a.summary||""}`).toLowerCase().includes(q));
@@ -34,8 +33,8 @@ function render(){
   const picks=chooseLeads(rows),keys=new Set(picks.map(a=>a.link||a.title));
   lead.innerHTML=picks.length?picks.map(a=>card(a,true)).join(""):`<div class="empty">Major headlines will appear here as the feeds update.</div>`;
   const rest=rows.filter(a=>!keys.has(a.link||a.title));
-  stories.innerHTML=FRONT_ORDER.map(c=>section(c,rest.filter(a=>a.category===c).slice(0,c==="Sports"?6:4))).join("");
-  document.querySelector(".section-rule h2").textContent="THE NEWS BY SECTION";
+  stories.innerHTML=rest.map(a=>card(a)).join("");
+  document.querySelector(".section-rule h2").textContent="MORE STORIES";
  }else{
   lead.innerHTML="";
   stories.innerHTML=rows.length?rows.map(a=>card(a)).join(""):`<div class="empty">No matching headlines yet. Try another section or search.</div>`;
