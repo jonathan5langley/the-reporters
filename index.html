@@ -7,6 +7,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=reference-20261213">
+<style>
+.mobile-sections-toggle{display:none}
+@media(max-width:700px){
+ #nav.nav-inner{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr) auto;gap:0;overflow:visible}
+ #nav .nav-item{font-size:13px;padding:12px 8px;min-height:44px;white-space:nowrap}
+ #nav .nav-item:nth-child(n+4){display:none}
+ #nav .mobile-sections-toggle{display:block;grid-column:4;grid-row:1;background:#174775;color:white;border:0;padding:10px 9px;font:700 13px "DM Sans",Arial,sans-serif;cursor:pointer;min-height:44px}
+ #nav.sections-open .nav-item:nth-child(n+4){display:block;grid-column:1/-1;text-align:left;padding:12px 16px;border-top:1px solid #35516d}
+ #nav .nav-item:first-child{min-width:40px}
+}
+</style>
 </head>
 <body>
 <div class="topline"><div class="wrap topline-inner"><span>INDEPENDENT NEWS. MULTIPLE PERSPECTIVES.</span><span id="updated">LATEST HEADLINES</span></div></div>
@@ -26,6 +37,7 @@
   <button class="nav-item" data-category="Technology">Technology</button>
   <button class="nav-item" data-category="Entertainment">Entertainment</button>
   <button class="nav-item" data-category="Sports">Sports</button>
+  <button type="button" class="mobile-sections-toggle" aria-expanded="false" aria-controls="nav">☰ Sections</button>
 </div></nav>
 <main class="wrap">
   
@@ -36,4 +48,15 @@
 </main>
 <footer><div class="wrap footer-inner"><div><strong>THE REPORTERS</strong><p>THE NEWS. ALL IN ONE PLACE.</p></div><nav class="footer-links" aria-label="Publication information"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-standards.html">Editorial Standards</a><a href="corrections.html">Corrections</a><a href="privacy.html">Privacy</a></nav><div class="footer-small">Headlines are attributed to their publishers. Full articles remain on the original publisher's website.</div></div></footer>
 <script src="app.js?v=section-leads-20261213"></script>
+<script>
+(()=>{
+ const nav=document.getElementById("nav"),toggle=nav.querySelector(".mobile-sections-toggle");
+ const mobile=window.matchMedia("(max-width:700px)");
+ function setOpen(open){nav.classList.toggle("sections-open",open);toggle.setAttribute("aria-expanded",String(open));toggle.textContent=open?"× Sections":"☰ Sections";}
+ toggle.addEventListener("click",()=>setOpen(!nav.classList.contains("sections-open")));
+ nav.addEventListener("click",e=>{if(mobile.matches&&e.target.closest("button[data-category]"))setOpen(false);});
+ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&nav.classList.contains("sections-open")){setOpen(false);toggle.focus();}});
+ mobile.addEventListener("change",()=>setOpen(false));
+})();
+</script>
 </body></html>
