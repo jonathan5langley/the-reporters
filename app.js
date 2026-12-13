@@ -94,18 +94,51 @@ function sectionLeads(rows){
  }
  return out;
 }
+
+let bigStoryCache=null;
+function bigStoryMatch(a,b){
+ if(a.link===b.link)return false;
+ const x=headlineWords(a.title),y=headlineWords(b.title);
+ const common=[...x].filter(w=>y.has(w)&&w.length>3);
+ return common.length>=3&&common.length/Math.min(x.size,y.size)>=.55;
+}
+function chooseBigStory(rows,picks){
+ const pool=rows.filter(a=>!["Opinion","Sports","Entertainment"].includes(a.category)&&!a.category.startsWith("Local:")&&time(a)>Date.now()-48*3600000&&!homepagePenalty(a)&&a.link);
+ const ranked=pool.slice().sort((a,b)=>leadScore(b)-leadScore(a)).slice(0,100);
+ let best=null;
+ for(const a of ranked){
+ if(!a.image||picks.some(b=>homepageRelated(a,b)||bigStoryMatch(a,b)))continue;
+ const members=[a],sources=new Set([publisherKey(a)]);
+ for(const b of pool){if(!sources.has(publisherKey(b))&&bigStoryMatch(a,b)){members.push(b);sources.add(publisherKey(b));}}
+ if(members.length<2)continue;
+ const score=leadScore(a)+Math.min(members.length,6)*12;
+ if(!best||score>best.score)best={a,members:members.slice(0,6),score};
+ }
+ return best;
+}
+function renderBigStory(group){
+ const el=document.querySelector("#big-story");
+ el.hidden=!group;
+ if(!group){el.innerHTML="";return;}
+ const a=group.a;
+ el.innerHTML='<header class="big-header"><h2>THE <em>BIG</em> STORY</h2><div><strong>ONE MAJOR STORY. MULTIPLE PERSPECTIVES.</strong><p>See how different news organizations are covering the same event.</p></div></header><div class="big-content"><a class="big-photo" href="'+esc(a.link)+'" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="'+esc(a.image)+'" alt=""><span>'+esc(a.title)+'</span></a><div class="big-coverage">'+group.members.map(b=>'<a class="big-source" href="'+esc(b.link)+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(b.source)+'</strong><span>'+esc(b.title)+'</span><small>Read coverage →</small></a>').join("")+'</div></div>';
+}
+
 function render(){
  const q=document.querySelector("#search").value.toLowerCase(),sort=document.querySelector("#sort").value;
  let rows=all.filter(a=>!a.category.startsWith("Local:")&&(active==="All"||a.category===active)&&(`${a.title} ${a.source} ${a.summary||""}`).toLowerCase().includes(q));
  rows.sort(sort==="source"?(a,b)=>a.source.localeCompare(b.source):(a,b)=>time(b)-time(a));
  const lead=document.querySelector("#lead"),stories=document.querySelector("#stories");
+ document.querySelector("#big-story").hidden=true;
  document.querySelector("#section-title").textContent=active==="All"?"Top Stories":active;
  lead.style.display="";
  lead.style.gridTemplateRows="";
  if(active==="All"&&q===""){
   const picks=chooseLeads(rows),keys=new Set(picks.map(a=>a.link||a.title));
   lead.innerHTML=picks.length?picks.map(a=>card(a,true)).join(""):`<div class="empty">Major headlines will appear here as the feeds update.</div>`;
-  const rest=rows.filter(a=>!keys.has(a.link||a.title)&&!picks.some(b=>homepageRelated(a,b)));
+  const big=bigStoryCache||(bigStoryCache=chooseBigStory(rows,picks));
+ renderBigStory(big);
+ const rest=rows.filter(a=>!keys.has(a.link||a.title)&&!picks.some(b=>homepageRelated(a,b))&&!(big&&big.members.some(b=>a.link===b.link||bigStoryMatch(a,b))));
   // Keep the original clean, continuous card grid, but order it by editorial priority.
   // Limit each category so high-volume feeds (especially Sports) cannot dominate.
   const frontPage=[];
