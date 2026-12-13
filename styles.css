@@ -23,3 +23,41 @@
 @media(max-width:900px){.lead-grid{grid-template-columns:minmax(0,1.2fr) minmax(240px,1fr)}.lead-card:not(:first-child){grid-template-columns:34% 1fr}.front-section .story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.lead-grid{display:grid;grid-template-columns:1fr;grid-template-rows:auto}.lead-card:first-child{grid-row:auto}.lead-card:first-child .story-image{height:230px}.lead-card:not(:first-child){display:flex}.lead-card:not(:first-child) .story-image{height:170px}.front-section .story-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.front-section .story-grid{grid-template-columns:1fr}.lead-card:first-child .story-image{height:205px}}
+
+
+/* Selected newspaper color direction: bright white, navy identity, vivid section labels */
+body{background:#fff;color:#172033}
+.topline{background:#f5f7fa;color:#34445b;border-bottom:1px solid #e5eaf0}
+.topline-inner{height:34px}
+.masthead{height:142px;padding-top:12px;padding-bottom:12px}
+.brand{padding:12px 0}
+.brand-name{color:#123b70;font-family:"DM Sans",Arial,sans-serif;font-size:48px;font-weight:800;letter-spacing:-2.4px}
+.tagline{color:#4b6380;letter-spacing:3.2px}
+.masthead-note{color:#64748b}
+.nav{background:#173d6d;border-top:0;border-bottom:0}
+.nav-inner{scrollbar-width:thin}
+.nav-item{color:#f4f7fb;padding:16px 18px;border-bottom:3px solid transparent}
+.nav-item:hover,.nav-item.active{color:#fff;background:#214f86;border-bottom-color:#e34b50}
+.breaking{background:#f0f3f7;color:#1e293b;border:1px solid #e0e6ee;min-height:46px}
+.breaking-label{background:#d9343b;color:#fff}
+.breaking #ticker{font-weight:600}
+.section-head{border-bottom-color:#173d6d}
+.eyebrow{color:#d9343b}
+.section-head h1{color:#173d6d}
+.category{display:inline-block;width:max-content;padding:4px 7px;border-radius:2px;background:#e9eef5;color:#36516f;font-size:9px;letter-spacing:1px}
+.category-u-s-news{background:#e5edf8;color:#174a83}
+.category-opinion{background:#eee8fa;color:#6841a5}
+.category-politics{background:#e7edfb;color:#344fa1}
+.category-business{background:#e2f2ef;color:#167466}
+.category-world{background:#e5f0f7;color:#27627d}
+.category-health{background:#e4f3e9;color:#287545}
+.category-technology{background:#e7efff;color:#315db1}
+.category-entertainment{background:#f9e9ef;color:#a33e6c}
+.category-sports{background:#fff0df;color:#a85a13}
+.story-title{color:#172033}
+.story-card a:hover,.lead-card a:hover{color:#1e5b98}
+.front-section-heading{border-bottom-color:#173d6d}
+.front-section-heading h2{color:#173d6d}
+.sources{border-top-color:#173d6d}
+@media(max-width:760px){.masthead{height:112px}.brand-name{font-size:37px}}
+@media(max-width:480px){.masthead{height:102px}.brand-name{font-size:31px}.tagline{font-size:8px}}
