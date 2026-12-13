@@ -23,12 +23,28 @@ function chooseLeads(rows){
  for(const a of candidates){if(out.length===3)break;if(!out.includes(a))out.push(a)}
  return out;
 }
+function sectionLeads(rows){
+ const ranked=[...rows].sort((a,b)=>{
+  const score=x=>leadScore(x)+(x.image?8:0)+(x.category==="Sports"&&/championship|playoffs|final|record|injury|wins|defeats/i.test(x.title)?18:0);
+  return score(b)-score(a)||time(b)-time(a);
+ });
+ const out=[],keys=new Set(),sources=new Set();
+ for(const diverse of [true,false])for(const a of ranked){
+  const key=a.link||a.title;
+  if(out.length===3)break;
+  if(keys.has(key)||(diverse&&sources.has(a.source)))continue;
+  out.push(a);keys.add(key);sources.add(a.source);
+ }
+ return out;
+}
 function render(){
  const q=document.querySelector("#search").value.toLowerCase(),sort=document.querySelector("#sort").value;
  let rows=all.filter(a=>(active==="All"||a.category===active)&&(`${a.title} ${a.source} ${a.summary||""}`).toLowerCase().includes(q));
  rows.sort(sort==="source"?(a,b)=>a.source.localeCompare(b.source):(a,b)=>time(b)-time(a));
  const lead=document.querySelector("#lead"),stories=document.querySelector("#stories");
  document.querySelector("#section-title").textContent=active==="All"?"Top Stories":active;
+ lead.style.display="";
+ lead.style.gridTemplateRows="";
  if(active==="All"&&q===""){
   const picks=chooseLeads(rows),keys=new Set(picks.map(a=>a.link||a.title));
   lead.innerHTML=picks.length?picks.map(a=>card(a,true)).join(""):`<div class="empty">Major headlines will appear here as the feeds update.</div>`;
@@ -42,10 +58,17 @@ function render(){
   );
   stories.innerHTML=frontPage.map(a=>card(a)).join("");
   document.querySelector(".section-rule h2").textContent="MORE STORIES";
+ }else if(active!=="All"&&q===""&&rows.length){
+  const picks=sectionLeads(rows),keys=new Set(picks.map(a=>a.link||a.title));
+  lead.innerHTML=picks.map(a=>card(a,true)).join("");
+  if(picks.length<3)lead.style.gridTemplateRows="auto";
+  stories.innerHTML=rows.filter(a=>!keys.has(a.link||a.title)).map(a=>card(a)).join("");
+  document.querySelector(".section-rule h2").textContent="MORE "+active.toUpperCase()+" STORIES";
  }else{
   lead.innerHTML="";
+  lead.style.display="none";
   stories.innerHTML=rows.length?rows.map(a=>card(a)).join(""):`<div class="empty">No matching headlines yet. Try another section or search.</div>`;
-  document.querySelector(".section-rule h2").textContent=active==="All"?"SEARCH RESULTS":active.toUpperCase()+" NEWS";
+  document.querySelector(".section-rule h2").textContent=active==="All"?"SEARCH RESULTS":active.toUpperCase();
  }
  document.querySelector("#count").textContent=`${rows.length} HEADLINES`;
 }
