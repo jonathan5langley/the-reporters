@@ -98,5 +98,115 @@
     "name": "The Guardian - Opinion",
     "category": "Opinion",
     "url": "https://feeds.theguardian.com/theguardian/commentisfree/rss"
+  },
+  {
+    "name": "CBS Sports",
+    "category": "Sports",
+    "url": "https://www.cbssports.com/rss/headlines/"
+  },
+  {
+    "name": "Yahoo Sports",
+    "category": "Sports",
+    "url": "https://sports.yahoo.com/rss/"
+  },
+  {
+    "name": "Sky Sports",
+    "category": "Sports",
+    "url": "https://www.skysports.com/rss/12040"
+  },
+  {
+    "name": "The Guardian - Sport",
+    "category": "Sports",
+    "url": "https://www.theguardian.com/uk/sport/rss"
+  },
+  {
+    "name": "The Athletic",
+    "category": "Sports",
+    "url": "https://www.nytimes.com/athletic/rss/news/"
+  },
+  {
+    "name": "Wall Street Journal - Markets",
+    "category": "Business",
+    "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+  },
+  {
+    "name": "MarketWatch",
+    "category": "Business",
+    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"
+  },
+  {
+    "name": "Bloomberg - Business",
+    "category": "Business",
+    "url": "https://feeds.bloomberg.com/business/news.rss"
+  },
+  {
+    "name": "Bloomberg - Markets",
+    "category": "Business",
+    "url": "https://feeds.bloomberg.com/markets/news.rss"
+  },
+  {
+    "name": "Financial Times",
+    "category": "Business",
+    "url": "https://www.ft.com/rss/home"
+  },
+  {
+    "name": "Business Insider",
+    "category": "Business",
+    "url": "https://feeds.businessinsider.com/custom/all"
+  },
+  {
+    "name": "BBC Business",
+    "category": "Business",
+    "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+  },
+  {
+    "name": "ABC News",
+    "category": "U.S. News",
+    "url": "https://abcnews.go.com/abcnews/topstories"
+  },
+  {
+    "name": "CBS News",
+    "category": "U.S. News",
+    "url": "https://www.cbsnews.com/latest/rss/main"
+  },
+  {
+    "name": "Al Jazeera - World",
+    "category": "World",
+    "url": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "name": "BBC Politics",
+    "category": "Politics",
+    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml"
+  },
+  {
+    "name": "PBS NewsHour - Politics",
+    "category": "Politics",
+    "url": "https://www.pbs.org/newshour/feeds/rss/politics"
+  },
+  {
+    "name": "Wired",
+    "category": "Technology",
+    "url": "https://www.wired.com/feed/rss"
+  },
+  {
+    "name": "TechCrunch",
+    "category": "Technology",
+    "url": "https://techcrunch.com/feed/"
+  },
+  {
+    "name": "CBS News - Health",
+    "category": "Health",
+    "url": "https://www.cbsnews.com/latest/rss/health"
+  },
+  {
+    "name": "The Hollywood Reporter",
+    "category": "Entertainment",
+    "url": "https://www.hollywoodreporter.com/feed/"
+  },
+  {
+    "name": "Financial Times - Opinion",
+    "category": "Opinion",
+    "url": "https://www.ft.com/opinion?format=rss"
   }
 ]
