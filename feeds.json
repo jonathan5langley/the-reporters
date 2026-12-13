@@ -213,5 +213,45 @@
     "name": "Reuters - Business",
     "category": "Business",
     "url": "https://news.google.com/rss/search?q=when%3A7d+site%3Areuters.com%2Fbusiness&ceid=US%3Aen&hl=en-US&gl=US"
+  },
+  {
+    "name": "KFF Health News",
+    "category": "Health",
+    "url": "https://kffhealthnews.org/feed/"
+  },
+  {
+    "name": "NPR Health",
+    "category": "Health",
+    "url": "https://feeds.npr.org/1128/rss.xml"
+  },
+  {
+    "name": "ABC News - Health",
+    "category": "Health",
+    "url": "https://abcnews.go.com/abcnews/healthheadlines"
+  },
+  {
+    "name": "BBC Health",
+    "category": "Health",
+    "url": "https://feeds.bbci.co.uk/news/health/rss.xml"
+  },
+  {
+    "name": "STAT",
+    "category": "Health",
+    "url": "https://www.statnews.com/feed/"
+  },
+  {
+    "name": "The Hill - Opinion",
+    "category": "Opinion",
+    "url": "https://thehill.com/opinion/feed/"
+  },
+  {
+    "name": "Reason",
+    "category": "Opinion",
+    "url": "https://reason.com/feed/"
+  },
+  {
+    "name": "The Conversation - US",
+    "category": "Opinion",
+    "url": "https://theconversation.com/us/articles.atom"
   }
 ]
