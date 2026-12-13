@@ -143,6 +143,14 @@ async function init(){try{const r=await fetch("data/articles.json",{cache:"no-st
  });if(d.updated_at)document.querySelector("#updated").textContent="UPDATED "+fmt(d.updated_at).toUpperCase();document.querySelector("#source-list").innerHTML=[...new Set(all.map(a=>a.source))].sort().map(s=>`<span class="source-pill">${esc(s)}</span>`).join("");}catch(e){document.querySelector("#ticker").textContent="News feed data is not available yet."}render();requestAnimationFrame(()=>setTimeout(()=>{updateTicker();renderSidebar();},0));}
 document.querySelector("#nav").addEventListener("click",e=>{const b=e.target.closest("button[data-category]");if(!b)return;active=b.dataset.category;document.querySelectorAll(".nav-item").forEach(x=>x.classList.toggle("active",x===b));render();});
 document.querySelector("#search").addEventListener("input",render);document.querySelector("#sort").addEventListener("change",render);init();
+function marketSparkline(q){
+ const v=Array.isArray(q.history)?q.history.filter(Number.isFinite):[];
+ if(v.length<2)return '<span style="color:#64748b;font-size:10px">—</span>';
+ const lo=Math.min(...v),hi=Math.max(...v),range=hi-lo||1;
+ const points=v.map((n,i)=>(2+i*66/(v.length-1)).toFixed(1)+","+(hi===lo?13:24-(n-lo)*22/range).toFixed(1)).join(" ");
+ const color=v[v.length-1]>=v[0]?"#087638":"#c90024";
+ return '<svg viewBox="0 0 70 26" width="58" height="23" role="img" aria-label="Recent daily price trend"><polyline points="'+points+'" fill="none" stroke="'+color+'" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg>';
+}
 function renderSidebar(){
  const recent=all.filter(a=>!["Opinion","Sports"].includes(a.category)&&!a.category.startsWith("Local:")&&time(a)>Date.now()-48*3600000).sort((a,b)=>leadScore(b)-leadScore(a));
  const groups=[];
@@ -152,5 +160,5 @@ function renderSidebar(){
  const select=document.querySelector("#local-area");
  function local(){const rows=all.filter(a=>a.category==="Local:"+select.value).sort((a,b)=>time(b)-time(a));document.querySelector("#local-list").innerHTML=uniqueStories(rows).slice(0,4).map(a=>'<li><a href="'+esc(a.link)+'" target="_blank" rel="noopener noreferrer">'+esc(a.title)+'</a><small>'+esc(a.source)+'</small></li>').join("")||"<li>Local headlines are awaiting the next feed refresh.</li>";}
  select.addEventListener("change",local);local();
- fetch("data/markets.json").then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{document.querySelector("#market-time").textContent="Latest available quotes · "+new Date(d.updated_at).toLocaleString();document.querySelector("#market-list").innerHTML=d.quotes.map(q=>'<tr><th>'+esc(q.name)+'</th><td>'+Number(q.price).toLocaleString("en-US",{maximumFractionDigits:2})+'</td><td class="'+(q.change>=0?"market-up":"market-down")+'">'+(q.change>=0?"+":"")+Number(q.change).toFixed(2)+'%</td></tr>').join("");if(!d.quotes.length)throw Error();}).catch(()=>{document.querySelector("#market-time").textContent="Quotes temporarily unavailable";});
+ fetch("data/markets.json").then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{document.querySelector("#market-time").textContent="Latest available quotes · 7 daily observations where available · "+new Date(d.updated_at).toLocaleString();document.querySelector("#market-list").innerHTML=d.quotes.map(q=>'<tr><th>'+esc(q.name)+'</th><td>'+Number(q.price).toLocaleString("en-US",{maximumFractionDigits:2})+'</td><td style="padding:3px 1px">'+marketSparkline(q)+'</td><td class="'+(q.change>=0?"market-up":"market-down")+'">'+(q.change>=0?"+":"")+Number(q.change).toFixed(2)+'%</td></tr>').join("");if(!d.quotes.length)throw Error();}).catch(()=>{document.querySelector("#market-time").textContent="Quotes temporarily unavailable";});
 }
