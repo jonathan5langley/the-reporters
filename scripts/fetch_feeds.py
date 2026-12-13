@@ -1,55 +1,164 @@
 import json, hashlib, re, html
 from datetime import datetime, timezone
 from pathlib import Path
+from email.utils import parsedate_to_datetime
+from html.parser import HTMLParser
+from urllib.parse import urlparse
 import feedparser
 import requests
 
-ROOT=Path(__file__).resolve().parents[1]
-feeds=json.loads((ROOT/"feeds.json").read_text(encoding="utf-8"))
-articles=[]; statuses=[]
-session=requests.Session()
-session.headers.update({"User-Agent":"TheReportersNewsPrototype/0.1 (+RSS feed reader; contact: editor@example.com)"})
-seen=set()
-for feed in feeds:
-    status={"source":feed["name"],"category":feed["category"],"ok":False,"items":0,"error":None}
+ROOT = Path(__file__).resolve().parents[1]
+feeds = json.loads((ROOT / "feeds.json").read_text(encoding="utf-8"))
+articles, statuses = [], []
+session = requests.Session()
+session.headers.update({
+    "User-Agent": "TheReporters/1.0 (news headline aggregator; contact: editor@thereporters.com)",
+    "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, text/html, */*"
+})
+seen = set()
+
+class ImageParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.images = []
+        self.meta_image = ""
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag.lower() == "img":
+            for key in ("src", "data-src", "data-original", "data-lazy-src"):
+                value = a.get(key, "")
+                if value:
+                    self.images.append(value)
+            srcset = a.get("srcset", "")
+            if srcset:
+                self.images.extend(x.strip().split()[0] for x in srcset.split(",") if x.strip())
+        if tag.lower() == "meta":
+            prop = (a.get("property") or a.get("name") or "").lower()
+            if prop in ("og:image", "og:image:url", "twitter:image", "twitter:image:src") and a.get("content"):
+                self.meta_image = a["content"]
+
+def good_image(value):
+    if not value:
+        return ""
+    value = html.unescape(str(value)).strip()
+    if value.startswith("//"):
+        value = "https:" + value
+    if not value.startswith(("https://", "http://")):
+        return ""
+    low = value.lower()
+    if any(x in low for x in ("pixel", "tracking", "spacer", "1x1", "transparent.gif", "doubleclick")):
+        return ""
+    return value
+
+def image_from_entry(entry):
+    candidates = []
+    for key in ("media_content", "media_thumbnail"):
+        items = entry.get(key) or []
+        if isinstance(items, dict):
+            items = [items]
+        for item in items:
+            if isinstance(item, dict):
+                candidates.extend([item.get("url"), item.get("href")])
+    for enc in entry.get("enclosures", []) or []:
+        if isinstance(enc, dict) and (str(enc.get("type", "")).startswith("image/") or re.search(r"\.(jpg|jpeg|png|webp)(\?|$)", enc.get("href", ""), re.I)):
+            candidates.extend([enc.get("href"), enc.get("url")])
+    for key in ("summary", "description", "content"):
+        value = entry.get(key) or ""
+        if isinstance(value, list):
+            value = " ".join(str(x.get("value", "")) for x in value if isinstance(x, dict))
+        elif isinstance(value, dict):
+            value = value.get("value", "")
+        parser = ImageParser()
+        try:
+            parser.feed(str(value))
+            candidates.extend(parser.images)
+        except Exception:
+            pass
+    for candidate in candidates:
+        found = good_image(candidate)
+        if found:
+            return found
+    return ""
+
+def image_from_article(url):
     try:
-        response=session.get(feed["url"],timeout=20)
+        response = session.get(url, timeout=10)
         response.raise_for_status()
-        parsed=feedparser.parse(response.content)
+        parser = ImageParser()
+        parser.feed(response.text[:500000])
+        found = good_image(parser.meta_image)
+        if found:
+            return found
+        for candidate in parser.images:
+            found = good_image(candidate)
+            if found:
+                return found
+    except Exception:
+        pass
+    return ""
+
+for feed in feeds:
+    status = {"source": feed["name"], "category": feed["category"], "ok": False, "items": 0, "with_images": 0, "page_image_lookups": 0, "error": None}
+    try:
+        response = session.get(feed["url"], timeout=20)
+        response.raise_for_status()
+        parsed = feedparser.parse(response.content)
         if parsed.bozo and not parsed.entries:
             raise ValueError(str(parsed.bozo_exception))
-        for entry in parsed.entries[:30]:
-            title=(entry.get("title") or "").strip()
-            link=(entry.get("link") or "").strip()
-            if not title or not link: continue
-            key=hashlib.sha256(re.sub(r"\W+"," ",title.lower()).encode()).hexdigest()
-            if key in seen: continue
+        status["items"] = len(parsed.entries)
+        page_lookups = 0
+        for entry in parsed.entries[:35]:
+            title = (entry.get("title") or "").strip()
+            link = (entry.get("link") or "").strip()
+            if not title or not link:
+                continue
+            category = feed["category"]
+            key = hashlib.sha256((re.sub(r"\W+", " ", title.lower()) + "|" + category).encode()).hexdigest()
+            if key in seen:
+                continue
             seen.add(key)
-            raw_summary=entry.get("summary","") or ""
-            summary=html.unescape(re.sub(r"<[^>]+>"," ",raw_summary))
-            summary=re.sub(r"\s+"," ",summary).strip()[:360]
-            image=""
-            media=(entry.get("media_content") or []) + (entry.get("media_thumbnail") or [])
-            for item in media:
-                candidate=item.get("url") or item.get("href") or ""
-                if candidate.startswith(("http://","https://")):
-                    image=candidate
-                    break
-            if not image:
-                for enc in entry.get("enclosures",[]):
-                    if enc.get("type","").startswith("image/"): image=enc.get("href",""); break
-            published=entry.get("published") or entry.get("updated") or ""
+
+            raw_summary = entry.get("summary", "") or ""
+            if isinstance(raw_summary, dict):
+                raw_summary = raw_summary.get("value", "")
+            summary = html.unescape(html.unescape(re.sub(r"<[^>]+>", " ", str(raw_summary))))
+            summary = re.sub(r"\s+", " ", summary).strip()[:360]
+
+            image = image_from_entry(entry)
+            if not image and page_lookups < 8:
+                image = image_from_article(link)
+                page_lookups += 1
+            if image:
+                status["with_images"] += 1
+
+            published = entry.get("published") or entry.get("updated") or ""
             try:
-                from email.utils import parsedate_to_datetime
-                published=parsedate_to_datetime(published).astimezone(timezone.utc).isoformat()
+                published = parsedate_to_datetime(published).astimezone(timezone.utc).isoformat()
             except Exception:
-                published=""
-            articles.append({"title":title,"link":link,"source":feed["name"],"category":feed["category"],"summary":summary,"image":image,"published":published})
-        status["ok"]=True; status["items"]=len(parsed.entries)
+                try:
+                    published = datetime.fromisoformat(published.replace("Z", "+00:00")).astimezone(timezone.utc).isoformat()
+                except Exception:
+                    published = ""
+
+            articles.append({
+                "title": title, "link": link, "source": feed["name"],
+                "category": category, "summary": summary,
+                "image": image, "published": published
+            })
+        status["page_image_lookups"] = page_lookups
+        status["ok"] = True
     except Exception as e:
-        status["error"]=str(e)[:240]
+        status["error"] = str(e)[:240]
     statuses.append(status)
-articles.sort(key=lambda a:a.get("published") or "",reverse=True)
-out={"updated_at":datetime.now(timezone.utc).isoformat(),"articles":articles[:250],"feed_status":statuses}
-(ROOT/"data/articles.json").write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding="utf-8")
-print(f"Collected {len(articles)} unique stories from {sum(1 for s in statuses if s['ok'])}/{len(statuses)} feeds")
+
+articles.sort(key=lambda a: a.get("published") or "", reverse=True)
+out = {
+    "updated_at": datetime.now(timezone.utc).isoformat(),
+    "articles": articles[:400],
+    "feed_status": statuses
+}
+(ROOT / "data/articles.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+ok = sum(1 for s in statuses if s["ok"])
+print(f"Collected {len(articles)} unique stories from {ok}/{len(statuses)} feeds")
+for s in statuses:
+    print(f'{s["source"]}: {s["items"]} feed items; {s["with_images"]} images; {s["error"] or "OK"}')
