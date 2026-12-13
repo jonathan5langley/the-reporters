@@ -1,8 +1,14 @@
-
 name: Refresh news feeds
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "feeds.json"
+      - "scripts/fetch_feeds.py"
+      - ".github/workflows/refresh-news.yml"
   schedule:
     - cron: "17 * * * *"
 
