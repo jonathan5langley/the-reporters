@@ -41,6 +41,24 @@
 #lead .lead-card:first-child .image-placeholder{visibility:hidden}
 #market-list th,#market-list td{padding:6px 3px;font-size:12px}
 #market-list svg{display:block;max-width:100%}
+
+#market-strip[hidden],#spotlight[hidden]{display:none!important}
+#market-strip{display:flex;align-items:center;gap:10px;overflow:auto;white-space:nowrap;border-bottom:1px solid #ccd6e0;padding:8px 4px;font-size:12px}
+#market-strip span{flex:1;border-right:1px solid #ccd6e0;padding-right:8px}
+#news-layout.with-sidebar #lead .lead-card .category{background:#c90024;color:white;font-weight:800;font-size:clamp(12px,1.15vw,18px)}
+#news-layout.with-sidebar #lead .lead-card .story-body{background:linear-gradient(0deg,#000e 0%,#0009 48%,transparent 100%);position:absolute;inset:0;justify-content:flex-end;padding:18px;color:white}
+#news-layout.with-sidebar #lead .lead-card .story-title,#news-layout.with-sidebar #lead .lead-card .story-title a{color:white!important;max-width:100%;text-shadow:0 2px 5px #000b}
+#news-layout.with-sidebar #lead .lead-card:first-child .story-title{font-size:clamp(32px,4vw,65px);font-weight:900;line-height:1.01}
+#news-layout.with-sidebar #lead .lead-card:not(:first-child) .story-image{width:100%;height:100%}
+#news-layout.with-sidebar #lead .lead-card:not(:first-child) .story-title{font-family:"DM Sans",Arial,sans-serif;font-weight:800;font-size:clamp(20px,2vw,34px)}
+#news-layout.with-sidebar #lead .lead-card .story-summary,#news-layout.with-sidebar #lead .lead-card .meta{color:white;max-width:100%}
+#news-layout.with-sidebar #lead .lead-card:not(:first-child) .story-summary{-webkit-line-clamp:2}
+#spotlight{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+#spotlight .story-card{background:#101923;color:white;grid-template-columns:1fr 1fr}
+#spotlight .story-title,#spotlight .story-title a,#spotlight .story-summary,#spotlight .meta{color:white!important}
+#spotlight .story-title{font-family:"DM Sans",Arial,sans-serif;font-weight:800}
+#spotlight .read-more{color:#fff!important}
+@media(max-width:700px){#spotlight{grid-template-columns:1fr}#news-layout.with-sidebar #lead .lead-card:first-child .story-title{font-size:32px}}
 </style>
 </head>
 <body>
@@ -64,6 +82,7 @@
   <button type="button" class="mobile-sections-toggle" aria-expanded="false" aria-controls="nav">☰ Sections</button>
 </div></nav>
 <main class="wrap">
+<div id="market-strip" hidden aria-label="Latest market quotes"></div>
   
   <section class="section-head"><div><p class="eyebrow">A DAILY BRIEFING</p><h1 id="section-title">Top Stories</h1></div><div class="tools"><input id="search" type="search" placeholder="Search headlines…" aria-label="Search headlines"><select id="sort" aria-label="Sort stories"><option value="new">Newest first</option><option value="source">Publisher A–Z</option></select></div></section>
   <div id="news-layout"><div id="news-column">
@@ -74,11 +93,12 @@
 <section class="rail-panel"><h2>MARKET DATA</h2><table><tbody id="market-list"></tbody></table><small id="market-time">Loading latest available quotes…</small></section>
 <section class="rail-panel"><h2>LOCAL NEWS</h2><select id="local-area" aria-label="Local news region"><option>Texas</option><option>Austin</option><option>New York</option><option>California</option><option>Florida</option><option>Chicago</option></select><ul id="local-list"><li>Loading local headlines…</li></ul></section>
 </aside></div>
+<section id="spotlight" hidden aria-label="Additional top stories"></section>
   <section class="story-section"><div class="section-rule"><h2>THE NEWS BY SECTION</h2><span id="count"></span></div><div id="stories" class="story-grid"></div></section>
   <section class="sources"><h2>OUR SOURCES</h2><p>Headlines and brief descriptions are provided for discovery. Reporting remains the property of the original publishers. Select a story to read it at its source.</p><div id="source-list" class="source-list"></div></section>
 </main>
 <footer><div class="wrap footer-inner"><div><strong>THE REPORTERS</strong><p>THE NEWS. ALL IN ONE PLACE.</p></div><nav class="footer-links" aria-label="Publication information"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-standards.html">Editorial Standards</a><a href="corrections.html">Corrections</a><a href="privacy.html">Privacy</a></nav><div class="footer-small">Headlines are attributed to their publishers. Full articles remain on the original publisher's website.</div></div></footer>
-<script src="app.js?v=market-graphs-20261213"></script>
+<script src="app.js?v=bold-headlines-20261213"></script>
 <script>
 (()=>{
  const nav=document.getElementById("nav"),toggle=nav.querySelector(".mobile-sections-toggle");
