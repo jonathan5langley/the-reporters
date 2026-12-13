@@ -1,4 +1,4 @@
-const FRONT_ORDER=["U.S. News","Politics","Business","World","Health","Technology","Entertainment","Sports","Opinion"];
+const FRONT_ORDER=["U.S. News","Opinion","Politics","Business","World","Health","Technology","Entertainment","Sports"];
 let all=[],active="All";
 const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=d=>{if(!d)return "Date unavailable";const x=new Date(d);return isNaN(x)?"Date unavailable":x.toLocaleString(undefined,{month:"short",day:"numeric",year:"numeric"})};
@@ -33,7 +33,14 @@ function render(){
   const picks=chooseLeads(rows),keys=new Set(picks.map(a=>a.link||a.title));
   lead.innerHTML=picks.length?picks.map(a=>card(a,true)).join(""):`<div class="empty">Major headlines will appear here as the feeds update.</div>`;
   const rest=rows.filter(a=>!keys.has(a.link||a.title));
-  stories.innerHTML=rest.map(a=>card(a)).join("");
+  // Keep the original clean, continuous card grid, but order it by editorial priority.
+  // Limit each category so high-volume feeds (especially Sports) cannot dominate.
+  const frontPage=FRONT_ORDER.flatMap(category=>
+   rest.filter(a=>a.category===category)
+    .sort((a,b)=>time(b)-time(a))
+    .slice(0,category==="Sports"?4:5)
+  );
+  stories.innerHTML=frontPage.map(a=>card(a)).join("");
   document.querySelector(".section-rule h2").textContent="MORE STORIES";
  }else{
   lead.innerHTML="";
