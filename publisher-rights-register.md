@@ -96,3 +96,7 @@
 - Block Club Chicago
 - Texas news via Google News
 - Austin news via Google News
+
+## Major newspaper expansion
+
+Requested across all applicable editorial categories: The New York Times, The Washington Post, The Wall Street Journal. Activation pending verification of feed endpoints, commercial aggregation rights and paywall labeling. No permission obtained; do not assume photo or description rights.
