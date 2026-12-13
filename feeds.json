@@ -253,5 +253,35 @@
     "name": "The Conversation - US",
     "category": "Opinion",
     "url": "https://theconversation.com/us/articles.atom"
+  },
+  {
+    "name": "Texas Tribune",
+    "category": "Local:Texas",
+    "url": "https://www.texastribune.org/feeds/articles/"
+  },
+  {
+    "name": "KUT Austin",
+    "category": "Local:Austin",
+    "url": "https://www.kut.org/rss.xml"
+  },
+  {
+    "name": "Gothamist",
+    "category": "Local:New York",
+    "url": "https://gothamist.com/feed"
+  },
+  {
+    "name": "CalMatters",
+    "category": "Local:California",
+    "url": "https://calmatters.org/feed/"
+  },
+  {
+    "name": "Florida Phoenix",
+    "category": "Local:Florida",
+    "url": "https://floridaphoenix.com/feed/"
+  },
+  {
+    "name": "Block Club Chicago",
+    "category": "Local:Chicago",
+    "url": "https://blockclubchicago.org/feed/"
   }
 ]
