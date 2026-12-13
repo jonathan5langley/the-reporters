@@ -33,6 +33,7 @@ function leadScore(a){
  const signals=[[/president|white house|trump|biden|congress|senate|supreme court|federal court|governor|election|voting|cabinet|administration|government shutdown/,16],[/war |war:|invasion|missile|airstrike|ceasefire|terror|hostage|military|troops|nuclear|peace deal/,13],[/shooting|shot dead|killed|death toll|murder|homicide|massacre|attack|explosion|bombing|disaster|wildfire|hurricane|flood|tornado|earthquake/,15],[/investigation|indictment|charged|arrested|verdict|ruling|lawsuit|convicted|sentenced|resignation|impeach|fraud/,12],[/inflation|interest rates|federal reserve|fed |tariff|trade war|recession|unemployment|layoffs|bankruptcy|economic crisis|jobs report/,10]];
  for(const [re,n] of signals)if(re.test(t))s+=n;
  if(/breaking|urgent|exclusive/.test(h))s+=5;
+ s-=homepagePenalty(a);
  if(/\b(best deals|shopping deals|coupon|gift guide|sponsored|buy now|black friday|cyber monday)\b/.test(h))s-=45;
  if(/\b(what to watch|daily horoscope|quiz|wordle|crossword)\b/.test(h))s-=30;
  if(/\b(public health|outbreak|drug approval|clinical trial|medicare|medicaid|health insurance|hospital closure|recall)\b/.test(h))s+=12;
@@ -43,11 +44,35 @@ function leadScore(a){
  s-=Math.min(30,Math.max(0,(Date.now()-time(a))/3600000)*.9);
  return s;
 }
+
+function homepageRelated(a,b){
+ if(sameStory(a,b))return true;
+ if(a.category==="Opinion"||b.category==="Opinion")return false;
+ if(!time(a)||!time(b)||Math.abs(time(a)-time(b))>24*3600000)return false;
+ const names=s=>[...String(s||"").matchAll(/\b(?:Rep\.|Sen\.|Gov\.|President|Senator|Governor|Representative)\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)/g)].map(m=>m[1].split(" ").pop().toLowerCase());
+ const x=names(a.title),y=names(b.title);
+ const wordsA=headlineWords(a.title),wordsB=headlineWords(b.title);
+ if(publisherKey(a)===publisherKey(b)&&(x.some(n=>wordsB.has(n))||y.some(n=>wordsA.has(n))))return true;
+ const shows=["face the nation","meet the press","this week with george stephanopoulos","state of the union"];
+ return publisherKey(a)===publisherKey(b)&&shows.some(s=>a.title.toLowerCase().includes(s)&&b.title.toLowerCase().includes(s));
+}
+function homepagePenalty(a){return /\b(transcript|full interview|full episode|watch the full)\b/i.test(a.title)?40:0;}
+function diverseHomepage(rows,previous,limit){
+ const out=[],counts=new Map();
+ for(const a of [...rows].sort((a,b)=>homepagePenalty(a)-homepagePenalty(b)||time(b)-time(a))){
+  const p=publisherKey(a);
+  if((counts.get(p)||0)>=2||previous.concat(out).some(b=>homepageRelated(a,b)))continue;
+  out.push(a);counts.set(p,(counts.get(p)||0)+1);
+  if(out.length>=limit)break;
+ }
+ return out;
+}
+
 function chooseLeads(rows){
  const candidates=uniqueStories(rows.filter(a=>!["Sports","Opinion"].includes(a.category)&&!a.category.startsWith("Local:")&&time(a)>0&&Date.now()-time(a)<72*3600000).sort((a,b)=>leadScore(b)-leadScore(a)),true);
  const out=[],sources=new Set();
- for(const a of candidates){if(out.length===3)break;if(!sources.has(publisherKey(a))){out.push(a);sources.add(publisherKey(a))}}
- for(const a of candidates){if(out.length===3)break;if(!out.includes(a))out.push(a)}
+ for(const a of candidates){if(out.length===3)break;if(!sources.has(publisherKey(a))&&!out.some(b=>homepageRelated(a,b))){out.push(a);sources.add(publisherKey(a))}}
+ for(const a of candidates){if(out.length===3)break;if(!out.includes(a)&&!out.some(b=>homepageRelated(a,b)))out.push(a)}
  return out;
 }
 function sectionLeads(rows){
@@ -78,11 +103,8 @@ function render(){
   const rest=rows.filter(a=>!keys.has(a.link||a.title)&&!picks.some(b=>sameStory(a,b)));
   // Keep the original clean, continuous card grid, but order it by editorial priority.
   // Limit each category so high-volume feeds (especially Sports) cannot dominate.
-  const frontPage=FRONT_ORDER.flatMap(category=>
-   uniqueStories(rest.filter(a=>a.category===category))
-    .sort((a,b)=>time(b)-time(a))
-    .slice(0,category==="Sports"?4:5)
-  );
+  const frontPage=[];
+  for(const category of FRONT_ORDER)frontPage.push(...diverseHomepage(rest.filter(a=>a.category===category),picks.concat(frontPage),category==="Sports"?4:5));
   stories.innerHTML=uniqueStories(frontPage,true).map(a=>card(a)).join("");
   document.querySelector(".section-rule h2").textContent="MORE STORIES";
  }else if(active!=="All"&&q===""&&rows.length){
