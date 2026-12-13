@@ -130,6 +130,7 @@ function render(){
  document.querySelector("#news-sidebar").hidden=active!=="All"||q!=="";
  document.querySelector("#spotlight").hidden=active!=="All"||q!=="";
  document.querySelector("#market-strip").hidden=active!=="All"||q!=="";
+ document.querySelector("#business-ticker").hidden=active!=="Business";
  document.querySelector("#count").textContent=`${rows.length} HEADLINES`;
 }
 function updateTicker(){
@@ -164,5 +165,18 @@ function renderSidebar(){
  const select=document.querySelector("#local-area");
  function local(){const rows=all.filter(a=>a.category==="Local:"+select.value).sort((a,b)=>time(b)-time(a));document.querySelector("#local-list").innerHTML=uniqueStories(rows).slice(0,4).map(a=>'<li><a href="'+esc(a.link)+'" target="_blank" rel="noopener noreferrer">'+esc(a.title)+'</a><small>'+esc(a.source)+'</small></li>').join("")||"<li>Local headlines are awaiting the next feed refresh.</li>";}
  select.addEventListener("change",local);local();
- fetch("data/markets.json").then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{document.querySelector("#market-time").textContent="Latest available quotes · 7 daily observations where available · "+new Date(d.updated_at).toLocaleString();document.querySelector("#market-strip").innerHTML="<strong>MARKETS:</strong>"+d.quotes.map(q=>'<span><b>'+esc(q.name)+'</b> '+Number(q.price).toLocaleString("en-US",{maximumFractionDigits:2})+' <b class="'+(q.change>=0?"market-up":"market-down")+'">'+(q.change>=0?"+":"")+Number(q.change).toFixed(2)+'%</b></span>').join("");document.querySelector("#market-list").innerHTML=d.quotes.map(q=>'<tr><th>'+esc(q.name)+'</th><td>'+Number(q.price).toLocaleString("en-US",{maximumFractionDigits:2})+'</td><td style="padding:3px 1px">'+marketSparkline(q)+'</td><td class="'+(q.change>=0?"market-up":"market-down")+'">'+(q.change>=0?"+":"")+Number(q.change).toFixed(2)+'%</td></tr>').join("");if(!d.quotes.length)throw Error();}).catch(()=>{document.querySelector("#market-time").textContent="Quotes temporarily unavailable";});
+ fetch("data/markets.json").then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{document.querySelector("#market-time").textContent="Latest available quotes · 7 daily observations where available · "+new Date(d.updated_at).toLocaleString();document.querySelector("#market-strip").innerHTML="<strong>MARKETS:</strong>"+d.quotes.map(q=>'<span><b>'+esc(q.name)+'</b> '+Number(q.price).toLocaleString("en-US",{maximumFractionDigits:2})+' <b class="'+(q.change>=0?"market-up":"market-down")+'">'+(q.change>=0?"+":"")+Number(q.change).toFixed(2)+'%</b></span>').join("");document.querySelector("#market-list").innerHTML=d.quotes.map(q=>'<tr><th>'+esc(q.name)+'</th><td>'+Number(q.price).toLocaleString("en-US",{maximumFractionDigits:2})+'</td><td style="padding:3px 1px">'+marketSparkline(q)+'</td><td class="'+(q.change>=0?"market-up":"market-down")+'">'+(q.change>=0?"+":"")+Number(q.change).toFixed(2)+'%</td></tr>').join("");renderBusinessTicker(d.quotes);if(!d.quotes.length)throw Error();}).catch(()=>{document.querySelector("#market-time").textContent="Quotes temporarily unavailable";document.querySelector("#business-track").textContent="Market quotes temporarily unavailable";});
 }
+
+function renderBusinessTicker(quotes){
+ const track=document.querySelector("#business-track");
+ if(!quotes.length){track.textContent="Market quotes temporarily unavailable";return;}
+ const items=quotes.map(q=>'<span class="business-quote"><strong>'+esc(q.name)+'</strong>'+marketSparkline(q)+'<b>'+Number(q.price).toLocaleString("en-US",{maximumFractionDigits:2})+'</b><b class="'+(q.change>=0?"market-up":"market-down")+'">'+(q.change>=0?"+":"")+Number(q.change).toFixed(2)+'%</b></span>').join("");
+ const group=items.repeat(3);
+ track.innerHTML='<div class="business-group">'+group+'</div><div class="business-group" aria-hidden="true">'+group+'</div>';
+ track.classList.add("ready");
+}
+document.querySelector("#business-pause").addEventListener("click",()=>{
+ const el=document.querySelector("#business-ticker"),b=document.querySelector("#business-pause"),paused=el.classList.toggle("paused");
+ b.textContent=paused?"▶":"Ⅱ";b.setAttribute("aria-pressed",String(paused));b.setAttribute("aria-label",paused?"Resume market ticker":"Pause market ticker");b.blur();
+});
