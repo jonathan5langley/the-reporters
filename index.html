@@ -59,6 +59,20 @@
 #spotlight .story-title{font-family:"DM Sans",Arial,sans-serif;font-weight:800}
 #spotlight .read-more{color:#fff!important}
 @media(max-width:700px){#spotlight{grid-template-columns:1fr}#news-layout.with-sidebar #lead .lead-card:first-child .story-title{font-size:32px}}
+
+#business-ticker[hidden]{display:none!important}
+#business-ticker{display:flex;align-items:center;gap:6px;background:#f5f7fa;border-bottom:1px solid #d8e0e7;min-height:38px;color:#09294c}
+#business-pause{flex:none;border:1px solid #b9c6d3;background:white;color:#09294c;padding:3px 6px;cursor:pointer}
+.business-window{overflow:hidden;flex:1;min-width:0}
+#business-track{display:flex;width:max-content;align-items:center}
+#business-track.ready{animation:business-scroll 38s linear infinite}
+#business-ticker.paused #business-track,#business-ticker:hover #business-track,#business-ticker:focus-within #business-track{animation-play-state:paused}
+.business-group{display:flex;flex:none;align-items:center}
+.business-quote{display:flex;align-items:center;gap:9px;padding:5px 14px;border-right:1px solid #d8e0e7;white-space:nowrap;font-size:12px}
+.business-quote strong{font-size:11px;text-transform:uppercase;letter-spacing:.03em}
+#business-ticker>small{font-size:10px;white-space:nowrap;padding-right:6px}
+@keyframes business-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){#business-track.ready{animation:none}.business-window{overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -82,6 +96,7 @@
   <button type="button" class="mobile-sections-toggle" aria-expanded="false" aria-controls="nav">☰ Sections</button>
 </div></nav>
 <main class="wrap">
+<section id="business-ticker" hidden aria-label="Business market ticker"><button type="button" id="business-pause" aria-label="Pause market ticker" aria-pressed="false">Ⅱ</button><div class="business-window"><div id="business-track">Latest market quotes loading…</div></div><small>Latest available</small></section>
 <div id="market-strip" hidden aria-label="Latest market quotes"></div>
   
   <section class="section-head"><div><p class="eyebrow">A DAILY BRIEFING</p><h1 id="section-title">Top Stories</h1></div><div class="tools"><input id="search" type="search" placeholder="Search headlines…" aria-label="Search headlines"><select id="sort" aria-label="Sort stories"><option value="new">Newest first</option><option value="source">Publisher A–Z</option></select></div></section>
@@ -99,7 +114,7 @@
   <section class="sources"><h2>OUR SOURCES</h2><p>Headlines and brief descriptions are provided for discovery. Reporting remains the property of the original publishers. Select a story to read it at its source.</p><div id="source-list" class="source-list"></div></section>
 </main>
 <footer><div class="wrap footer-inner"><div><strong>THE REPORTERS</strong><p>THE NEWS. ALL IN ONE PLACE.</p></div><nav class="footer-links" aria-label="Publication information"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-standards.html">Editorial Standards</a><a href="corrections.html">Corrections</a><a href="privacy.html">Privacy</a></nav><div class="footer-small">Headlines are attributed to their publishers. Full articles remain on the original publisher's website.</div></div></footer>
-<script src="app.js?v=bold-headlines-20261213"></script>
+<script src="app.js?v=business-ticker-20261213"></script>
 <script>
 (()=>{
  const nav=document.getElementById("nav"),toggle=nav.querySelector(".mobile-sections-toggle");
