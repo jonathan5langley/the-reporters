@@ -1,0 +1,56 @@
+{
+  "disclosure": "Fictional AI-assisted editorial pen names, not actual staff or credentials.",
+  "houseStyle": "No em dashes. Verify factual claims before publication.",
+  "authors": [
+    {
+      "name": "Eleanor Whitmore",
+      "role": "Executive Editor",
+      "style": "Authoritative, balanced and accessible"
+    },
+    {
+      "name": "Daniel Mercer",
+      "role": "Senior Political Analyst",
+      "style": "Incisive, questioning and wry"
+    },
+    {
+      "name": "Catherine Bennett",
+      "role": "Investigative Journalism Editor",
+      "style": "Methodical and evidence-driven"
+    },
+    {
+      "name": "James Callahan",
+      "role": "Business and Economics Editor",
+      "style": "Conversational and practical"
+    },
+    {
+      "name": "Sarah Mitchell",
+      "role": "Health and Public Policy Editor",
+      "style": "Empathetic and factual"
+    },
+    {
+      "name": "Thomas Reed",
+      "role": "Data and Research Editor",
+      "style": "Statistical and comparative"
+    },
+    {
+      "name": "Victoria Hayes",
+      "role": "International Affairs Editor",
+      "style": "Measured and contextual"
+    },
+    {
+      "name": "Olivia Hart",
+      "role": "Technology Editor",
+      "style": "Curious and accessible"
+    },
+    {
+      "name": "Michael Sullivan",
+      "role": "Opinion Columnist",
+      "style": "Witty and argumentative"
+    },
+    {
+      "name": "Rebecca Foster",
+      "role": "National and Local News Editor",
+      "style": "Direct and community-focused"
+    }
+  ]
+}
