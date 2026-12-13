@@ -293,5 +293,340 @@
     "name": "Austin news via Google News",
     "category": "Local:Austin",
     "url": "https://news.google.com/rss/search?q=Austin+Texas+local+news+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Alabama news via Google News",
+    "category": "Local:Alabama",
+    "url": "https://news.google.com/rss/search?q=Alabama%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Alaska news via Google News",
+    "category": "Local:Alaska",
+    "url": "https://news.google.com/rss/search?q=Alaska%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Arizona news via Google News",
+    "category": "Local:Arizona",
+    "url": "https://news.google.com/rss/search?q=Arizona%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Arkansas news via Google News",
+    "category": "Local:Arkansas",
+    "url": "https://news.google.com/rss/search?q=Arkansas%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "California news via Google News",
+    "category": "Local:California",
+    "url": "https://news.google.com/rss/search?q=California%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Colorado news via Google News",
+    "category": "Local:Colorado",
+    "url": "https://news.google.com/rss/search?q=Colorado%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Connecticut news via Google News",
+    "category": "Local:Connecticut",
+    "url": "https://news.google.com/rss/search?q=Connecticut%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Delaware news via Google News",
+    "category": "Local:Delaware",
+    "url": "https://news.google.com/rss/search?q=Delaware%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Florida news via Google News",
+    "category": "Local:Florida",
+    "url": "https://news.google.com/rss/search?q=Florida%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Georgia news via Google News",
+    "category": "Local:Georgia",
+    "url": "https://news.google.com/rss/search?q=Georgia%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Hawaii news via Google News",
+    "category": "Local:Hawaii",
+    "url": "https://news.google.com/rss/search?q=Hawaii%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Idaho news via Google News",
+    "category": "Local:Idaho",
+    "url": "https://news.google.com/rss/search?q=Idaho%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Illinois news via Google News",
+    "category": "Local:Illinois",
+    "url": "https://news.google.com/rss/search?q=Illinois%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Indiana news via Google News",
+    "category": "Local:Indiana",
+    "url": "https://news.google.com/rss/search?q=Indiana%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Iowa news via Google News",
+    "category": "Local:Iowa",
+    "url": "https://news.google.com/rss/search?q=Iowa%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Kansas news via Google News",
+    "category": "Local:Kansas",
+    "url": "https://news.google.com/rss/search?q=Kansas%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Kentucky news via Google News",
+    "category": "Local:Kentucky",
+    "url": "https://news.google.com/rss/search?q=Kentucky%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Louisiana news via Google News",
+    "category": "Local:Louisiana",
+    "url": "https://news.google.com/rss/search?q=Louisiana%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Maine news via Google News",
+    "category": "Local:Maine",
+    "url": "https://news.google.com/rss/search?q=Maine%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Maryland news via Google News",
+    "category": "Local:Maryland",
+    "url": "https://news.google.com/rss/search?q=Maryland%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Massachusetts news via Google News",
+    "category": "Local:Massachusetts",
+    "url": "https://news.google.com/rss/search?q=Massachusetts%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Michigan news via Google News",
+    "category": "Local:Michigan",
+    "url": "https://news.google.com/rss/search?q=Michigan%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Minnesota news via Google News",
+    "category": "Local:Minnesota",
+    "url": "https://news.google.com/rss/search?q=Minnesota%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Mississippi news via Google News",
+    "category": "Local:Mississippi",
+    "url": "https://news.google.com/rss/search?q=Mississippi%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Missouri news via Google News",
+    "category": "Local:Missouri",
+    "url": "https://news.google.com/rss/search?q=Missouri%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Montana news via Google News",
+    "category": "Local:Montana",
+    "url": "https://news.google.com/rss/search?q=Montana%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Nebraska news via Google News",
+    "category": "Local:Nebraska",
+    "url": "https://news.google.com/rss/search?q=Nebraska%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Nevada news via Google News",
+    "category": "Local:Nevada",
+    "url": "https://news.google.com/rss/search?q=Nevada%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "New Hampshire news via Google News",
+    "category": "Local:New Hampshire",
+    "url": "https://news.google.com/rss/search?q=New%20Hampshire%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "New Jersey news via Google News",
+    "category": "Local:New Jersey",
+    "url": "https://news.google.com/rss/search?q=New%20Jersey%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "New Mexico news via Google News",
+    "category": "Local:New Mexico",
+    "url": "https://news.google.com/rss/search?q=New%20Mexico%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "New York news via Google News",
+    "category": "Local:New York",
+    "url": "https://news.google.com/rss/search?q=New%20York%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "North Carolina news via Google News",
+    "category": "Local:North Carolina",
+    "url": "https://news.google.com/rss/search?q=North%20Carolina%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "North Dakota news via Google News",
+    "category": "Local:North Dakota",
+    "url": "https://news.google.com/rss/search?q=North%20Dakota%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Ohio news via Google News",
+    "category": "Local:Ohio",
+    "url": "https://news.google.com/rss/search?q=Ohio%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Oklahoma news via Google News",
+    "category": "Local:Oklahoma",
+    "url": "https://news.google.com/rss/search?q=Oklahoma%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Oregon news via Google News",
+    "category": "Local:Oregon",
+    "url": "https://news.google.com/rss/search?q=Oregon%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Pennsylvania news via Google News",
+    "category": "Local:Pennsylvania",
+    "url": "https://news.google.com/rss/search?q=Pennsylvania%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Rhode Island news via Google News",
+    "category": "Local:Rhode Island",
+    "url": "https://news.google.com/rss/search?q=Rhode%20Island%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "South Carolina news via Google News",
+    "category": "Local:South Carolina",
+    "url": "https://news.google.com/rss/search?q=South%20Carolina%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "South Dakota news via Google News",
+    "category": "Local:South Dakota",
+    "url": "https://news.google.com/rss/search?q=South%20Dakota%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Tennessee news via Google News",
+    "category": "Local:Tennessee",
+    "url": "https://news.google.com/rss/search?q=Tennessee%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Utah news via Google News",
+    "category": "Local:Utah",
+    "url": "https://news.google.com/rss/search?q=Utah%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Vermont news via Google News",
+    "category": "Local:Vermont",
+    "url": "https://news.google.com/rss/search?q=Vermont%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Virginia news via Google News",
+    "category": "Local:Virginia",
+    "url": "https://news.google.com/rss/search?q=Virginia%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Washington news via Google News",
+    "category": "Local:Washington",
+    "url": "https://news.google.com/rss/search?q=Washington%20state%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "West Virginia news via Google News",
+    "category": "Local:West Virginia",
+    "url": "https://news.google.com/rss/search?q=West%20Virginia%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Wisconsin news via Google News",
+    "category": "Local:Wisconsin",
+    "url": "https://news.google.com/rss/search?q=Wisconsin%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Wyoming news via Google News",
+    "category": "Local:Wyoming",
+    "url": "https://news.google.com/rss/search?q=Wyoming%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Chicago news via Google News",
+    "category": "Local:Chicago",
+    "url": "https://news.google.com/rss/search?q=Chicago%20Illinois%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Atlanta news via Google News",
+    "category": "Local:Atlanta",
+    "url": "https://news.google.com/rss/search?q=Atlanta%20Georgia%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Boston news via Google News",
+    "category": "Local:Boston",
+    "url": "https://news.google.com/rss/search?q=Boston%20Massachusetts%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Dallas news via Google News",
+    "category": "Local:Dallas",
+    "url": "https://news.google.com/rss/search?q=Dallas%20Texas%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Denver news via Google News",
+    "category": "Local:Denver",
+    "url": "https://news.google.com/rss/search?q=Denver%20Colorado%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Detroit news via Google News",
+    "category": "Local:Detroit",
+    "url": "https://news.google.com/rss/search?q=Detroit%20Michigan%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Houston news via Google News",
+    "category": "Local:Houston",
+    "url": "https://news.google.com/rss/search?q=Houston%20Texas%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Las Vegas news via Google News",
+    "category": "Local:Las Vegas",
+    "url": "https://news.google.com/rss/search?q=Las%20Vegas%20Nevada%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Los Angeles news via Google News",
+    "category": "Local:Los Angeles",
+    "url": "https://news.google.com/rss/search?q=Los%20Angeles%20California%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Miami news via Google News",
+    "category": "Local:Miami",
+    "url": "https://news.google.com/rss/search?q=Miami%20Florida%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Minneapolis news via Google News",
+    "category": "Local:Minneapolis",
+    "url": "https://news.google.com/rss/search?q=Minneapolis%20Minnesota%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "New York City news via Google News",
+    "category": "Local:New York City",
+    "url": "https://news.google.com/rss/search?q=New%20York%20City%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Philadelphia news via Google News",
+    "category": "Local:Philadelphia",
+    "url": "https://news.google.com/rss/search?q=Philadelphia%20Pennsylvania%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Phoenix news via Google News",
+    "category": "Local:Phoenix",
+    "url": "https://news.google.com/rss/search?q=Phoenix%20Arizona%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "San Diego news via Google News",
+    "category": "Local:San Diego",
+    "url": "https://news.google.com/rss/search?q=San%20Diego%20California%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "San Francisco news via Google News",
+    "category": "Local:San Francisco",
+    "url": "https://news.google.com/rss/search?q=San%20Francisco%20California%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Seattle news via Google News",
+    "category": "Local:Seattle",
+    "url": "https://news.google.com/rss/search?q=Seattle%20Washington%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Washington, D.C. news via Google News",
+    "category": "Local:Washington, D.C.",
+    "url": "https://news.google.com/rss/search?q=Washington%20DC%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
   }
 ]
