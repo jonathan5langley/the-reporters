@@ -156,7 +156,7 @@
   },
   {
     "name": "BBC Politics",
-    "category": "Politics",
+    "category": "World",
     "url": "https://feeds.bbci.co.uk/news/politics/rss.xml"
   },
   {
@@ -257,12 +257,12 @@
   {
     "name": "Texas Tribune",
     "category": "Local:Texas",
-    "url": "https://www.texastribune.org/feeds/articles/"
+    "url": "https://www.texastribune.org/rss/"
   },
   {
     "name": "KUT Austin",
     "category": "Local:Austin",
-    "url": "https://www.kut.org/rss.xml"
+    "url": "https://www.kut.org/index.rss"
   },
   {
     "name": "Gothamist",
@@ -283,5 +283,15 @@
     "name": "Block Club Chicago",
     "category": "Local:Chicago",
     "url": "https://blockclubchicago.org/feed/"
+  },
+  {
+    "name": "Texas news via Google News",
+    "category": "Local:Texas",
+    "url": "https://news.google.com/rss/search?q=Texas+local+news+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Austin news via Google News",
+    "category": "Local:Austin",
+    "url": "https://news.google.com/rss/search?q=Austin+Texas+local+news+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
   }
 ]
