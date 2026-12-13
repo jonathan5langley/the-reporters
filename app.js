@@ -134,6 +134,17 @@ function renderBigStory(group){
  el.innerHTML='<header class="big-header"><h2>THE <em>BIG</em> STORY</h2><div><strong>ONE MAJOR STORY. MULTIPLE PERSPECTIVES.</strong><p>See how different news organizations are covering the same event.</p></div></header><div class="big-content"><a class="big-photo" href="'+esc(a.link)+'" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="'+esc(a.image)+'" alt=""><span>'+esc(a.title)+'</span></a><div class="big-coverage">'+group.members.map(b=>'<a class="big-source" href="'+esc(b.link)+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(b.source)+'</strong><span>'+esc(b.title)+'</span><small>Read coverage →</small></a>').join("")+'</div></div>';
 }
 
+function renderMorningBriefing(){
+ const el=document.querySelector("#morning-briefing");if(!el)return;
+ const pool=all.filter(a=>["U.S. News","Politics","Business","International","Health","Technology"].includes(a.category)&&time(a)>Date.now()-24*3600000&&time(a)<=Date.now()+300000&&!homepagePenalty(a)&&/^https?:\\/\\//i.test(a.link||""));
+ const rank=a=>leadScore(a)+(["U.S. News","Politics"].includes(a.category)?18:0);
+ const ranked=pool.slice().sort((a,b)=>rank(b)-rank(a)||time(b)-time(a)),out=[],sources=new Set();
+ for(const distinct of [true,false])for(const a of ranked){if(out.length>=5)break;if(out.includes(a)||(distinct&&sources.has(publisherKey(a)))||out.some(b=>homepageRelated(a,b)||bigStoryMatch(a,b)))continue;out.push(a);sources.add(publisherKey(a));}
+ document.querySelector("#briefing-list").innerHTML=out.map(a=>'<li><div><a href="'+esc(a.link)+'" target="_blank" rel="noopener noreferrer">'+esc(a.title)+'</a><small>'+esc(a.source)+' · '+fmt(a.published)+'</small></div></li>').join("");
+ el.querySelector("h3").textContent=out.length===5?"Five Things to Know Today":out.length?"Today's Top Headlines":"Briefing awaiting fresh headlines";
+ document.querySelector("#briefing-time").textContent=out.length?"Selected from reports published in the past 24 hours. Links open original coverage.":"No eligible recent headlines available.";
+}
+
 function render(){
  const q=document.querySelector("#search").value.toLowerCase(),sort=document.querySelector("#sort").value;
  let rows=all.filter(a=>!a.category.startsWith("Local:")&&(active==="All"||a.category===active)&&(`${a.title} ${a.source} ${a.summary||""}`).toLowerCase().includes(q));
@@ -171,6 +182,7 @@ function render(){
  }
  document.querySelector("#news-layout")?.classList.toggle("with-sidebar",active==="All"&&q==="");
  document.querySelector("#news-sidebar").hidden=active!=="All"||q!=="";
+ const briefing=document.querySelector("#morning-briefing");if(briefing){briefing.hidden=active!=="All"||q!=="";if(!briefing.hidden)renderMorningBriefing();}
  document.querySelector("#spotlight").hidden=active!=="All"||q!=="";
  document.querySelector("#market-strip").hidden=active!=="All"||q!=="";
  document.querySelector("#business-ticker").hidden=active!=="Business";
