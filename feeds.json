@@ -88,5 +88,10 @@
     "name": "The Hill",
     "category": "Politics",
     "url": "https://thehill.com/feed/"
+  },
+  {
+    "name": "The Guardian - Opinion",
+    "category": "Opinion",
+    "url": "https://www.theguardian.com/commentisfree/rss"
   }
 ]
