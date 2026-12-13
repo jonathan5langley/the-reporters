@@ -1,14 +1,176 @@
 {
-  "updated_at": "2026-12-13T10:45:51.600856+00:00",
+  "updated_at": "2026-12-13T12:22:06.079687+00:00",
   "articles": [
     {
-      "title": "Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates",
+      "title": "How midterm losses are emboldening Republicans to push back against Trump",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
+      "source": "NPR Politics",
+      "category": "Politics",
+      "summary": "China is a source of many of the challenges facing the Trump administration at the moment.",
+      "image": "",
+      "published": "2026-12-13T12:15:52+00:00"
+    },
+    {
+      "title": "All eyes are on Trump and Xi at the Miami G20 summit",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
+      "source": "NPR Politics",
+      "category": "Politics",
+      "summary": "President Trump will meet China's President Xi Jinping again this week. They will be attending a summit of world leaders in Miami starting Monday.",
+      "image": "",
+      "published": "2026-12-13T12:15:36+00:00"
+    },
+    {
+      "title": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+      "link": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+      "source": "The Guardian - US",
+      "category": "U.S. News",
+      "summary": "US president says of Ukraine counterpart not being invited: ‘Russia’s a member of the G20, Zelenskyy’s not’ Vladimir Putin will attend the G20 summit by video link, the Kremlin has confirmed, as Donald Trump prepares to host a gathering in Florida overshadowed by a lack of concrete trade deals and the prospect of a Democrat-controlled Congress . Preparatory ",
+      "image": "https://i.guim.co.uk/img/media/4711ed9aee5fc8ac7bcd109b38928c9dd8926fc9/376_10_4391_3513/master/4391.jpg?width=140&quality=85&auto=format&fit=max&s=87974a636197b4c82a6ed77501fb6621",
+      "published": "2026-12-13T12:11:11+00:00"
+    },
+    {
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-500x500.jpg",
+      "published": "2026-12-13T12:05:14+00:00"
+    },
+    {
+      "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+      "source": "NPR News",
+      "category": "U.S. News",
+      "summary": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions",
+      "image": "",
+      "published": "2026-12-13T12:04:23+00:00"
+    },
+    {
+      "title": "‘Justice is a complex issue’: Asian communities grapple with response to killing of Jacky Jie Cai Liang",
+      "link": "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate",
+      "source": "The Guardian - US",
+      "category": "U.S. News",
+      "summary": "Some are calling for more police, while others are urging community investment to tackle the root of anti-Asian hate In many ways, the past two weekends of protests have been reminiscent of weekends during the Covid-19 pandemic . Thousands of demonstrators, many Asian American, have taken to the streets to protest against anti-Asian hate. Debates about publi",
+      "image": "https://i.guim.co.uk/img/media/7c6f62b7d5630ff7c8438d50ea45e504bb8a9a79/323_0_3334_2667/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=2d179c158d7691208e1ffdde9649ae22",
+      "published": "2026-12-13T12:00:06+00:00"
+    },
+    {
+      "title": "Is the US economy struggling or booming? Depends on your subway stop",
+      "link": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+      "source": "The Guardian - US",
+      "category": "U.S. News",
+      "summary": "In cities such as New York and Philadelphia, you can map the extremes of the ‘K-shaped’ economy street by street Want to see a booming economy? Visit New York City or Philadelphia. Want to see an economy in trouble? Visit the very same cities. In New York, vacancies on Madison Avenue are at a 20-year low and luxury stores on Fifth Avenue are thriving . Resta",
+      "image": "https://i.guim.co.uk/img/media/873c0e43e79ef25638b2c2b5b9c0a56bc3e0ee35/0_0_4841_3875/master/4841.jpg?width=140&quality=85&auto=format&fit=max&s=2c0e6481a4f5d84bfa7b37f07b5b4b26",
+      "published": "2026-12-13T12:00:05+00:00"
+    },
+    {
+      "title": "Browser tabs, old folders, stray icons: computer desktops have become art | Dave Schilling",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/13/desktop-art-whitney-exhibit",
+      "source": "The Guardian - US",
+      "category": "U.S. News",
+      "summary": "An exhibit at the Whitney explores the history of internet art. Its truest form is right on your laptop Is my computer art? If you ask the curators of New York’s Whitney Museum, they might say yes. Their new exhibit, artport: A History of Internet Art , is a comprehensive retrospective of the aesthetic impact of digital sludge on the world. The Whitney has b",
+      "image": "https://i.guim.co.uk/img/media/04514d1f1a27d7cf674a76a5485397996a352c2e/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=55eba5022aa3359d9b4ca24fb3df17ea",
+      "published": "2026-12-13T12:00:03+00:00"
+    },
+    {
+      "title": "‘The first major clip election’: Democrats race to build out digital operations for 2028",
+      "link": "https://www.politico.com/news/2026/12/13/2028-democrats-digital-clip-social-media-01208173",
+      "source": "Politico",
+      "category": "Politics",
+      "summary": "Democratic presidential hopefuls are beefing up their digital operations and courting talent, introducing a new front in the shadow Democratic presidential primary.",
+      "image": "https://static.politico.com/e3/9f/7e6062a140b7b5df84f347d36d3c/james-talarico-rally-44175.jpg",
+      "published": "2026-12-13T12:00:00+00:00"
+    },
+    {
+      "title": "Burnham must be bold on debt relief to rebuild Labour’s shattered credibility on development | Heather Stewart",
+      "link": "https://www.theguardian.com/business/2026/dec/13/burnham-must-be-bold-on-debt-relief-to-rebuild-labour-shattered-credibility-on-development",
+      "source": "The Guardian - US",
+      "category": "U.S. News",
+      "summary": "As world leaders gather for G20 summit in US, charities urge PM to make Britain’s presidency of group count Today Miami, tomorrow … Manchester. The UK formally takes over the presidency of the G20 group of major economies this week, after Donald Trump hosts fellow leaders at a summit in a Florida golf resort. Manchester – the site of next year’s gathering – ",
+      "image": "https://i.guim.co.uk/img/media/cf508bc311cb004588ed01cbff5dcf5c8fdd0e2c/1332_52_4125_3303/master/4125.jpg?width=140&quality=85&auto=format&fit=max&s=810063f0b2c6f4f5448fcacc6c519d36",
+      "published": "2026-12-13T11:57:03+00:00"
+    },
+    {
+      "title": "Violence and chants of ‘death to Arabs’ break out at Israeli anti-government protest",
+      "link": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+      "source": "The Guardian - World",
+      "category": "World",
+      "summary": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member. They injured police, attacked journalists and vandalised cars driven by Palestinian citiz",
+      "image": "https://i.guim.co.uk/img/media/f2bc2bffc8ab3d5bce8aa9b62dd9b5b440b437bf/520_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=ce47666ffd38a9f61fb32e1a1e83c35a",
+      "published": "2026-12-13T11:53:56+00:00"
+    },
+    {
+      "title": "Protest against Israel's new government leads to arrests",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+      "source": "NPR News",
+      "category": "U.S. News",
+      "summary": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.",
+      "image": "",
+      "published": "2026-12-13T11:52:27+00:00"
+    },
+    {
+      "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
       "link": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
       "source": "The Guardian - World",
       "category": "World",
-      "summary": "Three days of mourning declared after blast at explosives factory near Belgrade kill at least 11 people and injured more than 1,700 “It was a disaster, everything is destroyed,” said Nenad Jevdjenovic, whose house was 500 meters (yards) in a straight line from the complex. “Baric does not exist any more.” He said he and his wife saw flames through the window",
+      "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Loncar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with windows blown out and roof tiles torn off, resembling an area hit by an earthquake",
       "image": "https://i.guim.co.uk/img/media/c9846e2d49630040d09a0210d26fc3c43727ba0c/232_0_3703_2962/master/3703.jpg?width=140&quality=85&auto=format&fit=max&s=ef428fc0911ae1efbc3e063504e06a82",
-      "published": "2026-12-13T10:27:18+00:00"
+      "published": "2026-12-13T11:51:56+00:00"
+    },
+    {
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+      "published": "2026-12-13T11:33:40+00:00"
+    },
+    {
+      "title": "Which Republicans might run for president in 2028?",
+      "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/13/republicans-presidential-run-2028",
+      "source": "The Guardian - US",
+      "category": "U.S. News",
+      "summary": "While the debates and primaries are months away, the Guardian has put together an early – and imperfect – guide to who might run and what their positioning might be A new portrait recently appeared on the presidential walk of fame at the White House: an empty frame with the words: “Who will be next? 2029-2033.” It is a question that millions of people will b",
+      "image": "https://i.guim.co.uk/img/media/5b848c0b3c660f8379a71f8d69caa09731fd5a4a/0_0_1931_1546/master/1931.jpg?width=140&quality=85&auto=format&fit=max&s=457f7ed95246e3b14fc1ae7a1d873a6a",
+      "published": "2026-12-13T11:00:03+00:00"
+    },
+    {
+      "title": "With AOC declining to run, who’s the great progressive hope for president in 2028?",
+      "link": "https://www.theguardian.com/us-news/2026/dec/13/progressive-democrats-presidential-race-2028",
+      "source": "The Guardian - US",
+      "category": "U.S. News",
+      "summary": "Zohran Mamdani (though legally barred), Abdul El-Sayed and Bernie Sanders (again) are oft mentioned as contenders Could Ugandan-born Zohran Mamdani find a legal workaround? Could Abdul El-Sayed pull it off despite never before holding elected office? Or is there still a chance for Bernie Sanders at the sprightly age of 85? These are straws that progressives ",
+      "image": "https://i.guim.co.uk/img/media/a344a89274ee481790a0c178b3c8831b53d280de/0_0_5906_4724/master/5906.jpg?width=140&quality=85&auto=format&fit=max&s=4781d4764314d5a7f201e96897f60eb2",
+      "published": "2026-12-13T11:00:02+00:00"
+    },
+    {
+      "title": "Progressives face reckoning after string of political setbacks",
+      "link": "https://thehill.com/homenews/house/6276283-progressives-face-setbacks-ocasio-cortez-van-hollen/",
+      "source": "The Hill",
+      "category": "Politics",
+      "summary": "Progressives have suffered a series of setbacks in recent weeks, with Rep. Alexandria Ocasio-Cortez’s (D-N.Y.) decision to forgo a presidential run serving as the latest sign of the left’s uncertain footing. While the Democratic Party&#8217;s left wing expanded its ranks in Washington in the midterms, the sheer scale of the blue wave threatens to diminish&#8",
+      "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Progressives_Fortinsky_Illo_CJ-GN.png?w=900",
+      "published": "2026-12-13T11:00:00+00:00"
+    },
+    {
+      "title": "Democrats push Jon Ossoff toward a 2028 presidential run",
+      "link": "https://thehill.com/homenews/campaign/6276161-jon-ossoff-ga-senate-reelection/",
+      "source": "The Hill",
+      "category": "Politics",
+      "summary": "A growing number of Democrats have been privately and publicly&#160;petitioning for Sen. Jon Ossoff (D-Ga.) to enter the presidential race since his resounding reelection win in last month’s midterm elections. Democrats across the party are intrigued by Ossoff&#8217;s communications style, his two victories in battleground Georgia, and a youthful X factor th",
+      "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/ossoffjon_113026gn01_w.jpg?w=900",
+      "published": "2026-12-13T11:00:00+00:00"
+    },
+    {
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg",
+      "published": "2026-12-13T10:38:08+00:00"
     },
     {
       "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
@@ -78,8 +240,8 @@
       "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "World",
-      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4be6/live/8d606cd0-f6e0-11f1-8195-9b194497d3ab.jpg",
+      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a333/live/26ccfa20-f6e4-11f1-a177-cdd300155b36.jpg",
       "published": "2026-12-13T06:34:05+00:00"
     },
     {
@@ -227,6 +389,15 @@
       "published": "2026-12-13T03:37:17+00:00"
     },
     {
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+      "published": "2026-12-13T03:36:30+00:00"
+    },
+    {
       "title": "Moskowitz says he’ll ‘take a look’ at 2028 Senate run against Ashley Moody",
       "link": "https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/",
       "source": "The Hill",
@@ -344,11 +515,11 @@
       "published": "2026-12-13T00:55:40+00:00"
     },
     {
-      "title": "Vance compares tablets in classrooms to cigarettes in WSJ interview",
+      "title": "Vance compares tablets in classrooms to cigarettes",
       "link": "https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/",
       "source": "The Hill",
       "category": "Politics",
-      "summary": "Vice President JD Vance this week criticized the adoption of Google Chromebooks and tablet devices in classrooms across the country and suggested public school systems should crack down on student screen time as they would smoking. In an interview with The Wall Street Journal published Friday, Vance expressed concern about economic inequities between how pub",
+      "summary": "Vice President JD Vance this week criticized the adoption of Google Chromebooks and tablet devices in classrooms across the country and suggested public school systems should crack down on student screen time as they would smoking.&#160; In an interview with The Wall Street Journal published Friday, Vance expressed concern about economic inequities between h",
       "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26335675193743-e1796249256912.jpg?w=900",
       "published": "2026-12-13T00:41:37+00:00"
     },
@@ -542,15 +713,6 @@
       "published": "2026-12-12T22:00:00+00:00"
     },
     {
-      "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
-      "link": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-      "source": "The Guardian - US",
-      "category": "U.S. News",
-      "summary": "Representatives from about 35 countries to discuss issues including wars in Iran and Ukraine, trade, AI governance and tariffs World leaders are arriving in Florida this weekend for the G20 as a defiant Donald Trump hosts an international summit overshadowed by a lack of concrete trade deals and the prospect of a Democrat-controlled Congress . Preparatory ne",
-      "image": "https://i.guim.co.uk/img/media/ad5376446d64dc943560addba5249be69f3ccb05/416_0_4521_3616/master/4521.jpg?width=140&quality=85&auto=format&fit=max&s=ce99850d93a0ce1ea469e9483aea30ac",
-      "published": "2026-12-12T21:48:48+00:00"
-    },
-    {
       "title": "Post Malone on His New ‘Nerd’ Video Game, Being Blocked by Etsy and What ‘Star Wars’ Magic: The Gathering Card He Would Buy for $1 Million",
       "link": "https://variety.com/2026/gaming/news/post-malone-magic-the-gathering-new-game-star-cards-etsy-1236973053/",
       "source": "Variety",
@@ -713,15 +875,6 @@
       "published": "2026-12-12T18:21:29+00:00"
     },
     {
-      "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
-      "link": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-      "source": "NPR News",
-      "category": "U.S. News",
-      "summary": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigrant's death.",
-      "image": "",
-      "published": "2026-12-12T18:21:24+00:00"
-    },
-    {
       "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
       "link": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
       "source": "CNBC Top News",
@@ -767,7 +920,7 @@
       "published": "2026-12-12T17:09:59+00:00"
     },
     {
-      "title": "Shutdown bill gives Trump control of U.S. Copyright Office",
+      "title": "Shutdown bill gives Trump control of US Copyright Office",
       "link": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
       "source": "The Hill",
       "category": "Politics",
@@ -776,21 +929,21 @@
       "published": "2026-12-12T17:04:45+00:00"
     },
     {
-      "title": "US snub of Canadian military throws cold water on decades old defense alliance",
-      "link": "https://thehill.com/policy/defense/6273681-pentagon-canadian-military-wargames-alliance/",
-      "source": "The Hill",
-      "category": "Politics",
-      "summary": "The Pentagon’s drafted plans to sideline Canadian Armed Forces from some unspecified U.S.-led war games marks the latest in a string of cuts chipping away at the long-held defense partnership amid trade acrimony between Washington and Ottawa. Accusing Canada of underspending on defense, the Defense Department, in a Dec. 3 email first reported by The&#8230;",
-      "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Canada_Mitchell_AP_KeitoNewman.jpg?w=900",
-      "published": "2026-12-12T17:00:00+00:00"
-    },
-    {
       "title": "The making of a president, 2028: JD Vance is reclaiming JFK’s working-class mantle",
       "link": "https://thehill.com/opinion/campaign/6275338-vance-samford-speech-jfk/",
       "source": "The Hill",
       "category": "Politics",
       "summary": "Note to the neocons — addressing “wealth inequality” is about as conservative, pro-American and faith-based as one can get.",
       "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/OP_Vance-JFK_121226_Illo_CJ-GN-AP.png?w=900",
+      "published": "2026-12-12T17:00:00+00:00"
+    },
+    {
+      "title": "US snub of Canadian military throws cold water on decades old defense alliance",
+      "link": "https://thehill.com/policy/defense/6273681-pentagon-canadian-military-wargames-alliance/",
+      "source": "The Hill",
+      "category": "Politics",
+      "summary": "The Pentagon’s drafted plans to sideline Canadian Armed Forces from some unspecified U.S.-led war games marks the latest in a string of cuts chipping away at the long-held defense partnership amid trade acrimony between Washington and Ottawa. Accusing Canada of underspending on defense, the Defense Department, in a Dec. 3 email first reported by The&#8230;",
+      "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Canada_Mitchell_AP_KeitoNewman.jpg?w=900",
       "published": "2026-12-12T17:00:00+00:00"
     },
     {
@@ -839,24 +992,6 @@
       "published": "2026-12-12T16:00:01+00:00"
     },
     {
-      "title": "Bush is a good if unlikely guide for post-Trump conservatism",
-      "link": "https://thehill.com/opinion/campaign/6274260-conservatives-rediscovering-core-principles/",
-      "source": "The Hill",
-      "category": "Politics",
-      "summary": "This means Republicans will need to rediscover core principles and remember what was fundamental to conservatism.",
-      "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/biden_joe_bush_george-w_bloomberg_michael_vance_jd_09112026_AP26254477432134-2.jpg?w=900",
-      "published": "2026-12-12T16:00:00+00:00"
-    },
-    {
-      "title": "Quayle blames Trump for GOP’s midterm losses: Americans have ‘had it with him’",
-      "link": "https://thehill.com/homenews/administration/6276710-quayle-blames-trump-gop-losses/",
-      "source": "The Hill",
-      "category": "Politics",
-      "summary": "Former Vice President Quayle placed the blame for Republican midterm losses squarely on President Trump, saying no other factor mattered more than how he governed since returning to office last year. Speaking with former Gov. Jeb Bush (R-Fla.) at a Friday event in College Station, Texas, Quayle responded to claims by some Republicans — including&#8230;",
-      "image": "https://thehill.com/wp-content/uploads/sites/2/2025/11/AP25324562632907-e1763653464200.jpg?w=900",
-      "published": "2026-12-12T15:36:52+00:00"
-    },
-    {
       "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
       "link": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
       "source": "CNBC Top News",
@@ -864,33 +999,6 @@
       "summary": "We trimmed a number of trim positions and selectively bought the dip in other names.",
       "image": "",
       "published": "2026-12-12T15:33:14+00:00"
-    },
-    {
-      "title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
-      "link": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
-      "source": "The Guardian - US",
-      "category": "U.S. News",
-      "summary": "Police said attack would have been far deadlier if not for the response of guards, who confronted and killed gunman At least 150 men, women and children were inside a Milwaukee mosque that was targeted by a 19-year-old man who shot and killed a person and wounded a second before himself being shot dead. Police said that the attack on Friday would have been d",
-      "image": "https://i.guim.co.uk/img/media/1162950da4872861241ecab6e93bb5d73aee9521/446_0_4458_3566/master/4458.jpg?width=140&quality=85&auto=format&fit=max&s=1f59e49a5e26f87cf4501884ba9d3157",
-      "published": "2026-12-12T15:26:45+00:00"
-    },
-    {
-      "title": "‘A referendum on the cruelty of our politics’: victorious trans state lawmakers take office",
-      "link": "https://www.theguardian.com/us-news/2026/dec/12/trans-state-lawmakers-take-office",
-      "source": "The Guardian - US",
-      "category": "U.S. News",
-      "summary": "Trans lawmakers ran on progressive tax, housing and healthcare policy – and overcame Republicans fixated on their identity Joanna Whaley will become Michigan’s first transgender state lawmaker after her surprising victory in November’s midterm elections. A 39-year-old hospital chaplain who campaigned on promises of lowering utility bills and passing healthca",
-      "image": "https://i.guim.co.uk/img/media/4051d79d334d55a4f9c54a73caa29b03dc4baf45/488_0_4865_3894/master/4865.jpg?width=140&quality=85&auto=format&fit=max&s=d7ad4ae2f2d07602ac94e7f2213521a9",
-      "published": "2026-12-12T15:00:37+00:00"
-    },
-    {
-      "title": "Incoming Los Angeles mayor appoints all-women leadership team",
-      "link": "https://www.theguardian.com/us-news/2026/dec/12/nithya-raman-los-angeles-mayor-women-team",
-      "source": "The Guardian - US",
-      "category": "U.S. News",
-      "summary": "Nithya Raman named seven women to senior roles in her administration, including leaders overseeing homelessness policies and housing development Nithya Raman, the Los Angeles mayor-elect, announced an all-women lineup of key appointees on Friday, days before she will be sworn into office. Raman built her campaign around housing issues including addressing ho",
-      "image": "https://i.guim.co.uk/img/media/de0553be8f1e9959d7a8cc2b36c929f7d7aa7bef/1044_0_5609_4488/master/5609.jpg?width=140&quality=85&auto=format&fit=max&s=39ce0e3185ed1ebd0ed2d144509f9c93",
-      "published": "2026-12-12T14:30:37+00:00"
     },
     {
       "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
@@ -918,15 +1026,6 @@
       "summary": "The board of directors \"raised concerns internally that his death could make the company vulnerable to an attack by an activist investor,\" reports the WSJ.",
       "image": "",
       "published": "2026-12-12T14:07:16+00:00"
-    },
-    {
-      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-      "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-      "source": "NPR News",
-      "category": "U.S. News",
-      "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
-      "image": "",
-      "published": "2026-12-12T14:05:15+00:00"
     },
     {
       "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
@@ -1406,6 +1505,15 @@
       "published": "2026-12-12T00:40:03+00:00"
     },
     {
+      "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "World",
+      "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/465e/live/83e804a0-f547-11f1-a177-cdd300155b36.jpg",
+      "published": "2026-12-12T00:32:35+00:00"
+    },
+    {
       "title": "The promise—and potential perils—of peptides",
       "link": "https://medicalxpress.com/news/2026-12-potential-perils-peptides.html",
       "source": "Medical Xpress",
@@ -1435,8 +1543,8 @@
     {
       "title": "How Canada's Carney and India's Modi are mending ruptured ties",
       "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC US & Canada",
-      "category": "U.S. News",
+      "source": "BBC News",
+      "category": "World",
       "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12d3/live/5a8e6b80-f583-11f1-9aeb-93c1e64a38f2.jpg",
       "published": "2026-12-11T23:37:14+00:00"
@@ -1568,15 +1676,6 @@
       "published": "2026-12-11T21:21:37+00:00"
     },
     {
-      "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
-      "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
-      "source": "NPR Politics",
-      "category": "Politics",
-      "summary": "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene.",
-      "image": "",
-      "published": "2026-12-11T20:51:10+00:00"
-    },
-    {
       "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
       "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
       "source": "CNBC Top News",
@@ -1602,15 +1701,6 @@
       "summary": "This week, state epidemiologists announced a unified definition for measles deaths.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300-500x500.jpg",
       "published": "2026-12-11T19:49:32+00:00"
-    },
-    {
-      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-      "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/717e/live/440bc720-f599-11f1-8f17-fd95af60f585.jpg",
-      "published": "2026-12-11T19:32:10+00:00"
     },
     {
       "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
@@ -1685,24 +1775,6 @@
       "published": "2026-12-11T18:05:32+00:00"
     },
     {
-      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-      "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c88/live/eb652920-f545-11f1-a11e-7d1d67700488.jpg",
-      "published": "2026-12-11T17:48:41+00:00"
-    },
-    {
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg",
-      "published": "2026-12-11T17:03:26+00:00"
-    },
-    {
       "title": "What to know about the new US ban on popular hemp products",
       "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC US & Canada",
@@ -1755,15 +1827,6 @@
       "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
       "image": "",
       "published": "2026-12-11T15:29:07+00:00"
-    },
-    {
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e8f6/live/7e670ce0-f544-11f1-9603-853cf5de6bc0.png",
-      "published": "2026-12-11T15:11:21+00:00"
     },
     {
       "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
@@ -1829,15 +1892,6 @@
       "published": "2026-12-11T12:42:27+00:00"
     },
     {
-      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c147/live/8dc50080-f56b-11f1-a11e-7d1d67700488.jpg",
-      "published": "2026-12-11T12:32:25+00:00"
-    },
-    {
       "title": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
       "link": "https://www.sciencedaily.com/releases/2026/12/261209060235.htm",
       "source": "ScienceDaily Health",
@@ -1854,15 +1908,6 @@
       "summary": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, compared with fewer than half of those receiving a placebo.",
       "image": "",
       "published": "2026-12-11T12:20:30+00:00"
-    },
-    {
-      "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-      "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
-      "source": "NPR Politics",
-      "category": "Politics",
-      "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
-      "image": "",
-      "published": "2026-12-11T12:14:30+00:00"
     },
     {
       "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
@@ -1991,15 +2036,6 @@
       "published": "2026-12-11T10:00:02+00:00"
     },
     {
-      "title": "Senate passes stopgap bill to extend government funding, averting a shutdown",
-      "link": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
-      "source": "NPR Politics",
-      "category": "Politics",
-      "summary": "The legislation extends most government funding at current levels for three months. Its passage came just hours ahead of a midnight shutdown deadline.",
-      "image": "",
-      "published": "2026-12-11T10:00:00+00:00"
-    },
-    {
       "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
       "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -2063,15 +2099,6 @@
       "published": "2026-12-11T06:00:01+00:00"
     },
     {
-      "title": "Burnham expected to be drawn into battle over new UN secretary general",
-      "link": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
-      "source": "The Guardian - World",
-      "category": "World",
-      "summary": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week Andy Burnham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort should be made to resolve the deadlock at the G20 summit in Miami next week. The leaders of the permanent members of the security council will",
-      "image": "https://i.guim.co.uk/img/media/268238af3419ebf5c0badb29ccc74fd6be2b7763/764_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=ba067fbf68b04fabb12f39ec06165252",
-      "published": "2026-12-11T05:00:47+00:00"
-    },
-    {
       "title": "Why Volodymyr Zelenskyy is 'more frustrated than ever | Full Interview",
       "link": "https://www.politico.com/video/2026/12/11/why-volodymyr-zelenskyy-is-more-frustrated-than-ever-full-interview-2252251",
       "source": "Politico",
@@ -2124,15 +2151,6 @@
       "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b4f5/live/e2048900-f4fc-11f1-8195-9b194497d3ab.jpg",
       "published": "2026-12-11T00:57:03+00:00"
-    },
-    {
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "World",
-      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
-      "published": "2026-12-11T00:42:04+00:00"
     },
     {
       "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
@@ -2232,24 +2250,6 @@
       "summary": "Nasdaq and Cboe are advancing issuer-led tokenization plans for stocks and ETFs, with Nasdaq targeting a Q2 2027 venue launch.",
       "image": "",
       "published": "2026-12-10T20:59:16+00:00"
-    },
-    {
-      "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-      "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-      "source": "CNBC Technology",
-      "category": "Technology",
-      "summary": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
-      "image": "",
-      "published": "2026-12-10T20:37:02+00:00"
-    },
-    {
-      "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-      "source": "The Guardian - World",
-      "category": "World",
-      "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile. The Museo de la Moda confirmed to the Guardian that they acquired the garment on Wednesday, after Page",
-      "image": "https://i.guim.co.uk/img/media/9980b467e9780e8e9acd85bc3b12f71661396980/212_0_2012_1610/master/2012.jpg?width=140&quality=85&auto=format&fit=max&s=037d41dcd5fb2e30faa2643dc97ac24c",
-      "published": "2026-12-10T20:13:00+00:00"
     }
   ],
   "feed_status": [
@@ -2264,14 +2264,14 @@
       "source": "BBC News",
       "category": "World",
       "ok": true,
-      "items": 32,
+      "items": 29,
       "error": null
     },
     {
       "source": "BBC US & Canada",
       "category": "U.S. News",
       "ok": true,
-      "items": 27,
+      "items": 28,
       "error": null
     },
     {
