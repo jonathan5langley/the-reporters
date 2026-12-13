@@ -2,7 +2,7 @@
   {
     "name": "Associated Press",
     "category": "Top Stories",
-    "url": "https://rsshub.app/apnews/topics/apf-topnews"
+    "url": "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss"
   },
   {
     "name": "BBC News",
@@ -42,12 +42,12 @@
   {
     "name": "CNBC Top News",
     "category": "Business",
-    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+    "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
   },
   {
     "name": "CNBC Technology",
     "category": "Technology",
-    "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html"
+    "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910"
   },
   {
     "name": "Ars Technica",
@@ -75,6 +75,11 @@
     "url": "https://www.espn.com/espn/rss/news"
   },
   {
+    "name": "BBC Sport",
+    "category": "Sports",
+    "url": "https://feeds.bbci.co.uk/sport/rss.xml"
+  },
+  {
     "name": "Variety",
     "category": "Entertainment",
     "url": "https://variety.com/feed/"
@@ -92,6 +97,6 @@
   {
     "name": "The Guardian - Opinion",
     "category": "Opinion",
-    "url": "https://www.theguardian.com/commentisfree/rss"
+    "url": "https://feeds.theguardian.com/theguardian/commentisfree/rss"
   }
 ]
