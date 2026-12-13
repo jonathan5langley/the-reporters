@@ -136,7 +136,7 @@ function renderBigStory(group){
 
 function renderMorningBriefing(){
  const el=document.querySelector("#morning-briefing");if(!el)return;
- const pool=all.filter(a=>["U.S. News","Politics","Business","International","Health","Technology"].includes(a.category)&&time(a)>Date.now()-24*3600000&&time(a)<=Date.now()+300000&&!homepagePenalty(a)&&/^https?:\\/\\//i.test(a.link||""));
+ const pool=all.filter(a=>["U.S. News","Politics","Business","International","Health","Technology"].includes(a.category)&&time(a)>Date.now()-24*3600000&&time(a)<=Date.now()+300000&&!homepagePenalty(a)&&["http:","https:"].some(p=>String(a.link||"").startsWith(p+"//")));
  const rank=a=>leadScore(a)+(["U.S. News","Politics"].includes(a.category)?18:0);
  const ranked=pool.slice().sort((a,b)=>rank(b)-rank(a)||time(b)-time(a)),out=[],sources=new Set();
  for(const distinct of [true,false])for(const a of ranked){if(out.length>=5)break;if(out.includes(a)||(distinct&&sources.has(publisherKey(a)))||out.some(b=>homepageRelated(a,b)||bigStoryMatch(a,b)))continue;out.push(a);sources.add(publisherKey(a));}
