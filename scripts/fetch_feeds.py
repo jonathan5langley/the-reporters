@@ -107,7 +107,7 @@ for feed in feeds:
             raise ValueError(str(parsed.bozo_exception))
         status["items"] = len(parsed.entries)
         page_lookups = 0
-        for entry in parsed.entries[:35]:
+        for entry in parsed.entries[:(12 if feed["category"].startswith("Local:") else 35)]:
             title = (entry.get("title") or "").strip()
             link = (entry.get("link") or "").strip()
             if not title or not link:
@@ -125,7 +125,7 @@ for feed in feeds:
             summary = re.sub(r"\s+", " ", summary).strip()[:360]
 
             image = image_from_entry(entry)
-            if not image and page_lookups < 35:
+            if not image and not category.startswith("Local:") and page_lookups < 35:
                 image = image_from_article(link)
                 page_lookups += 1
             if image:
@@ -170,3 +170,21 @@ ok = sum(1 for s in statuses if s["ok"])
 print(f"Collected {len(articles)} unique stories from {ok}/{len(statuses)} feeds")
 for s in statuses:
     print(f'{s["source"]}: {s["items"]} feed items; {s["with_images"]} images; {s["error"] or "OK"}')
+
+# Quotes are retrieved server-side, never on the reader's critical loading path.
+quotes = []
+for name, symbol in [("Dow Jones","^DJI"),("S&P 500","^GSPC"),("Nasdaq","^IXIC"),("Oil (WTI)","CL=F"),("Gold","GC=F"),("Bitcoin","BTC-USD")]:
+    try:
+        from urllib.parse import quote
+        response = session.get("https://query1.finance.yahoo.com/v8/finance/chart/" + quote(symbol, safe=""), params={"range":"5d","interval":"1d"}, timeout=8, headers={"User-Agent":"Mozilla/5.0"})
+        response.raise_for_status()
+        result = response.json()["chart"]["result"][0]
+        meta = result["meta"]
+        closes = [v for v in result["indicators"]["quote"][0]["close"] if v is not None]
+        price = float(meta["regularMarketPrice"])
+        previous = float(closes[-2])
+        if previous > 0:
+            quotes.append({"name":name,"price":price,"change":100*(price/previous-1),"timestamp":meta.get("regularMarketTime")})
+    except Exception as e:
+        print(f"Market quote unavailable: {name}: {e}")
+(ROOT / "data/markets.json").write_text(json.dumps({"updated_at":datetime.now(timezone.utc).isoformat(),"quotes":quotes}),encoding="utf-8")
