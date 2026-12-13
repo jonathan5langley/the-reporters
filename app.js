@@ -4,12 +4,36 @@ const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const fmt=d=>{if(!d)return "Date unavailable";const x=new Date(d);return isNaN(x)?"Date unavailable":x.toLocaleString(undefined,{month:"short",day:"numeric",year:"numeric"})};
 const time=a=>{const t=Date.parse(a.published||"");return Number.isFinite(t)?t:0};
 function card(a,lead=false){return `<article class="${lead?"lead-card":"story-card"}"><div class="story-image ${a.image?"has-image":"no-image"}">${a.image?`<img loading="lazy" src="${esc(a.image)}" alt="">`:`<div class="image-placeholder"><span>THE REPORTERS</span><small>${esc(a.category||"NEWS")}</small></div>`}</div><div class="story-body"><div class="category category-${String(a.category||"news").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}">${esc(a.category)}</div><h2 class="story-title"><a href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h2><p class="story-summary">${esc(a.summary||"Read the original report from "+a.source+".")}</p><a class="read-more" href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">Read More →</a><div class="meta"><span>${esc(a.source)}</span><span>•</span><span>${fmt(a.published)}</span></div></div></article>`}
+// Conservative display-only deduplication; original feed data is retained.
+const headlineWords=s=>new Set(String(s||"").toLowerCase().replace(/[’']/g,"").match(/[a-z0-9]+/g)?.filter(w=>!["the","a","an","of","to","in","on","for","and","at","by","with","from","as","is","are","says","said"].includes(w))||[]);
+function sameStory(a,b){
+ if(a.link&&a.link===b.link)return true;
+ if(a.category==="Opinion"||b.category==="Opinion")return false;
+ const x=headlineWords(a.title),y=headlineWords(b.title);
+ if(!x.size||!y.size)return false;
+ const common=[...x].filter(w=>y.has(w)).length;
+ if(common===x.size&&common===y.size&&common>=3)return true;
+ if(!time(a)||!time(b)||Math.abs(time(a)-time(b))>36*3600000)return false;
+ const nums=s=>(String(s).match(/\b\d+\b/g)||[]).sort().join(",");
+ if(nums(a.title)!==nums(b.title))return false;
+ return common>=6&&common/(x.size+y.size-common)>=.82;
+}
+function uniqueStories(rows,across=false){
+ const out=[];
+ for(const a of rows)if(!out.some(b=>(across||a.category===b.category)&&sameStory(a,b)))out.push(a);
+ return out;
+}
+function publisherKey(a){return String(a.source||"").toLowerCase().split(" - ")[0].replace(/^bbc\b.*/,"bbc").replace(/^npr\b.*/,"npr");}
 function leadScore(a){
  const c=a.category||"",h=(a.title||"").toLowerCase(),t=h+" "+(a.summary||"").toLowerCase();
  let s=({"Top Stories":96,"U.S. News":85,"Politics":82,"Business":68,"Health":67,"World":57,"Technology":49,"Entertainment":30,"Opinion":-30,"Sports":-100}[c]??35);
  const signals=[[/president|white house|trump|biden|congress|senate|supreme court|federal court|governor|election|voting|cabinet|administration|government shutdown/,16],[/war |war:|invasion|missile|airstrike|ceasefire|terror|hostage|military|troops|nuclear|peace deal/,13],[/shooting|shot dead|killed|death toll|murder|homicide|massacre|attack|explosion|bombing|disaster|wildfire|hurricane|flood|tornado|earthquake/,15],[/investigation|indictment|charged|arrested|verdict|ruling|lawsuit|convicted|sentenced|resignation|impeach|fraud/,12],[/inflation|interest rates|federal reserve|fed |tariff|trade war|recession|unemployment|layoffs|bankruptcy|economic crisis|jobs report/,10]];
  for(const [re,n] of signals)if(re.test(t))s+=n;
  if(/breaking|urgent|exclusive/.test(h))s+=5;
+ if(/\b(best deals|shopping deals|coupon|gift guide|sponsored|buy now|black friday|cyber monday)\b/.test(h))s-=45;
+ if(/\b(what to watch|daily horoscope|quiz|wordle|crossword)\b/.test(h))s-=30;
+ if(/\b(public health|outbreak|drug approval|clinical trial|medicare|medicaid|health insurance|hospital closure|recall)\b/.test(h))s+=12;
+ if(/\b(passes|signs into law|orders|rules|approves|announces|resigns|declares)\b/.test(h))s+=7;
  if(/live updates|live:|how to watch|preview|recap|highlights|box score|schedule|prediction|inactives|lineup|transfer rumors/.test(h))s-=18;
  if(/opinion|editorial|column|op-ed/.test(h))s-=35;
  if(c==="World"&&!/united states|u\.s\.|american|washington|white house|trump|canada|mexico/.test(t))s-=9;
@@ -17,23 +41,23 @@ function leadScore(a){
  return s;
 }
 function chooseLeads(rows){
- const candidates=rows.filter(a=>!["Sports","Opinion"].includes(a.category)&&time(a)>0&&Date.now()-time(a)<72*3600000).sort((a,b)=>leadScore(b)-leadScore(a));
+ const candidates=uniqueStories(rows.filter(a=>!["Sports","Opinion"].includes(a.category)&&time(a)>0&&Date.now()-time(a)<72*3600000).sort((a,b)=>leadScore(b)-leadScore(a)),true);
  const out=[],sources=new Set();
- for(const a of candidates){if(out.length===3)break;if(!sources.has(a.source)){out.push(a);sources.add(a.source)}}
+ for(const a of candidates){if(out.length===3)break;if(!sources.has(publisherKey(a))){out.push(a);sources.add(publisherKey(a))}}
  for(const a of candidates){if(out.length===3)break;if(!out.includes(a))out.push(a)}
  return out;
 }
 function sectionLeads(rows){
- const ranked=[...rows].sort((a,b)=>{
+ const ranked=uniqueStories([...rows].sort((a,b)=>{
   const score=x=>leadScore(x)+(x.image?8:0)+(x.category==="Sports"&&/championship|playoffs|final|record|injury|wins|defeats/i.test(x.title)?18:0);
   return score(b)-score(a)||time(b)-time(a);
- });
+ }));
  const out=[],keys=new Set(),sources=new Set();
  for(const diverse of [true,false])for(const a of ranked){
   const key=a.link||a.title;
   if(out.length===3)break;
-  if(keys.has(key)||(diverse&&sources.has(a.source)))continue;
-  out.push(a);keys.add(key);sources.add(a.source);
+  if(keys.has(key)||(diverse&&sources.has(publisherKey(a))))continue;
+  out.push(a);keys.add(key);sources.add(publisherKey(a));
  }
  return out;
 }
@@ -48,7 +72,7 @@ function render(){
  if(active==="All"&&q===""){
   const picks=chooseLeads(rows),keys=new Set(picks.map(a=>a.link||a.title));
   lead.innerHTML=picks.length?picks.map(a=>card(a,true)).join(""):`<div class="empty">Major headlines will appear here as the feeds update.</div>`;
-  const rest=rows.filter(a=>!keys.has(a.link||a.title));
+  const rest=uniqueStories(rows.filter(a=>!keys.has(a.link||a.title)&&!picks.some(b=>sameStory(a,b))));
   // Keep the original clean, continuous card grid, but order it by editorial priority.
   // Limit each category so high-volume feeds (especially Sports) cannot dominate.
   const frontPage=FRONT_ORDER.flatMap(category=>
@@ -56,13 +80,13 @@ function render(){
     .sort((a,b)=>time(b)-time(a))
     .slice(0,category==="Sports"?4:5)
   );
-  stories.innerHTML=frontPage.map(a=>card(a)).join("");
+  stories.innerHTML=uniqueStories(frontPage,true).map(a=>card(a)).join("");
   document.querySelector(".section-rule h2").textContent="MORE STORIES";
  }else if(active!=="All"&&q===""&&rows.length){
   const picks=sectionLeads(rows),keys=new Set(picks.map(a=>a.link||a.title));
   lead.innerHTML=picks.map(a=>card(a,true)).join("");
   if(picks.length<3)lead.style.gridTemplateRows="auto";
-  stories.innerHTML=rows.filter(a=>!keys.has(a.link||a.title)).map(a=>card(a)).join("");
+  stories.innerHTML=uniqueStories(rows.filter(a=>!keys.has(a.link||a.title)&&!picks.some(b=>sameStory(a,b)))).map(a=>card(a)).join("");
   document.querySelector(".section-rule h2").textContent="MORE "+active.toUpperCase()+" STORIES";
  }else{
   lead.innerHTML="";
@@ -73,7 +97,7 @@ function render(){
  document.querySelector("#count").textContent=`${rows.length} HEADLINES`;
 }
 function updateTicker(){
- const p=chooseLeads(all),extra=all.filter(a=>!["Sports","Opinion"].includes(a.category)&&!p.includes(a)).sort((a,b)=>leadScore(b)-leadScore(a)).slice(0,2);
+ const p=chooseLeads(all),extra=uniqueStories(all.filter(a=>!["Sports","Opinion"].includes(a.category)&&!p.some(b=>sameStory(a,b))).sort((a,b)=>leadScore(b)-leadScore(a)),true).slice(0,2);
  document.querySelector("#ticker").textContent=p.concat(extra).slice(0,5).map(a=>a.title).join("  •  ")||"Headlines from multiple publishers, in one place.";
 }
 async function init(){try{const r=await fetch("data/articles.json",{cache:"no-store"}),d=await r.json();all=d.articles||[];if(d.updated_at)document.querySelector("#updated").textContent="UPDATED "+fmt(d.updated_at).toUpperCase();updateTicker();document.querySelector("#source-list").innerHTML=[...new Set(all.map(a=>a.source))].sort().map(s=>`<span class="source-pill">${esc(s)}</span>`).join("");}catch(e){document.querySelector("#ticker").textContent="News feed data is not available yet."}render();}
