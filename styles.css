@@ -1,1 +1,67 @@
-*{box-sizing:border-box}body{margin:0;background:#f7f7f5;color:#171717;font-family:"DM Sans",Arial,sans-serif}.wrap{width:min(1480px,calc(100% - 56px));margin:auto}.topline{background:#171717;color:#ddd;font-size:10px;letter-spacing:1.4px;font-weight:700}.topline-inner{height:31px;display:flex;align-items:center;justify-content:space-between}.masthead{height:112px;display:flex;align-items:center;justify-content:space-between}.brand{text-decoration:none;color:#111;display:flex;flex-direction:column}.brand-name{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:42px;letter-spacing:-1.7px;line-height:1}.tagline{font-size:10px;font-weight:800;letter-spacing:3px;margin-top:8px;color:#b3232c}.masthead-note{font-family:Georgia,serif;font-style:italic;color:#666;font-size:15px}.nav{background:#fff;border-top:1px solid #ddd;border-bottom:1px solid #ddd}.nav-inner{display:flex;gap:0;overflow:auto}.nav-item{border:0;background:none;padding:15px 17px;font:700 12px "DM Sans";white-space:nowrap;cursor:pointer;color:#444;border-bottom:3px solid transparent}.nav-item:hover,.nav-item.active{color:#b3232c;border-bottom-color:#b3232c}.breaking{margin:24px 0 32px;background:#222;color:white;display:flex;align-items:center;min-height:42px;font-size:13px}.breaking-label{background:#b3232c;padding:14px 17px;font-size:10px;letter-spacing:1px;font-weight:800;align-self:stretch;display:flex;align-items:center}.breaking #ticker{padding:0 16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.section-head{display:flex;justify-content:space-between;align-items:end;border-bottom:2px solid #222;padding-bottom:13px;margin-bottom:20px}.eyebrow{font-size:10px;letter-spacing:2px;color:#b3232c;font-weight:800;margin:0 0 6px}.section-head h1{font:800 34px "Playfair Display",Georgia;margin:0}.tools{display:flex;gap:8px}.tools input,.tools select{border:1px solid #ccc;background:white;padding:10px 12px;font:12px "DM Sans";border-radius:2px}.lead-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:20px}.lead-card{background:#fff;min-width:0}.lead-card:first-child .story-image{height:260px}.story-image{height:155px;background:linear-gradient(135deg,#dedbd5,#b8b4ae);display:flex;align-items:center;justify-content:center;color:#777;font-size:11px;overflow:hidden}.story-image img{width:100%;height:100%;object-fit:cover}.image-fallback{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#e6e3dd,#c9c5bd);color:#777;font:700 12px 'DM Sans',Arial,sans-serif;letter-spacing:2px}.footer-links{display:flex;flex-wrap:wrap;gap:8px 14px;margin:10px 18px}.footer-links a{color:#ddd;text-decoration:none;font-size:10px}.story-body{padding:18px}.category{color:#b3232c;text-transform:uppercase;font-size:9px;letter-spacing:1.3px;font-weight:800}.story-title{font:700 21px/1.22 "Playfair Display",Georgia;margin:8px 0 9px}.lead-card:first-child .story-title{font-size:29px}.story-summary{font-size:12px;line-height:1.6;color:#555;margin:0 0 13px}.meta{font-size:10px;color:#777;display:flex;gap:8px;flex-wrap:wrap}.story-section{margin:36px 0}.section-rule{border-bottom:1px solid #bbb;display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.section-rule h2,.sources h2{font-size:11px;letter-spacing:1.7px}.section-rule span{font-size:10px;color:#777}.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#ddd;border:1px solid #ddd}.story-card{background:#fff;padding:18px;min-height:170px}.story-card .story-title{font-size:17px}.story-card a,.lead-card a{color:inherit;text-decoration:none}.story-card a:hover,.lead-card a:hover{color:#b3232c}.sources{border-top:2px solid #222;padding:20px 0 36px}.sources p{font-size:11px;color:#666;max-width:760px;line-height:1.6}.source-list{display:flex;flex-wrap:wrap;gap:7px}.source-pill{background:#eae9e6;padding:6px 9px;font-size:10px;color:#555}footer{background:#171717;color:white;padding:25px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center}.footer-inner strong{font:800 20px "Playfair Display"}.footer-inner p{font-size:9px;letter-spacing:2px;color:#aaa}.footer-small{font-size:10px;color:#aaa;max-width:390px;line-height:1.5}.empty{background:#fff;padding:40px;color:#777;grid-column:1/-1;font-size:13px}.story-link{display:block}.story-card .meta{margin-top:12px}@media(max-width:760px){.masthead{height:88px}.brand-name{font-size:31px}.masthead-note{display:none}.section-head{display:block}.tools{margin-top:14px}.tools input{flex:1;min-width:0}.lead-grid{grid-template-columns:1fr}.lead-card:first-child .story-image{height:210px}.story-grid{grid-template-columns:1fr 1fr}.footer-inner{display:block}.footer-small{margin-top:15px}.topline-inner span:last-child{display:none}}@media(max-width:480px){.wrap{width:calc(100% - 26px)}.story-grid{grid-template-columns:1fr}.brand-name{font-size:29px}.section-head h1{font-size:29px}}
+const CATS=["U.S. News","Politics","World","Business","Technology","Health","Entertainment","Sports"];
+let all=[],active="All";
+const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=d=>{if(!d)return "Date unavailable";const x=new Date(d);return isNaN(x)?"Date unavailable":x.toLocaleString(undefined,{month:"short",day:"numeric",year:"numeric"})};
+function card(a,lead=false){return `<article class="${lead?"lead-card":"story-card"}"><div class="story-image">${a.image?`<img loading="lazy" src="${esc(a.image)}" alt="">`:"THE REPORTERS"}</div><div class="story-body"><div class="category">${esc(a.category)}</div><h2 class="story-title"><a href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h2>${lead?`<p class="story-summary">${esc(a.summary||"Read the original report from "+a.source+".")}</p>`:""}<div class="meta"><span>${esc(a.source)}</span><span>•</span><span>${fmt(a.published)}</span></div></div></article>`}
+const publishedTime=a=>{const t=Date.parse(a.published||"");return Number.isFinite(t)?t:0};
+function leadScore(a){
+ const category=String(a.category||"");
+ const weights={"Top Stories":92,"U.S. News":78,"Politics":75,"Business":66,"Health":64,"World":56,"Technology":48,"Entertainment":28,"Opinion":22,"Sports":-100};
+ let score=weights[category]??35;
+ const headline=String(a.title||"").toLowerCase();
+ const summary=String(a.summary||"").toLowerCase();
+ const text=headline+" "+summary;
+ const major=[/president|white house|trump|biden|congress|senate|supreme court|federal court|governor|election|vote|voting|campaign|cabinet|administration/,/war |war:|invasion|missile|airstrike|ceasefire|terror|hostage|military|troops|nuclear/,/shooting|shot dead|killed|dead|death|murder|homicide|massacre|attack|explosion|bombing|crash|disaster|wildfire|hurricane|flood|tornado/,/investigation|indictment|charged|arrested|verdict|ruling|lawsuit|convicted|sentenced|resigns|resignation|impeach/,/inflation|interest rates|federal reserve|fed |tariff|trade war|recession|unemployment|layoffs|bankruptcy|economic crisis|government shutdown/];
+ major.forEach((re,i)=>{if(re.test(text))score += [15,12,14,11,9][i]});
+ if(/breaking|urgent|exclusive|major development/.test(headline))score+=5;
+ if(/live updates|live:|what to know|how to watch|preview|recap|highlights|box score|schedule|prediction/.test(headline))score-=14;
+ if(category==="World"&&!/united states|u\.s\.|american|washington|white house|trump|canada|mexico/.test(text))score-=8;
+ const ageHours=Math.max(0,(Date.now()-publishedTime(a))/3600000);
+ score-=Math.min(24,ageHours*0.8);
+ return score;
+}
+function render(){
+ const q=document.querySelector("#search").value.toLowerCase();
+ let rows=all.filter(a=>(active==="All"||a.category===active)&&(`${a.title} ${a.source} ${a.summary||""}`).toLowerCase().includes(q));
+ const sort=document.querySelector("#sort").value;
+ if(sort==="source")rows.sort((a,b)=>a.source.localeCompare(b.source));
+ else rows.sort((a,b)=>publishedTime(b)-publishedTime(a));
+ let leads=rows.slice(0,3),rest=rows.slice(3);
+ if(active==="All"&&sort!=="source"&&q===""){
+  const eligible=rows.filter(a=>a.category!=="Sports"&&a.category!=="Opinion"&&(Date.now()-publishedTime(a))<72*3600000);
+  leads=eligible.slice().sort((a,b)=>leadScore(b)-leadScore(a)).slice(0,3);
+  const leadKeys=new Set(leads.map(a=>a.link||a.title));
+  rest=rows.filter(a=>!leadKeys.has(a.link||a.title));
+ }
+ document.querySelector("#section-title").textContent=active==="All"?"Top Stories":active;
+ document.querySelector("#count").textContent=`${rows.length} HEADLINES`;
+ document.querySelector("#lead").innerHTML=leads.length?leads.map(a=>card(a,true)).join(""):`<div class="empty">No matching headlines yet. Try another section or search.</div>`;
+ document.querySelector("#stories").innerHTML=rest.map(a=>card(a)).join("");
+}
+async function init(){try{const r=await fetch("data/articles.json",{cache:"no-store"});const d=await r.json();all=d.articles||[];if(d.updated_at)document.querySelector("#updated").textContent="UPDATED "+fmt(d.updated_at).toUpperCase();document.querySelector("#ticker").textContent=all.slice(0,5).map(a=>a.title).join("  •  ")||"Feed updates will appear here after the first scheduled collection.";document.querySelector("#source-list").innerHTML=[...new Set(all.map(a=>a.source))].sort().map(s=>`<span class="source-pill">${esc(s)}</span>`).join("");}catch(e){document.querySelector("#ticker").textContent="News feed data is not available yet."}render();}
+document.querySelector("#nav").addEventListener("click",e=>{const b=e.target.closest("button[data-category]");if(!b)return;active=b.dataset.category;document.querySelectorAll(".nav-item").forEach(x=>x.classList.toggle("active",x===b));render();});
+document.querySelector("#search").addEventListener("input",render);document.querySelector("#sort").addEventListener("change",render);init();
+/* Editorial front-page layout */
+.lead-grid{grid-template-columns:minmax(0,1.45fr) minmax(300px,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
+.lead-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid #e5e2dc;box-shadow:0 2px 9px rgba(0,0,0,.045)}
+.lead-card:first-child{grid-row:1 / span 2}
+.lead-card:first-child .story-image{height:clamp(260px,27vw,390px);flex:0 0 auto}
+.lead-card:first-child .story-body{padding:22px 24px}
+.lead-card:first-child .story-title{font-size:clamp(25px,2.2vw,34px);line-height:1.12}
+.lead-card:not(:first-child){display:grid;grid-template-columns:39% 1fr;min-height:0}
+.lead-card:not(:first-child) .story-image{height:100%;min-height:155px}
+.lead-card:not(:first-child) .story-body{padding:15px}
+.lead-card:not(:first-child) .story-title{font-size:clamp(17px,1.35vw,22px)}
+.front-section{margin:36px 0 42px}
+.front-section-heading{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #222;margin-bottom:14px;padding-bottom:9px}
+.front-section-heading h2{font:800 19px "Playfair Display",Georgia;margin:0;text-transform:uppercase}
+.front-section-heading span{font-size:10px;color:#777;letter-spacing:1px;font-weight:700}
+.front-section .story-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;background:transparent;border:0}
+.front-section .story-card{border:1px solid #e3e0da;padding:0;overflow:hidden;min-height:0;box-shadow:0 2px 8px rgba(0,0,0,.035)}
+.front-section .story-card .story-image{height:155px}
+.front-section .story-card .story-body{padding:15px 16px 17px}
+.front-section .story-card .story-title{font-size:18px;line-height:1.25}
+.front-section .story-card .meta{margin-top:12px}
+@media(max-width:900px){.lead-grid{grid-template-columns:minmax(0,1.2fr) minmax(240px,1fr)}.lead-card:not(:first-child){grid-template-columns:34% 1fr}.front-section .story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.lead-grid{display:grid;grid-template-columns:1fr;grid-template-rows:auto}.lead-card:first-child{grid-row:auto}.lead-card:first-child .story-image{height:230px}.lead-card:not(:first-child){display:flex}.lead-card:not(:first-child) .story-image{height:170px}.front-section .story-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.front-section .story-grid{grid-template-columns:1fr}.lead-card:first-child .story-image{height:205px}}
