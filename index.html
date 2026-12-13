@@ -94,7 +94,20 @@
 .big-source:hover span{text-decoration:underline}
 @media(max-width:700px){.big-header{flex-wrap:wrap}.big-content{grid-template-columns:1fr}.big-photo{min-height:220px}}
 </style>
-</head>
+<style>
+#morning-briefing[hidden]{display:none!important}
+#morning-briefing{border:1px solid #d4dce5;border-radius:4px;overflow:hidden;background:#fff;margin:0 0 12px;color:#10233d}
+#morning-briefing h2{background:#09294c;color:white;font:800 17px Georgia,serif;margin:0;padding:12px;border-right:5px solid #bd1029}
+#morning-briefing .brief-body{padding:12px}
+#morning-briefing h3{font:700 23px Georgia,serif;margin:0 0 8px}
+#morning-briefing .brief-byline{font-size:12px;line-height:1.5;color:#526174;margin:0 0 10px}
+#morning-briefing ol{list-style:none;counter-reset:brief;padding:0;margin:0}
+#morning-briefing li{counter-increment:brief;display:grid;grid-template-columns:25px 1fr;gap:8px;padding:10px 0;border-top:1px solid #e1e6ec}
+#morning-briefing li:before{content:counter(brief);background:#b50d2b;color:#fff;font-weight:800;border-radius:3px;width:23px;height:23px;display:grid;place-items:center}
+#morning-briefing a{font:700 16px/1.25 Georgia,serif;color:#10233d;text-decoration:none}
+#morning-briefing a:hover{text-decoration:underline}
+#morning-briefing small{display:block;color:#526174;font-size:11px;margin-top:4px}
+</style></head>
 <body>
 <div class="topline"><div class="wrap topline-inner"><span>INDEPENDENT NEWS. MULTIPLE PERSPECTIVES.</span><span id="updated">LATEST HEADLINES</span></div></div>
 <section class="breaking wrap"><span class="breaking-label">BREAKING NEWS</span><div id="ticker">Headlines from multiple publishers, in one place.</div><div class="utility"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="#search" aria-label="Search">⌕</a></div></section>
@@ -125,7 +138,7 @@
 
   <section id="big-story" hidden aria-label="The Big Story"></section>
   <section id="spotlight" hidden aria-label="Additional top stories"></section>
-</div><aside id="news-sidebar" hidden aria-label="Additional news and markets">
+</div><aside id="news-sidebar" hidden aria-label="Additional news and markets"><section id="morning-briefing" hidden aria-label="The Morning Briefing"><h2>☕ THE MORNING BRIEFING</h2><div class="brief-body"><h3>Five Things to Know Today</h3><p class="brief-byline"><strong>Eleanor Whitmore</strong><br>Executive Editor · Editorial pen name<br>Automated headline selection</p><ol id="briefing-list"></ol><small id="briefing-time"></small></div></section>
 <section class="rail-panel"><h2>↗ TRENDING NOW</h2><ol id="trending-list"><li>Loading headlines…</li></ol><small style="padding:0 12px 10px">Ranked by publisher coverage and editorial importance.</small></section>
 <section class="rail-panel"><h2>MARKET DATA</h2><table><tbody id="market-list"></tbody></table><small id="market-time">Loading latest available quotes…</small></section>
 <section class="rail-panel"><h2>LOCAL NEWS</h2><select id="local-area" aria-label="Local news region"><optgroup label="States"><option>Alabama</option><option>Alaska</option><option>Arizona</option><option>Arkansas</option><option>California</option><option>Colorado</option><option>Connecticut</option><option>Delaware</option><option>Florida</option><option>Georgia</option><option>Hawaii</option><option>Idaho</option><option>Illinois</option><option>Indiana</option><option>Iowa</option><option>Kansas</option><option>Kentucky</option><option>Louisiana</option><option>Maine</option><option>Maryland</option><option>Massachusetts</option><option>Michigan</option><option>Minnesota</option><option>Mississippi</option><option>Missouri</option><option>Montana</option><option>Nebraska</option><option>Nevada</option><option>New Hampshire</option><option>New Jersey</option><option>New Mexico</option><option>New York</option><option>North Carolina</option><option>North Dakota</option><option>Ohio</option><option>Oklahoma</option><option>Oregon</option><option>Pennsylvania</option><option>Rhode Island</option><option>South Carolina</option><option>South Dakota</option><option>Tennessee</option><option selected>Texas</option><option>Utah</option><option>Vermont</option><option>Virginia</option><option>Washington</option><option>West Virginia</option><option>Wisconsin</option><option>Wyoming</option></optgroup><optgroup label="Cities and Washington, D.C."><option>Atlanta</option><option>Austin</option><option>Boston</option><option>Chicago</option><option>Dallas</option><option>Denver</option><option>Detroit</option><option>Houston</option><option>Las Vegas</option><option>Los Angeles</option><option>Miami</option><option>Minneapolis</option><option>New York City</option><option>Philadelphia</option><option>Phoenix</option><option>San Diego</option><option>San Francisco</option><option>Seattle</option><option>Washington, D.C.</option></optgroup></select><ul id="local-list"><li>Loading local headlines…</li></ul></section>
@@ -135,7 +148,7 @@
   <section class="sources"><h2>OUR SOURCES</h2><p>Headlines and brief descriptions are provided for discovery. Reporting remains the property of the original publishers. Select a story to read it at its source.</p><div id="source-list" class="source-list"></div></section>
 </main>
 <footer><div class="wrap footer-inner"><div><strong>THE REPORTERS</strong><p>THE NEWS. ALL IN ONE PLACE.</p></div><nav class="footer-links" aria-label="Publication information"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-standards.html">Editorial Standards</a><a href="corrections.html">Corrections</a><a href="privacy.html">Privacy</a></nav><div class="footer-small">Headlines are attributed to their publishers. Full articles remain on the original publisher's website.</div></div></footer>
-<script src="app.js?v=editorial-phase4-20261213"></script>
+<script src="app.js?v=morning-briefing-20261213"></script>
 <script>
 (()=>{
  const nav=document.getElementById("nav"),toggle=nav.querySelector(".mobile-sections-toggle");
