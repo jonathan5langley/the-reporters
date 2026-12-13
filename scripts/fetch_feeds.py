@@ -82,7 +82,7 @@ def image_from_entry(entry):
 
 def image_from_article(url):
     try:
-        response = session.get(url, timeout=10)
+        response = session.get(url, timeout=6)
         response.raise_for_status()
         parser = ImageParser()
         parser.feed(response.text[:500000])
@@ -125,7 +125,7 @@ for feed in feeds:
             summary = re.sub(r"\s+", " ", summary).strip()[:360]
 
             image = image_from_entry(entry)
-            if not image and page_lookups < 8:
+            if not image and page_lookups < 35:
                 image = image_from_article(link)
                 page_lookups += 1
             if image:
