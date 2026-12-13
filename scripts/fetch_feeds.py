@@ -1,4 +1,4 @@
-import json, hashlib, re
+import json, hashlib, re, html
 from datetime import datetime, timezone
 from pathlib import Path
 import feedparser
@@ -25,11 +25,16 @@ for feed in feeds:
             key=hashlib.sha256(re.sub(r"\W+"," ",title.lower()).encode()).hexdigest()
             if key in seen: continue
             seen.add(key)
-            summary=re.sub(r"<[^>]+>"," ",entry.get("summary","") or "")
+            raw_summary=entry.get("summary","") or ""
+            summary=html.unescape(re.sub(r"<[^>]+>"," ",raw_summary))
             summary=re.sub(r"\s+"," ",summary).strip()[:360]
             image=""
-            media=entry.get("media_thumbnail") or entry.get("media_content") or []
-            if media: image=media[0].get("url","")
+            media=(entry.get("media_content") or []) + (entry.get("media_thumbnail") or [])
+            for item in media:
+                candidate=item.get("url") or item.get("href") or ""
+                if candidate.startswith(("http://","https://")):
+                    image=candidate
+                    break
             if not image:
                 for enc in entry.get("enclosures",[]):
                     if enc.get("type","").startswith("image/"): image=enc.get("href",""); break
