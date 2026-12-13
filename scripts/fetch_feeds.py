@@ -176,7 +176,7 @@ quotes = []
 for name, symbol in [("Dow Jones","^DJI"),("S&P 500","^GSPC"),("Nasdaq","^IXIC"),("Oil (WTI)","CL=F"),("Gold","GC=F"),("Bitcoin","BTC-USD")]:
     try:
         from urllib.parse import quote
-        response = session.get("https://query1.finance.yahoo.com/v8/finance/chart/" + quote(symbol, safe=""), params={"range":"5d","interval":"1d"}, timeout=8, headers={"User-Agent":"Mozilla/5.0"})
+        response = session.get("https://query1.finance.yahoo.com/v8/finance/chart/" + quote(symbol, safe=""), params={"range":"1mo","interval":"1d"}, timeout=8, headers={"User-Agent":"Mozilla/5.0"})
         response.raise_for_status()
         result = response.json()["chart"]["result"][0]
         meta = result["meta"]
@@ -184,7 +184,7 @@ for name, symbol in [("Dow Jones","^DJI"),("S&P 500","^GSPC"),("Nasdaq","^IXIC")
         price = float(meta["regularMarketPrice"])
         previous = float(closes[-2])
         if previous > 0:
-            quotes.append({"name":name,"price":price,"change":100*(price/previous-1),"timestamp":meta.get("regularMarketTime")})
+            quotes.append({"name":name,"price":price,"change":100*(price/previous-1),"timestamp":meta.get("regularMarketTime"),"history":[float(v) for v in closes[-7:]]})
     except Exception as e:
         print(f"Market quote unavailable: {name}: {e}")
 (ROOT / "data/markets.json").write_text(json.dumps({"updated_at":datetime.now(timezone.utc).isoformat(),"quotes":quotes}),encoding="utf-8")
