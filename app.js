@@ -158,6 +158,7 @@ function fitDominantHeadline(){
  const el=document.querySelector("#dominant-headline");if(!el||el.hidden)return;
  const heading=el.querySelector("h2");
  heading.style.fontSize="";heading.style.webkitLineClamp="unset";
+ if(window.matchMedia("(max-width:700px)").matches)return;
  const max=parseFloat(getComputedStyle(heading).fontSize);
  let size=max;
  while(size>10&&heading.getBoundingClientRect().height>size*1.04*2+1){
