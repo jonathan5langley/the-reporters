@@ -145,6 +145,15 @@ function renderMorningBriefing(){
  document.querySelector("#briefing-time").textContent=out.length?"Selected from reports published in the past 24 hours. Links open original coverage.":"No eligible recent headlines available.";
 }
 
+function dominantOverlap(a,b){
+ if(a===b||a.link===b.link||homepageRelated(a,b)||bigStoryMatch(a,b))return true;
+ const generic=new Set(["trump","president","donald","washington","united","states","house","white","latest","after","before","about","could","would","judge","blocks","news"]);
+ const words=x=>[...headlineWords(x.title)].filter(w=>w.length>=4&&!generic.has(w));
+ const x=words(a),y=new Set(words(b)),common=x.filter(w=>y.has(w));
+ if(common.length>=2&&common.length/Math.max(1,Math.min(x.length,y.size))>=.25)return true;
+ const golf=x=>/\bgolf\b/i.test(x.title+" "+(x.summary||""))&&/\b(course|potomac|renovation|redo|redevelop|revamp)\b/i.test(x.title+" "+(x.summary||""));
+ return golf(a)&&golf(b);
+}
 function renderDominantHeadline(show){
  const el=document.querySelector("#dominant-headline");if(!el)return;
  el.hidden=true;if(!show)return;
@@ -177,8 +186,12 @@ function render(){
  if(active==="All"&&q===""){
   const picks=chooseLeads(rows),keys=new Set(picks.map(a=>a.link||a.title));
   lead.innerHTML=picks.length?picks.map(a=>card(a,true)).join(""):`<div class="empty">Major headlines will appear here as the feeds update.</div>`;
-  const big=chooseBigStory(rows,dominant?picks.concat(dominant):picks);
- renderBigStory(big);
+  const reserved=dominant?rows.filter(a=>dominantOverlap(a,dominant)):[];
+  const bigPool=rows.filter(a=>!reserved.some(b=>dominantOverlap(a,b)));
+  const big=chooseBigStory(bigPool,picks);
+  if(big&&dominant&&big.members.some(a=>dominantOverlap(a,dominant)))big.members.length=0;
+
+ renderBigStory(big&&big.members.length?big:null);
  const rest=rows.filter(a=>!keys.has(a.link||a.title)&&!picks.some(b=>homepageRelated(a,b))&&!(big&&big.members.some(b=>a.link===b.link||bigStoryMatch(a,b))));
   // Keep the original clean, continuous card grid, but order it by editorial priority.
   // Limit each category so high-volume feeds (especially Sports) cannot dominate.
