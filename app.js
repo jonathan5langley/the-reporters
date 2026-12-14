@@ -249,7 +249,7 @@ async function init(){try{const r=await fetch("data/articles.json",{cache:"no-ca
  else if(/\b(British (?:PM|prime minister|government|parliament)|UK (?:PM|prime minister|government|parliament)|Keir Starmer|Downing Street|Canadian prime minister|French president|German chancellor|Australian prime minister)\b/i.test(h)&&!/\b(U\.S\. Congress|US Congress|White House)\b/i.test(h))category="International";
  }
  return {...a,category};
- });if(d.updated_at)document.querySelector("#updated").textContent="UPDATED "+fmt(d.updated_at).toUpperCase();document.querySelector("#source-list").innerHTML=[...new Set(all.map(a=>a.source))].sort().map(s=>`<span class="source-pill">${esc(s)}</span>`).join("");}catch(e){document.querySelector("#ticker").textContent="News feed data is not available yet."}render();requestAnimationFrame(()=>requestAnimationFrame(()=>{updateTicker();renderSidebar();}));}
+ });if(d.updated_at)document.querySelector("#updated").textContent="UPDATED "+fmt(d.updated_at).toUpperCase();document.querySelector("#source-list").innerHTML=[...new Set(all.map(a=>a.source))].sort().map(s=>`<span class="source-pill">${esc(s)}</span>`).join("");}catch(e){document.querySelector("#ticker").textContent="News feed data is not available yet."}render();showCoverStory();requestAnimationFrame(()=>requestAnimationFrame(()=>{updateTicker();renderSidebar();}));}
 document.querySelector("#nav").addEventListener("click",e=>{const b=e.target.closest("button[data-category]");if(!b)return;active=b.dataset.category;document.querySelectorAll(".nav-item").forEach(x=>x.classList.toggle("active",x===b));render();});
 let searchTimer;document.querySelector("#search").addEventListener("input",()=>{clearTimeout(searchTimer);searchTimer=setTimeout(render,120);});document.querySelector("#sort").addEventListener("change",render);init();
 function marketSparkline(q){
@@ -287,3 +287,17 @@ document.querySelector("#business-pause").addEventListener("click",()=>{
 
 // Replace failed story images with the existing branded fallback.
 document.addEventListener("error",event=>{const img=event.target;if(!(img instanceof HTMLImageElement))return;const box=img.closest(".story-image");if(!box)return;const category=box.closest("article")?.querySelector(".category")?.textContent||"NEWS";box.classList.remove("has-image");box.classList.add("no-image");box.innerHTML=`<div class="image-placeholder"><span>THE REPORTERS</span><small>${esc(category)}</small></div>`;},true);
+
+function showCoverStory(){
+ if(active!=="All"||document.hidden)return;
+ try{if(sessionStorage.getItem("reporters-cover-seen"))return;}catch(e){}
+ const dialog=document.querySelector("#cover-story");if(!dialog||typeof dialog.showModal!=="function")return;
+ const rows=all.filter(a=>["U.S. News","Politics","Business","International","Health","Technology"].includes(a.category)&&time(a)>Date.now()-24*3600000&&time(a)<=Date.now()+300000&&/^https?:\/\//i.test(a.link||"")&&/^https:\/\//i.test(a.image||"")&&!/placeholder|logo|pixel/i.test(a.image)&&!homepagePenalty(a)&&a.title&&a.title.length<=150).sort((a,b)=>leadScore(b)-leadScore(a));
+ const photo=document.querySelector("#cover-photo");let index=0,timer,fadeTimer,stopped=false;
+ function close(){stopped=true;clearTimeout(timer);clearTimeout(fadeTimer);if(dialog.open)dialog.close();}
+ dialog.addEventListener("close",()=>{stopped=true;clearTimeout(timer);clearTimeout(fadeTimer);});
+ document.querySelector("#cover-close").onclick=close;document.querySelector("#cover-link").onclick=close;
+ dialog.addEventListener("click",e=>{if(e.target===dialog)close();});
+ function next(){if(stopped||index>=Math.min(rows.length,5))return;const a=rows[index++];photo.onload=()=>{if(stopped||active!=="All"||document.hidden||document.querySelector("#search").value.trim())return;document.querySelector("#cover-title").textContent=a.title;document.querySelector("#cover-source").textContent=a.source+" · Read the story";document.querySelector("#cover-link").href=a.link;dialog.showModal();try{sessionStorage.setItem("reporters-cover-seen","1");}catch(e){}timer=setTimeout(()=>{dialog.classList.add("cover-fade");fadeTimer=setTimeout(close,250);},4750);};photo.onerror=next;photo.src=a.image;}
+ next();
+}
