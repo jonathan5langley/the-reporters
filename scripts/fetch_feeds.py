@@ -3,7 +3,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urljoin
 import feedparser
 import requests
 
@@ -22,6 +22,7 @@ class ImageParser(HTMLParser):
         super().__init__()
         self.images = []
         self.meta_image = ""
+        self.meta_images = []
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag.lower() == "img":
@@ -34,8 +35,9 @@ class ImageParser(HTMLParser):
                 self.images.extend(x.strip().split()[0] for x in srcset.split(",") if x.strip())
         if tag.lower() == "meta":
             prop = (a.get("property") or a.get("name") or "").lower()
-            if prop in ("og:image", "og:image:url", "twitter:image", "twitter:image:src") and a.get("content"):
+            if prop in ("og:image", "og:image:url", "og:image:secure_url", "twitter:image", "twitter:image:src") and a.get("content"):
                 self.meta_image = a["content"]
+                self.meta_images.append(a["content"])
 
 def good_image(value):
     if not value:
@@ -71,6 +73,7 @@ def image_from_entry(entry):
         parser = ImageParser()
         try:
             parser.feed(str(value))
+            candidates.extend(parser.meta_images)
             candidates.extend(parser.images)
         except Exception:
             pass
@@ -86,11 +89,15 @@ def image_from_article(url):
         response.raise_for_status()
         parser = ImageParser()
         parser.feed(response.text[:500000])
-        found = good_image(parser.meta_image)
-        if found:
-            return found
+        for candidate in parser.meta_images:
+            found = good_image(urljoin(response.url, candidate))
+            if found:
+                return found
+        # Avoid unrelated logos, consent-page images and Google News thumbnails.
+        if "news.google.com" in urlparse(response.url).netloc:
+            return ""
         for candidate in parser.images:
-            found = good_image(candidate)
+            found = good_image(urljoin(response.url, candidate))
             if found:
                 return found
     except Exception:
@@ -130,6 +137,8 @@ for feed in feeds:
                 page_lookups += 1
             if image:
                 status["with_images"] += 1
+            elif feed["name"] in ("Yahoo Finance", "Reuters - Business"):
+                print(f'Image unavailable: {feed["name"]}: {title[:100]}')
 
             published = entry.get("published") or entry.get("updated") or ""
             try:
