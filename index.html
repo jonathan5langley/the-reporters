@@ -111,6 +111,7 @@
 #dominant-headline[hidden]{display:none!important}
 #dominant-headline{text-align:center;padding:18px 0 20px;margin:0 0 8px;border-bottom:1px solid #d6dce3}
 #dominant-headline h2{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,5.2vw,84px);font-weight:900;line-height:1.04;letter-spacing:-.025em;overflow-wrap:anywhere}
+#dominant-headline h2{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;}
 #dominant-headline a{color:#b50020;text-transform:uppercase;text-decoration:underline;text-decoration-thickness:.055em;text-underline-offset:.09em}
 #dominant-headline a:hover{color:#850018}
 #dominant-headline small{display:block;color:#526174;font-size:11px;margin-top:12px}
@@ -157,7 +158,7 @@
   <section class="sources"><h2>OUR SOURCES</h2><p>Headlines and brief descriptions are provided for discovery. Reporting remains the property of the original publishers. Select a story to read it at its source.</p><div id="source-list" class="source-list"></div></section>
 </main>
 <footer><div class="wrap footer-inner"><div><strong>THE REPORTERS</strong><p>THE NEWS. ALL IN ONE PLACE.</p></div><nav class="footer-links" aria-label="Publication information"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-standards.html">Editorial Standards</a><a href="corrections.html">Corrections</a><a href="privacy.html">Privacy</a></nav><div class="footer-small">Headlines are attributed to their publishers. Full articles remain on the original publisher's website.</div></div></footer>
-<script src="app.js?v=strict-headline-exclusion-20261213"></script>
+<script src="app.js?v=two-line-headline-20261213"></script>
 <script>
 (()=>{
  const nav=document.getElementById("nav"),toggle=nav.querySelector(".mobile-sections-toggle");
