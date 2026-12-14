@@ -1,0 +1,3 @@
+# Originals editorial depth
+
+Revise the initial 12 previews before prioritizing volume. Targets, not Google requirements: politics 800–1200 words; investigations 1200–2000; markets 600–1000; business 800–1200; health 800–1500; international and technology 800–1200; opinion 700–1200; sports 600–1000; cooking 400–800. Do not pad articles. Use verified primary sources, dated data, original calculations where useful, concrete examples, context, counterarguments and distinctive voices. No em dashes. No invented reporting, credentials, interviews or recipe testing. Human review and rights checks before public indexing. Clearly distinguish current reporting from evergreen analysis and hypothetical examples. Maintain corrections and source links.
