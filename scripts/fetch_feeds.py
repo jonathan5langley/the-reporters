@@ -48,7 +48,7 @@ def good_image(value):
     if not value.startswith(("https://", "http://")):
         return ""
     low = value.lower()
-    if any(x in low for x in ("pixel", "tracking", "spacer", "1x1", "transparent.gif", "doubleclick")):
+    if any(x in low for x in ("pixel", "tracking", "spacer", "1x1", "transparent.gif", "doubleclick", "reason-logo-featured-placeholder")):
         return ""
     return value
 
@@ -137,7 +137,7 @@ for feed in feeds:
                 page_lookups += 1
             if image:
                 status["with_images"] += 1
-            elif feed["name"] in ("Yahoo Finance", "Reuters - Business"):
+            elif feed["name"] in ("Yahoo Finance", "Reuters - Business", "Reason"):
                 print(f'Image unavailable: {feed["name"]}: {title[:100]}')
 
             published = entry.get("published") or entry.get("updated") or ""
