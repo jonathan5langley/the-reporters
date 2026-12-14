@@ -4,12 +4,9 @@ Proposed recurring fictional AI-assisted editorial personas, not real staff or c
 
 | Department | Persona | Target |
 |---|---|---|
-| Film and entertainment | Elizabeth Morgan | 3–5 articles weekly, additional major releases |
 | Food and cooking | Rachel Bennett | 2 daily |
 | Political commentary | Daniel Mercer and Michael Sullivan | 2–3 daily |
 | Financial markets | Andrew Harrison, with James Callahan covering economics | Pre-market and closing analysis on trading days; weekend review |
-
-Film: verify release dates, credits and availability; distinguish sourced critical roundups and previews from firsthand reviews. Never imply a film was watched when it was not. Use licensed images only.
 
 Food: original recipes, servings, measurements, cooking times, food safety, affordable and seasonal ideas. Do not claim recipes were tested unless actually tested.
 
