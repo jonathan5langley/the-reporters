@@ -129,6 +129,19 @@
 #cover-close{position:absolute;right:5px;top:5px;z-index:3;background:#071e3a;color:white;border:1px solid white;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:20px}
 #cover-story.cover-fade{opacity:0;transition:opacity .25s}
 @media(prefers-reduced-motion:reduce){#cover-story.cover-fade{transition:none}}
+</style><style>
+#house-banner{display:none}
+#news-layout.with-sidebar #house-banner{display:flex;flex-direction:column;justify-content:center;flex:1;min-height:120px;padding:12px 0;box-sizing:border-box}
+#news-layout.with-sidebar #news-column{display:flex;flex-direction:column;min-width:0}
+#house-banner .ad-label{font:10px Arial,sans-serif;letter-spacing:1.4px;text-align:center;color:#667085;margin-bottom:6px}
+#house-banner a{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 32px;min-height:100px;box-sizing:border-box;text-decoration:none;color:white;background:linear-gradient(110deg,#102b48,#315f86);border:1px solid #d8dee5}
+#house-banner a[data-theme="1"]{background:linear-gradient(110deg,#781b29,#bc3045)}
+#house-banner a[data-theme="2"]{background:linear-gradient(110deg,#174b40,#287e70)}
+#house-banner strong{display:block;font: bold clamp(22px,3vw,36px)/1.1 Georgia,serif}
+#house-banner small{display:block;font:14px/1.4 Arial,sans-serif;margin-top:8px}
+#house-banner .ad-cta{flex-shrink:0;border:1px solid currentColor;padding:10px 14px;font:bold 12px Arial,sans-serif}
+@media(max-width:1050px){#news-layout.with-sidebar #house-banner{flex:none}}
+@media(max-width:600px){#house-banner a{padding:18px;flex-wrap:wrap;gap:12px}}
 </style></head>
 <body>
 <div class="topline"><div class="wrap topline-inner"><span>INDEPENDENT NEWS. MULTIPLE PERSPECTIVES.</span><span id="updated">LATEST HEADLINES</span></div></div>
@@ -161,7 +174,7 @@
   <section id="lead" class="lead-grid"><div class="empty">Your latest headlines will appear here when the RSS update workflow runs.</div></section>
 
   <section id="big-story" hidden aria-label="The Big Story"></section>
-  <section id="spotlight" hidden aria-label="Additional top stories"></section>
+  <section id="spotlight" hidden aria-label="Additional top stories"></section><section id="house-banner" aria-label="The Reporters promotional banner"><div class="ad-label">HOUSE ADVERTISEMENT</div><a href="/original/" data-theme="0"><span><strong>Beyond the headlines.</strong><small>Discover original research and analysis from The Reporters.</small></span><span class="ad-cta">EXPLORE ORIGINALS →</span></a></section>
 </div><aside id="news-sidebar" hidden aria-label="Additional news and markets"><section id="morning-briefing" hidden aria-label="The Morning Briefing"><h2>☕ THE MORNING BRIEFING</h2><div class="brief-body"><h3>Five Things to Know Today</h3><p class="brief-byline"><strong>Eleanor Whitmore</strong></p><ol id="briefing-list"></ol><small id="briefing-time"></small></div></section>
 <section class="rail-panel"><h2>↗ TRENDING NOW</h2><ol id="trending-list"><li>Loading headlines…</li></ol><small style="padding:0 12px 10px">Ranked by publisher coverage and editorial importance.</small></section>
 <section class="rail-panel"><h2>MARKET DATA</h2><table><tbody id="market-list"></tbody></table><small id="market-time">Loading latest available quotes…</small></section>
@@ -186,4 +199,19 @@
  mobile.addEventListener("change",()=>setOpen(false));
 })();
 </script>
-</body></html>
+<script>
+(()=>{
+ const banner=document.querySelector("#house-banner a");
+ const ads=[
+ ["Beyond the headlines.","Discover original research and analysis from The Reporters.","EXPLORE ORIGINALS →","/original/"],
+ ["News worth understanding.","Explore the issues behind the day's biggest stories.","READ OUR ORIGINALS →","/original/"],
+ ["Your news. All in one place.","Discover The Reporters and our editorial approach.","ABOUT US →","/about.html"]
+ ];
+ let i=0;
+ if(!matchMedia("(prefers-reduced-motion: reduce)").matches)setInterval(()=>{
+ if(document.hidden||!banner.getClientRects().length||banner.matches(":hover,:focus-within"))return;
+ i=(i+1)%ads.length;const [title,copy,cta,url]=ads[i];
+ banner.querySelector("strong").textContent=title;banner.querySelector("small").textContent=copy;banner.querySelector(".ad-cta").textContent=cta;banner.href=url;banner.dataset.theme=String(i);
+ },12000);
+})();
+</script></body></html>
