@@ -107,6 +107,14 @@
 #morning-briefing a{font:700 16px/1.25 Georgia,serif;color:#10233d;text-decoration:none}
 #morning-briefing a:hover{text-decoration:underline}
 #morning-briefing small{display:block;color:#526174;font-size:11px;margin-top:4px}
+</style><style>
+#dominant-headline[hidden]{display:none!important}
+#dominant-headline{text-align:center;padding:18px 0 20px;margin:0 0 8px;border-bottom:1px solid #d6dce3}
+#dominant-headline h2{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,5.2vw,84px);font-weight:900;line-height:1.04;letter-spacing:-.025em;overflow-wrap:anywhere}
+#dominant-headline a{color:#b50020;text-transform:uppercase;text-decoration:underline;text-decoration-thickness:.055em;text-underline-offset:.09em}
+#dominant-headline a:hover{color:#850018}
+#dominant-headline small{display:block;color:#526174;font-size:11px;margin-top:12px}
+@media(max-width:700px){#dominant-headline{padding:14px 0}#dominant-headline h2{font-size:clamp(25px,6.4vw,44px);letter-spacing:-.015em}}
 </style></head>
 <body>
 <div class="topline"><div class="wrap topline-inner"><span>INDEPENDENT NEWS. MULTIPLE PERSPECTIVES.</span><span id="updated">LATEST HEADLINES</span></div></div>
@@ -131,6 +139,7 @@
 <main class="wrap">
 <section id="business-ticker" hidden aria-label="Business market ticker"><button type="button" id="business-pause" aria-label="Pause market ticker" aria-pressed="false">Ⅱ</button><div class="business-window"><div id="business-track">Latest market quotes loading…</div></div><small>Latest available</small></section>
 <div id="market-strip" hidden aria-label="Latest market quotes"></div>
+<section id="dominant-headline" hidden aria-label="Major headline"><h2><a id="dominant-link" target="_blank" rel="noopener noreferrer"></a></h2><small id="dominant-source"></small></section>
   
   <section class="section-head"><div><p class="eyebrow">A DAILY BRIEFING</p><h1 id="section-title">Top Stories</h1></div><div class="tools"><input id="search" type="search" placeholder="Search headlines…" aria-label="Search headlines"><select id="sort" aria-label="Sort stories"><option value="new">Newest first</option><option value="source">Publisher A–Z</option></select></div></section>
   <div id="news-layout"><div id="news-column">
@@ -148,7 +157,7 @@
   <section class="sources"><h2>OUR SOURCES</h2><p>Headlines and brief descriptions are provided for discovery. Reporting remains the property of the original publishers. Select a story to read it at its source.</p><div id="source-list" class="source-list"></div></section>
 </main>
 <footer><div class="wrap footer-inner"><div><strong>THE REPORTERS</strong><p>THE NEWS. ALL IN ONE PLACE.</p></div><nav class="footer-links" aria-label="Publication information"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-standards.html">Editorial Standards</a><a href="corrections.html">Corrections</a><a href="privacy.html">Privacy</a></nav><div class="footer-small">Headlines are attributed to their publishers. Full articles remain on the original publisher's website.</div></div></footer>
-<script src="app.js?v=morning-briefing-20261213"></script>
+<script src="app.js?v=dominant-headline-20261213"></script>
 <script>
 (()=>{
  const nav=document.getElementById("nav"),toggle=nav.querySelector(".mobile-sections-toggle");
