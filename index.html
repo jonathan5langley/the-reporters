@@ -116,7 +116,20 @@
 #dominant-headline a:hover{color:#850018}
 #dominant-headline small{display:block;color:#526174;font-size:11px;margin-top:12px}
 @media(max-width:700px){#dominant-headline{padding:14px 0}#dominant-headline h2{font-size:clamp(30px,8.2vw,54px);line-height:1.08;letter-spacing:-.02em;display:block;overflow:visible;-webkit-line-clamp:unset}}
-</style><style>.original-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:12px}.original-grid article{border:1px solid #d6dce3;padding:12px}.original-grid h3{font:bold 21px/1.2 Georgia,serif;margin:8px 0}.original-grid a{color:#09294c}.original-grid p{font-size:14px;line-height:1.45}.original-grid small{color:#526174;font-size:11px}@media(max-width:950px){.original-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:550px){.original-grid{grid-template-columns:1fr}}</style><style>#original-editorial[hidden],#original-editorial article[hidden]{display:none!important}.original-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}</style><style>.originals-banner{background:linear-gradient(110deg,#071e3a 0%,#123e70 70%,#245b91 100%);border-left:8px solid #d51b39;padding:18px 22px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-radius:3px}.originals-banner h2{font:800 clamp(22px,3vw,36px)/1.1 Georgia,serif;margin:0;color:#fff}.originals-banner em{font-style:normal;color:#fff;border-bottom:3px solid #ff5269}.originals-banner span{font-size:14px;color:#f0f5ff}@media(max-width:700px){.originals-banner{padding:14px;gap:8px}}</style></head>
+</style><style>.original-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:12px}.original-grid article{border:1px solid #d6dce3;padding:12px}.original-grid h3{font:bold 21px/1.2 Georgia,serif;margin:8px 0}.original-grid a{color:#09294c}.original-grid p{font-size:14px;line-height:1.45}.original-grid small{color:#526174;font-size:11px}@media(max-width:950px){.original-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:550px){.original-grid{grid-template-columns:1fr}}</style><style>#original-editorial[hidden],#original-editorial article[hidden]{display:none!important}.original-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}</style><style>.originals-banner{background:linear-gradient(110deg,#071e3a 0%,#123e70 70%,#245b91 100%);border-left:8px solid #d51b39;padding:18px 22px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-radius:3px}.originals-banner h2{font:800 clamp(22px,3vw,36px)/1.1 Georgia,serif;margin:0;color:#fff}.originals-banner em{font-style:normal;color:#fff;border-bottom:3px solid #ff5269}.originals-banner span{font-size:14px;color:#f0f5ff}@media(max-width:700px){.originals-banner{padding:14px;gap:8px}}</style><style>
+#cover-story{border:0;padding:0;background:#071e3a;color:white;width:min(480px,90vw,57vh);max-height:90vh;overflow:visible;box-shadow:0 15px 70px #0008}
+#cover-story::backdrop{background:#07142699}
+#cover-story a{display:flex;flex-direction:column;justify-content:space-between;position:relative;aspect-ratio:3/4;color:white;text-decoration:none;overflow:hidden;border:4px solid white;box-sizing:border-box;padding:18px;background:#071e3a}
+#cover-story img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#cover-story a:after{content:"";position:absolute;inset:0;background:linear-gradient(#071e3acc,transparent 35%,transparent 45%,#071426ee 85%)}
+#cover-story .cover-brand,#cover-story .cover-copy{position:relative;z-index:1}
+#cover-story .cover-brand{font:bold clamp(22px,5vw,40px) Georgia,serif;border-bottom:3px solid #d51b39;padding-bottom:8px}
+#cover-story h2{font:bold clamp(21px,4vw,36px) Georgia,serif;line-height:1.1;margin:8px 0;overflow-wrap:anywhere}
+#cover-story .cover-label{background:#b50020;padding:4px 8px;font:bold 12px sans-serif}
+#cover-close{position:absolute;right:5px;top:5px;z-index:3;background:#071e3a;color:white;border:1px solid white;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:20px}
+#cover-story.cover-fade{opacity:0;transition:opacity .25s}
+@media(prefers-reduced-motion:reduce){#cover-story.cover-fade{transition:none}}
+</style></head>
 <body>
 <div class="topline"><div class="wrap topline-inner"><span>INDEPENDENT NEWS. MULTIPLE PERSPECTIVES.</span><span id="updated">LATEST HEADLINES</span></div></div>
 <section class="breaking wrap"><span class="breaking-label">BREAKING NEWS</span><div id="ticker">Headlines from multiple publishers, in one place.</div><div class="utility"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="#search" aria-label="Search">⌕</a></div></section>
@@ -160,7 +173,8 @@
   <section class="sources"><h2>OUR SOURCES</h2><p>Headlines and brief descriptions are provided for discovery. Reporting remains the property of the original publishers. Select a story to read it at its source.</p><div id="source-list" class="source-list"></div></section>
 </main>
 <footer><div class="wrap footer-inner"><div><strong>THE REPORTERS</strong><p>THE NEWS. ALL IN ONE PLACE.</p></div><nav class="footer-links" aria-label="Publication information"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-standards.html">Editorial Standards</a><a href="corrections.html">Corrections</a><a href="privacy.html">Privacy</a></nav><div class="footer-small">Headlines are attributed to their publishers. Full articles remain on the original publisher's website.</div></div></footer>
-<script src="app.js?v=reason-images-20261213"></script>
+<dialog id="cover-story" aria-label="The Reporters Cover Story"><button id="cover-close" aria-label="Close cover story">×</button><a id="cover-link" target="_blank" rel="noopener noreferrer"><img id="cover-photo" alt="" referrerpolicy="no-referrer"><div class="cover-brand">THE REPORTERS</div><div class="cover-copy"><span class="cover-label">THE COVER STORY</span><h2 id="cover-title"></h2><small id="cover-source"></small></div></a></dialog>
+<script src="app.js?v=cover-story-20261213"></script>
 <script>
 (()=>{
  const nav=document.getElementById("nav"),toggle=nav.querySelector(".mobile-sections-toggle");
