@@ -186,10 +186,16 @@ function renderDominantHeadline(show){
   const h=a.title.toLowerCase(),t=h+" "+(a.summary||"").toLowerCase();
   const us=/\b(?:u\.?s\.?|united states|america(?:n|ns)?|white house|trump|congress|federal reserve|wall street|dow jones|s&p 500|nasdaq|medicare|medicaid)\b/i;
   const domestic=["U.S. News","Politics"].includes(a.category);
-  if(!domestic&&!us.test(t))return -Infinity;
+  // Publisher category is not evidence of US relevance.
+  const explicitUS=/(?:\bU\.S\.(?![a-z])|\bUS\b|\b(?:United States|American(?:s)?|America|White House|Trump|Capitol Hill|U\.S\. Congress|Congress|Supreme Court|Federal Reserve|Wall Street|Dow Jones|S&P 500|Nasdaq|Medicare|Medicaid|Pentagon|Washington D\.C\.|California|Texas|Florida|New York|Chicago|Los Angeles)\b)/i;
+  const foreign=/\b(?:China|Chinese|Russia|Russian|Ukraine|Ukrainian|Israel|Israeli|Gaza|Iran|Iranian|Japan|Japanese|India|Indian|Pakistan|Europe|European|Britain|British|France|Germany|Australia|Canada|Mexico|Taiwan|Indonesia|Philippines)\b/i;
+  const directImpact=/\b(?:Trump|White House|American(?:s)?|United States|Pentagon|Federal Reserve|Wall Street|Dow Jones|Nasdaq|S&P 500)\b|\bU\.S\.(?![a-z])|\bUS\b/i;
+  if(!explicitUS.test(a.title))return -Infinity;
+  if(foreign.test(a.title)&&!directImpact.test(a.title))return -Infinity;
+  if(/\b(?:earthquake|tsunami|flood|wildfire|typhoon|cyclone|landslide)\b/i.test(a.title)&&foreign.test(a.title)&&!/\b(?:American(?:s)?|United States|U\.S\.|US)\b/i.test(a.title))return -Infinity;
   if(/\b(?:recipe|gift guide|celebrity|horoscope|review|opinion|op-ed|shopping|sports betting)\b/i.test(h))return -Infinity;
   let n=domestic?35:15;
-  if(us.test(h))n+=15;
+  if(explicitUS.test(a.title))n+=35;
   if(/\b(?:white house|trump|president|congress|supreme court|federal reserve)\b/i.test(h))n+=18;
   if(/\b(?:indict(?:ed|ment)?|impeach(?:ment|ed)?|resign(?:s|ation|ed)?|investigation|corruption|fraud|scandal|shutdown|verdict|ruling|convicted|charged|subpoena)\b/i.test(h))n+=30;
   if(/\b(?:market crash|stocks plunge|stocks tumble|selloff|sell-off|recession|bank failure|default|rate cut|rate hike|mass layoffs|tariffs|economic crisis)\b/i.test(h))n+=38;
