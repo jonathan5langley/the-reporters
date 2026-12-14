@@ -190,11 +190,12 @@ function renderDominantHeadline(show){
   const explicitUS=/(?:\bU\.S\.(?![a-z])|\bUS\b|\b(?:United States|American(?:s)?|America|White House|Trump|Capitol Hill|U\.S\. Congress|Congress|Supreme Court|Federal Reserve|Wall Street|Dow Jones|S&P 500|Nasdaq|Medicare|Medicaid|Pentagon|Washington D\.C\.|California|Texas|Florida|New York|Chicago|Los Angeles)\b)/i;
   const foreign=/\b(?:China|Chinese|Russia|Russian|Ukraine|Ukrainian|Israel|Israeli|Gaza|Iran|Iranian|Japan|Japanese|India|Indian|Pakistan|Europe|European|Britain|British|France|Germany|Australia|Canada|Mexico|Taiwan|Indonesia|Philippines)\b/i;
   const directImpact=/\b(?:Trump|White House|American(?:s)?|United States|Pentagon|Federal Reserve|Wall Street|Dow Jones|Nasdaq|S&P 500)\b|\bU\.S\.(?![a-z])|\bUS\b/i;
-  if(!explicitUS.test(a.title))return -Infinity;
-  if(foreign.test(a.title)&&!directImpact.test(a.title))return -Infinity;
+  const globalEvent= /\b(?:prime minister|president|chancellor|premier)\b.{0,55}\b(?:resigns|resigned|resignation|dies|dead|ousted|overthrown|assassinated)\b/i.test(a.title)||/\b(?:king charles|queen camilla|british monarch|pope)\b.{0,45}\b(?:dies|dead|death|abdicates)\b/i.test(a.title)||/\b(?:global financial crisis|global markets crash|world markets plunge|nuclear war|nuclear attack|historic peace agreement)\b/i.test(a.title);
+  if(!globalEvent&&!explicitUS.test(a.title))return -Infinity;
+  if(!globalEvent&&foreign.test(a.title)&&!directImpact.test(a.title))return -Infinity;
   if(/\b(?:earthquake|tsunami|flood|wildfire|typhoon|cyclone|landslide)\b/i.test(a.title)&&foreign.test(a.title)&&!/\b(?:American(?:s)?|United States|U\.S\.|US)\b/i.test(a.title))return -Infinity;
   if(/\b(?:recipe|gift guide|celebrity|horoscope|review|opinion|op-ed|shopping|sports betting)\b/i.test(h))return -Infinity;
-  let n=domestic?35:15;
+  let n=globalEvent?65:domestic?35:15;
   if(explicitUS.test(a.title))n+=35;
   if(/\b(?:white house|trump|president|congress|supreme court|federal reserve)\b/i.test(h))n+=18;
   if(/\b(?:indict(?:ed|ment)?|impeach(?:ment|ed)?|resign(?:s|ation|ed)?|investigation|corruption|fraud|scandal|shutdown|verdict|ruling|convicted|charged|subpoena)\b/i.test(h))n+=30;
