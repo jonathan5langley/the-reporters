@@ -628,5 +628,40 @@
     "name": "Washington, D.C. news via Google News",
     "category": "Local:Washington, D.C.",
     "url": "https://news.google.com/rss/search?q=Washington%20DC%20local%20news%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Guardian - Lifestyle",
+    "category": "Lifestyle",
+    "url": "https://www.theguardian.com/uk/lifeandstyle/rss"
+  },
+  {
+    "name": "Guardian - Food",
+    "category": "Lifestyle",
+    "url": "https://www.theguardian.com/food/rss"
+  },
+  {
+    "name": "Eater",
+    "category": "Lifestyle",
+    "url": "https://www.eater.com/rss/index.xml"
+  },
+  {
+    "name": "The Kitchn",
+    "category": "Lifestyle",
+    "url": "https://www.thekitchn.com/main.rss"
+  },
+  {
+    "name": "Apartment Therapy",
+    "category": "Lifestyle",
+    "url": "https://www.apartmenttherapy.com/main.rss"
+  },
+  {
+    "name": "Conde Nast Traveler",
+    "category": "Lifestyle",
+    "url": "https://www.cntraveler.com/feed/rss"
+  },
+  {
+    "name": "Lifehacker",
+    "category": "Lifestyle",
+    "url": "https://lifehacker.com/feed/rss"
   }
 ]
