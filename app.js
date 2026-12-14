@@ -136,7 +136,7 @@ function renderBigStory(group){
 
 function renderMorningBriefing(){
  const el=document.querySelector("#morning-briefing");if(!el)return;
- const pool=all.filter(a=>["U.S. News","Politics","Business","International","Health","Technology"].includes(a.category)&&time(a)>Date.now()-24*3600000&&time(a)<=Date.now()+300000&&!homepagePenalty(a)&&["http:","https:"].some(p=>String(a.link||"").startsWith(p+"//")));
+ const pool=all.filter(a=>notFeatured(a)&&["U.S. News","Politics","Business","International","Health","Technology"].includes(a.category)&&time(a)>Date.now()-24*3600000&&time(a)<=Date.now()+300000&&!homepagePenalty(a)&&["http:","https:"].some(p=>String(a.link||"").startsWith(p+"//")));
  const rank=a=>leadScore(a)+(["U.S. News","Politics"].includes(a.category)?18:0);
  const ranked=pool.slice().sort((a,b)=>rank(b)-rank(a)||time(b)-time(a)),out=[],sources=new Set();
  for(const distinct of [true,false])for(const a of ranked){if(out.length>=5)break;if(out.includes(a)||(distinct&&sources.has(publisherKey(a)))||out.some(b=>homepageRelated(a,b)||bigStoryMatch(a,b)))continue;out.push(a);sources.add(publisherKey(a));}
@@ -167,11 +167,22 @@ function fitDominantHeadline(){
  heading.style.webkitLineClamp="2";
 }
 window.addEventListener("resize",fitDominantHeadline);
+let featuredStory=null;
+function shortHeadline(title){
+ const full=String(title||"").trim();
+ const count=t=>t.split(/\s+/).length;
+ if(full&&count(full)<=6)return full;
+ // Only use complete publisher headlines or explicitly separated opening clauses.
+ const first=full.split(/\s+[–—]\s+|;\s+/)[0].trim();
+ if(first!==full&&count(first)<=6&&count(first)>=4&&!/\?$/.test(full))return first;
+ return "";
+}
+function notFeatured(a){return !featuredStory||!dominantOverlap(a,featuredStory);}
 function renderDominantHeadline(show){
  const el=document.querySelector("#dominant-headline");if(!el)return;
- el.hidden=true;if(!show)return;
+ el.hidden=true;featuredStory=null;if(!show)return;
  const now=Date.now(),pool=all.filter(a=>["U.S. News","Politics","Business","International","Health","Technology"].includes(a.category)&&time(a)>now-24*3600000&&time(a)<=now+300000&&!homepagePenalty(a)&&a.title&&a.source&&["http:","https:"].some(p=>String(a.link||"").startsWith(p+"//"))&&!/\b(sponsored|gift guide|horoscope|quiz|how to watch|shopping deals)\b/i.test(a.title));
- const candidates=pool.slice().sort((a,b)=>leadScore(b)-leadScore(a)).slice(0,100);
+ const candidates=pool.filter(a=>shortHeadline(a.title)).sort((a,b)=>leadScore(b)-leadScore(a)).slice(0,100);
  let best=null;
  for(const a of candidates){
   const sources=new Set([publisherKey(a)]),fresh=new Set();
@@ -180,7 +191,7 @@ function renderDominantHeadline(show){
   if(!best||score>best.score||(score===best.score&&time(a)>time(best.a)))best={a,score};
  }
  if(!best)return;
- const link=document.querySelector("#dominant-link");link.href=best.a.link;link.textContent=best.a.title;
+ const link=document.querySelector("#dominant-link");link.href=best.a.link;link.textContent=shortHeadline(best.a.title);link.title=best.a.title;featuredStory=best.a;
  document.querySelector("#dominant-source").textContent=best.a.source;
  el.hidden=false;
  fitDominantHeadline();
@@ -198,6 +209,7 @@ function render(){
  lead.style.gridTemplateRows="";
  const dominant=renderDominantHeadline(active==="All"&&q==="");
  if(active==="All"&&q===""){
+  rows=rows.filter(notFeatured);
   const picks=chooseLeads(rows),keys=new Set(picks.map(a=>a.link||a.title));
   lead.innerHTML=picks.length?picks.map(a=>card(a,true)).join(""):`<div class="empty">Major headlines will appear here as the feeds update.</div>`;
   const reserved=dominant?rows.filter(a=>dominantOverlap(a,dominant)):[];
@@ -238,7 +250,7 @@ function render(){
  document.querySelector("#count").textContent=`${rows.length} HEADLINES`;
 }
 function updateTicker(){
- const p=chooseLeads(all),extra=diverseHomepage(all.filter(a=>!["Sports","Opinion"].includes(a.category)&&!a.category.startsWith("Local:")&&time(a)>Date.now()-24*3600000),p,2);
+ const available=all.filter(notFeatured),p=chooseLeads(available),extra=diverseHomepage(available.filter(a=>!["Sports","Opinion"].includes(a.category)&&!a.category.startsWith("Local:")&&time(a)>Date.now()-24*3600000),p,2);
  document.querySelector("#ticker").textContent=p.concat(extra).slice(0,5).map(a=>a.title).join("  •  ")||"Headlines from multiple publishers, in one place.";
 }
 async function init(){try{const r=await fetch("data/articles.json",{cache:"no-cache"}),d=await r.json();all=(d.articles||[]).map(a=>{
@@ -261,13 +273,13 @@ function marketSparkline(q){
  return '<svg viewBox="0 0 70 26" width="58" height="23" role="img" aria-label="Recent daily price trend"><polyline points="'+points+'" fill="none" stroke="'+color+'" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg>';
 }
 function renderSidebar(){
- const recent=all.filter(a=>!["Opinion","Sports"].includes(a.category)&&!a.category.startsWith("Local:")&&time(a)>Date.now()-48*3600000).sort((a,b)=>leadScore(b)-leadScore(a));
+ const recent=all.filter(a=>notFeatured(a)&&!["Opinion","Sports"].includes(a.category)&&!a.category.startsWith("Local:")&&time(a)>Date.now()-48*3600000).sort((a,b)=>leadScore(b)-leadScore(a));
  const groups=[];
  for(const a of recent){const g=groups.find(g=>sameStory(a,g.a)||bigStoryMatch(a,g.a));if(g)g.sources.add(publisherKey(a));else groups.push({a,sources:new Set([publisherKey(a)])});}
  groups.sort((a,b)=>b.sources.size-a.sources.size||leadScore(b.a)-leadScore(a.a));
  document.querySelector("#trending-list").innerHTML=groups.slice(0,5).map(g=>'<li><a href="'+esc(g.a.link)+'" target="_blank" rel="noopener noreferrer">'+esc(g.a.title)+'</a><small>'+ (g.sources.size>1?g.sources.size+" publishers": "Editorial pick")+'</small></li>').join("")||"<li>No recent headlines available.</li>";
  const select=document.querySelector("#local-area");
- function local(){const rows=all.filter(a=>a.category==="Local:"+select.value).sort((a,b)=>time(b)-time(a));document.querySelector("#local-list").innerHTML=uniqueStories(rows).slice(0,4).map(a=>'<li><a href="'+esc(a.link)+'" target="_blank" rel="noopener noreferrer">'+esc(a.title)+'</a><small>'+esc(a.source)+'</small></li>').join("")||"<li>Local headlines are awaiting the next feed refresh.</li>";}
+ function local(){const rows=all.filter(a=>notFeatured(a)&&a.category==="Local:"+select.value).sort((a,b)=>time(b)-time(a));document.querySelector("#local-list").innerHTML=uniqueStories(rows).slice(0,4).map(a=>'<li><a href="'+esc(a.link)+'" target="_blank" rel="noopener noreferrer">'+esc(a.title)+'</a><small>'+esc(a.source)+'</small></li>').join("")||"<li>Local headlines are awaiting the next feed refresh.</li>";}
  select.addEventListener("change",local);local();
  fetch("data/markets.json").then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{document.querySelector("#market-time").textContent="Latest available quotes · 7 daily observations where available · "+new Date(d.updated_at).toLocaleString();document.querySelector("#market-strip").innerHTML="<strong>MARKETS:</strong>"+d.quotes.map(q=>'<span><b>'+esc(q.name)+'</b> '+Number(q.price).toLocaleString("en-US",{maximumFractionDigits:2})+' <b class="'+(q.change>=0?"market-up":"market-down")+'">'+(q.change>=0?"+":"")+Number(q.change).toFixed(2)+'%</b></span>').join("");document.querySelector("#market-list").innerHTML=d.quotes.map(q=>'<tr><th>'+esc(q.name)+'</th><td>'+Number(q.price).toLocaleString("en-US",{maximumFractionDigits:2})+'</td><td style="padding:3px 1px">'+marketSparkline(q)+'</td><td class="'+(q.change>=0?"market-up":"market-down")+'">'+(q.change>=0?"+":"")+Number(q.change).toFixed(2)+'%</td></tr>').join("");renderBusinessTicker(d.quotes);if(!d.quotes.length)throw Error();}).catch(()=>{document.querySelector("#market-time").textContent="Quotes temporarily unavailable";document.querySelector("#business-track").textContent="Market quotes temporarily unavailable";});
 }
@@ -292,7 +304,7 @@ function showCoverStory(){
  if(active!=="All"||document.hidden)return;
  try{if(sessionStorage.getItem("reporters-cover-seen"))return;}catch(e){}
  const dialog=document.querySelector("#cover-story");if(!dialog||typeof dialog.showModal!=="function")return;
- const rows=all.filter(a=>["U.S. News","Politics","Business","International","Health","Technology"].includes(a.category)&&time(a)>Date.now()-24*3600000&&time(a)<=Date.now()+300000&&/^https?:\/\//i.test(a.link||"")&&/^https:\/\//i.test(a.image||"")&&!/placeholder|logo|pixel/i.test(a.image)&&!homepagePenalty(a)&&a.title&&a.title.length<=150).sort((a,b)=>leadScore(b)-leadScore(a));
+ const rows=all.filter(a=>notFeatured(a)&&["U.S. News","Politics","Business","International","Health","Technology"].includes(a.category)&&time(a)>Date.now()-24*3600000&&time(a)<=Date.now()+300000&&/^https?:\/\//i.test(a.link||"")&&/^https:\/\//i.test(a.image||"")&&!/placeholder|logo|pixel/i.test(a.image)&&!homepagePenalty(a)&&a.title&&a.title.length<=150).sort((a,b)=>leadScore(b)-leadScore(a));
  const photo=document.querySelector("#cover-photo");let index=0,timer,fadeTimer,stopped=false;
  function close(){stopped=true;clearTimeout(timer);clearTimeout(fadeTimer);if(dialog.open)dialog.close();}
  dialog.addEventListener("close",()=>{stopped=true;clearTimeout(timer);clearTimeout(fadeTimer);});
