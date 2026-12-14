@@ -232,6 +232,8 @@ function render(){
  document.querySelector("#spotlight").hidden=active!=="All"||q!=="";
  document.querySelector("#market-strip").hidden=active!=="All"||q!=="";
  document.querySelector("#business-ticker").hidden=active!=="Business";
+ const originals=document.querySelector("#original-editorial");
+ if(originals){let count=0;for(const item of originals.querySelectorAll("[data-original-category]")){item.hidden=active==="All"||q!==""||item.dataset.originalCategory!==active;if(!item.hidden)count++;}originals.hidden=count===0;}
  document.querySelector("#count").textContent=`${rows.length} HEADLINES`;
 }
 function updateTicker(){
