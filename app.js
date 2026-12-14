@@ -154,6 +154,18 @@ function dominantOverlap(a,b){
  const golf=x=>/\bgolf\b/i.test(x.title+" "+(x.summary||""))&&/\b(course|potomac|renovation|redo|redevelop|revamp)\b/i.test(x.title+" "+(x.summary||""));
  return golf(a)&&golf(b);
 }
+function fitDominantHeadline(){
+ const el=document.querySelector("#dominant-headline");if(!el||el.hidden)return;
+ const heading=el.querySelector("h2");
+ heading.style.fontSize="";heading.style.webkitLineClamp="unset";
+ const max=parseFloat(getComputedStyle(heading).fontSize);
+ let size=max;
+ while(size>10&&heading.getBoundingClientRect().height>size*1.04*2+1){
+ size=Math.max(10,size-1);heading.style.fontSize=size+"px";
+ }
+ heading.style.webkitLineClamp="2";
+}
+window.addEventListener("resize",fitDominantHeadline);
 function renderDominantHeadline(show){
  const el=document.querySelector("#dominant-headline");if(!el)return;
  el.hidden=true;if(!show)return;
@@ -170,6 +182,7 @@ function renderDominantHeadline(show){
  const link=document.querySelector("#dominant-link");link.href=best.a.link;link.textContent=best.a.title;
  document.querySelector("#dominant-source").textContent=best.a.source;
  el.hidden=false;
+ fitDominantHeadline();
  return best.a;
 }
 
