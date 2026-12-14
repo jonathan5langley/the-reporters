@@ -119,7 +119,7 @@ function chooseBigStory(rows,picks){
  for(const a of ranked){
  if(!a.image||picks.some(b=>homepageRelated(a,b)||bigStoryMatch(a,b)))continue;
  const members=[a],sources=new Set([publisherKey(a)]);
- for(const b of pool){if(!sources.has(publisherKey(b))&&members.every(m=>bigStoryMatch(m,b))){members.push(b);sources.add(publisherKey(b));}}
+ for(const b of pool){if(!sources.has(publisherKey(b))&&!picks.some(p=>homepageRelated(b,p)||bigStoryMatch(b,p))&&members.every(m=>bigStoryMatch(m,b))){members.push(b);sources.add(publisherKey(b));}}
  if(members.length<2)continue;
  const score=leadScore(a)+Math.min(members.length,6)*12;
  if(!best||score>best.score)best={a,members:members.slice(0,6),score};
@@ -161,6 +161,7 @@ function renderDominantHeadline(show){
  const link=document.querySelector("#dominant-link");link.href=best.a.link;link.textContent=best.a.title;
  document.querySelector("#dominant-source").textContent=best.a.source;
  el.hidden=false;
+ return best.a;
 }
 
 function render(){
@@ -172,10 +173,11 @@ function render(){
  document.querySelector("#section-title").textContent=active==="All"?"Top Stories":active;
  lead.style.display="";
  lead.style.gridTemplateRows="";
+ const dominant=renderDominantHeadline(active==="All"&&q==="");
  if(active==="All"&&q===""){
   const picks=chooseLeads(rows),keys=new Set(picks.map(a=>a.link||a.title));
   lead.innerHTML=picks.length?picks.map(a=>card(a,true)).join(""):`<div class="empty">Major headlines will appear here as the feeds update.</div>`;
-  const big=bigStoryCache||(bigStoryCache=chooseBigStory(rows,picks));
+  const big=chooseBigStory(rows,dominant?picks.concat(dominant):picks);
  renderBigStory(big);
  const rest=rows.filter(a=>!keys.has(a.link||a.title)&&!picks.some(b=>homepageRelated(a,b))&&!(big&&big.members.some(b=>a.link===b.link||bigStoryMatch(a,b))));
   // Keep the original clean, continuous card grid, but order it by editorial priority.
@@ -203,7 +205,6 @@ function render(){
  const briefing=document.querySelector("#morning-briefing");if(briefing){briefing.hidden=active!=="All"||q!=="";if(!briefing.hidden)renderMorningBriefing();}
  document.querySelector("#spotlight").hidden=active!=="All"||q!=="";
  document.querySelector("#market-strip").hidden=active!=="All"||q!=="";
- renderDominantHeadline(active==="All"&&q==="");
  document.querySelector("#business-ticker").hidden=active!=="Business";
  document.querySelector("#count").textContent=`${rows.length} HEADLINES`;
 }
