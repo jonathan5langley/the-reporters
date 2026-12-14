@@ -182,12 +182,27 @@ function renderDominantHeadline(show){
  const el=document.querySelector("#dominant-headline");if(!el)return;
  el.hidden=true;featuredStory=null;if(!show)return;
  const now=Date.now(),pool=all.filter(a=>["U.S. News","Politics","Business","International","Health","Technology"].includes(a.category)&&time(a)>now-24*3600000&&time(a)<=now+300000&&!homepagePenalty(a)&&a.title&&a.source&&["http:","https:"].some(p=>String(a.link||"").startsWith(p+"//"))&&!/\b(sponsored|gift guide|horoscope|quiz|how to watch|shopping deals)\b/i.test(a.title));
- const candidates=pool.filter(a=>shortHeadline(a.title)).sort((a,b)=>leadScore(b)-leadScore(a)).slice(0,100);
+ const impact=a=>{
+  const h=a.title.toLowerCase(),t=h+" "+(a.summary||"").toLowerCase();
+  const us=/\b(?:u\.?s\.?|united states|america(?:n|ns)?|white house|trump|congress|federal reserve|wall street|dow jones|s&p 500|nasdaq|medicare|medicaid)\b/i;
+  const domestic=["U.S. News","Politics"].includes(a.category);
+  if(!domestic&&!us.test(t))return -Infinity;
+  if(/\b(?:recipe|gift guide|celebrity|horoscope|review|opinion|op-ed|shopping|sports betting)\b/i.test(h))return -Infinity;
+  let n=domestic?35:15;
+  if(us.test(h))n+=15;
+  if(/\b(?:white house|trump|president|congress|supreme court|federal reserve)\b/i.test(h))n+=18;
+  if(/\b(?:indict(?:ed|ment)?|impeach(?:ment|ed)?|resign(?:s|ation|ed)?|investigation|corruption|fraud|scandal|shutdown|verdict|ruling|convicted|charged|subpoena)\b/i.test(h))n+=30;
+  if(/\b(?:market crash|stocks plunge|stocks tumble|selloff|sell-off|recession|bank failure|default|rate cut|rate hike|mass layoffs|tariffs|economic crisis)\b/i.test(h))n+=38;
+  if(/\b(?:emergency|hurricane|wildfire|outbreak|evacuation|earthquake|war|ceasefire|attack)\b/i.test(h))n+=20;
+  if(/\b(?:local|preview|recap|explainer|what to know|could|might|prediction)\b/i.test(h))n-=25;
+  return n;
+ };
+ const candidates=pool.filter(a=>shortHeadline(a.title)&&Number.isFinite(impact(a))).sort((a,b)=>(leadScore(b)+impact(b))-(leadScore(a)+impact(a))).slice(0,100);
  let best=null;
  for(const a of candidates){
   const sources=new Set([publisherKey(a)]),fresh=new Set();
   for(const b of pool){if(a===b||sameStory(a,b)||bigStoryMatch(a,b)){sources.add(publisherKey(b));if(time(b)>now-3*3600000)fresh.add(publisherKey(b));}}
-  const score=leadScore(a)+Math.min(sources.size-1,6)*12+Math.min(fresh.size,4)*3+(["U.S. News","Politics"].includes(a.category)?12:0);
+  const score=leadScore(a)+impact(a)+Math.min(sources.size-1,6)*12+Math.min(fresh.size,4)*3;
   if(!best||score>best.score||(score===best.score&&time(a)>time(best.a)))best={a,score};
  }
  if(!best)return;
