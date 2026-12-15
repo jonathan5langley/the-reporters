@@ -27,7 +27,7 @@ class Archive(HTMLParser):
 def build():
     parser = Archive()
     parser.feed((ROOT / "original/index.html").read_text(encoding="utf-8"))
-    paths = {"/", "/original/"} | parser.paths
+    paths = {"/", "/original/", "/original/features.html", "/about.html", "/contact.html", "/editorial-standards.html", "/corrections.html", "/privacy.html"} | parser.paths
     for path in sorted(paths):
         target = (ROOT / path.lstrip("/")).resolve()
         if target.is_dir():
