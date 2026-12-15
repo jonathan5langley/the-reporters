@@ -22,10 +22,106 @@
         {
           "url": "https://www.mnhospitals.org/resources/advocacy-center/rural-emergency-hospitals/",
           "claim": "Independent association corroborates 2026 payment and 105% OPPS rate for covered services."
+        },
+        {
+          "url": "https://www.ruralhealth.us/blogs/2025/01/mercy-hospital%E2%80%99s-transformation-to-a-rural-emergency-hospital",
+          "claim": "Mercy Hospital in Moundridge, Kansas converted in 2023 after two years of losses."
+        },
+        {
+          "url": "https://rhrco.org/wp-content/uploads/2024/12/An-REH-Conversion-Story-Mercy-FINAL-3.5.2025.pdf",
+          "claim": "Case study reports positive cash flow and retained outpatient services; not independent audit."
         }
       ],
       "next": "Write 1500–2500 word manuscript, add documented real conversion example, save draft HTML before publishing.",
       "verified": "2026-12-15"
+    },
+    {
+      "slug": "congressional-stock-trading-privilege",
+      "category": "Politics",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/congressional-stock-trading-privilege.html",
+      "completed_commits": []
+    },
+    {
+      "slug": "ai-data-center-water-costs",
+      "category": "Business",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/ai-data-center-water-costs.html",
+      "completed_commits": []
+    },
+    {
+      "slug": "insurance-overriding-doctors",
+      "category": "Health",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/insurance-overriding-doctors.html",
+      "completed_commits": []
+    },
+    {
+      "slug": "full-time-work-affordability",
+      "category": "U.S. News",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/full-time-work-affordability.html",
+      "completed_commits": []
+    },
+    {
+      "slug": "washington-retirement-age",
+      "category": "Politics",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/washington-retirement-age.html",
+      "completed_commits": []
+    },
+    {
+      "slug": "corporate-subsidies",
+      "category": "Business",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/corporate-subsidies.html",
+      "completed_commits": []
+    },
+    {
+      "slug": "maternal-mortality-international",
+      "category": "Health",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/maternal-mortality-international.html",
+      "completed_commits": []
+    },
+    {
+      "slug": "political-accountability-opinion",
+      "category": "Opinion",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/political-accountability-opinion.html",
+      "completed_commits": []
+    },
+    {
+      "slug": "private-equity-neighborhood-ownership",
+      "category": "Business",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/private-equity-neighborhood-ownership.html",
+      "completed_commits": []
+    },
+    {
+      "slug": "presidential-promises-actions",
+      "category": "Politics",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/presidential-promises-actions.html",
+      "completed_commits": []
+    },
+    {
+      "slug": "geographic-inequality-outcomes",
+      "category": "U.S. News",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/geographic-inequality-outcomes.html",
+      "completed_commits": []
     }
   ]
 }
