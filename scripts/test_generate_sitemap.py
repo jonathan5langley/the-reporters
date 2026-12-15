@@ -1,0 +1,32 @@
+"""Offline regression tests for the launch-only sitemap generator."""
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+import generate_sitemap as sitemap
+
+class SitemapTests(unittest.TestCase):
+    def test_archive_filters_and_deduplicates(self):
+        parser = sitemap.Archive()
+        parser.feed('<a href="/original/a.html">A</a><a href="/original/a.html?x=1">A</a><a href="https://other.example/original/b.html">B</a>')
+        self.assertEqual(parser.paths, {"/original/a.html"})
+
+    def test_current_archive(self):
+        tree = sitemap.build()
+        urls = [node.text for node in tree.findall(".//{" + sitemap.NS + "}loc")]
+        self.assertEqual(len(urls), len(set(urls)))
+        self.assertIn(sitemap.BASE + "/", urls)
+        self.assertIn(sitemap.BASE + "/editorial-standards.html", urls)
+        self.assertTrue(all(url.startswith(sitemap.BASE + "/") for url in urls))
+
+    def test_missing_target_fails_closed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "original").mkdir()
+            (root / "original/index.html").write_text('<a href="/original/missing.html">Missing</a>', encoding="utf-8")
+            with patch.object(sitemap, "ROOT", root):
+                with self.assertRaises(ValueError):
+                    sitemap.build()
+
+if __name__ == "__main__":
+    unittest.main()
