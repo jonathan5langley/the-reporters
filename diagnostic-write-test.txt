@@ -1,1 +1,2 @@
 Isolated editorial publishing connector diagnostic. December 15, 2026.
+Sequential update test passed if this line is retrieved.
