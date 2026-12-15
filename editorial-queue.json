@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "slug": "rural-emergency-hospitals",
+      "stage": "sources_verified",
+      "category": "Health",
+      "draft_path": "drafts/rural-emergency-hospitals.html",
+      "completed_commits": [],
+      "sources": [
+        {
+          "url": "https://www.cms.gov/files/document/r13536cp.pdf",
+          "claim": "Transmittal 13536, Dec 22 2025, effective Jan 1 2026: $301073 before sequestration, $295051.54 after; annualized $3540618.48."
+        },
+        {
+          "url": "https://www.ruralhealthinfo.org/topics/rural-emergency-hospitals",
+          "claim": "24-hour emergency and observation, optional outpatient care, no acute inpatient beds; conversion financial viability not guaranteed; swing bed and 340B revenue concerns."
+        },
+        {
+          "url": "https://www.cms.gov/medicare/health-safety-standards/certification-compliance/rural-emergency-hospitals",
+          "claim": "Eligibility and average stay limit of 24 hours annually per patient; EMTALA applies."
+        },
+        {
+          "url": "https://www.mnhospitals.org/resources/advocacy-center/rural-emergency-hospitals/",
+          "claim": "Independent association corroborates 2026 payment and 105% OPPS rate for covered services."
+        }
+      ],
+      "next": "Write 1500–2500 word manuscript, add documented real conversion example, save draft HTML before publishing.",
+      "verified": "2026-12-15"
+    }
+  ]
+}
