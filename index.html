@@ -205,7 +205,7 @@
 #news-sidebar #local-area{max-width:100%}
 #news-sidebar #briefing-list li{padding-top:7px;padding-bottom:7px}
 }
-</style></head>
+</style><style>#originals-rail:not([hidden]){display:flex;flex-direction:column}#originals-rail .originals-rail-items{flex:1;display:flex;flex-direction:column}#originals-rail .originals-rail-item{flex:1;display:flex;flex-direction:column;justify-content:center}#originals-rail .originals-rail-more{margin-top:auto}</style></head>
 <body>
 <div class="topline"><div class="wrap topline-inner"><span>INDEPENDENT NEWS. MULTIPLE PERSPECTIVES.</span><span id="updated">LATEST HEADLINES</span></div></div>
 <section class="breaking wrap"><span class="breaking-label">LATEST NEWS</span><div id="ticker">Headlines from multiple publishers, in one place.</div><div class="utility"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="#search" aria-label="Search">⌕</a></div></section>
@@ -356,7 +356,7 @@ function sync(){const show=t.textContent.trim()==="Business"&&!q.value;if(show&&
   const heading=document.createElement("h3"),anchor=document.createElement("a");anchor.href=link.getAttribute("href");anchor.textContent=link.textContent.trim();heading.append(anchor);
   const byline=document.createElement("small");byline.className="originals-rail-byline";byline.textContent=meta.length>1?meta[meta.length-1].textContent.split("|")[0].trim():"";
   item.append(category,heading);if(byline.textContent)item.append(byline);items.push(item);
-  if(items.length===2)break;
+  if(items.length===5)break;
  }
  list.replaceChildren(...items);panel.hidden=items.length===0;
 })();
