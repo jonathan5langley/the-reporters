@@ -191,10 +191,10 @@
 #treasury-watch #treasury-change{font-weight:700}
 #treasury-watch #treasury-dates{margin-top:2px}
 </style>
-</head>
+<style>#sort[hidden],#market-strip,#house-banner,#cover-story{display:none!important}#news-layout.with-sidebar #house-banner{display:none!important}.sources summary{cursor:pointer;color:#17365c;font-weight:700}.sources details:not([open]){padding:4px 0}</style></head>
 <body>
 <div class="topline"><div class="wrap topline-inner"><span>INDEPENDENT NEWS. MULTIPLE PERSPECTIVES.</span><span id="updated">LATEST HEADLINES</span></div></div>
-<section class="breaking wrap"><span class="breaking-label">BREAKING NEWS</span><div id="ticker">Headlines from multiple publishers, in one place.</div><div class="utility"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="#search" aria-label="Search">⌕</a></div></section>
+<section class="breaking wrap"><span class="breaking-label">LATEST NEWS</span><div id="ticker">Headlines from multiple publishers, in one place.</div><div class="utility"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="#search" aria-label="Search">⌕</a></div></section>
 <header class="masthead wrap">
   <a class="brand" href="#"><span class="brand-name">THE REPORTERS</span><span class="tagline">THE NEWS. ALL IN ONE PLACE.</span></a>
   <div class="masthead-note">A clearer view of the stories shaping our world.</div>
@@ -217,7 +217,7 @@
 <div id="market-strip" hidden aria-label="Latest market quotes"></div>
 <section id="dominant-headline" hidden aria-label="Major headline"><h2><a id="dominant-link" target="_blank" rel="noopener noreferrer"></a></h2><small id="dominant-source"></small></section>
   
-  <section class="section-head"><div><p class="eyebrow">A DAILY BRIEFING</p><h1 id="section-title">Top Stories</h1></div><div class="tools"><input id="search" type="search" placeholder="Search headlines…" aria-label="Search headlines"><select id="sort" aria-label="Sort stories"><option value="new">Newest first</option><option value="source">Publisher A–Z</option></select></div></section>
+  <section class="section-head"><div><p class="eyebrow">A DAILY BRIEFING</p><h1 id="section-title">Top Stories</h1></div><div class="tools"><input id="search" type="search" placeholder="Search headlines…" aria-label="Search headlines"><select hidden id="sort" aria-label="Sort stories"><option value="new">Newest first</option></select></div></section>
   
 <section id="original-editorial" hidden aria-label="Original analysis" style="margin:18px 0;border-top:3px solid #b50020;padding:12px 0"><div class="originals-banner"><h2>THE REPORTERS <em>ORIGINALS</em></h2><span>Beyond the headlines. Analysis, perspective and ideas.</span></div><div class="original-grid"><article data-original-category="Opinion"><small>Opinion | In-depth analysis</small><h3><a href="/original/why-washington-never-seems-to-retire.html">Why Washington Never Seems to Retire</a></h3><p>America&#39;s political institutions reward longevity in ways that few other professions do. The consequences extend far beyond the age of the people occupying the corridors of power.</p><small>By Catherine Bennett | December 16, 2026</small></article>
 <article data-original-category="U.S. News"><small>U.S. News | In-depth analysis</small><h3><a href="/original/full-time-work-affordability.html">Working Full-Time and Still Unable to Afford America</a></h3><p>For generations, Americans were told that working hard, holding down a steady job and living responsibly would provide a reasonable standard of living. But for millions of working households, employment is no longer a guarantee of financial security.</p><small>Thomas Reed | December 15, 2026</small></article>
@@ -242,11 +242,11 @@
 
   
 <section class="story-section"><div class="section-rule"><h2>THE NEWS BY SECTION</h2><span id="count"></span></div><div id="stories" class="story-grid"></div></section>
-  <section class="sources"><h2>OUR SOURCES</h2><p>Headlines and brief descriptions are provided for discovery. Reporting remains the property of the original publishers. Select a story to read it at its source.</p><div id="source-list" class="source-list"></div></section>
+  <section class="sources"><details><summary>Our news sources</summary><p>Headlines and brief descriptions are provided for discovery. Reporting remains the property of the original publishers. Select a story to read it at its source.</p><div id="source-list" class="source-list"></div></details></section>
 </main>
 <footer><div class="wrap footer-inner"><div><strong>THE REPORTERS</strong><p>THE NEWS. ALL IN ONE PLACE.</p></div><nav class="footer-links" aria-label="Publication information"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-standards.html">Editorial Standards</a><a href="corrections.html">Corrections</a><a href="privacy.html">Privacy</a></nav><div class="footer-small">Headlines are attributed to their publishers. Full articles remain on the original publisher's website.</div></div></footer>
 <dialog id="cover-story" aria-label="The Reporters Cover Story"><button id="cover-close" aria-label="Close cover story">×</button><a id="cover-link" target="_blank" rel="noopener noreferrer"><img id="cover-photo" alt="" referrerpolicy="no-referrer"><div class="cover-brand">THE REPORTERS</div><div class="cover-copy"><span class="cover-label">THE COVER STORY</span><h2 id="cover-title"></h2><small id="cover-source"></small></div></a></dialog>
-<script src="app.js?v=bright-us-cover-20261216"></script>
+<script src="app.js?v=cleanup-20261216"></script>
 <script>
 (()=>{
  const nav=document.getElementById("nav"),toggle=nav.querySelector(".mobile-sections-toggle");
