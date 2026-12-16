@@ -302,11 +302,6 @@ function marketSparkline(q){
  return '<svg viewBox="0 0 70 26" width="58" height="23" role="img" aria-label="Recent daily price trend"><polyline points="'+points+'" fill="none" stroke="'+color+'" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg>';
 }
 function renderSidebar(){
- const recent=all.filter(a=>notFeatured(a)&&!["Opinion","Sports"].includes(a.category)&&!a.category.startsWith("Local:")&&time(a)>Date.now()-48*3600000).sort((a,b)=>leadScore(b)-leadScore(a));
- const groups=[];
- for(const a of recent){const g=groups.find(g=>sameStory(a,g.a)||bigStoryMatch(a,g.a));if(g)g.sources.add(publisherKey(a));else groups.push({a,sources:new Set([publisherKey(a)])});}
- groups.sort((a,b)=>b.sources.size-a.sources.size||leadScore(b.a)-leadScore(a.a));
- document.querySelector("#trending-list").innerHTML=groups.slice(0,5).map(g=>'<li><a href="'+esc(g.a.link)+'" target="_blank" rel="noopener noreferrer">'+esc(g.a.title)+'</a><small>'+ (g.sources.size>1?g.sources.size+" publishers": "Editorial pick")+'</small></li>').join("")||"<li>No recent headlines available.</li>";
  const select=document.querySelector("#local-area");
  function local(){const rows=all.filter(a=>notFeatured(a)&&a.category==="Local:"+select.value).sort((a,b)=>time(b)-time(a));document.querySelector("#local-list").innerHTML=uniqueStories(rows).slice(0,4).map(a=>'<li><a href="'+esc(a.link)+'" target="_blank" rel="noopener noreferrer">'+esc(a.title)+'</a><small>'+esc(a.source)+'</small></li>').join("")||"<li>Local headlines are awaiting the next feed refresh.</li>";}
  select.addEventListener("change",local);local();
