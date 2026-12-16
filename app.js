@@ -4,7 +4,31 @@ const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const fmt=d=>{if(!d)return "Date unavailable";const x=new Date(d);return isNaN(x)?"Date unavailable":x.toLocaleString(undefined,{month:"short",day:"numeric",year:"numeric"})};
 const timeCache=new WeakMap();
 const time=a=>{if(!timeCache.has(a)){const t=Date.parse(a.published||"");timeCache.set(a,Number.isFinite(t)?t:0);}return timeCache.get(a);};
-function card(a,lead=false){if(a.image&&a.image.includes("reason-logo-featured-placeholder"))a={...a,image:""};return `<article class="${lead?"lead-card":"story-card"}"><div class="story-image ${a.image?"has-image":"no-image"}">${a.image?`<img loading="${lead?"eager":"lazy"}" decoding="async" referrerpolicy="no-referrer" ${lead?'fetchpriority="high"':""} src="${esc(a.image)}" alt="">`:`<div class="image-placeholder"><span>THE REPORTERS</span><small>${esc(a.category||"NEWS")}</small></div>`}</div><div class="story-body"><div class="category category-${String(a.category||"news").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}">${esc(a.category)}</div><h2 class="story-title"><a href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h2><p class="story-summary">${esc(a.summary||"Read the original report from "+a.source+".")}</p><a class="read-more" href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">Read More →</a><div class="meta"><span>${esc(a.source)}</span><span>•</span><span>${fmt(a.published)}</span></div></div></article>`}
+function card(a,lead=false){if(a.image&&a.image.includes("reason-logo-featured-placeholder"))a={...a,image:""};return `<article class="${lead?"lead-card":"story-card"}"><div class="story-image ${a.image?"has-image":"no-image"}">${a.image?`<img loading="${lead?"eager":"lazy"}" decoding="async" referrerpolicy="no-referrer" ${lead?'fetchpriority="high"':""} src="${esc(a.image)}" alt="">`:`<div class="image-placeholder"><span>THE REPORTERS</span><small>${esc(a.category||"NEWS")}</small></div>`}</div><div class="story-body"><div class="category category-${String(a.category||"news").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}">${esc(a.category)}</div><h2 class="story-title"><a href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h2><p class="story-summary">${esc(a.summary||"Read the original report from "+a.source+".")}</p><a class="read-more" href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">Read More →</a><div class="meta"><span>${esc(a.source)}</span><span>•</span><span>${fmt(a.published)}</span></div></div>${coverageMarkup(a)}</article>`}
+// Compact cross-publisher coverage; conservative event matching.
+let coverageCache=new Map();
+function coverageMatch(a,b){
+ if(a.category!==b.category||a.category==="Opinion"||!a.link||!b.link||a.link===b.link||!time(a)||!time(b)||Math.abs(time(a)-time(b))>24*3600000)return false;
+ if(!/^https?:\/\//i.test(b.link)||!notFeatured(b))return false;
+ if(sameStory(a,b))return true;
+ if(!bigStoryMatch(a,b))return false;
+ const x=headlineWords(a.title),y=headlineWords(b.title),common=[...x].filter(w=>y.has(w));
+ const nums=t=>(String(t).match(/\b\d+\b/g)||[]).sort().join(",");
+ return common.length>=5&&common.length/(x.size+y.size-common.length)>=.5&&nums(a.title)===nums(b.title);
+}
+function coverageFor(a){
+ if(coverageCache.has(a.link))return coverageCache.get(a.link);
+ const seen=new Set([publisherKey(a)]),out=[];
+ for(const b of all.filter(b=>coverageMatch(a,b)).sort((x,y)=>time(y)-time(x))){
+ const key=publisherKey(b);if(!key||seen.has(key)||!out.every(c=>coverageMatch(c,b)))continue;
+ seen.add(key);out.push(b);
+ }
+ coverageCache.set(a.link,out);return out;
+}
+function coverageMarkup(a){
+ const rows=coverageFor(a);if(!rows.length)return "";
+ return '<details class="story-coverage"><summary>'+rows.length+' more '+(rows.length===1?'source':'sources')+'</summary><div class="coverage-links">'+rows.map(b=>'<a href="'+esc(b.link)+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(b.source)+'</strong> '+esc(b.title)+'</a>').join("")+'</div></details>';
+}
 // Conservative display-only deduplication; original feed data is retained.
 const wordCache=new Map();
 const headlineWordsRaw=s=>new Set(String(s||"").toLowerCase().replace(/[’']/g,"").match(/[a-z0-9]+/g)?.filter(w=>!["the","a","an","of","to","in","on","for","and","at","by","with","from","as","is","are","says","said"].includes(w))||[]);
@@ -233,6 +257,7 @@ function renderDominantHeadline(show){
 }
 
 function render(){
+ coverageCache.clear();
  const q=document.querySelector("#search").value.toLowerCase(),sort=document.querySelector("#sort").value;
  let rows=all.filter(a=>!a.category.startsWith("Local:")&&(active==="All"||a.category===active)&&(`${a.title} ${a.source} ${a.summary||""}`).toLowerCase().includes(q));
  rows.sort(sort==="source"?(a,b)=>a.source.localeCompare(b.source):(a,b)=>time(b)-time(a));
