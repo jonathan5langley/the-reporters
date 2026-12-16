@@ -360,4 +360,21 @@ function sync(){const show=t.textContent.trim()==="Business"&&!q.value;if(show&&
  }
  list.replaceChildren(...items);panel.hidden=items.length===0;
 })();
+</script><script src="/assets/health-insurance.js"></script><script>
+(() => {
+  const H=window.ReportersHealth,box=document.getElementById("uninsured-watch");
+  if(!H||!box)return;
+  H.load().then(d=>{
+    const last=d.observations.at(-1);
+    [...box.querySelectorAll(".uw-panel")].forEach((p,i)=>{
+      const prefix=i?"child":"all";
+      p.querySelector("strong").textContent=last[prefix+"_millions"].toFixed(1)+"M";
+      p.querySelector("b").textContent=last[prefix+"_rate"].toFixed(1)+"% · "+d.latest.observation;
+      p.querySelector("svg").outerHTML=H.chart(d,[prefix+"_millions"],2007,"history-line");
+    });
+    const note=box.querySelector(".uw-note");
+    note.textContent="NHIS estimates at interview. 2019 survey redesign (line break); "+(d.latest.partial?d.latest.year+" partial year (dashed line). ":"")+"Children included in total. Released "+H.formatDate(d.latest.release_date)+". ";
+    note.insertAdjacentHTML("beforeend",H.sourceLinks(d));
+  }).catch(()=>{/* Keep last verified embedded Health page values if the source file is unavailable. */});
+})();
 </script></body></html>

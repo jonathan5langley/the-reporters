@@ -1,0 +1,198 @@
+{
+  "source": "CDC/NCHS National Health Interview Survey Early Release",
+  "methodology_break": 2019,
+  "latest": {
+    "year": 2026,
+    "observation": "February–June 2026",
+    "release_date": "2026-12-04",
+    "partial": true
+  },
+  "sources": [
+    {
+      "from": 2007,
+      "to": 2009,
+      "url": "https://www.cdc.gov/nchs/data/nhis/earlyrelease/insur201006.htm",
+      "tables": "Tables 1a, 1d, 2a, 2d"
+    },
+    {
+      "from": 2010,
+      "to": 2018,
+      "url": "https://archive.cdc.gov/www_cdc_gov/nchs/data/nhis/earlyrelease/insur201905.pdf",
+      "tables": "Tables I and II"
+    },
+    {
+      "from": 2019,
+      "to": 2021,
+      "url": "https://www.cdc.gov/nchs/data/nhis/earlyrelease/insur202406.pdf",
+      "tables": "Tables I and II"
+    },
+    {
+      "from": 2022,
+      "to": 2026,
+      "url": "https://www.cdc.gov/nchs/data/nhis/earlyrelease/insur202612.pdf",
+      "tables": "Tables I and II; 2026 partial year"
+    }
+  ],
+  "observations": [
+    {
+      "year": 2007,
+      "period": "Annual",
+      "all_rate": 14.5,
+      "all_millions": 43.1,
+      "child_rate": 8.9,
+      "child_millions": 6.5
+    },
+    {
+      "year": 2008,
+      "period": "Annual",
+      "all_rate": 14.7,
+      "all_millions": 43.8,
+      "child_rate": 8.9,
+      "child_millions": 6.6
+    },
+    {
+      "year": 2009,
+      "period": "Annual",
+      "all_rate": 15.4,
+      "all_millions": 46.3,
+      "child_rate": 8.2,
+      "child_millions": 6.1
+    },
+    {
+      "year": 2010,
+      "period": "Annual",
+      "all_rate": 16,
+      "all_millions": 48.6,
+      "child_rate": 7.8,
+      "child_millions": 5.8
+    },
+    {
+      "year": 2011,
+      "period": "Annual",
+      "all_rate": 15.1,
+      "all_millions": 46.3,
+      "child_rate": 7,
+      "child_millions": 5.2
+    },
+    {
+      "year": 2012,
+      "period": "Annual",
+      "all_rate": 14.7,
+      "all_millions": 45.5,
+      "child_rate": 6.6,
+      "child_millions": 4.9
+    },
+    {
+      "year": 2013,
+      "period": "Annual",
+      "all_rate": 14.4,
+      "all_millions": 44.8,
+      "child_rate": 6.5,
+      "child_millions": 4.8
+    },
+    {
+      "year": 2014,
+      "period": "Annual",
+      "all_rate": 11.5,
+      "all_millions": 36,
+      "child_rate": 5.5,
+      "child_millions": 4
+    },
+    {
+      "year": 2015,
+      "period": "Annual",
+      "all_rate": 9.1,
+      "all_millions": 28.6,
+      "child_rate": 4.5,
+      "child_millions": 3.3
+    },
+    {
+      "year": 2016,
+      "period": "Annual",
+      "all_rate": 9,
+      "all_millions": 28.6,
+      "child_rate": 5.1,
+      "child_millions": 3.8
+    },
+    {
+      "year": 2017,
+      "period": "Annual",
+      "all_rate": 9.1,
+      "all_millions": 29.3,
+      "child_rate": 5,
+      "child_millions": 3.7
+    },
+    {
+      "year": 2018,
+      "period": "Annual",
+      "all_rate": 9.4,
+      "all_millions": 30.4,
+      "child_rate": 5.2,
+      "child_millions": 3.8
+    },
+    {
+      "year": 2019,
+      "period": "Annual",
+      "all_rate": 10.3,
+      "all_millions": 33.2,
+      "child_rate": 5.1,
+      "child_millions": 3.7
+    },
+    {
+      "year": 2020,
+      "period": "Annual",
+      "all_rate": 9.7,
+      "all_millions": 31.6,
+      "child_rate": 5.1,
+      "child_millions": 3.7
+    },
+    {
+      "year": 2021,
+      "period": "Annual",
+      "all_rate": 9.2,
+      "all_millions": 30,
+      "child_rate": 4.1,
+      "child_millions": 3
+    },
+    {
+      "year": 2022,
+      "period": "Annual",
+      "all_rate": 8.4,
+      "all_millions": 27.6,
+      "child_rate": 4.2,
+      "child_millions": 3
+    },
+    {
+      "year": 2023,
+      "period": "Annual",
+      "all_rate": 7.6,
+      "all_millions": 25,
+      "child_rate": 3.9,
+      "child_millions": 2.8
+    },
+    {
+      "year": 2024,
+      "period": "Annual",
+      "all_rate": 8.2,
+      "all_millions": 27.2,
+      "child_rate": 5.1,
+      "child_millions": 3.7
+    },
+    {
+      "year": 2025,
+      "period": "Annual",
+      "all_rate": 8.3,
+      "all_millions": 28,
+      "child_rate": 5.6,
+      "child_millions": 4
+    },
+    {
+      "year": 2026,
+      "period": "February–June 2026",
+      "all_rate": 8.8,
+      "all_millions": 29.8,
+      "child_rate": 5.6,
+      "child_millions": 4
+    }
+  ]
+}
