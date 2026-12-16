@@ -191,7 +191,21 @@
 #treasury-watch #treasury-change{font-weight:700}
 #treasury-watch #treasury-dates{margin-top:2px}
 </style>
-<style>#sort[hidden],#market-strip,#house-banner,#cover-story{display:none!important}#news-layout.with-sidebar #house-banner{display:none!important}.sources summary{cursor:pointer;color:#17365c;font-weight:700}.sources details:not([open]){padding:4px 0}</style><style>@media(min-width:851px){#original-editorial .original-grid{grid-template-columns:repeat(3,minmax(0,1fr))}#original-editorial .original-grid article:not([hidden]) ~ article:not([hidden]) ~ article:not([hidden]) ~ article:not([hidden]){display:none!important}}</style><style>.story-coverage{position:relative;grid-column:1/-1;background:#fff;color:#17365c;border-top:1px solid #d6dce3;padding:6px 10px;font:12px/1.4 Arial,sans-serif;z-index:2;align-self:end}.story-coverage summary{cursor:pointer;font-weight:700;color:#17365c}.coverage-links{display:grid;gap:7px;padding-top:7px}.coverage-links a{color:#17365c;text-decoration:none;display:block;overflow-wrap:anywhere}.coverage-links a:hover{text-decoration:underline}.coverage-links strong{display:block;color:#a51025;font-size:10px}.lead-card:has(.story-coverage){overflow:visible}.lead-card .story-coverage{position:absolute;bottom:0;left:0;right:0}.lead-card:has(.story-coverage) .story-body{padding-bottom:34px!important}.lead-card .story-coverage[open]{z-index:10;box-shadow:0 2px 8px #0002}.story-card:has(.story-coverage){flex-wrap:wrap}.story-card .story-coverage{width:100%;box-sizing:border-box}</style></head>
+<style>#sort[hidden],#market-strip,#house-banner,#cover-story{display:none!important}#news-layout.with-sidebar #house-banner{display:none!important}.sources summary{cursor:pointer;color:#17365c;font-weight:700}.sources details:not([open]){padding:4px 0}</style><style>@media(min-width:851px){#original-editorial .original-grid{grid-template-columns:repeat(3,minmax(0,1fr))}#original-editorial .original-grid article:not([hidden]) ~ article:not([hidden]) ~ article:not([hidden]) ~ article:not([hidden]){display:none!important}}</style><style>.story-coverage{position:relative;grid-column:1/-1;background:#fff;color:#17365c;border-top:1px solid #d6dce3;padding:6px 10px;font:12px/1.4 Arial,sans-serif;z-index:2;align-self:end}.story-coverage summary{cursor:pointer;font-weight:700;color:#17365c}.coverage-links{display:grid;gap:7px;padding-top:7px}.coverage-links a{color:#17365c;text-decoration:none;display:block;overflow-wrap:anywhere}.coverage-links a:hover{text-decoration:underline}.coverage-links strong{display:block;color:#a51025;font-size:10px}.lead-card:has(.story-coverage){overflow:visible}.lead-card .story-coverage{position:absolute;bottom:0;left:0;right:0}.lead-card:has(.story-coverage) .story-body{padding-bottom:34px!important}.lead-card .story-coverage[open]{z-index:10;box-shadow:0 2px 8px #0002}.story-card:has(.story-coverage){flex-wrap:wrap}.story-card .story-coverage{width:100%;box-sizing:border-box}</style><style>
+@media (min-width:600px) and (max-width:1050px){
+#news-layout.with-sidebar #news-sidebar:not([hidden]){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch;width:100%;min-width:0}
+#news-layout.with-sidebar #news-sidebar>section{min-width:0;width:100%;box-sizing:border-box;margin:0!important;overflow-wrap:anywhere}
+#news-sidebar #morning-briefing{order:0}
+#news-sidebar #originals-rail{order:1}
+#news-sidebar .rail-panel:has(#market-list){order:2}
+#news-sidebar .rail-panel:has(#local-list){order:3}
+#news-sidebar #market-list td,#news-sidebar #market-list th{padding:5px 3px;font-size:11px}
+#news-sidebar #market-list svg{max-width:44px}
+#news-sidebar .rail-panel table{width:100%;table-layout:auto}
+#news-sidebar #local-area{max-width:100%}
+#news-sidebar #briefing-list li{padding-top:7px;padding-bottom:7px}
+}
+</style></head>
 <body>
 <div class="topline"><div class="wrap topline-inner"><span>INDEPENDENT NEWS. MULTIPLE PERSPECTIVES.</span><span id="updated">LATEST HEADLINES</span></div></div>
 <section class="breaking wrap"><span class="breaking-label">LATEST NEWS</span><div id="ticker">Headlines from multiple publishers, in one place.</div><div class="utility"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="#search" aria-label="Search">⌕</a></div></section>
