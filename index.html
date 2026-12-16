@@ -356,7 +356,7 @@ function sync(){const show=t.textContent.trim()==="Business"&&!q.value;if(show&&
   const heading=document.createElement("h3"),anchor=document.createElement("a");anchor.href=link.getAttribute("href");anchor.textContent=link.textContent.trim();heading.append(anchor);
   const byline=document.createElement("small");byline.className="originals-rail-byline";byline.textContent=meta.length>1?meta[meta.length-1].textContent.split("|")[0].trim():"";
   item.append(category,heading);if(byline.textContent)item.append(byline);items.push(item);
-  if(items.length===5)break;
+  if(items.length===4)break;
  }
  list.replaceChildren(...items);panel.hidden=items.length===0;
 })();
