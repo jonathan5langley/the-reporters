@@ -120,15 +120,16 @@ function bigStoryMatch(a,b){
  return common.length>=3&&common.length/Math.min(x.size,y.size)>=.45&&common.length/(x.size+y.size-common.length)>=.25;
 }
 function chooseBigStory(rows,picks){
- const pool=rows.filter(a=>!["Opinion","Sports","Entertainment"].includes(a.category)&&!a.category.startsWith("Local:")&&time(a)>Date.now()-48*3600000&&!homepagePenalty(a)&&a.link);
- const ranked=pool.slice().sort((a,b)=>leadScore(b)-leadScore(a)).slice(0,100);
+ const now=Date.now(),age=a=>(now-time(a))/3600000;
+ const pool=rows.filter(a=>!["Opinion","Sports","Entertainment"].includes(a.category)&&!a.category.startsWith("Local:")&&age(a)>=-0.083&&age(a)<=24&&!homepagePenalty(a)&&a.link&&!picks.some(b=>leadRelated(a,b)));
+ const ranked=pool.slice().sort((a,b)=>(leadScore(b)-age(b)*5)-(leadScore(a)-age(a)*5)).slice(0,120);
  let best=null;
  for(const a of ranked){
- if(!a.image||picks.some(b=>homepageRelated(a,b)||bigStoryMatch(a,b)))continue;
+ if(!leadPhoto(a)||age(a)>12)continue;
  const members=[a],sources=new Set([publisherKey(a)]);
- for(const b of pool){if(!sources.has(publisherKey(b))&&!picks.some(p=>homepageRelated(b,p)||bigStoryMatch(b,p))&&members.every(m=>bigStoryMatch(m,b))){members.push(b);sources.add(publisherKey(b));}}
- if(members.length<2)continue;
- const score=leadScore(a)+Math.min(members.length,6)*12;
+ for(const b of pool.slice().sort((a,b)=>time(b)-time(a))){if(!sources.has(publisherKey(b))&&members.every(m=>bigStoryMatch(m,b))){members.push(b);sources.add(publisherKey(b));}}
+ if(members.length<2||members.filter(b=>age(b)<=12).length<2)continue;
+ const score=leadScore(a)+Math.min(members.length,5)*6-age(a)*5+Math.max(0,12-Math.min(...members.map(age)))*4;
  if(!best||score>best.score)best={a,members:members.slice(0,6),score};
  }
  return best;
@@ -144,12 +145,16 @@ function renderBigStory(group){
 function renderMorningBriefing(){
  const el=document.querySelector("#morning-briefing");if(!el)return;
  const pool=all.filter(a=>notFeatured(a)&&["U.S. News","Politics","Business","International","Health","Technology"].includes(a.category)&&time(a)>Date.now()-24*3600000&&time(a)<=Date.now()+300000&&!homepagePenalty(a)&&["http:","https:"].some(p=>String(a.link||"").startsWith(p+"//")));
- const rank=a=>leadScore(a)+(["U.S. News","Politics"].includes(a.category)?18:0);
+ const hour=Number(new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",hour:"numeric",hourCycle:"h23"}).format(new Date()));
+ const edition=hour<12?"Morning":hour<17?"Afternoon":"Evening";
+ el.querySelector("h2").textContent="THE "+edition.toUpperCase()+" BRIEFING";
+ el.setAttribute("aria-label","The "+edition+" Briefing");
+ const rank=a=>leadScore(a)+(["U.S. News","Politics"].includes(a.category)?18:0)-Math.max(0,(Date.now()-time(a))/3600000)*5;
  const ranked=pool.slice().sort((a,b)=>rank(b)-rank(a)||time(b)-time(a)),out=[],sources=new Set();
- for(const distinct of [true,false])for(const a of ranked){if(out.length>=5)break;if(out.includes(a)||(distinct&&sources.has(publisherKey(a)))||out.some(b=>homepageRelated(a,b)||bigStoryMatch(a,b)))continue;out.push(a);sources.add(publisherKey(a));}
+ for(const distinct of [true,false])for(const a of ranked){if(out.length>=5)break;if(out.includes(a)||(distinct&&sources.has(publisherKey(a)))||out.some(b=>leadRelated(a,b)))continue;out.push(a);sources.add(publisherKey(a));}
  document.querySelector("#briefing-list").innerHTML=out.map(a=>'<li><div><a href="'+esc(a.link)+'" target="_blank" rel="noopener noreferrer">'+esc(a.title)+'</a><small>'+esc(a.source)+' · '+fmt(a.published)+'</small></div></li>').join("");
  el.querySelector("h3").textContent=out.length===5?"Five Things to Know Today":out.length?"Today's Top Headlines":"Briefing awaiting fresh headlines";
- document.querySelector("#briefing-time").textContent=out.length?"Selected from reports published in the past 24 hours. Links open original coverage.":"No eligible recent headlines available.";
+ document.querySelector("#briefing-time").textContent=out.length?"Updated "+new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date())+" · Recent reports, prioritized by freshness and importance.":"No eligible recent headlines available.";
 }
 
 function dominantOverlap(a,b){
@@ -293,6 +298,18 @@ async function init(){try{const r=await fetch("data/articles.json",{cache:"no-ca
  });if(d.updated_at)document.querySelector("#updated").textContent="UPDATED "+fmt(d.updated_at).toUpperCase();document.querySelector("#source-list").innerHTML=[...new Set(all.map(a=>a.source))].sort().map(s=>`<span class="source-pill">${esc(s)}</span>`).join("");}catch(e){document.querySelector("#ticker").textContent="News feed data is not available yet."}render();showCoverStory();requestAnimationFrame(()=>requestAnimationFrame(()=>{updateTicker();renderSidebar();}));}
 document.querySelector("#nav").addEventListener("click",e=>{const b=e.target.closest("button[data-category]");if(!b)return;active=b.dataset.category;document.querySelectorAll(".nav-item").forEach(x=>x.classList.toggle("active",x===b));render();});
 let searchTimer;document.querySelector("#search").addEventListener("input",()=>{clearTimeout(searchTimer);searchTimer=setTimeout(render,120);});document.querySelector("#sort").addEventListener("change",render);init();
+let lastFeedCheck=Date.now(),feedRefreshing=false;
+async function refreshOpenHomepage(){
+ if(document.hidden||feedRefreshing||active!=="All"||document.querySelector("#search").value)return;
+ if(Date.now()-lastFeedCheck<15*60000){renderMorningBriefing();return;}
+ feedRefreshing=true;
+ try{const r=await fetch("data/articles.json",{cache:"no-cache"});if(!r.ok)return;const d=await r.json();if(!Array.isArray(d.articles)||!d.articles.length)return;
+ all=d.articles.map(a=>{let category=a.category==="World"?"International":a.category;const h=a.title||"";if(["U.S. News","Politics","Top Stories","International"].includes(category)){if(/\b(NFL|NBA|MLB|NHL|Premier League|Champions League|college football|Super Bowl)\b/i.test(h))category="Sports";else if(/\b(British (?:PM|prime minister|government|parliament)|UK (?:PM|prime minister|government|parliament)|Keir Starmer|Downing Street|Canadian prime minister|French president|German chancellor|Australian prime minister)\b/i.test(h)&&!/\b(U\.S\. Congress|US Congress|White House)\b/i.test(h))category="International";}return {...a,category};});
+ if(d.updated_at)document.querySelector("#updated").textContent="UPDATED "+fmt(d.updated_at).toUpperCase();lastFeedCheck=Date.now();if(active==="All"&&!document.querySelector("#search").value)render();
+ }catch(e){}finally{feedRefreshing=false;}
+}
+setInterval(refreshOpenHomepage,60000);
+document.addEventListener("visibilitychange",refreshOpenHomepage);
 function marketSparkline(q){
  const v=Array.isArray(q.history)?q.history.filter(Number.isFinite):[];
  if(v.length<2)return '<span style="color:#64748b;font-size:10px">—</span>';
