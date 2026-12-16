@@ -345,12 +345,15 @@ function showCoverStory(){
  if(active!=="All"||document.hidden)return;
  try{if(sessionStorage.getItem("reporters-cover-seen"))return;}catch(e){}
  const dialog=document.querySelector("#cover-story");if(!dialog||typeof dialog.showModal!=="function")return;
- const rows=all.filter(a=>notFeatured(a)&&["U.S. News","Politics","Business","International","Health","Technology"].includes(a.category)&&time(a)>Date.now()-24*3600000&&time(a)<=Date.now()+300000&&/^https?:\/\//i.test(a.link||"")&&/^https:\/\//i.test(a.image||"")&&!/placeholder|logo|pixel/i.test(a.image)&&!homepagePenalty(a)&&a.title&&a.title.length<=150).sort((a,b)=>leadScore(b)-leadScore(a));
+ const age=a=>(Date.now()-time(a))/3600000;
+ const domestic=a=>["U.S. News","Politics","Top Stories"].includes(a.category)||(["Business","Health","Technology"].includes(a.category)&&/\b(U\.S\.|US|American|America|Federal Reserve|Congress|White House)\b/i.test(a.title));
+ const exceptional=a=>a.category==="International"&&/\b(U\.S\.|US|American|White House|Trump)\b/i.test(a.title)&&/\b(war|attack|ceasefire|treaty|sanctions|emergency|invasion)\b/i.test(a.title);
+ const rows=all.filter(a=>notFeatured(a)&&(domestic(a)||exceptional(a))&&age(a)>=-0.083&&age(a)<=12&&/^https?:\/\//i.test(a.link||"")&&leadPhoto(a)&&!homepagePenalty(a)&&a.title&&a.title.length<=150&&!/^(first thing|morning briefing|evening briefing|daily briefing|news roundup|takeaways)\b/i.test(a.title)).sort((a,b)=>(leadScore(b)+(domestic(b)?55:0)-age(b)*7)-(leadScore(a)+(domestic(a)?55:0)-age(a)*7));
  const photo=document.querySelector("#cover-photo");let index=0,timer,fadeTimer,stopped=false;
  function close(){stopped=true;clearTimeout(timer);clearTimeout(fadeTimer);if(dialog.open)dialog.close();}
  dialog.addEventListener("close",()=>{stopped=true;clearTimeout(timer);clearTimeout(fadeTimer);});
  document.querySelector("#cover-close").onclick=close;document.querySelector("#cover-link").onclick=close;
  dialog.addEventListener("click",e=>{if(e.target===dialog)close();});
- function next(){if(stopped||index>=Math.min(rows.length,5))return;const a=rows[index++];photo.onload=()=>{if(stopped||active!=="All"||document.hidden||document.querySelector("#search").value.trim())return;document.querySelector("#cover-title").textContent=a.title;document.querySelector("#cover-source").textContent=a.source+" · Read the story";document.querySelector("#cover-link").href=a.link;dialog.showModal();try{sessionStorage.setItem("reporters-cover-seen","1");}catch(e){}timer=setTimeout(()=>{dialog.classList.add("cover-fade");fadeTimer=setTimeout(close,250);},4750);};photo.onerror=next;photo.src=a.image;}
+ function next(){if(stopped||index>=Math.min(rows.length,5))return;const a=rows[index++];photo.onload=()=>{if(photo.naturalWidth<480||photo.naturalHeight<250){next();return;}if(stopped||active!=="All"||document.hidden||document.querySelector("#search").value.trim())return;document.querySelector("#cover-title").textContent=a.title;document.querySelector("#cover-source").textContent=a.source+" · Read the story";document.querySelector("#cover-link").href=a.link;dialog.showModal();try{sessionStorage.setItem("reporters-cover-seen","1");}catch(e){}timer=setTimeout(()=>{dialog.classList.add("cover-fade");fadeTimer=setTimeout(close,250);},4750);};photo.onerror=next;photo.src=a.image;}
  next();
 }
