@@ -82,11 +82,18 @@ function diverseHomepage(rows,previous,limit){
  return out;
 }
 
+function leadPhoto(a){return /^https?:\/\//i.test(a.image||"")&&!/placeholder|logo|pixel|default[-_]?image|spacer/i.test(a.image);}
+function leadRelated(a,b){
+ if(dominantOverlap(a,b))return true;
+ const pairs=t=>new Set([...String(t||"").matchAll(/\b([A-Z][a-z]{2,})\s+([A-Z][a-z]{2,})\b/g)].map(m=>m[0].toLowerCase()).filter(n=>! /^(the |united states|white house|associated press|top stories|first thing|donald trump)/.test(n)));
+ const x=pairs(a.title),y=pairs(b.title);
+ const event=/\b(charged|charge|murder|death|shooting|killed|trial|indicted|arrested|lawsuit|verdict)\b/i;
+ return [...x].some(n=>y.has(n))&&event.test(a.title)&&event.test(b.title);
+}
 function chooseLeads(rows){
- const candidates=uniqueStories(rows.filter(a=>!["Sports","Opinion"].includes(a.category)&&!a.category.startsWith("Local:")&&time(a)>0&&Date.now()-time(a)<72*3600000).sort((a,b)=>(leadScore(b)+(b.image?15:0))-(leadScore(a)+(a.image?15:0))),true);
+ const candidates=uniqueStories(rows.filter(a=>!["Sports","Opinion"].includes(a.category)&&!a.category.startsWith("Local:")&&time(a)>0&&Date.now()-time(a)<72*3600000).sort((a,b)=>(leadScore(b)+(leadPhoto(b)?30:0))-(leadScore(a)+(leadPhoto(a)?30:0))),true);
  const out=[],sources=new Set();
- for(const a of candidates){if(out.length===3)break;if(!sources.has(publisherKey(a))&&!out.some(b=>homepageRelated(a,b))){out.push(a);sources.add(publisherKey(a))}}
- for(const a of candidates){if(out.length===3)break;if(!out.includes(a)&&!out.some(b=>homepageRelated(a,b)))out.push(a)}
+ for(const photo of [true,false])for(const diverse of [true,false])for(const a of candidates){if(out.length===3)return out;if(photo&&!leadPhoto(a)||out.includes(a)||diverse&&sources.has(publisherKey(a))||out.some(b=>leadRelated(a,b)))continue;out.push(a);sources.add(publisherKey(a))}
  return out;
 }
 function sectionLeads(rows){
