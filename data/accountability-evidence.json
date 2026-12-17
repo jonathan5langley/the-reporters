@@ -969,7 +969,7 @@
       "title": "Cap credit card interest rates at 10% temporarily",
       "commitment": "2024 campaign: proposed a temporary nationwide 10% credit card interest ceiling.",
       "deadline": "Current term",
-      "status": "Pending",
+      "status": "Not fulfilled",
       "result": "Trump called for the cap in January and renewed his support in November 2026. Reporting on December 13 described a federal rate cap as a proposal for the next Congress, not an enacted law.",
       "sources": [
         [
@@ -1017,5 +1017,5 @@
     }
   ],
   "promise_reviewed": "2026-12-16",
-  "promise_methodology": "Assessments concern specific measurable commitments and documented outcomes; a law's passage is not proof of its effectiveness. Historical assessments are tied to the indicated period. Current-term records show the most recent cited evidence, not a prediction or comprehensive political score. Selected archive, not a representative sample. All parties use the same criteria."
+  "promise_methodology": "Assessments concern specific measurable commitments and documented outcomes; a law's passage is not proof of its effectiveness. Historical assessments are tied to the indicated period. Current-term records show the most recent cited evidence, not a prediction or comprehensive political score. Selected archive, not a representative sample. All parties use the same criteria. Not fulfilled includes commitments not yet delivered as of the latest cited evidence, even when the current term is ongoing; it is not a prediction that they will never be fulfilled. Do not use a Pending category."
 }
