@@ -1,0 +1,151 @@
+{
+  "reviewed": "2026-12-16",
+  "cases": [
+    {
+      "id": "election-year-court",
+      "person": "Mitch McConnell",
+      "party": "Republican",
+      "topic": "Judiciary",
+      "title": "An election-year Supreme Court vacancy",
+      "then": {
+        "date": "2016-02-13",
+        "text": "After Justice Scalia’s death, McConnell said the vacancy should wait for the next president.",
+        "url": "https://www.republicanleader.senate.gov/newsroom/press-releases/justice-antonin-scalia/"
+      },
+      "now": {
+        "date": "2020-09-18",
+        "text": "After Justice Ginsburg’s death, McConnell said President Trump’s nominee would receive a Senate floor vote. The Senate confirmed Amy Coney Barrett on October 26.",
+        "url": "https://www.republicanleader.senate.gov/newsroom/press-releases/mcconnell-statement-on-the-passing-of-justice-ruth-bader-ginsburg/"
+      },
+      "assessment": "Different action in comparable election-year vacancies",
+      "context": "McConnell explicitly distinguished the cases by divided government in 2016 and a same-party Senate and president in 2020. His February 22, 2016 remarks also discussed divided government. The difference is documented; readers can evaluate the explanation.",
+      "links": [
+        [
+          "2016 floor explanation",
+          "https://www.republicanleader.senate.gov/newsroom/remarks/the-american-people-should-have-a-voice-in-the-selection-of-the-next-supreme-court-justice/"
+        ],
+        [
+          "2020 Senate confirmation vote",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00224.htm"
+        ],
+        [
+          "Nomination history",
+          "https://www.senate.gov/legislative/nominations/SupremeCourtNominations1789present.htm"
+        ]
+      ]
+    },
+    {
+      "id": "obama-marriage",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "topic": "Civil rights",
+      "title": "Obama’s change of position on marriage",
+      "then": {
+        "date": "Before May 2012",
+        "text": "Obama had previously supported civil unions rather than same-sex marriage, as described in contemporary coverage archived by his White House.",
+        "url": "https://obamawhitehouse.archives.gov/blog/2012/05/10/obama-supports-same-sex-marriage"
+      },
+      "now": {
+        "date": "2012-05-09",
+        "text": "In an ABC interview, Obama publicly supported marriage for same-sex couples.",
+        "url": "https://obamawhitehouse.archives.gov/blog/2012/05/09/president-obama-supports-same-sex-marriage"
+      },
+      "assessment": "Acknowledged change of position",
+      "context": "Obama described the change as an evolution informed by conversations with family, friends, colleagues and service members. A change of view does not itself establish hypocrisy.",
+      "links": []
+    }
+  ],
+  "promises": [
+    {
+      "id": "obama-guantanamo",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "topic": "National security",
+      "title": "Close the Guantánamo detention facility",
+      "commitment": "January 22, 2009: executive order directed closure within one year.",
+      "deadline": "January 22, 2010",
+      "status": "Not fulfilled",
+      "result": "On January 19, 2017, Obama reported 41 detainees still held there. He cited Congressional restrictions on transfers and described the steps his administration had taken.",
+      "sources": [
+        [
+          "Executive order",
+          "https://obamawhitehouse.archives.gov/the-press-office/closure-guantanamo-detention-facilities"
+        ],
+        [
+          "Final report to Congress",
+          "https://obamawhitehouse.archives.gov/the-press-office/2017/01/19/letter-president-report-respect-guantanamo"
+        ]
+      ]
+    },
+    {
+      "id": "trump-paris",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "topic": "Environment",
+      "title": "Withdraw from the Paris climate agreement",
+      "commitment": "June 1, 2017: announced the United States would withdraw, describing this as fulfillment of his campaign commitment.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The UN depositary recorded withdrawal effective November 4, 2020. The assessment concerns the first term's withdrawal, not the agreement’s merits.",
+      "sources": [
+        [
+          "White House announcement",
+          "https://trumpwhitehouse.archives.gov/articles/president-trump-announces-u-s-withdrawal-paris-climate-accord/"
+        ],
+        [
+          "UN depositary notice",
+          "https://treaties.un.org/doc/Publication/CN/2019/CN.575.2019-Eng.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "trump-aca",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "topic": "Healthcare",
+      "title": "Repeal and replace the Affordable Care Act",
+      "commitment": "February 28, 2017: called for Congress to repeal and replace the ACA, promising improved access and reduced costs.",
+      "deadline": "First term assessment",
+      "status": "Not fulfilled",
+      "result": "The July 2017 Senate repeal amendment failed 49–51. The ACA was not comprehensively repealed and replaced during the first term; the legislative result also depended on Congress.",
+      "sources": [
+        [
+          "Joint-session address",
+          "https://trumpwhitehouse.archives.gov/briefings-statements/excerpts-president-donald-j-trumps-address-joint-session-congress/"
+        ],
+        [
+          "Senate legislative summary",
+          "https://www.democrats.senate.gov/07/28/2017/wrap-up-for-thursday-july-28-2017"
+        ]
+      ]
+    }
+  ],
+  "policy": [
+    {
+      "name": "Paris Agreement",
+      "topic": "Environment",
+      "events": [
+        [
+          "2017-06-01",
+          "Trump announces withdrawal",
+          "https://trumpwhitehouse.archives.gov/briefings-statements/statement-president-trump-paris-climate-accord/"
+        ],
+        [
+          "2020-11-04",
+          "First withdrawal takes effect",
+          "https://treaties.un.org/doc/Publication/CN/2019/CN.575.2019-Eng.pdf"
+        ],
+        [
+          "2021-01-20",
+          "Biden signs acceptance",
+          "https://www.govinfo.gov/content/pkg/DCPD-202100049/html/DCPD-202100049.htm"
+        ],
+        [
+          "2026-01-27",
+          "Second withdrawal recorded by UNFCCC",
+          "https://unfccc.int/node/61231"
+        ]
+      ]
+    }
+  ]
+}
