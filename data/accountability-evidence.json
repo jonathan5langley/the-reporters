@@ -53,6 +53,35 @@
       "assessment": "Acknowledged change of position",
       "context": "Obama described the change as an evolution informed by conversations with family, friends, colleagues and service members. A change of view does not itself establish hypocrisy.",
       "links": []
+    },
+    {
+      "id": "epstein-disclosure-two-laws-2026",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "topic": "Transparency",
+      "title": "Epstein records: first disclosure law and second bill veto",
+      "then": {
+        "date": "2025-11-19",
+        "text": "Trump signed the first Epstein Files Transparency Act, requiring disclosure of Justice Department records subject to statutory exceptions.",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-27/pdf/2026-17533.pdf"
+      },
+      "now": {
+        "date": "2026-12-16",
+        "text": "Trump vetoed H.R. 185, the second transparency bill, after the House passed it 419–4 on December 1.",
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
+      },
+      "assessment": "Different decisions on related but distinct legislation; not proof of a broken promise",
+      "context": "The second bill introduced additional enforcement and disclosure mechanisms. Trump cited victim and witness privacy, executive authority and resource concerns, and asserted that permissible records had already been released. Lawmakers disputed the adequacy of disclosure. The veto is documented; the completeness of disclosure and any override outcome are not established by this record.",
+      "links": [
+        [
+          "House roll call",
+          "https://clerk.house.gov/Votes/2026333"
+        ],
+        [
+          "Independent reporting",
+          "https://apnews.com/article/14fa6bd167f3d963478b39b570112299"
+        ]
+      ]
     }
   ],
   "promises": [
