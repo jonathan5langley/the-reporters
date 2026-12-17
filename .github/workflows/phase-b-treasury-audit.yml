@@ -1,0 +1,39 @@
+name: Phase B Treasury boundary verification
+on:
+  push:
+    branches: ['audit/phase-b-treasury-20261217-383054b']
+    paths: ['.github/workflows/phase-b-treasury-audit.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch official data and reconcile every boundary
+        run: |
+          python3 scripts/refresh_historical_debt.py
+          python3 - <<'PY'
+          import json
+          from decimal import Decimal
+          p = json.load(open('data/historical-debt.json'))
+          rows = p['annual']
+          assert len(rows) == 50
+          assert rows[0]['opening_record_date'] == p['start_boundary']
+          assert rows[-1]['closing_record_date'] == p['end_boundary']
+          assert all(a['closing_record_date'] == b['opening_record_date'] and a['closing_debt'] == b['opening_debt'] for a,b in zip(rows, rows[1:]))
+          assert sum(Decimal(v) for v in p['parties'].values()) == Decimal(rows[-1]['closing_debt']) - Decimal(rows[0]['opening_debt'])
+          assert sum(Decimal(v['change']) for v in p['administrations'].values()) == sum(Decimal(v) for v in p['parties'].values())
+          print('Observed boundaries:', p['start_boundary'], p['end_boundary'])
+          print('Opening and closing debt:', rows[0]['opening_debt'], rows[-1]['closing_debt'])
+          print('Reconciled periods:', len(rows))
+          print('Source:', p['source'])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-historical-treasury
+          path: data/historical-debt.json
+          retention-days: 7
