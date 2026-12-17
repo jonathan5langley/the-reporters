@@ -1,0 +1,38 @@
+name: Phase D4 isolated browser QA
+on:
+  push:
+    branches:
+      - 'audit/phase-d4-browser-20261217-342cd7d'
+    paths:
+      - '.github/workflows/phase-d4-audit.yml'
+      - 'scripts/phase-d4-browser-audit.cjs'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install pinned test-only dependency
+        run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - name: Install browser
+        run: npx playwright install --with-deps ${{ matrix.engine }}
+      - name: Run isolated local site QA
+        env:
+          ENGINE: ${{ matrix.engine }}
+        run: node scripts/phase-d4-browser-audit.cjs
+      - name: Store results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase-d4-${{ matrix.engine }}
+          path: d4-browser-results.json
+          if-no-files-found: ignore
+          retention-days: 7
