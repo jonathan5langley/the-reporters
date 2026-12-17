@@ -75,7 +75,8 @@
           "Final report to Congress",
           "https://obamawhitehouse.archives.gov/the-press-office/2017/01/19/letter-president-report-respect-guantanamo"
         ]
-      ]
+      ],
+      "term": "2009–2017"
     },
     {
       "id": "trump-paris",
@@ -96,7 +97,8 @@
           "UN depositary notice",
           "https://treaties.un.org/doc/Publication/CN/2019/CN.575.2019-Eng.pdf"
         ]
-      ]
+      ],
+      "term": "2017–2021"
     },
     {
       "id": "trump-aca",
@@ -117,7 +119,873 @@
           "Senate legislative summary",
           "https://www.democrats.senate.gov/07/28/2017/wrap-up-for-thursday-july-28-2017"
         ]
+      ],
+      "term": "2017–2021"
+    },
+    {
+      "id": "bush41-no-new-taxes",
+      "person": "George H. W. Bush",
+      "party": "Republican",
+      "term": "1989–1993",
+      "topic": "Taxes",
+      "title": "No new federal taxes",
+      "commitment": "1988 campaign: pledged not to raise taxes.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "The bipartisan 1990 budget deal raised taxes to address the deficit. Bush later acknowledged reversing his pledge.",
+      "sources": [
+        [
+          "Congressional budget history",
+          "https://www.govinfo.gov/content/pkg/CDOC-109sdoc24/html/CDOC-109sdoc24.htm"
+        ],
+        [
+          "Bush’s 1992 explanation",
+          "https://www.govinfo.gov/content/pkg/PPP-1992-book2/html/PPP-1992-book2-doc-pg1964.htm"
+        ]
       ]
+    },
+    {
+      "id": "clinton-welfare",
+      "person": "Bill Clinton",
+      "party": "Democrat",
+      "term": "1993–2001",
+      "topic": "Social policy",
+      "title": "Overhaul the welfare system",
+      "commitment": "1992 campaign: promised a major overhaul of cash assistance.",
+      "deadline": "1993–1996",
+      "status": "Fulfilled",
+      "result": "The 1996 welfare law replaced AFDC with TANF, introduced work requirements and time limits. The assessment is about enactment, not whether the reforms improved outcomes.",
+      "sources": [
+        [
+          "Historical account",
+          "https://millercenter.org/president/clinton/domestic-affairs"
+        ],
+        [
+          "PBS historical review",
+          "https://www.pbs.org/wgbh/americanexperience/features/clinton-legacy/"
+        ]
+      ]
+    },
+    {
+      "id": "clinton-health-reform",
+      "person": "Bill Clinton",
+      "party": "Democrat",
+      "term": "1993–2001",
+      "topic": "Healthcare",
+      "title": "Pass comprehensive health reform",
+      "commitment": "1992 campaign: proposed comprehensive reform to extend access to healthcare.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "The administration’s 1993 health plan failed to pass Congress in 1994. Opposition and disagreements over the design prevented enactment.",
+      "sources": [
+        [
+          "1992 debate commitment",
+          "https://millercenter.org/issues-policy/us-domestic-policy/debate-promises-health-care-reform-1992"
+        ],
+        [
+          "Clinton Library records",
+          "https://www.clintonlibrary.gov/research/health-care-reform-topic-guide"
+        ]
+      ]
+    },
+    {
+      "id": "clinton-military-ban",
+      "person": "Bill Clinton",
+      "party": "Democrat",
+      "term": "1993–2001",
+      "topic": "Civil rights",
+      "title": "End exclusion of gay people from military service",
+      "commitment": "1992 campaign: pledged to lift the military ban.",
+      "deadline": "First term",
+      "status": "Partially fulfilled",
+      "result": "In 1993 Clinton accepted the Don't Ask, Don't Tell policy, which eased some restrictions but still excluded openly gay service members. Full repeal came under Obama.",
+      "sources": [
+        [
+          "Historical review",
+          "https://www.pbs.org/wgbh/americanexperience/features/clinton-legacy/"
+        ],
+        [
+          "2011 repeal",
+          "https://obamawhitehouse.archives.gov/the-press-office/2011/09/20/statement-president-repeal-dont-ask-dont-tell"
+        ]
+      ]
+    },
+    {
+      "id": "clinton-balanced-budget",
+      "person": "Bill Clinton",
+      "party": "Democrat",
+      "term": "1993–2001",
+      "topic": "Federal budget",
+      "title": "Balance the federal budget",
+      "commitment": "January 1996: made a balanced federal budget a central second-term objective.",
+      "deadline": "Second term",
+      "status": "Fulfilled",
+      "result": "The federal government recorded a unified budget surplus in fiscal 1998, reflecting the economy and bipartisan budget legislation. This is not a claim that federal debt was eliminated.",
+      "sources": [
+        [
+          "1996 State of the Union",
+          "https://clintonwhitehouse4.archives.gov/textonly/WH/New/other/sotu.html"
+        ],
+        [
+          "1998 budget surplus",
+          "https://clintonwhitehouse6.archives.gov/1998/10/1998-10-28-fact-sheet-on-1998-budget-surplus.html"
+        ]
+      ]
+    },
+    {
+      "id": "bush-education",
+      "person": "George W. Bush",
+      "party": "Republican",
+      "term": "2001–2009",
+      "topic": "Education",
+      "title": "Pass education accountability legislation",
+      "commitment": "January 2001: submitted a plan for federal school reform and accountability.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "Bush signed the No Child Left Behind Act on January 8, 2002, following bipartisan congressional negotiations. Enactment is distinct from its effects on schools.",
+      "sources": [
+        [
+          "Education reform plan",
+          "https://www.govinfo.gov/content/pkg/PPP-2001-book1/html/PPP-2001-book1-doc-pg14.htm"
+        ],
+        [
+          "Signing fact sheet",
+          "https://georgewbush-whitehouse.archives.gov/news/releases/2002/01/text/20020108.html"
+        ]
+      ]
+    },
+    {
+      "id": "bush-medicare-drugs",
+      "person": "George W. Bush",
+      "party": "Republican",
+      "term": "2001–2009",
+      "topic": "Healthcare",
+      "title": "Add prescription drug coverage to Medicare",
+      "commitment": "June 2003: called for a Medicare prescription drug benefit.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The Medicare modernization law signed December 8, 2003 established the Part D benefit, which began in 2006.",
+      "sources": [
+        [
+          "Medicare policy goals",
+          "https://www.presidency.ucsb.edu/documents/presidential-message-goals-for-medicare"
+        ],
+        [
+          "Signing statement",
+          "https://georgewbush-whitehouse.archives.gov/news/releases/2003/12/20031208-11.html"
+        ]
+      ]
+    },
+    {
+      "id": "bush-social-security",
+      "person": "George W. Bush",
+      "party": "Republican",
+      "term": "2001–2009",
+      "topic": "Retirement",
+      "title": "Create personal Social Security accounts",
+      "commitment": "2005 State of the Union: advocated optional private accounts for younger workers.",
+      "deadline": "Second term",
+      "status": "Not fulfilled",
+      "result": "The proposal failed to advance in Congress. Social Security remained without the proposed personal accounts.",
+      "sources": [
+        [
+          "2005 State of the Union",
+          "https://georgewbush-whitehouse.archives.gov/news/releases/2005/02/20050202-11.html"
+        ],
+        [
+          "Historical analysis",
+          "https://prod.millercenter.org/president/gwbush/domestic-affairs"
+        ]
+      ]
+    },
+    {
+      "id": "obama-dadt",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Civil rights",
+      "title": "Repeal Don't Ask, Don't Tell",
+      "commitment": "2008 campaign: committed to repeal the military policy barring openly gay service.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "Congress passed repeal legislation in December 2010; certification followed and the policy ended September 20, 2011.",
+      "sources": [
+        [
+          "Pledge reaffirmed",
+          "https://obamawhitehouse.archives.gov/the-press-office/2010/11/30/statement-president-obama-dod-report-don-t-ask-don-t-tell"
+        ],
+        [
+          "Repeal took effect",
+          "https://obamawhitehouse.archives.gov/the-press-office/2011/09/20/statement-president-repeal-dont-ask-dont-tell"
+        ]
+      ]
+    },
+    {
+      "id": "obama-iraq",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Foreign policy",
+      "title": "Complete the 2011 Iraq troop withdrawal",
+      "commitment": "February 2009: set the end of 2011 as the withdrawal deadline under the U.S.–Iraq agreement.",
+      "deadline": "December 2011",
+      "status": "Fulfilled",
+      "result": "The withdrawal of the main U.S. military force was completed in December 2011. U.S. forces returned in a new mission in 2014; this assessment is confined to the 2011 withdrawal.",
+      "sources": [
+        [
+          "February 2009 address",
+          "https://obamawhitehouse.archives.gov/the-press-office/remarks-president-barack-obama-ndash-responsibly-ending-war-iraq"
+        ],
+        [
+          "Withdrawal timeline",
+          "https://obamawhitehouse.archives.gov/realitycheck/iraq"
+        ]
+      ]
+    },
+    {
+      "id": "obama-ledbetter",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Labor",
+      "title": "Restore the right to challenge unequal pay",
+      "commitment": "2008 campaign: pledged to reverse the effect of the Supreme Court's Ledbetter pay discrimination decision.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "Obama signed the Lilly Ledbetter Fair Pay Act on January 29, 2009, changing the time limit for bringing covered pay discrimination claims.",
+      "sources": [
+        [
+          "Commitment and outcome",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/383049/work-to-overturn-ledbetter-vs-goodyear/article/383051/"
+        ],
+        [
+          "Signing record",
+          "https://obamawhitehouse.archives.gov/blog/2012/01/30/archives-president-obama-signs-lilly-ledbetter-fair-pay-act"
+        ]
+      ]
+    },
+    {
+      "id": "obama-minimum-wage",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Labor",
+      "title": "Raise the federal minimum wage to $9.50",
+      "commitment": "2008 campaign: proposed a $9.50 federal minimum by 2011 and indexing to inflation.",
+      "deadline": "2011",
+      "status": "Not fulfilled",
+      "result": "The federal rate reached $7.25 through legislation enacted before Obama took office and was not raised to $9.50 during his administration.",
+      "sources": [
+        [
+          "Campaign pledge",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/382672/increase-the-minimum-wage-to-950-an-hour/"
+        ],
+        [
+          "Labor Department wage history",
+          "https://www.dol.gov/agencies/whd/minimum-wage/history/chart"
+        ]
+      ]
+    },
+    {
+      "id": "obama-public-option",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Healthcare",
+      "title": "Create a government-run insurance option",
+      "commitment": "2008 campaign plan included a public insurance plan in the proposed health exchange.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "The Affordable Care Act created exchanges and expanded coverage but did not include the proposed public option. Senate negotiations were a key constraint.",
+      "sources": [
+        [
+          "Campaign plan and assessment",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/383491/create-public-option-health-plan-new-national-heal/"
+        ],
+        [
+          "Legislative outcome",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/383491/create-public-option-health-plan-new-national-heal/article/383495/"
+        ]
+      ]
+    },
+    {
+      "id": "obama-premiums",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Healthcare",
+      "title": "Lower typical family premiums by up to $2,500 annually",
+      "commitment": "2008 campaign: said health reform would reduce a typical family's insurance premium by up to $2,500 a year.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "The promised reduction in the typical family's actual premium was not achieved by the end of the first term. Premium growth versus a hypothetical no-reform baseline is a different measure.",
+      "sources": [
+        [
+          "Pledge",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/383505/cut-cost-typical-familys-health-insurance-premium/"
+        ],
+        [
+          "Premium assessment",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/383505/cut-cost-typical-familys-health-insurance-premium/article/383508/"
+        ]
+      ]
+    },
+    {
+      "id": "obama-preexisting",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Healthcare",
+      "title": "Protect people with pre-existing conditions",
+      "commitment": "2008 campaign: proposed requiring insurers to cover people regardless of medical history.",
+      "deadline": "First term legislation",
+      "status": "Fulfilled",
+      "result": "The Affordable Care Act, signed in March 2010, enacted protections for pre-existing conditions; major individual-market provisions took effect in 2014.",
+      "sources": [
+        [
+          "Pledge and outcome",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/381608/require-insurance-companies-to-cover-pre-existing/"
+        ],
+        [
+          "Legislation assessment",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/381608/require-insurance-companies-to-cover-pre-existing/article/381611/"
+        ]
+      ]
+    },
+    {
+      "id": "trump-mexico-wall",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Immigration",
+      "title": "Build a border wall financed by Mexico",
+      "commitment": "June 2015 campaign launch: promised a southern border wall paid for by Mexico.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "Barrier construction occurred, but U.S. appropriations and transferred federal funds financed it. The combined construction-and-Mexican-payment pledge was not delivered.",
+      "sources": [
+        [
+          "Campaign pledge and assessment",
+          "https://politifact.com/truth-o-meter/promises/trumpometer/promise/386428/build-wall-and-make-mexico-pay-it/"
+        ],
+        [
+          "GAO funding record",
+          "https://www.gao.gov/products/b-333110-0"
+        ]
+      ]
+    },
+    {
+      "id": "trump-debt",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Federal budget",
+      "title": "Eliminate the federal debt in eight years",
+      "commitment": "March 2016 interview: proposed paying off the roughly $19 trillion federal debt over eight years.",
+      "deadline": "Eight years from 2017",
+      "status": "Not fulfilled",
+      "result": "Gross federal debt rose rather than reaching zero by January 2025. Trump served only four consecutive years from 2017; subsequent debt also reflects later administrations and congressional decisions.",
+      "sources": [
+        [
+          "2016 interview and assessment",
+          "https://politifact.com/truth-o-meter/promises/trumpometer/promise/386567/eliminate-federal-debt-8-years/"
+        ],
+        [
+          "Treasury debt history",
+          "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/about"
+        ]
+      ]
+    },
+    {
+      "id": "trump-tpp",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Trade",
+      "title": "Withdraw the U.S. from the Trans-Pacific Partnership",
+      "commitment": "2016 campaign: opposed U.S. participation in the TPP and pledged withdrawal.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "On January 23, 2017 Trump directed withdrawal from the agreement. The U.S. had signed but not ratified the agreement.",
+      "sources": [
+        [
+          "Promise assessment",
+          "https://politifact.com/truth-o-meter/promises/trumpometer/promise/386520/stop-tpp/article/386522/"
+        ],
+        [
+          "Presidential memorandum",
+          "https://trumpwhitehouse.archives.gov/presidential-actions/presidential-memorandum-regarding-withdrawal-united-states-trans-pacific-partnership-negotiations-agreement/"
+        ]
+      ]
+    },
+    {
+      "id": "trump-nafta",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Trade",
+      "title": "Replace or renegotiate NAFTA",
+      "commitment": "2016 campaign: promised to renegotiate the North American trade agreement.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The USMCA replaced NAFTA and came into force July 1, 2020. Its economic effects are separate from delivery of the renegotiation.",
+      "sources": [
+        [
+          "Negotiation and commitment",
+          "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2020/june/ambassador-lighthizer-celebrates-usmcas-entry-force-today-landmark-trade-agreement-fulfills-core"
+        ],
+        [
+          "USTR agreement record",
+          "https://www.ustr.gov/trade-agreements/free-trade-agreements/united-states-mexico-canada-agreement"
+        ]
+      ]
+    },
+    {
+      "id": "trump-corporate-tax",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Taxes",
+      "title": "Reduce the corporate tax rate to 15%",
+      "commitment": "2016 campaign tax plan: proposed reducing the corporate rate from 35% to 15%.",
+      "deadline": "First term",
+      "status": "Partially fulfilled",
+      "result": "The 2017 tax law reduced the statutory corporate income tax rate to 21%, not the promised 15%.",
+      "sources": [
+        [
+          "Campaign plan",
+          "https://politifact.com/truth-o-meter/promises/trumpometer/promise/386601/lower-business-tax-rate/"
+        ],
+        [
+          "Federal tax code",
+          "https://uscode.house.gov/us/usc/t26/subtitleA-chapter1-subchapterA-partII.html"
+        ]
+      ]
+    },
+    {
+      "id": "trump-jerusalem",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Foreign policy",
+      "title": "Move the U.S. embassy to Jerusalem",
+      "commitment": "March 2016: promised to relocate the U.S. embassy in Israel.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The new embassy in Jerusalem officially opened May 14, 2018. This assessment is about the relocation, not the wider Israeli-Palestinian conflict.",
+      "sources": [
+        [
+          "Campaign statement",
+          "https://politifact.com/truth-o-meter/promises/trumpometer/promise/386319/move-us-embassy-tel-aviv-jerusalem/"
+        ],
+        [
+          "Opening record",
+          "https://trumpwhitehouse.archives.gov/briefings-statements/president-donald-j-trump-keeps-promise-open-u-s-embassy-jerusalem-israel/"
+        ]
+      ]
+    },
+    {
+      "id": "biden-paris",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Environment",
+      "title": "Rejoin the Paris climate agreement",
+      "commitment": "2020 campaign: pledged to accept the Paris Agreement on his first day in office.",
+      "deadline": "January 20, 2021",
+      "status": "Fulfilled",
+      "result": "Biden signed the instrument of acceptance on January 20, 2021; U.S. membership resumed in February. Trump later withdrew again.",
+      "sources": [
+        [
+          "Campaign pledge",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387035/rejoin-paris-climate-agreement/"
+        ],
+        [
+          "Instrument of acceptance",
+          "https://www.govinfo.gov/content/pkg/DCPD-202100049/html/DCPD-202100049.htm"
+        ]
+      ]
+    },
+    {
+      "id": "biden-minimum-wage",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Labor",
+      "title": "Raise the federal minimum wage to $15",
+      "commitment": "2020 campaign: proposed a national $15 minimum wage.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "The proposed increase was removed from the American Rescue Plan during Senate consideration. The statutory national minimum remained $7.25 through the end of the term.",
+      "sources": [
+        [
+          "Commitment and outcome",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387174/increase-federal-minimum-wage-15hour/article/387178/"
+        ],
+        [
+          "Labor Department",
+          "https://www.dol.gov/agencies/whd/minimum-wage/faq"
+        ]
+      ]
+    },
+    {
+      "id": "biden-public-option",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Healthcare",
+      "title": "Establish a Medicare-like public insurance option",
+      "commitment": "2020 campaign: proposed an optional government-run insurance plan for people under 65.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "The public option did not become federal law. The administration expanded ACA subsidies instead; those subsidies are not a public insurance plan.",
+      "sources": [
+        [
+          "KFF Health News analysis",
+          "https://kffhealthnews.org/insurance/health-202-biden-public-option-health-insurance/"
+        ],
+        [
+          "End-of-term review",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387100/offer-public-option-health-insurance-plan-medicare/article/387103/"
+        ]
+      ]
+    },
+    {
+      "id": "biden-tuition",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Education",
+      "title": "Make public colleges tuition-free for families below $125,000",
+      "commitment": "2020 campaign: proposed a nationwide tuition-free public college program for eligible families.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "No such nationwide tuition entitlement was enacted. Other student assistance initiatives and state programs did not meet the specified national pledge.",
+      "sources": [
+        [
+          "Campaign plan",
+          "https://politifact.com/factchecks/2020/oct/30/joe-biden/biden-misstates-price-his-free-public-college-plan/"
+        ],
+        [
+          "End-of-term review",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387277/make-public-colleges-and-universities-tuition-free/article/387280/"
+        ]
+      ]
+    },
+    {
+      "id": "biden-student-loans",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Education",
+      "title": "Deliver broad $10,000 student loan cancellation",
+      "commitment": "2020 campaign: proposed cancellation of up to $10,000 in federal student loans per borrower.",
+      "deadline": "First term",
+      "status": "Partially fulfilled",
+      "result": "An administration-wide cancellation plan was struck down by the Supreme Court in 2023. The administration subsequently delivered targeted relief through existing programs, not the proposed broad cancellation.",
+      "sources": [
+        [
+          "Campaign context",
+          "https://www.oyez.org/cases/2022/22-506"
+        ],
+        [
+          "Supreme Court decision",
+          "https://www.supremecourt.gov/opinions/22pdf/22-506_nmip.pdf"
+        ],
+        [
+          "Later relief assessment",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387266/forgive-student-loan-debt-public-colleges-and-univ/article/387276/"
+        ]
+      ]
+    },
+    {
+      "id": "biden-corporate-tax",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Taxes",
+      "title": "Raise the statutory corporate tax rate to 28%",
+      "commitment": "2020 campaign: proposed raising the headline corporate rate from 21% to 28%.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "The standard 21% rate remained. Congress instead enacted a 15% alternative minimum tax for certain large corporations, a different policy that does not satisfy this specific rate target.",
+      "sources": [
+        [
+          "2020 tax plan",
+          "https://www.crfb.org/papers/understanding-joe-bidens-2020-tax-plan"
+        ],
+        [
+          "IRS alternative minimum tax",
+          "https://www.irs.gov/inflation-reduction-act-of-2022/corporate-alternative-minimum-tax"
+        ],
+        [
+          "Federal statutory rate",
+          "https://uscode.house.gov/us/usc/t26/subtitleA-chapter1-subchapterA-partII.html"
+        ]
+      ]
+    },
+    {
+      "id": "biden-justice",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Judiciary",
+      "title": "Nominate the first Black woman to the Supreme Court",
+      "commitment": "2020 campaign: committed to selecting a Black woman for the Supreme Court.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "Biden nominated Ketanji Brown Jackson in February 2022, and the Senate confirmed her in April. She took her seat in June.",
+      "sources": [
+        [
+          "Commitment assessment",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387016/nominate-first-black-woman-us-supreme-court/article/387018/"
+        ],
+        [
+          "Library of Congress nomination record",
+          "https://guides.loc.gov/supreme-court-nominations/ketanji-brown-jackson"
+        ]
+      ]
+    },
+    {
+      "id": "biden-infrastructure",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Infrastructure",
+      "title": "Enact a major infrastructure investment package",
+      "commitment": "2021: advocated federal investment in roads, bridges, broadband and other infrastructure.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "Biden signed the bipartisan Infrastructure Investment and Jobs Act on November 15, 2021. Project completion and economic effects are separate from enactment.",
+      "sources": [
+        [
+          "Signing remarks",
+          "https://www.govinfo.gov/content/pkg/DCPD-202100956/html/DCPD-202100956.htm"
+        ],
+        [
+          "Public Law 117-58",
+          "https://www.govinfo.gov/app/details/PLAW-117publ58"
+        ]
+      ]
+    },
+    {
+      "id": "trump2-tax-extension",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Taxes",
+      "title": "Extend the expiring 2017 individual tax provisions",
+      "commitment": "2024 campaign: promised to preserve the earlier tax cuts.",
+      "deadline": "2025 legislation",
+      "status": "Fulfilled",
+      "result": "The July 2025 tax and spending law extended major expiring individual income tax provisions. The judgment is about extension, not its distributional effects.",
+      "sources": [
+        [
+          "Campaign pledge and review",
+          "https://politifact.com/article/2026/may/12/trump-promises-tariffs-taxes-immigration-deport/"
+        ],
+        [
+          "Public Law 119-21",
+          "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+        ]
+      ],
+      "evidence_date": "2025-07-04"
+    },
+    {
+      "id": "trump2-social-security-tax",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Taxes",
+      "title": "Eliminate federal income tax on Social Security benefits",
+      "commitment": "2024 campaign: proposed ending the tax on Social Security benefits.",
+      "deadline": "Current term",
+      "status": "Partially fulfilled",
+      "result": "The 2025 law introduced a temporary additional deduction for eligible people 65 and older, with income limits. It did not repeal federal taxation of Social Security benefits.",
+      "sources": [
+        [
+          "Promise and analysis",
+          "https://politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/387436/end-taxation-on-social-security/"
+        ],
+        [
+          "IRS rules",
+          "https://www.irs.gov/newsroom/working-families-tax-cuts-tax-deductions-for-working-americans-and-seniors"
+        ]
+      ],
+      "evidence_date": "2025-07-07"
+    },
+    {
+      "id": "trump2-tips",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Taxes",
+      "title": "End federal income tax on tips",
+      "commitment": "2024 campaign: promised to remove tax on tip income.",
+      "deadline": "Current term",
+      "status": "Partially fulfilled",
+      "result": "The 2025 law created a qualified-tip income-tax deduction capped at $25,000, subject to eligibility and phaseouts, through 2028. Payroll taxes and nonqualifying tips are not eliminated.",
+      "sources": [
+        [
+          "Campaign and law analysis",
+          "https://politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/387440/end-taxation-on-tips/article/387444/"
+        ],
+        [
+          "IRS rules",
+          "https://www.irs.gov/newsroom/working-families-tax-cuts-tax-deductions-for-working-americans-and-seniors"
+        ]
+      ],
+      "evidence_date": "2025-07-04"
+    },
+    {
+      "id": "trump2-overtime",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Taxes",
+      "title": "End federal income tax on overtime pay",
+      "commitment": "2024 campaign: proposed exempting overtime pay from income tax.",
+      "deadline": "Current term",
+      "status": "Partially fulfilled",
+      "result": "The 2025 law created a temporary deduction for the qualifying overtime premium, not all overtime wages. The deduction is subject to caps, income phaseouts and a 2028 expiration.",
+      "sources": [
+        [
+          "Campaign and law analysis",
+          "https://politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/387445/end-taxation-on-overtime/article/387449/"
+        ],
+        [
+          "IRS overtime guidance",
+          "https://www.irs.gov/newsroom/what-to-know-about-the-no-tax-on-overtime-deduction"
+        ]
+      ],
+      "evidence_date": "2025-07-04"
+    },
+    {
+      "id": "trump2-paris",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Environment",
+      "title": "Withdraw from the Paris climate agreement again",
+      "commitment": "January 20, 2025: directed renewed withdrawal from the agreement.",
+      "deadline": "2026",
+      "status": "Fulfilled",
+      "result": "The second U.S. withdrawal took effect on January 27, 2026. This is separate from the first-term withdrawal that Biden reversed.",
+      "sources": [
+        [
+          "Executive order",
+          "https://www.whitehouse.gov/presidential-actions/2025/01/putting-america-first-in-international-environmental-agreements/"
+        ],
+        [
+          "UNFCCC status record",
+          "https://unfccc.int/node/61231"
+        ]
+      ],
+      "evidence_date": "2026-01-27"
+    },
+    {
+      "id": "trump2-who",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Healthcare",
+      "title": "Withdraw the U.S. from the World Health Organization",
+      "commitment": "2024 campaign: pledged to leave the WHO.",
+      "deadline": "Current term",
+      "status": "Fulfilled",
+      "result": "HHS and the State Department announced completion of the withdrawal on January 22, 2026. This assesses the membership action, not its public-health consequences.",
+      "sources": [
+        [
+          "Campaign pledge",
+          "https://politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/387497/withdraw-from-the-world-health-organization/"
+        ],
+        [
+          "HHS withdrawal announcement",
+          "https://www.hhs.gov/press-room/united-states-completes-who-withdrawal.html"
+        ]
+      ],
+      "evidence_date": "2026-01-22"
+    },
+    {
+      "id": "trump2-birthright",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Immigration",
+      "title": "Restrict birthright citizenship by executive action",
+      "commitment": "2024 campaign: pledged to end automatic citizenship for certain U.S.-born children of noncitizens.",
+      "deadline": "Current term",
+      "status": "Blocked",
+      "result": "The January 2025 executive order was challenged in court. On June 30, 2026 the Supreme Court held the order unconstitutional. The intended change was not delivered by that executive action.",
+      "sources": [
+        [
+          "Campaign promise",
+          "https://apnews.com/article/20919d26029cf0f98ecb0dc7f90a066b"
+        ],
+        [
+          "Supreme Court decision",
+          "https://www.supremecourt.gov/opinions/25pdf/25-365_4hdj.pdf"
+        ],
+        [
+          "CRS legal analysis",
+          "https://www.everycrsreport.com/reports/LSB11468.html"
+        ]
+      ],
+      "evidence_date": "2026-06-30"
+    },
+    {
+      "id": "trump2-education-dept",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Education",
+      "title": "Abolish the Department of Education",
+      "commitment": "2024 campaign: promised to close the federal Department of Education.",
+      "deadline": "Current term",
+      "status": "In progress",
+      "result": "The administration has reduced or transferred functions. A November 18, 2026 Senate announcement describes newly introduced legislation to advance the closure effort; abolition still requires congressional action.",
+      "sources": [
+        [
+          "Promise and legal constraint",
+          "https://politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/387528/abolish-the-education-department/article/387531/"
+        ],
+        [
+          "June 2026 progress assessment",
+          "https://politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/387528/abolish-the-education-department/article/387534/"
+        ],
+        [
+          "November Senate legislation",
+          "https://www.banks.senate.gov/news/press-releases/exclusive-senate-republicans-advance-trumps-effort-to-abolish-dept-of-education/"
+        ]
+      ],
+      "evidence_date": "2026-11-18"
+    },
+    {
+      "id": "trump2-credit-card",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Consumer finance",
+      "title": "Cap credit card interest rates at 10% temporarily",
+      "commitment": "2024 campaign: proposed a temporary nationwide 10% credit card interest ceiling.",
+      "deadline": "Current term",
+      "status": "Pending",
+      "result": "Trump called for the cap in January and renewed his support in November 2026. Reporting on December 13 described a federal rate cap as a proposal for the next Congress, not an enacted law.",
+      "sources": [
+        [
+          "Campaign pledge",
+          "https://politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/387454/put-a-temporary-cap-on-credit-card-interest-rates/"
+        ],
+        [
+          "Legislative status",
+          "https://politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/387454/put-a-temporary-cap-on-credit-card-interest-rates/article/387458/"
+        ],
+        [
+          "December 2026 legislative outlook",
+          "https://apnews.com/article/ed28e222911c17207a1cf1be9c39b9d9"
+        ]
+      ],
+      "evidence_date": "2026-12-13"
     }
   ],
   "policy": [
@@ -147,5 +1015,7 @@
         ]
       ]
     }
-  ]
+  ],
+  "promise_reviewed": "2026-12-16",
+  "promise_methodology": "Assessments concern specific measurable commitments and documented outcomes; a law's passage is not proof of its effectiveness. Historical assessments are tied to the indicated period. Current-term records show the most recent cited evidence, not a prediction or comprehensive political score. Selected archive, not a representative sample. All parties use the same criteria."
 }
