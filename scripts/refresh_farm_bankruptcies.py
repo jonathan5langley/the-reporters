@@ -36,6 +36,39 @@ def report(date):
     if not 0<=n<10000:raise ValueError("Unreasonable chapter count")
     return {"date":str(date),"filings":n,"source":url}
 
+
+def quarter(date):
+    # Quarterly F-2 reports have a separate three-month table from the rolling 12-month report.
+    name=f"bf_f2.3_{date:%m%d}.{date.year}.pdf"
+    urls=[f"https://www.uscourts.gov/sites/default/files/document/{name}"]
+    try:
+        annual=report(date)
+        urls.append(annual["source"].rsplit("/",1)[0]+"/"+name)
+    except Exception:
+        pass
+    for url in dict.fromkeys(urls):
+        try:
+            text=subprocess.run(["pdftotext","-layout","-","-"],input=get(url),capture_output=True,check=True).stdout.decode()
+            if not re.search(fr"Three.Month Period Ending {date:%B} {date.day}, {date.year}",text,re.I):
+                raise ValueError("Wrong quarterly period")
+            foot=re.search(r"Other Chapters include[s]?.{0,120}?\b12\s*\(([\d,]+)\)",text,re.I)
+            if not foot: raise ValueError("Chapter 12 quarterly count unavailable")
+            n=int(foot[1].replace(",",""))
+            if not 0<=n<10000: raise ValueError("Unreasonable quarterly count")
+            return {"date":str(date),"filings":n,"source":url}
+        except Exception as e:
+            error=e
+    raise error
+
+def year_to_date(date):
+    # Every elapsed quarter must be available for both years, so no partial comparisons.
+    quarters=[(m,d) for m,d in [(3,31),(6,30),(9,30),(12,31)] if m<=date.month]
+    current=[quarter(datetime.date(date.year,m,d)) for m,d in quarters]
+    prior=[quarter(datetime.date(date.year-1,m,d)) for m,d in quarters]
+    return {"date":str(date),"filings":sum(r["filings"] for r in current),
+            "previous":{"date":str(date.replace(year=date.year-1)),"filings":sum(r["filings"] for r in prior)},
+            "quarters":[{"quarter":i+1,"current":c,"previous":p} for i,(c,p) in enumerate(zip(current,prior))]}
+
 def main():
     data=json.loads(PATH.read_text())
     dates=[datetime.date(y,m,d) for y in range(TODAY.year-1,TODAY.year+1) for m,d in [(3,31),(6,30),(9,30),(12,31)] if datetime.date(y,m,d)<=TODAY]
@@ -60,5 +93,11 @@ def main():
         except Exception as e: print(date,e)
     data["annual"]=sorted(annual.values(),key=lambda r:r["year"])
     data["rolling"]=rolling
+    try:
+        ytd=year_to_date(datetime.date.fromisoformat(rolling["date"]))
+        if not data.get("ytd") or ytd["date"]>=data["ytd"]["date"]:
+            data["ytd"]=ytd
+    except Exception as e:
+        print("Year-to-date: preserving previous verified quarter comparison:",e)
     PATH.write_text(json.dumps(data,indent=2)+"\n")
 if __name__=="__main__":main()
