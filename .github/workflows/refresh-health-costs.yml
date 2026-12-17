@@ -1,0 +1,33 @@
+name: Refresh Health Costs
+on:
+  schedule:
+    - cron: '17 13 * * 0'
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/refresh_health_costs.py
+      - .github/workflows/refresh-health-costs.yml
+permissions:
+  contents: write
+concurrency:
+  group: health-cost-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/refresh_health_costs.py
+      - run: |
+          git config user.name "Reporters Data"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/health-costs.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh official national health spending and premium outlays"
+            git pull --rebase origin main
+            git push origin main
+          fi
