@@ -6,31 +6,42 @@ from datetime import date, datetime, timezone
 from decimal import Decimal
 from pathlib import Path
 from urllib.request import urlopen
+from urllib.error import HTTPError, URLError
+from time import sleep
 
 SOURCE = "https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/"
 API = "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_outstanding"
 TARGET = Path("data/historical-debt.json")
 # Fiscal year ending during each presidency; not a claim about budget authorship.
-TERMS = [(1977, "Jimmy Carter", "Democratic"), (1981, "Ronald Reagan", "Republican"),
+TERMS = [(1974, "Gerald Ford", "Republican"), (1977, "Jimmy Carter", "Democratic"), (1981, "Ronald Reagan", "Republican"),
          (1989, "George H. W. Bush", "Republican"), (1993, "Bill Clinton", "Democratic"),
          (2001, "George W. Bush", "Republican"), (2009, "Barack Obama", "Democratic"),
          (2017, "Donald Trump (first term)", "Republican"), (2021, "Joe Biden", "Democratic"),
          (2025, "Donald Trump (second term)", "Republican")]
 
 def build(rows, now):
-    values = {}
+    observations = {}
     for row in rows:
         d = date.fromisoformat(row["record_date"])
-        if (d.month, d.day) != (9, 30):
-            continue
+        if (d.month, d.day) != (9, 30) and not (d.year in (1975, 1976) and (d.month, d.day) == (6, 30)):
+            raise ValueError(f"Unexpected fiscal boundary: {d}")
         amount = Decimal(row["debt_outstanding_amt"])
-        if d > now.date() or not amount.is_finite() or amount <= 0 or d.year in values:
-            raise ValueError("Invalid or duplicate fiscal boundary")
-        values[d.year] = amount
+        if d > now.date() or not amount.is_finite() or amount <= 0 or d in observations:
+            raise ValueError(f"Invalid or duplicate fiscal boundary: {d}")
+        observations[d] = amount
+    if not observations:
+        raise ValueError("No Treasury observations")
+    # Treasury's fiscal-year calendar changed in 1976–77. Select the last
+    # published boundary per calendar year, never invent a September value.
+    dates = {}
+    for d in sorted(observations):
+        dates[d.year] = d
+    values = {y: observations[d] for y, d in dates.items()}
     end = max(values)
     start = end - 50
-    if start < 1976 or end > 2028 or any(y not in values for y in range(start, end+1)):
-        raise ValueError("Missing boundaries or presidential mapping requires review")
+    missing = [y for y in range(start, end + 1) if y not in values]
+    if start < 1975 or end > 2028 or missing:
+        raise ValueError(f"Missing fiscal boundaries {missing} or unsupported presidential mapping ({start}–{end})")
     annual = []
     administrations = {}
     parties = {}
@@ -39,6 +50,7 @@ def build(rows, now):
         delta = values[y] - values[y-1]
         annual.append({"fiscal_year": y, "president": president, "party": party,
                        "opening_debt": str(values[y-1]), "closing_debt": str(values[y]),
+                       "opening_record_date": dates[y-1].isoformat(), "closing_record_date": dates[y].isoformat(),
                        "change": str(delta)})
         a = administrations.setdefault(president, {"party": party, "first_fiscal_year": y,
                                                   "last_fiscal_year": y, "change": Decimal(0)})
@@ -46,17 +58,27 @@ def build(rows, now):
         a["change"] += delta
         parties[party] = parties.get(party, Decimal(0)) + delta
     assert sum(parties.values()) == values[end] - values[start]
-    return {"source": SOURCE, "currency": "USD", "record_date": f"{end}-09-30",
+    return {"source": SOURCE, "currency": "USD", "record_date": dates[end].isoformat(),
             "last_successful_update": now.isoformat(), "stale_after_calendar_days": 400,
-            "start_boundary": f"{start}-09-30", "end_boundary": f"{end}-09-30",
-            "methodology": "Nominal gross federal debt changes between consecutive September 30 observations, assigned to the president in office at the closing boundary. Transition years are not split; attribution is not causation. Congress, inherited budgets, economic conditions and prior policies affect debt. Not deficits or inflation-adjusted amounts. Partial administrations are included only for observed fiscal years.",
+            "start_boundary": dates[start].isoformat(), "end_boundary": dates[end].isoformat(),
+            "period_count": 50,
+            "methodology": "Nominal gross federal debt changes across 50 successive calendar-year-labeled official fiscal closing boundaries, assigned to the president in office at each closing boundary. Treasury changed its fiscal year from June 30 to September 30 in 1976–77; the last published boundary in each year is used and actual dates are retained (a transition interval may be longer than 12 months). No interpolation. Presidential transition years are not split; attribution is not causation. Congress, inherited budgets, economic conditions and prior policies affect debt. Not deficits or inflation-adjusted amounts. Partial administrations are included only for observed fiscal years.",
             "annual": annual, "administrations": administrations, "parties": parties}
 
 def refresh():
     now = datetime.now(timezone.utc)
-    url = API + "?filter=record_date:gte:1976-09-30&fields=record_date,debt_outstanding_amt&sort=record_date&page%5Bsize%5D=100"
-    with urlopen(url, timeout=30) as response:
-        payload = json.load(response)
+    url = API + "?filter=record_date:gte:1975-06-30&fields=record_date,debt_outstanding_amt&sort=record_date&page%5Bsize%5D=100"
+    for attempt in range(3):
+        try:
+            with urlopen(url, timeout=30) as response:
+                payload = json.load(response)
+            break
+        except (HTTPError, URLError, TimeoutError) as exc:
+            if isinstance(exc, HTTPError) and exc.code not in (429, 500, 502, 503, 504):
+                raise
+            if attempt == 2:
+                raise
+            sleep(2 ** attempt)
     if payload["meta"]["total-pages"] != 1:
         raise ValueError("Unexpected pagination")
     result = build(payload["data"], now)
