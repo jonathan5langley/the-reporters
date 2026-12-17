@@ -1,0 +1,6 @@
+# D3 — Initial performance optimization (2026-12-17)
+
+- Index news coverage candidates by category once per fetched snapshot instead of scanning the full story array per rendered card. Coverage already rejects different categories; the candidate subset preserves order, coverage rules, source records and presentation. Reset headline-word cache only when the snapshot changes to bound memory growth. No news, image, or publisher removals.
+- Snapshot baseline: 1,596 article rows, 1,163,896 UTF-16 source characters in articles.json (not wire transfer bytes). Typical non-local category candidate scans exclude most rows; this is an algorithmic reduction, not a measured Core Web Vitals improvement.
+- Live desktop snapshot 1,348 CSS px: no horizontal document overflow, 52 image elements (47 lazy, eight successfully loaded, no confirmed completed failed image requests at observation). Off-screen images remain untested, not certified. Existing lazy loading retained.
+- Actual Lighthouse desktop/mobile scores, network timing and p75 field Core Web Vitals remain unmeasured; browser timing APIs were unavailable. Do not assert performance targets were met. External images and fonts remain in place; further optimization needs measured comparison and rights review of any locally copied assets.
