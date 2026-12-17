@@ -28,32 +28,54 @@ def roster():
     if not 90<=sen<=100: raise ValueError("Unexpected Senate roster")
     return {"checked":str(TODAY),"source":DIRECTORY,"members":sorted(people,key=lambda p:p["name"].casefold())}
 def comp():
-    # Senate Historical Office's salary table and BLS CPS quarterly earnings.
-    doc=get(SALARY)
-    rows=re.findall(r"<tr\b[^>]*>(.*?)</tr>",doc,re.I|re.S)
-    salaries=[]
-    for row in rows:
-        txt=html.unescape(re.sub(r"<[^>]+>"," ",row))
-        years=re.findall(r"\b(?:19|20)\d{2}\b",txt)
-        a=re.search(r"\$([0-9,]+)\s+per annum",txt,re.I)
-        if years and a:
-            yr=int(years[-1]); pay=int(a.group(1).replace(",",""))
-            if yr<=TODAY.year and 50000<=pay<=500000:salaries.append((yr,pay))
-    if not salaries: raise ValueError("No verified Senate salary row")
-    yr,pay=max(salaries)
-    rows=list(csv.reader(io.StringIO(get("https://fred.stlouisfed.org/graph/fredgraph.csv?id=LEU0252881500Q&cosd=2020-01-01"))))
-    if rows[0][1].strip()!="LEU0252881500Q": raise ValueError("Wrong earnings series")
-    valid=[]
-    for row in rows[1:]:
-        try:
-            d=dt.date.fromisoformat(row[0]); v=float(row[1])
-            if d<=TODAY and 200<=v<=5000:valid.append((str(d),v))
-        except (ValueError,IndexError):continue
-    if not valid: raise ValueError("No earnings data")
-    d,v=max(valid)
-    old=data.get("compensation") or {}
-    if d<old.get("weekly_date","") or yr<old.get("salary_year",0):raise ValueError("Older publication")
-    return {"salary":pay,"salary_year":yr,"weekly_median":v,"weekly_date":d,"salary_source":SALARY,"earnings_source":EARNINGS,"checked":str(TODAY)}
+    # Keep separately verified source values if either origin is unavailable.
+    old=dict(data.get("compensation") or {})
+    updated=dict(old)
+    if old.get("checked"):
+        updated.setdefault("salary_checked",old["checked"])
+        updated.setdefault("earnings_checked",old["checked"])
+    success=0
+    try:
+        doc=get(SALARY)
+        rows=re.findall(r"<tr\b[^>]*>(.*?)</tr>",doc,re.I|re.S)
+        salaries=[]
+        for row in rows:
+            txt=html.unescape(re.sub(r"<[^>]+>"," ",row))
+            years=re.findall(r"\b(?:19|20)\d{2}\b",txt)
+            a=re.search(r"\$([0-9,]+)\s+per annum",txt,re.I)
+            if years and a:
+                yr=int(years[-1]); pay=int(a.group(1).replace(",",""))
+                if yr<=TODAY.year and 50000<=pay<=500000:salaries.append((yr,pay))
+        if not salaries:raise ValueError("No verified Senate salary row")
+        yr,pay=max(salaries)
+        if yr<old.get("salary_year",0):raise ValueError("Older salary schedule")
+        updated.update(salary=pay,salary_year=yr,salary_source=SALARY,salary_checked=str(TODAY))
+        success+=1
+        print("Senate salary checked",yr,pay,flush=True)
+    except Exception as exc:
+        print("Salary source unavailable; preserving verified salary:",exc,flush=True)
+    try:
+        rows=list(csv.reader(io.StringIO(get("https://fred.stlouisfed.org/graph/fredgraph.csv?id=LEU0252881500Q&cosd=2020-01-01"))))
+        if rows[0][1].strip()!="LEU0252881500Q": raise ValueError("Wrong earnings series")
+        valid=[]
+        for row in rows[1:]:
+            try:
+                d=dt.date.fromisoformat(row[0]); v=float(row[1])
+                if d<=TODAY and 200<=v<=5000:valid.append((str(d),v))
+            except (ValueError,IndexError):continue
+        if not valid: raise ValueError("No earnings data")
+        d,v=max(valid)
+        if d<old.get("weekly_date",""):raise ValueError("Older earnings publication")
+        updated.update(weekly_date=d,weekly_median=v,earnings_source=EARNINGS,earnings_checked=str(TODAY))
+        success+=1
+        print("Earnings source checked",d,v,flush=True)
+    except Exception as exc:
+        print("Earnings source unavailable; preserving verified earnings:",exc,flush=True)
+    if not success: raise ValueError("Neither compensation source refreshed")
+    if not all(k in updated for k in ("salary","salary_year","weekly_median","weekly_date","salary_source","earnings_source")):
+        raise ValueError("Incomplete compensation data")
+    return updated
+
 success=0
 for key,fn in (("directory",roster),("compensation",comp)):
     try:
