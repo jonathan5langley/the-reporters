@@ -986,6 +986,1257 @@
         ]
       ],
       "evidence_date": "2026-12-13"
+    },
+    {
+      "id": "bush41-ada",
+      "person": "George H. W. Bush",
+      "party": "Republican",
+      "term": "1989–1993",
+      "topic": "Civil rights",
+      "title": "Sign disability civil rights protections",
+      "commitment": "1988 campaign: supported legislation ensuring people with disabilities could participate fully in American life.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The Americans with Disabilities Act became law in July 1990, protecting access and employment against disability discrimination.",
+      "sources": [
+        [
+          "Campaign and legislative history",
+          "https://millercenter.org/president/bush/domestic-affairs"
+        ],
+        [
+          "1992 contemporaneous account",
+          "https://dolearchivecollections.ku.edu/collections/ada/files/s-leg_748_006_all.pdf#page=102"
+        ]
+      ]
+    },
+    {
+      "id": "bush41-clean-air",
+      "person": "George H. W. Bush",
+      "party": "Republican",
+      "term": "1989–1993",
+      "topic": "Environment",
+      "title": "Strengthen federal clean-air legislation",
+      "commitment": "1988 campaign and 1989 legislative proposal: commit to reducing air pollution through a stronger Clean Air Act.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "Congress enacted the 1990 amendments, including new acid rain, toxic pollution and ozone provisions.",
+      "sources": [
+        [
+          "Bush's proposal",
+          "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/message-congress-transmitting-proposed-2"
+        ],
+        [
+          "EPA summary",
+          "https://www.epa.gov/clean-air-act-overview/1990-clean-air-act-amendment-summary"
+        ]
+      ]
+    },
+    {
+      "id": "bush41-education-summit",
+      "person": "George H. W. Bush",
+      "party": "Republican",
+      "term": "1989–1993",
+      "topic": "Education",
+      "title": "Convene governors on education reform",
+      "commitment": "1988 campaign: promised a national meeting with governors to improve education.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "Bush and governors held the September 1989 Charlottesville education summit. Meeting the pledge is separate from later school outcomes.",
+      "sources": [
+        [
+          "Campaign pledge",
+          "https://www.latimes.com/archives/la-xpm-1989-08-01-mn-583-story.html"
+        ],
+        [
+          "Summit joint statement",
+          "https://www.bush41library.gov/digital-research-room/finding-aid/public-papers/joint-statement-education-summit-nations-governors"
+        ]
+      ]
+    },
+    {
+      "id": "clinton-fmla",
+      "person": "Bill Clinton",
+      "party": "Democrat",
+      "term": "1993–2001",
+      "topic": "Labor",
+      "title": "Enact job-protected family and medical leave",
+      "commitment": "1992 campaign: supported the family and medical leave bill.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The 1993 statute grants eligible workers up to 12 weeks of unpaid, job-protected leave. It is not a universal paid-leave benefit.",
+      "sources": [
+        [
+          "Commitment and signing record",
+          "https://clintonwhitehouse6.archives.gov/1995/01/1995-01-19-record-on-two-year-anniversary-of-inauguration-part.html"
+        ],
+        [
+          "Signing statement",
+          "https://www.presidency.ucsb.edu/documents/statement-signing-the-family-and-medical-leave-act-1993"
+        ]
+      ]
+    },
+    {
+      "id": "clinton-eitc",
+      "person": "Bill Clinton",
+      "party": "Democrat",
+      "term": "1993–2001",
+      "topic": "Taxes",
+      "title": "Expand the earned income tax credit",
+      "commitment": "1993 congressional address: proposed increasing the refundable credit for low-income workers.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The 1993 budget law expanded the EITC, including larger benefits for families and eligibility for some workers without children.",
+      "sources": [
+        [
+          "1993 proposal",
+          "https://www.govinfo.gov/content/pkg/PPP-1993-book1/html/PPP-1993-book1-doc-pg113-2.htm"
+        ],
+        [
+          "CRS credit history",
+          "https://www.everycrsreport.com/files/20060131_RL31768_04f498e20169c5ff679049b790c8e14f1cafe22b.pdf#page=27"
+        ]
+      ]
+    },
+    {
+      "id": "clinton-national-service",
+      "person": "Bill Clinton",
+      "party": "Democrat",
+      "term": "1993–2001",
+      "topic": "Education",
+      "title": "Establish national service for education",
+      "commitment": "1992 campaign: proposed college assistance in exchange for community service.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The National and Community Service Trust Act of 1993 created AmeriCorps and its education awards; this grades creation of the program, not universal participation.",
+      "sources": [
+        [
+          "Campaign speech",
+          "https://www.latimes.com/archives/la-xpm-1992-10-18-ss-1233-story.html"
+        ],
+        [
+          "Presidential library",
+          "https://www.clintonlibrary.gov/museum/online-exhibits/learning-serve-serving-learn-americorps-during-clinton-administration"
+        ]
+      ]
+    },
+    {
+      "id": "clinton-brady",
+      "person": "Bill Clinton",
+      "party": "Democrat",
+      "term": "1993–2001",
+      "topic": "Public safety",
+      "title": "Enact the Brady handgun law",
+      "commitment": "1992 campaign and 1993 address: supported the Brady legislation and pledged to sign it.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "Clinton signed the Brady Handgun Violence Prevention Act in November 1993, creating federal purchase-screening requirements.",
+      "sources": [
+        [
+          "Campaign and address",
+          "https://www.govinfo.gov/content/pkg/PPP-1993-book1/html/PPP-1993-book1-doc-pg113-2.htm"
+        ],
+        [
+          "Clinton Library timeline",
+          "https://www.clintonlibrary.gov/education/timeline-brady-bill"
+        ]
+      ]
+    },
+    {
+      "id": "clinton-assault-ban",
+      "person": "Bill Clinton",
+      "party": "Democrat",
+      "term": "1993–2001",
+      "topic": "Public safety",
+      "title": "Enact federal assault weapons restrictions",
+      "commitment": "1992 campaign: supported a federal ban on designated assault weapons.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The 1994 crime statute included a federal prohibition covering defined weapons and magazines. It expired in 2004 under its sunset clause.",
+      "sources": [
+        [
+          "1992 campaign positions",
+          "https://www.latimes.com/archives/la-xpm-1992-07-14-mn-3951-story.html"
+        ],
+        [
+          "Legislation archive",
+          "https://www.clintonlibrary.gov/research/archives/finding-aids/crime-legislation"
+        ],
+        [
+          "1995 implementation record",
+          "https://clintonwhitehouse6.archives.gov/1995/01/1995-01-19-clinton-record-on-2-year-anniversary-of-inauguration.html"
+        ]
+      ]
+    },
+    {
+      "id": "clinton-police",
+      "person": "Bill Clinton",
+      "party": "Democrat",
+      "term": "1993–2001",
+      "topic": "Public safety",
+      "title": "Add 100,000 community police officers",
+      "commitment": "1992 campaign: sought 100,000 additional officers on the streets.",
+      "deadline": "First two terms",
+      "status": "Partially fulfilled",
+      "result": "The COPS program funded more than 105,000 officer positions through 2000, but GAO found the number of additional officers actually deployed was smaller than the funding count.",
+      "sources": [
+        [
+          "Campaign commitment",
+          "https://www.latimes.com/archives/la-xpm-1992-07-14-mn-3951-story.html"
+        ],
+        [
+          "GAO evaluation",
+          "https://www.gao.gov/assets/a248153.html"
+        ]
+      ]
+    },
+    {
+      "id": "clinton-motor-voter",
+      "person": "Bill Clinton",
+      "party": "Democrat",
+      "term": "1993–2001",
+      "topic": "Civil rights",
+      "title": "Simplify national voter registration",
+      "commitment": "1993 legislative agenda: supported making voter registration more accessible through the motor voter bill.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The National Voter Registration Act became law in May 1993 and established registration opportunities at motor vehicle offices and other designated agencies.",
+      "sources": [
+        [
+          "1994 State of the Union",
+          "https://clintonwhitehouse6.archives.gov/1994/01/1994-01-25-presidents-state-of-the-union-address-as-prepared.html"
+        ],
+        [
+          "Law anniversary statement",
+          "https://www.presidency.ucsb.edu/documents/statement-the-second-anniversary-the-national-voter-registration-act-1993"
+        ]
+      ]
+    },
+    {
+      "id": "bush-tax-cuts",
+      "person": "George W. Bush",
+      "party": "Republican",
+      "term": "2001–2009",
+      "topic": "Taxes",
+      "title": "Pass broad federal tax reductions",
+      "commitment": "2000 campaign: proposed large reductions in individual income taxes and related tax relief.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "Bush signed major tax packages in 2001 and 2003. Several provisions had sunsets; this assesses enactment rather than their economic effect.",
+      "sources": [
+        [
+          "Campaign history",
+          "https://millercenter.org/president/gwbush/domestic-affairs"
+        ],
+        [
+          "CRS review",
+          "https://www.everycrsreport.com/reports/R42020.html"
+        ]
+      ]
+    },
+    {
+      "id": "bush-faith-office",
+      "person": "George W. Bush",
+      "party": "Republican",
+      "term": "2001–2009",
+      "topic": "Government reform",
+      "title": "Create a faith-based and community initiative",
+      "commitment": "2000 campaign: proposed greater federal partnership with faith-based and community organizations.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "A January 2001 executive order established a White House office to coordinate the initiative.",
+      "sources": [
+        [
+          "Campaign principles",
+          "https://www.presidency.ucsb.edu/documents/2000-republican-party-platform"
+        ],
+        [
+          "Executive order",
+          "https://georgewbush-whitehouse.archives.gov/news/releases/2001/01/20010129-2.html"
+        ]
+      ]
+    },
+    {
+      "id": "bush-immigration",
+      "person": "George W. Bush",
+      "party": "Republican",
+      "term": "2001–2009",
+      "topic": "Immigration",
+      "title": "Pass comprehensive immigration reform",
+      "commitment": "2004 reelection campaign: sought a revised federal immigration system.",
+      "deadline": "Second term",
+      "status": "Not fulfilled",
+      "result": "The 2007 bipartisan comprehensive bill failed to advance in the Senate. No equivalent overhaul became law before Bush left office.",
+      "sources": [
+        [
+          "Campaign history",
+          "https://millercenter.org/president/gwbush/campaigns-and-elections"
+        ],
+        [
+          "White House response",
+          "https://georgewbush-whitehouse.archives.gov/news/releases/2007/06/20070628-7.html"
+        ]
+      ]
+    },
+    {
+      "id": "bush-permanent-tax",
+      "person": "George W. Bush",
+      "party": "Republican",
+      "term": "2001–2009",
+      "topic": "Taxes",
+      "title": "Make Bush-era tax cuts permanent",
+      "commitment": "2004 campaign: proposed ending the scheduled expiration of his tax reductions.",
+      "deadline": "Second term",
+      "status": "Not fulfilled",
+      "result": "Several provisions were extended, but major individual tax reductions were still scheduled to expire when Bush left office.",
+      "sources": [
+        [
+          "Campaign remarks",
+          "https://georgewbush-whitehouse.archives.gov/news/releases/2004/03/20040311-12.html"
+        ],
+        [
+          "CRS tax history",
+          "https://www.everycrsreport.com/reports/R42020.html"
+        ]
+      ]
+    },
+    {
+      "id": "bush-tax-simplify",
+      "person": "George W. Bush",
+      "party": "Republican",
+      "term": "2001–2009",
+      "topic": "Taxes",
+      "title": "Overhaul and simplify the tax code",
+      "commitment": "2004 campaign: promised a broader tax-code restructuring, beyond maintaining existing reductions.",
+      "deadline": "Second term",
+      "status": "Not fulfilled",
+      "result": "An advisory panel issued proposals in 2005; Congress did not enact the proposed broad restructuring by January 2009.",
+      "sources": [
+        [
+          "Campaign history",
+          "https://millercenter.org/president/gwbush/campaigns-and-elections"
+        ],
+        [
+          "Advisory panel report",
+          "https://www.brookings.edu/wp-content/uploads/2015/10/presidents_advisory_panel_report_2005.pdf"
+        ],
+        [
+          "CRS legislative review",
+          "https://www.everycrsreport.com/files/20080326_RL34425_3cf2ab9db5216dfbee5c44c416dafb3e4b7b2104.html"
+        ]
+      ]
+    },
+    {
+      "id": "bush-malpractice",
+      "person": "George W. Bush",
+      "party": "Republican",
+      "term": "2001–2009",
+      "topic": "Healthcare",
+      "title": "Enact nationwide medical liability reform",
+      "commitment": "2004 campaign: called for national changes to medical malpractice liability.",
+      "deadline": "Second term",
+      "status": "Not fulfilled",
+      "result": "The administration backed federal limits, but Congress did not enact the proposed nationwide medical malpractice overhaul.",
+      "sources": [
+        [
+          "Campaign speech",
+          "https://georgewbush-whitehouse.archives.gov/news/releases/2004/03/20040311-12.html"
+        ],
+        [
+          "2006 legislative statement",
+          "https://www.govinfo.gov/content/pkg/PPP-2006-book1/html/PPP-2006-book1-doc-pg893.htm"
+        ],
+        [
+          "CRS tort reform overview",
+          "https://www.everycrsreport.com/reports/95-797.html"
+        ]
+      ]
+    },
+    {
+      "id": "bush-marriage-amendment",
+      "person": "George W. Bush",
+      "party": "Republican",
+      "term": "2001–2009",
+      "topic": "Civil rights",
+      "title": "Adopt a constitutional amendment defining marriage",
+      "commitment": "2004: supported a constitutional amendment limiting marriage to opposite-sex couples.",
+      "deadline": "Second term",
+      "status": "Not fulfilled",
+      "result": "The proposal failed to obtain the congressional votes required for a constitutional amendment.",
+      "sources": [
+        [
+          "2004 proposal",
+          "https://www.presidency.ucsb.edu/documents/statement-calling-for-constitutional-amendment-defining-and-protecting-marriage"
+        ],
+        [
+          "Senate action",
+          "https://www.govinfo.gov/content/pkg/PPP-2004-book2/html/PPP-2004-book2-doc-pg1338-2.htm"
+        ]
+      ]
+    },
+    {
+      "id": "bush-abortion-ban",
+      "person": "George W. Bush",
+      "party": "Republican",
+      "term": "2001–2009",
+      "topic": "Healthcare",
+      "title": "Ban a specified late-term abortion procedure",
+      "commitment": "2000 debate: backed federal legislation banning what the legislation termed partial-birth abortion.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "Bush signed the Partial-Birth Abortion Ban Act of 2003; the Supreme Court subsequently upheld the statute.",
+      "sources": [
+        [
+          "2000 debate",
+          "https://www.debates.org/voter-education/debate-transcripts/october-3-2000-transcript/"
+        ],
+        [
+          "Legislative record",
+          "https://www.govinfo.gov/content/pkg/PPP-2004-book1/pdf/PPP-2004-book1.pdf#page=114"
+        ]
+      ]
+    },
+    {
+      "id": "obama-credit-cards",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Consumer finance",
+      "title": "Create federal credit card protections",
+      "commitment": "2008 campaign: promised protections against unfair credit card practices.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "Obama signed the CARD Act in May 2009, restricting certain rate changes and fees and strengthening disclosures.",
+      "sources": [
+        [
+          "Promise and signing",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/381529/establish-a-credit-card-bill-of-rights/article/381532/"
+        ]
+      ]
+    },
+    {
+      "id": "obama-oil-tax",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Taxes",
+      "title": "End special oil and gas tax preferences",
+      "commitment": "2008 campaign: proposed eliminating industry-specific tax breaks.",
+      "deadline": "Two terms",
+      "status": "Not fulfilled",
+      "result": "The administration repeatedly proposed ending several preferences, but Congress did not adopt the promised elimination.",
+      "sources": [
+        [
+          "Promise and assessment",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/381401/eliminate-all-oil-and-gas-tax-loopholes/"
+        ]
+      ]
+    },
+    {
+      "id": "obama-cap-trade",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Environment",
+      "title": "Enact a national carbon cap-and-trade program",
+      "commitment": "2008 campaign: proposed an emissions cap with tradable allowances.",
+      "deadline": "Two terms",
+      "status": "Not fulfilled",
+      "result": "The House approved climate legislation in 2009; no economy-wide cap-and-trade law passed the Senate.",
+      "sources": [
+        [
+          "Legislative outcome",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/383240/create-cap-and-trade-system-with-interim-goals-to/article/383245/"
+        ]
+      ]
+    },
+    {
+      "id": "obama-immigration-first-year",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Immigration",
+      "title": "Introduce comprehensive immigration reform in year one",
+      "commitment": "2008 campaign: promised a comprehensive immigration bill during his first year.",
+      "deadline": "First year",
+      "status": "Not fulfilled",
+      "result": "The first-year deadline passed without the promised administration-backed comprehensive bill; later efforts did not change that missed deadline.",
+      "sources": [
+        [
+          "Commitment and outcome",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/383526/introduce-comprehensive-immigration-bill-first-yea/"
+        ]
+      ]
+    },
+    {
+      "id": "obama-test-ban",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Foreign policy",
+      "title": "Secure ratification of the nuclear test-ban treaty",
+      "commitment": "2008 campaign: pledged to seek Senate ratification of the Comprehensive Nuclear-Test-Ban Treaty.",
+      "deadline": "Two terms",
+      "status": "Not fulfilled",
+      "result": "The Senate did not ratify the treaty during Obama's presidency.",
+      "sources": [
+        [
+          "Campaign fact sheet",
+          "https://www.presidency.ucsb.edu/documents/obama-campaign-press-release-fact-sheet-obamas-new-plan-confront-21st-century-threats"
+        ],
+        [
+          "Outcome assessment",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/382191/secure-ratification-of-the-comprehensive-test-ban/"
+        ]
+      ]
+    },
+    {
+      "id": "obama-high-tax",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Taxes",
+      "title": "End Bush-era rate reductions for high earners",
+      "commitment": "2008 campaign: proposed restoring higher rates for families above $250,000 and single filers above $200,000.",
+      "deadline": "Two terms",
+      "status": "Partially fulfilled",
+      "result": "The 2013 law restored the top rate to 39.6%, but at higher income thresholds than proposed.",
+      "sources": [
+        [
+          "Tax agreement assessment",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/381549/repeal-the-bush-tax-cuts-for-higher-incomes/article/381555/"
+        ]
+      ]
+    },
+    {
+      "id": "obama-middle-tax",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Taxes",
+      "title": "Preserve Bush-era rates for middle-income households",
+      "commitment": "2008 campaign: promised to keep lower tax rates for households below his proposed high-income threshold.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The 2013 tax law permanently preserved the lower rates for taxpayers below the higher cutoff Congress adopted.",
+      "sources": [
+        [
+          "2013 tax law assessment",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/381544/extend-the-bush-tax-cuts-for-lower-incomes/article/381548/"
+        ]
+      ]
+    },
+    {
+      "id": "obama-stem-cell",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Healthcare",
+      "title": "Reverse federal stem-cell research funding restrictions",
+      "commitment": "2008 campaign: promised to lift Bush-era executive restrictions on embryonic stem-cell research funding.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "A March 2009 executive order removed the relevant executive restrictions. Statutory restrictions on certain research remained.",
+      "sources": [
+        [
+          "Campaign assessment",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/383471/reverse-restrictions-stem-cell-research/article/383473/"
+        ],
+        [
+          "Signing remarks",
+          "https://obamawhitehouse.archives.gov/realitycheck/the-press-office/remarks-president-prepared-delivery-signing-stem-cell-executive-order-and-scientifi"
+        ]
+      ]
+    },
+    {
+      "id": "obama-eitc",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Taxes",
+      "title": "Expand the earned income tax credit",
+      "commitment": "2008 campaign: sought larger credits for families with children and expanded support for low-wage workers without children.",
+      "deadline": "Two terms",
+      "status": "Partially fulfilled",
+      "result": "Congress expanded credits for larger families and marriage penalty relief, but the proposed broader childless-worker expansion was not enacted.",
+      "sources": [
+        [
+          "Promise and assessment",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/381416/expand-the-earned-income-tax-credit/article/381419/"
+        ],
+        [
+          "Administration proposal",
+          "https://obamawhitehouse.archives.gov/sites/default/files/docs/eitc_report_0.pdf#page=8"
+        ]
+      ]
+    },
+    {
+      "id": "obama-direct-loans",
+      "person": "Barack Obama",
+      "party": "Democrat",
+      "term": "2009–2017",
+      "topic": "Education",
+      "title": "Eliminate subsidies to private federal student loan lenders",
+      "commitment": "2008 campaign: sought direct federal lending instead of subsidizing intermediary lenders.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The 2010 reconciliation act ended new loans through the subsidized FFEL program and shifted new federal lending to the Direct Loan program.",
+      "sources": [
+        [
+          "Campaign announcement",
+          "https://www.presidency.ucsb.edu/documents/obama-campaign-press-release-obama-calls-for-elimination-subsidies-student-loan-providers"
+        ],
+        [
+          "Legislative assessment",
+          "https://politifact.com/truth-o-meter/promises/obameter/promise/382431/reduce-subsidies-to-private-student-lenders-and-pr/article/382434/"
+        ]
+      ]
+    },
+    {
+      "id": "trump-paid-leave",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Labor",
+      "title": "Guarantee six weeks of paid maternity leave",
+      "commitment": "2016 campaign: proposed six weeks of paid leave for new mothers without an employer benefit.",
+      "deadline": "First term",
+      "status": "Partially fulfilled",
+      "result": "Congress enacted paid parental leave for eligible federal employees, but no nationwide paid maternity leave benefit was established.",
+      "sources": [
+        [
+          "Campaign and assessment",
+          "https://politifact.com/truth-o-meter/promises/trumpometer/promise/386369/guarantee-6-week-paid-leave/article/386375/"
+        ]
+      ]
+    },
+    {
+      "id": "trump-infrastructure",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Infrastructure",
+      "title": "Invest $550 billion in infrastructure",
+      "commitment": "2016 campaign: proposed infrastructure investment and a dedicated fund.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "The proposed comprehensive infrastructure plan and investment fund did not become law by January 2021.",
+      "sources": [
+        [
+          "Outcome assessment",
+          "https://politifact.com/truth-o-meter/promises/trumpometer/promise/386170/invest-550-billion-infrastructure-and-create-infra/article/386176/"
+        ]
+      ]
+    },
+    {
+      "id": "trump-term-limits",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Government reform",
+      "title": "Propose constitutional congressional term limits",
+      "commitment": "2016 voter contract: promised a constitutional amendment imposing term limits on members of Congress.",
+      "deadline": "First 100 days",
+      "status": "Not fulfilled",
+      "result": "The administration did not advance the promised amendment in its first term. Changing the Constitution requires congressional and state action.",
+      "sources": [
+        [
+          "Voter contract",
+          "https://rollcall.com/factbase/trump/transcript/donald-trump-position-paper-contract-the-american-voter-2016/"
+        ],
+        [
+          "2020 assessment",
+          "https://www.washingtonpost.com/politics/trump-delivered-on-some-big-2016-promises-but-others-unmet/2020/08/23/2427b114-e536-11ea-bf44-0d31c85838a5_story.html"
+        ]
+      ]
+    },
+    {
+      "id": "trump-lobbying",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Government reform",
+      "title": "Impose a five-year post-government lobbying ban",
+      "commitment": "2016 voter contract: proposed a five-year restriction covering White House and congressional officials.",
+      "deadline": "First term",
+      "status": "Partially fulfilled",
+      "result": "An executive order imposed narrower restrictions for some executive appointees, excluded Congress, and was revoked at the end of the term.",
+      "sources": [
+        [
+          "Voter contract",
+          "https://rollcall.com/factbase/trump/transcript/donald-trump-position-paper-contract-the-american-voter-2016/"
+        ],
+        [
+          "Restriction assessment",
+          "https://politifact.com/truth-o-meter/promises/trumpometer/promise/386676/enact-5-year-ban-white-house-and-congressional-off/article/386680/"
+        ],
+        [
+          "Revocation",
+          "https://www.washingtonpost.com/politics/trump-lobbying-executive-order/2021/01/20/4a2afd16-5ae9-11eb-a976-bad6431e03e2_story.html"
+        ]
+      ]
+    },
+    {
+      "id": "trump-china-currency",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Trade",
+      "title": "Designate China a currency manipulator",
+      "commitment": "2016 campaign: promised to direct Treasury to designate China a currency manipulator on day one.",
+      "deadline": "Day one",
+      "status": "Partially fulfilled",
+      "result": "Treasury applied the designation in August 2019, well after the pledged date, then removed it in January 2020.",
+      "sources": [
+        [
+          "Promise and outcome",
+          "https://politifact.com/truth-o-meter/promises/trumpometer/promise/386539/declare-china-currency-manipulator/article/386543/"
+        ]
+      ]
+    },
+    {
+      "id": "trump-veterans-choice",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Healthcare",
+      "title": "Expand veterans' health care options",
+      "commitment": "2016 campaign: proposed greater access to private providers for eligible veterans.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The 2018 VA MISSION Act broadened community-care arrangements and consolidated previous programs.",
+      "sources": [
+        [
+          "Promise assessment",
+          "https://politifact.com/truth-o-meter/promises/trumpometer/promise/386423/increase-veterans-health-care/article/386427/"
+        ]
+      ]
+    },
+    {
+      "id": "trump-travel-ban",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Immigration",
+      "title": "Restrict entry of Muslims into the United States",
+      "commitment": "2015–16 campaign: initially pledged a broad religiously defined entry ban.",
+      "deadline": "First term",
+      "status": "Partially fulfilled",
+      "result": "The administration ultimately implemented restrictions based on specified nationalities. The Supreme Court upheld a revised version, which was narrower than the original pledge.",
+      "sources": [
+        [
+          "Promise and legal outcome",
+          "https://politifact.com/truth-o-meter/promises/trumpometer/promise/386465/establish-ban-muslims-entering-us/article/386469/"
+        ]
+      ]
+    },
+    {
+      "id": "trump-daca",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Immigration",
+      "title": "End Obama-era immigration executive actions",
+      "commitment": "2016 campaign: promised to rescind the Obama administration's deferred-action immigration policies.",
+      "deadline": "First term",
+      "status": "Partially fulfilled",
+      "result": "The administration ended DAPA, but the Supreme Court rejected its initial DACA rescission process and DACA remained in place at the end of the term.",
+      "sources": [
+        [
+          "Promise assessment",
+          "https://politifact.com/truth-o-meter/promises/trumpometer/promise/386681/terminate-barack-obamas-immigration-executive-orde/article/386689/"
+        ],
+        [
+          "Supreme Court ruling",
+          "https://www.supremecourt.gov/opinions/19pdf/18-587_5ifl.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "trump-regulations",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Government reform",
+      "title": "Require two deregulatory actions for each new regulation",
+      "commitment": "2016 transition: promised a two-for-one regulatory policy.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "Executive Order 13771 established the policy in January 2017; the count and costs of actual rules are separate questions.",
+      "sources": [
+        [
+          "Order and pledge",
+          "https://politifact.com/truth-o-meter/promises/trumpometer/promise/386199/slash-federal-regulations/article/386201/"
+        ]
+      ]
+    },
+    {
+      "id": "trump-iran-renegotiate",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2017–2021",
+      "topic": "Foreign policy",
+      "title": "Renegotiate the Iran nuclear agreement",
+      "commitment": "2016 campaign: proposed securing a different and stronger nuclear deal with Iran.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "The U.S. left the existing agreement and reimposed sanctions in 2018, but no replacement nuclear agreement was concluded during the term.",
+      "sources": [
+        [
+          "Promise and outcome",
+          "https://politifact.com/article/2025/jun/18/Iran-nuclear-deal-Obama-Trump-Israel/"
+        ],
+        [
+          "CRS withdrawal review",
+          "https://www.everycrsreport.com/files/20180509_R44942_32fa286bdd186559c215d8df080d812246b6480b.html"
+        ]
+      ]
+    },
+    {
+      "id": "biden-paid-leave",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Labor",
+      "title": "Guarantee 12 weeks of paid family and medical leave",
+      "commitment": "2020 campaign: proposed a nationwide paid family and medical leave benefit.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "Congress did not enact a nationwide 12-week paid leave guarantee during Biden's term.",
+      "sources": [
+        [
+          "Commitment and outcome",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387302/guarantee-12-weeks-paid-family-and-medical-leave/article/387306/"
+        ]
+      ]
+    },
+    {
+      "id": "biden-sick-leave",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Labor",
+      "title": "Guarantee seven paid sick days",
+      "commitment": "2020 campaign: promised at least seven days of paid sick leave for workers.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "No universal federal seven-day paid sick leave requirement became law.",
+      "sources": [
+        [
+          "Commitment and outcome",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387307/guarantee-7-days-paid-sick-leave/article/387310/"
+        ]
+      ]
+    },
+    {
+      "id": "biden-drug-negotiation",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Healthcare",
+      "title": "Authorize Medicare drug-price negotiation",
+      "commitment": "2020 campaign: sought to remove federal restrictions on Medicare directly negotiating drug prices.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The Inflation Reduction Act granted negotiation authority for selected Medicare-covered medicines. The first negotiated prices were scheduled for 2026.",
+      "sources": [
+        [
+          "Commitment assessment",
+          "https://api.politifact.com/article/2025/jan/14/did-joe-biden-keep-these-99-promises-we-reviewed/"
+        ],
+        [
+          "CMS legislative record",
+          "https://www.cms.gov/newsroom/press-releases/commemorating-2nd-anniversary-biden-harris-lower-cost-prescription-drug-law"
+        ]
+      ]
+    },
+    {
+      "id": "biden-drug-costs",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Healthcare",
+      "title": "Reduce prescription drug prices by 60%",
+      "commitment": "2020 campaign: promised a 60% reduction in prescription drug prices.",
+      "deadline": "First term",
+      "status": "Partially fulfilled",
+      "result": "Medicare negotiation and other price protections were enacted, including a $35 monthly insulin cap under Medicare; a 60% general reduction across drugs was not delivered.",
+      "sources": [
+        [
+          "Promise assessment",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387113/lower-cost-prescription-drugs/article/387117/"
+        ],
+        [
+          "CMS legislative record",
+          "https://www.cms.gov/newsroom/press-releases/statements-cms-leadership-president-biden-signing-inflation-reduction-act-law"
+        ]
+      ]
+    },
+    {
+      "id": "biden-assault-weapons",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Public safety",
+      "title": "Ban manufacture and sale of specified assault weapons",
+      "commitment": "2020 campaign: proposed prohibiting the manufacture and sale of specified assault weapons and high-capacity magazines.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "Congress enacted a narrower bipartisan gun-safety law in 2022, but the promised new federal ban did not pass.",
+      "sources": [
+        [
+          "Commitment and outcome",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387320/ban-manufacture-and-sale-assault-weapons-and-high/article/387323/"
+        ]
+      ]
+    },
+    {
+      "id": "biden-voting-rights",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Civil rights",
+      "title": "Update the Voting Rights Act",
+      "commitment": "2020 campaign: promised to restore and strengthen federal protections against discriminatory voting rules.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "The proposed federal updates did not pass Congress during Biden's presidency.",
+      "sources": [
+        [
+          "Commitment and outcome",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/386986/update-voting-rights-act/article/386990/"
+        ]
+      ]
+    },
+    {
+      "id": "biden-roe",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Healthcare",
+      "title": "Codify Roe v. Wade protections",
+      "commitment": "2020 campaign: pledged to establish the protections of Roe in federal law.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "Biden supported legislative action after the Supreme Court overturned Roe, but Congress did not enact the proposed nationwide statutory protection.",
+      "sources": [
+        [
+          "Commitment and outcome",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387118/work-codify-roe-v-wade/article/387124/"
+        ]
+      ]
+    },
+    {
+      "id": "biden-marijuana",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Justice",
+      "title": "Decriminalize marijuana federally",
+      "commitment": "2020 campaign: pledged federal marijuana decriminalization and relief for past possession convictions.",
+      "deadline": "First term",
+      "status": "Partially fulfilled",
+      "result": "Biden issued federal simple-possession pardons and began a rescheduling process, but federal decriminalization was not enacted.",
+      "sources": [
+        [
+          "Promise and outcome",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/386963/decriminalize-marijuana/"
+        ]
+      ]
+    },
+    {
+      "id": "biden-childcare-tax",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Taxes",
+      "title": "Provide child-care tax credits up to $8,000",
+      "commitment": "2020 campaign: proposed an expanded tax credit for qualifying child-care costs.",
+      "deadline": "First term",
+      "status": "Partially fulfilled",
+      "result": "The American Rescue Plan increased the maximum credit for qualifying families for tax year 2021, but the expansion expired after one year.",
+      "sources": [
+        [
+          "Promise and outcome",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387207/offer-8000-tax-credit-child-care/article/387211/"
+        ]
+      ]
+    },
+    {
+      "id": "biden-citizenship",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Immigration",
+      "title": "Create a pathway to citizenship for approximately 11 million people",
+      "commitment": "2020 campaign: promised qualifying undocumented immigrants a route to citizenship.",
+      "deadline": "First term",
+      "status": "Not fulfilled",
+      "result": "Biden proposed comprehensive legislation at the beginning of his term, but Congress did not enact it.",
+      "sources": [
+        [
+          "Promise and outcome",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387335/create-pathway-citizenship-nearly-11-million-peopl/article/387340/"
+        ]
+      ]
+    },
+    {
+      "id": "biden-broadband",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Infrastructure",
+      "title": "Extend broadband access to every American",
+      "commitment": "2020 campaign: proposed universal high-speed broadband access.",
+      "deadline": "First term",
+      "status": "Partially fulfilled",
+      "result": "Congress funded major network expansion and affordability efforts. Universal service was not achieved by the end of Biden's term.",
+      "sources": [
+        [
+          "Promise and outcome",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387247/expand-broadband-or-wireless-broadband-5g-every-am/article/387253/"
+        ]
+      ]
+    },
+    {
+      "id": "biden-afghanistan",
+      "person": "Joe Biden",
+      "party": "Democrat",
+      "term": "2021–2025",
+      "topic": "Foreign policy",
+      "title": "End the U.S. military deployment in Afghanistan",
+      "commitment": "2020 campaign: committed to withdrawing U.S. troops and ending the Afghanistan war.",
+      "deadline": "First term",
+      "status": "Fulfilled",
+      "result": "The U.S. completed its military withdrawal in August 2021. This assesses the withdrawal itself, not the broader consequences or the continuing situation in Afghanistan.",
+      "sources": [
+        [
+          "Campaign commitment",
+          "https://politifact.com/truth-o-meter/promises/biden-promise-tracker/promise/387054/end-wars-afghanistan-and-middle-east/article/387057/"
+        ],
+        [
+          "Withdrawal decision",
+          "https://www.govinfo.gov/content/pkg/DCPD-202100313/pdf/DCPD-202100313.pdf#page=2"
+        ]
+      ]
+    },
+    {
+      "id": "trump2-energy-halving",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Environment",
+      "title": "Cut energy prices in half in the first year",
+      "commitment": "2024 campaign: pledged a 50% reduction in energy costs within one year of taking office.",
+      "deadline": "First year",
+      "status": "Not fulfilled",
+      "result": "By the first anniversary gasoline and fuel oil had fallen by less than half, while electricity and natural gas prices were higher. The stated first-year target was missed.",
+      "sources": [
+        [
+          "First-year outcome",
+          "https://api.politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/1684/lower-energy-costs-within-the-first-year-by-50/article/3224/"
+        ]
+      ],
+      "evidence_date": "2026-01-20"
+    },
+    {
+      "id": "trump2-grocery-prices",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Consumer finance",
+      "title": "Bring grocery prices down",
+      "commitment": "2024 campaign: promised to rapidly reduce consumer prices, including groceries.",
+      "deadline": "Current term",
+      "status": "Not fulfilled",
+      "result": "Average grocery prices rose between January 2025 and July 2026. The November 2026 food-at-home CPI was 3.1% above November 2025, and increased 0.6% that month. Slower inflation is not the same as falling prices.",
+      "sources": [
+        [
+          "Campaign context",
+          "https://www.factcheck.org/2025/04/tracking-trumps-promises-at-the-100-day-mark/"
+        ],
+        [
+          "BLS November 2026 release",
+          "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+        ],
+        [
+          "September price comparison",
+          "https://www.factcheck.org/2026/09/factchecking-trumps-midterm-convention-speech/"
+        ]
+      ],
+      "evidence_date": "2026-12-10"
+    },
+    {
+      "id": "trump2-ukraine-24h",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Foreign policy",
+      "title": "End the Russia–Ukraine war within 24 hours",
+      "commitment": "2024 campaign: repeatedly claimed he could end the war within 24 hours of taking office.",
+      "deadline": "First 24 hours",
+      "status": "Not fulfilled",
+      "result": "The deadline passed without a ceasefire agreement. Reuters reported continuing diplomatic efforts in December 2026.",
+      "sources": [
+        [
+          "First-day assessment",
+          "https://politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/387480/end-the-russia-ukraine-war-within-24-hours/article/387483/"
+        ],
+        [
+          "December 2026 negotiations",
+          "https://www.reuters.com/world/europe/trump-urges-zelenskiy-go-moscow-peace-negotiations-ft-reports-2026-12-12/"
+        ]
+      ],
+      "evidence_date": "2026-12-12"
+    },
+    {
+      "id": "trump2-ivf",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Healthcare",
+      "title": "Cover the cost of IVF treatment",
+      "commitment": "2024 campaign: promised that government or insurers would cover the cost of in vitro fertilization.",
+      "deadline": "Current term",
+      "status": "Partially fulfilled",
+      "result": "An executive initiative and fertility-drug discount arrangements were announced, but universal no-cost IVF coverage had not been established in the latest cited assessment.",
+      "sources": [
+        [
+          "Campaign promise",
+          "https://www.ap.org/news-highlights/elections/2024/trump-calls-for-universal-coverage-of-ivf-treatment-with-no-specifics-on-how-his-plan-would-work/"
+        ],
+        [
+          "Drug pricing arrangement",
+          "https://apnews.com/article/2c168dcc0ec7250db16b0a671aea9db8"
+        ],
+        [
+          "May 2026 coverage assessment",
+          "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/05/21/trump-promised-no-cost-ivf-treatment-for-all-thats-still-a-long-way-off/"
+        ],
+        [
+          "Medical society policy analysis",
+          "https://prod.asrm.org/advocacy-and-policy/fact-sheets-and-one-pagers/evaluating-the-trump-administrations-initiative-on-ivf/"
+        ]
+      ],
+      "evidence_date": "2026-05-21"
+    },
+    {
+      "id": "trump2-petroleum-reserve",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Environment",
+      "title": "Immediately refill the Strategic Petroleum Reserve",
+      "commitment": "2025 inaugural address: promised to replenish the emergency oil reserve.",
+      "deadline": "Immediate",
+      "status": "Not fulfilled",
+      "result": "The reserve was not filled. EIA reported 263.1 million barrels for the week ending December 11, 2026, down from 415.4 million in February; emergency releases contributed to the decline.",
+      "sources": [
+        [
+          "Commitment and September assessment",
+          "https://politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/387687/fill-up-the-strategic-petroleum-reserve-immediatel/article/397404/"
+        ],
+        [
+          "Energy Department release",
+          "https://www.energy.gov/articles/united-states-energy-department-continues-execution-strategic-reserve-release-commitments"
+        ],
+        [
+          "EIA weekly reserve data",
+          "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=WCSSTUS1"
+        ]
+      ],
+      "evidence_date": "2026-12-16"
+    },
+    {
+      "id": "trump2-tiktok",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Technology",
+      "title": "Keep TikTok available in the United States",
+      "commitment": "2024 campaign: committed to preserving access to TikTok.",
+      "deadline": "Current term",
+      "status": "Fulfilled",
+      "result": "A U.S. joint venture was finalized in January 2026, allowing the service to continue operating in the United States.",
+      "sources": [
+        [
+          "Promise and deal",
+          "https://politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/387695/save-tiktok/article/387704/"
+        ],
+        [
+          "Independent reporting",
+          "https://apnews.com/article/c9746abf780881ac8f62013356522fec"
+        ]
+      ],
+      "evidence_date": "2026-01-30"
+    },
+    {
+      "id": "trump2-revolving-door",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Government reform",
+      "title": "Ban regulators from joining companies they regulated",
+      "commitment": "2023 campaign: promised to bar federal officials from working for companies they oversaw.",
+      "deadline": "Current term",
+      "status": "Not fulfilled",
+      "result": "A February 2026 assessment found no new comprehensive prohibition; the administration had also removed ethics restrictions imposed by its predecessor.",
+      "sources": [
+        [
+          "Promise and outcome",
+          "https://politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/387656/ban-federal-workers-from-taking-jobs-at-companies/article/387659/"
+        ],
+        [
+          "CRS ethics overview",
+          "https://www.everycrsreport.com/files/2025-04-28_R44974_5127e6ed767ad19e0148e889b2ae4a93f6efe3da.pdf#page=13"
+        ]
+      ],
+      "evidence_date": "2026-02-17"
+    },
+    {
+      "id": "trump2-ev-goals",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Environment",
+      "title": "Revoke federal electric vehicle sales goals",
+      "commitment": "2024 campaign: promised to reverse the previous administration's EV sales targets.",
+      "deadline": "Day one",
+      "status": "Fulfilled",
+      "result": "A day-one executive order reversed Biden's nonbinding EV sales goal and directed reconsideration of related measures. This is distinct from all vehicle emissions rules.",
+      "sources": [
+        [
+          "Promise and action",
+          "https://politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/387670/eliminate-federal-goals-for-electric-cars/article/387673/"
+        ],
+        [
+          "Executive order text",
+          "https://www.govinfo.gov/content/pkg/DCPD-202500121/pdf/DCPD-202500121.pdf"
+        ]
+      ],
+      "evidence_date": "2025-01-20"
+    },
+    {
+      "id": "trump2-civil-service",
+      "person": "Donald Trump",
+      "party": "Republican",
+      "term": "2025–present",
+      "topic": "Government reform",
+      "title": "Expand presidential authority to remove federal staff",
+      "commitment": "2024 campaign: committed to reducing civil-service protections for designated policy-related roles.",
+      "deadline": "Current term",
+      "status": "Fulfilled",
+      "result": "A February 2026 civil-service rule expanded the administration's ability to remove employees in designated policy-influencing roles. This grades the rule, not its effects or the merits of the policy.",
+      "sources": [
+        [
+          "Promise and rule",
+          "https://politifact.com/truth-o-meter/promises/maga-meter-tracking-donald-trumps-2024-promises/promise/387628/empower-the-president-to-remove-rogue-bureaucrats/article/387633/"
+        ],
+        [
+          "Reuters report",
+          "https://www.reuters.com/world/trump-expand-his-control-over-federal-workers-2026-02-05/"
+        ]
+      ],
+      "evidence_date": "2026-02-19"
     }
   ],
   "policy": [
@@ -1017,5 +2268,120 @@
     }
   ],
   "promise_reviewed": "2026-12-16",
-  "promise_methodology": "Assessments concern specific measurable commitments and documented outcomes; a law's passage is not proof of its effectiveness. Historical assessments are tied to the indicated period. Current-term records show the most recent cited evidence, not a prediction or comprehensive political score. Selected archive, not a representative sample. All parties use the same criteria. Not fulfilled includes commitments not yet delivered as of the latest cited evidence, even when the current term is ongoing; it is not a prediction that they will never be fulfilled. Do not use a Pending category."
+  "promise_methodology": "Assessments concern specific measurable commitments and documented outcomes; a law's passage is not proof of its effectiveness. Historical assessments are tied to the indicated period. Current-term records show the most recent cited evidence, not a prediction or comprehensive political score. Selected archive, not a representative sample. All parties use the same criteria. Not fulfilled includes commitments not yet delivered as of the latest cited evidence, even when the current term is ongoing; it is not a prediction that they will never be fulfilled. Do not use a Pending category.",
+  "promise_comparisons": [
+    {
+      "id": "family-leave",
+      "title": "Family and parental leave",
+      "description": "The commitments differ in eligibility and whether leave is paid. The distinction matters when comparing the outcomes.",
+      "ids": [
+        "clinton-fmla",
+        "trump-paid-leave",
+        "biden-paid-leave"
+      ]
+    },
+    {
+      "id": "health-insurance",
+      "title": "Health insurance reform",
+      "description": "Three efforts to restructure coverage, with different approaches and legislative requirements.",
+      "ids": [
+        "clinton-health-reform",
+        "obama-public-option",
+        "biden-public-option"
+      ]
+    },
+    {
+      "id": "infrastructure",
+      "title": "Infrastructure investment",
+      "description": "Two administrations promised major investments. The ratings assess enactment, not project completion or economic effects.",
+      "ids": [
+        "trump-infrastructure",
+        "biden-infrastructure"
+      ]
+    },
+    {
+      "id": "immigration",
+      "title": "Immigration reform",
+      "description": "Repeated commitments to comprehensive legislation or a citizenship pathway; the timing and scope of each pledge differ.",
+      "ids": [
+        "bush-immigration",
+        "obama-immigration-first-year",
+        "biden-citizenship"
+      ]
+    },
+    {
+      "id": "minimum-wage",
+      "title": "Federal minimum wage",
+      "description": "Both proposed a higher federal wage floor, at different levels and in different economic circumstances.",
+      "ids": [
+        "obama-minimum-wage",
+        "biden-minimum-wage"
+      ]
+    },
+    {
+      "id": "drug-prices",
+      "title": "Medicare and prescription drugs",
+      "description": "Expanding drug coverage, authorizing negotiation and reducing prices are distinct goals. We assess each specific commitment.",
+      "ids": [
+        "bush-medicare-drugs",
+        "biden-drug-negotiation",
+        "biden-drug-costs"
+      ]
+    },
+    {
+      "id": "tax-rates",
+      "title": "Corporate income tax",
+      "description": "The presidents proposed opposite directions for the statutory corporate rate. The alternative minimum tax is not the headline corporate rate.",
+      "ids": [
+        "trump-corporate-tax",
+        "biden-corporate-tax"
+      ]
+    },
+    {
+      "id": "fiscal-promises",
+      "title": "Federal debt and budget",
+      "description": "A balanced annual budget differs from eliminating accumulated federal debt. These are fiscal commitments, not a like-for-like performance ranking.",
+      "ids": [
+        "clinton-balanced-budget",
+        "trump-debt"
+      ]
+    },
+    {
+      "id": "climate",
+      "title": "The Paris climate agreement",
+      "description": "The same international agreement: withdrawal, reentry, and renewed withdrawal. These ratings assess the specific action, not the climate impact.",
+      "ids": [
+        "trump-paris",
+        "biden-paris",
+        "trump2-paris"
+      ]
+    },
+    {
+      "id": "consumer-credit",
+      "title": "Credit card protections",
+      "description": "Separate approaches to household credit costs: consumer protections and a proposed interest-rate ceiling.",
+      "ids": [
+        "obama-credit-cards",
+        "trump2-credit-card"
+      ]
+    },
+    {
+      "id": "firearms",
+      "title": "Federal assault weapons restrictions",
+      "description": "Proposals separated by three decades; the 1994 federal restrictions expired in 2004.",
+      "ids": [
+        "clinton-assault-ban",
+        "biden-assault-weapons"
+      ]
+    },
+    {
+      "id": "ethics",
+      "title": "Washington's revolving door",
+      "description": "Similar ethics goals, but the first-term lobbying restriction and second-term regulator employment pledge have different scopes.",
+      "ids": [
+        "trump-lobbying",
+        "trump2-revolving-door"
+      ]
+    }
+  ]
 }
