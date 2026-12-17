@@ -240,7 +240,15 @@ function renderDominantHeadline(show){
   if(/\b(?:local|preview|recap|explainer|what to know|could|might|prediction)\b/i.test(h))n-=25;
   return n;
  };
- const candidates=pool.filter(a=>shortHeadline(a.title)&&Number.isFinite(impact(a))).sort((a,b)=>(leadScore(b)+impact(b))-(leadScore(a)+impact(a))).slice(0,100);
+ // Prefer the approved short headline; a feed refresh must not hide this block
+ // merely because publishers have used longer titles. Fallbacks use complete
+ // publisher headlines, not generated fragments, and retain the same impact,
+ // freshness and source requirements. Prefer compact full titles before longer ones.
+ const eligible=pool.filter(a=>Number.isFinite(impact(a)));
+ const compact=a=>a.title.trim().split(/\s+/).length<=10&&a.title.trim().length<=80;
+ const moderate=a=>a.title.trim().split(/\s+/).length<=14&&a.title.trim().length<=110;
+ const tiers=[eligible.filter(a=>shortHeadline(a.title)),eligible.filter(compact),eligible.filter(moderate),eligible];
+ const candidates=(tiers.find(t=>t.length)||[]).sort((a,b)=>(leadScore(b)+impact(b))-(leadScore(a)+impact(a))).slice(0,100);
  let best=null;
  for(const a of candidates){
   const sources=new Set([publisherKey(a)]),fresh=new Set();
@@ -249,7 +257,7 @@ function renderDominantHeadline(show){
   if(!best||score>best.score||(score===best.score&&time(a)>time(best.a)))best={a,score};
  }
  if(!best)return;
- const link=document.querySelector("#dominant-link");link.href=best.a.link;link.textContent=shortHeadline(best.a.title);link.title=best.a.title;featuredStory=best.a;
+ const link=document.querySelector("#dominant-link");link.href=best.a.link;link.textContent=shortHeadline(best.a.title)||best.a.title.trim();link.title=best.a.title;featuredStory=best.a;
  document.querySelector("#dominant-source").textContent=best.a.source;
  el.hidden=false;
  fitDominantHeadline();
