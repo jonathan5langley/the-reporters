@@ -1,0 +1,12 @@
+{
+  "compensation": {
+    "salary": 174000,
+    "salary_year": 2026,
+    "weekly_median": 1232,
+    "weekly_date": "2026-07-01",
+    "salary_source": "https://www.senate.gov/senators/SenateSalariesSince1789.htm",
+    "earnings_source": "https://fred.stlouisfed.org/series/LEU0252881500Q",
+    "checked": "2026-12-16"
+  },
+  "directory": null
+}
