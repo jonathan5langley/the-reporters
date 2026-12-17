@@ -2,7 +2,7 @@ name: Phase B Treasury boundary verification
 on:
   push:
     branches: ['audit/phase-b-treasury-20261217-383054b']
-    paths: ['.github/workflows/phase-b-treasury-audit.yml']
+    paths: ['.github/workflows/phase-b-treasury-audit.yml', 'scripts/refresh_historical_debt.py']
 permissions:
   contents: read
 jobs:
