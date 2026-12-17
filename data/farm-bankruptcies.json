@@ -1,0 +1,209 @@
+{
+  "annual": [
+    {
+      "year": 1987,
+      "filings": 6064,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 1988,
+      "filings": 2025,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 1989,
+      "filings": 1433,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 1990,
+      "filings": 1336,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 1991,
+      "filings": 1479,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 1992,
+      "filings": 1596,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 1993,
+      "filings": 1235,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 1994,
+      "filings": 891,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 1995,
+      "filings": 924,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 1996,
+      "filings": 1081,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 1997,
+      "filings": 946,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 1998,
+      "filings": 807,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 1999,
+      "filings": 833,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 2000,
+      "filings": 405,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 2001,
+      "filings": 382,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 2002,
+      "filings": 482,
+      "source": "https://www.ers.usda.gov/media/8167/aib-788.pdf"
+    },
+    {
+      "year": 2003,
+      "filings": 710,
+      "source": "https://github.com/rdinter/historical-bankruptcies/blob/master/0-data/uscourts/historical_bankruptcies.csv"
+    },
+    {
+      "year": 2004,
+      "filings": 108,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2004/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2005,
+      "filings": 378,
+      "source": "https://github.com/rdinter/historical-bankruptcies/blob/master/0-data/uscourts/historical_bankruptcies.csv"
+    },
+    {
+      "year": 2006,
+      "filings": 354,
+      "source": "https://github.com/rdinter/historical-bankruptcies/blob/master/0-data/uscourts/historical_bankruptcies.csv"
+    },
+    {
+      "year": 2007,
+      "filings": 376,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2007/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2008,
+      "filings": 345,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2008/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2009,
+      "filings": 544,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2009/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2010,
+      "filings": 723,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2010/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2011,
+      "filings": 637,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2011/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2012,
+      "filings": 512,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2012/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2013,
+      "filings": 395,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2013/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2014,
+      "filings": 361,
+      "source": "https://www.uscourts.gov/data-news/judiciary-news/2017/01/25/bankruptcy-filings-fall-59-reach-lowest-level-2006"
+    },
+    {
+      "year": 2015,
+      "filings": 407,
+      "source": "https://www.uscourts.gov/data-news/judiciary-news/2017/01/25/bankruptcy-filings-fall-59-reach-lowest-level-2006"
+    },
+    {
+      "year": 2016,
+      "filings": 461,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2016/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2017,
+      "filings": 501,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2017/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2018,
+      "filings": 498,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2018/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2019,
+      "filings": 599,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2019/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2020,
+      "filings": 560,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2020/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2021,
+      "filings": 276,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2021/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2022,
+      "filings": 169,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2022/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2023,
+      "filings": 139,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2023/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2024,
+      "filings": 216,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2024/12/31/bankruptcy-filings/f-2"
+    },
+    {
+      "year": 2025,
+      "filings": 315,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2025/12/31/bankruptcy-filings/f-2"
+    }
+  ],
+  "rolling": {
+    "date": "2026-09-30",
+    "filings": 361,
+    "source": "https://www.uscourts.gov/sites/default/files/document/bf_f2_0930.2026.pdf",
+    "previous": {
+      "date": "2025-09-30",
+      "filings": 293,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2025/09/30/bankruptcy-filings/f-2"
+    }
+  }
+}
