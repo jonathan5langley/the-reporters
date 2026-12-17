@@ -1,0 +1,573 @@
+{
+  "source": "https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/",
+  "currency": "USD",
+  "record_date": "2026-09-30",
+  "last_successful_update": "2026-12-17T21:14:38.641879+00:00",
+  "stale_after_calendar_days": 400,
+  "start_boundary": "1976-06-30",
+  "end_boundary": "2026-09-30",
+  "period_count": 50,
+  "methodology": "Nominal gross federal debt changes across 50 successive calendar-year-labeled official fiscal closing boundaries, assigned to the president in office at each closing boundary. Treasury changed its fiscal year from June 30 to September 30 in 1976\u201377; the last published boundary in each year is used and actual dates (including end-of-month business-day observations) are retained (a transition interval may be longer than 12 months). No interpolation. Presidential transition years are not split; attribution is not causation. Congress, inherited budgets, economic conditions and prior policies affect debt. Not deficits or inflation-adjusted amounts. Partial administrations are included only for observed fiscal years.",
+  "annual": [
+    {
+      "fiscal_year": 1977,
+      "president": "Jimmy Carter",
+      "party": "Democratic",
+      "opening_debt": "620433000000.00",
+      "closing_debt": "698840000000.00",
+      "opening_record_date": "1976-06-30",
+      "closing_record_date": "1977-09-30",
+      "change": "78407000000.00"
+    },
+    {
+      "fiscal_year": 1978,
+      "president": "Jimmy Carter",
+      "party": "Democratic",
+      "opening_debt": "698840000000.00",
+      "closing_debt": "771544000000.00",
+      "opening_record_date": "1977-09-30",
+      "closing_record_date": "1978-09-30",
+      "change": "72704000000.00"
+    },
+    {
+      "fiscal_year": 1979,
+      "president": "Jimmy Carter",
+      "party": "Democratic",
+      "opening_debt": "771544000000.00",
+      "closing_debt": "826519000000.00",
+      "opening_record_date": "1978-09-30",
+      "closing_record_date": "1979-09-30",
+      "change": "54975000000.00"
+    },
+    {
+      "fiscal_year": 1980,
+      "president": "Jimmy Carter",
+      "party": "Democratic",
+      "opening_debt": "826519000000.00",
+      "closing_debt": "907701000000.00",
+      "opening_record_date": "1979-09-30",
+      "closing_record_date": "1980-09-30",
+      "change": "81182000000.00"
+    },
+    {
+      "fiscal_year": 1981,
+      "president": "Ronald Reagan",
+      "party": "Republican",
+      "opening_debt": "907701000000.00",
+      "closing_debt": "997855000000.00",
+      "opening_record_date": "1980-09-30",
+      "closing_record_date": "1981-09-30",
+      "change": "90154000000.00"
+    },
+    {
+      "fiscal_year": 1982,
+      "president": "Ronald Reagan",
+      "party": "Republican",
+      "opening_debt": "997855000000.00",
+      "closing_debt": "1142034000000.00",
+      "opening_record_date": "1981-09-30",
+      "closing_record_date": "1982-09-30",
+      "change": "144179000000.00"
+    },
+    {
+      "fiscal_year": 1983,
+      "president": "Ronald Reagan",
+      "party": "Republican",
+      "opening_debt": "1142034000000.00",
+      "closing_debt": "1377210000000.00",
+      "opening_record_date": "1982-09-30",
+      "closing_record_date": "1983-09-30",
+      "change": "235176000000.00"
+    },
+    {
+      "fiscal_year": 1984,
+      "president": "Ronald Reagan",
+      "party": "Republican",
+      "opening_debt": "1377210000000.00",
+      "closing_debt": "1572266000000.00",
+      "opening_record_date": "1983-09-30",
+      "closing_record_date": "1984-09-30",
+      "change": "195056000000.00"
+    },
+    {
+      "fiscal_year": 1985,
+      "president": "Ronald Reagan",
+      "party": "Republican",
+      "opening_debt": "1572266000000.00",
+      "closing_debt": "1823103000000.00",
+      "opening_record_date": "1984-09-30",
+      "closing_record_date": "1985-09-30",
+      "change": "250837000000.00"
+    },
+    {
+      "fiscal_year": 1986,
+      "president": "Ronald Reagan",
+      "party": "Republican",
+      "opening_debt": "1823103000000.00",
+      "closing_debt": "2125302616658.42",
+      "opening_record_date": "1985-09-30",
+      "closing_record_date": "1986-09-30",
+      "change": "302199616658.42"
+    },
+    {
+      "fiscal_year": 1987,
+      "president": "Ronald Reagan",
+      "party": "Republican",
+      "opening_debt": "2125302616658.42",
+      "closing_debt": "2350276890953.00",
+      "opening_record_date": "1986-09-30",
+      "closing_record_date": "1987-09-30",
+      "change": "224974274294.58"
+    },
+    {
+      "fiscal_year": 1988,
+      "president": "Ronald Reagan",
+      "party": "Republican",
+      "opening_debt": "2350276890953.00",
+      "closing_debt": "2602337712041.16",
+      "opening_record_date": "1987-09-30",
+      "closing_record_date": "1988-09-30",
+      "change": "252060821088.16"
+    },
+    {
+      "fiscal_year": 1989,
+      "president": "George H. W. Bush",
+      "party": "Republican",
+      "opening_debt": "2602337712041.16",
+      "closing_debt": "2857430960187.32",
+      "opening_record_date": "1988-09-30",
+      "closing_record_date": "1989-09-29",
+      "change": "255093248146.16"
+    },
+    {
+      "fiscal_year": 1990,
+      "president": "George H. W. Bush",
+      "party": "Republican",
+      "opening_debt": "2857430960187.32",
+      "closing_debt": "3233313451777.25",
+      "opening_record_date": "1989-09-29",
+      "closing_record_date": "1990-09-28",
+      "change": "375882491589.93"
+    },
+    {
+      "fiscal_year": 1991,
+      "president": "George H. W. Bush",
+      "party": "Republican",
+      "opening_debt": "3233313451777.25",
+      "closing_debt": "3665303351697.03",
+      "opening_record_date": "1990-09-28",
+      "closing_record_date": "1991-09-30",
+      "change": "431989899919.78"
+    },
+    {
+      "fiscal_year": 1992,
+      "president": "George H. W. Bush",
+      "party": "Republican",
+      "opening_debt": "3665303351697.03",
+      "closing_debt": "4064620655521.66",
+      "opening_record_date": "1991-09-30",
+      "closing_record_date": "1992-09-30",
+      "change": "399317303824.63"
+    },
+    {
+      "fiscal_year": 1993,
+      "president": "Bill Clinton",
+      "party": "Democratic",
+      "opening_debt": "4064620655521.66",
+      "closing_debt": "4411488883139.38",
+      "opening_record_date": "1992-09-30",
+      "closing_record_date": "1993-09-30",
+      "change": "346868227617.72"
+    },
+    {
+      "fiscal_year": 1994,
+      "president": "Bill Clinton",
+      "party": "Democratic",
+      "opening_debt": "4411488883139.38",
+      "closing_debt": "4692749910013.32",
+      "opening_record_date": "1993-09-30",
+      "closing_record_date": "1994-09-30",
+      "change": "281261026873.94"
+    },
+    {
+      "fiscal_year": 1995,
+      "president": "Bill Clinton",
+      "party": "Democratic",
+      "opening_debt": "4692749910013.32",
+      "closing_debt": "4973982900709.39",
+      "opening_record_date": "1994-09-30",
+      "closing_record_date": "1995-09-29",
+      "change": "281232990696.07"
+    },
+    {
+      "fiscal_year": 1996,
+      "president": "Bill Clinton",
+      "party": "Democratic",
+      "opening_debt": "4973982900709.39",
+      "closing_debt": "5224810939135.73",
+      "opening_record_date": "1995-09-29",
+      "closing_record_date": "1996-09-30",
+      "change": "250828038426.34"
+    },
+    {
+      "fiscal_year": 1997,
+      "president": "Bill Clinton",
+      "party": "Democratic",
+      "opening_debt": "5224810939135.73",
+      "closing_debt": "5413146011397.34",
+      "opening_record_date": "1996-09-30",
+      "closing_record_date": "1997-09-30",
+      "change": "188335072261.61"
+    },
+    {
+      "fiscal_year": 1998,
+      "president": "Bill Clinton",
+      "party": "Democratic",
+      "opening_debt": "5413146011397.34",
+      "closing_debt": "5526193008897.62",
+      "opening_record_date": "1997-09-30",
+      "closing_record_date": "1998-09-30",
+      "change": "113046997500.28"
+    },
+    {
+      "fiscal_year": 1999,
+      "president": "Bill Clinton",
+      "party": "Democratic",
+      "opening_debt": "5526193008897.62",
+      "closing_debt": "5656270901615.43",
+      "opening_record_date": "1998-09-30",
+      "closing_record_date": "1999-09-30",
+      "change": "130077892717.81"
+    },
+    {
+      "fiscal_year": 2000,
+      "president": "Bill Clinton",
+      "party": "Democratic",
+      "opening_debt": "5656270901615.43",
+      "closing_debt": "5674178209886.86",
+      "opening_record_date": "1999-09-30",
+      "closing_record_date": "2000-09-30",
+      "change": "17907308271.43"
+    },
+    {
+      "fiscal_year": 2001,
+      "president": "George W. Bush",
+      "party": "Republican",
+      "opening_debt": "5674178209886.86",
+      "closing_debt": "5807463412200.06",
+      "opening_record_date": "2000-09-30",
+      "closing_record_date": "2001-09-30",
+      "change": "133285202313.20"
+    },
+    {
+      "fiscal_year": 2002,
+      "president": "George W. Bush",
+      "party": "Republican",
+      "opening_debt": "5807463412200.06",
+      "closing_debt": "6228235965597.16",
+      "opening_record_date": "2001-09-30",
+      "closing_record_date": "2002-09-30",
+      "change": "420772553397.10"
+    },
+    {
+      "fiscal_year": 2003,
+      "president": "George W. Bush",
+      "party": "Republican",
+      "opening_debt": "6228235965597.16",
+      "closing_debt": "6783231062743.62",
+      "opening_record_date": "2002-09-30",
+      "closing_record_date": "2003-09-30",
+      "change": "554995097146.46"
+    },
+    {
+      "fiscal_year": 2004,
+      "president": "George W. Bush",
+      "party": "Republican",
+      "opening_debt": "6783231062743.62",
+      "closing_debt": "7379052696330.32",
+      "opening_record_date": "2003-09-30",
+      "closing_record_date": "2004-09-30",
+      "change": "595821633586.70"
+    },
+    {
+      "fiscal_year": 2005,
+      "president": "George W. Bush",
+      "party": "Republican",
+      "opening_debt": "7379052696330.32",
+      "closing_debt": "7932709661723.50",
+      "opening_record_date": "2004-09-30",
+      "closing_record_date": "2005-09-30",
+      "change": "553656965393.18"
+    },
+    {
+      "fiscal_year": 2006,
+      "president": "George W. Bush",
+      "party": "Republican",
+      "opening_debt": "7932709661723.50",
+      "closing_debt": "8506973899215.23",
+      "opening_record_date": "2005-09-30",
+      "closing_record_date": "2006-09-30",
+      "change": "574264237491.73"
+    },
+    {
+      "fiscal_year": 2007,
+      "president": "George W. Bush",
+      "party": "Republican",
+      "opening_debt": "8506973899215.23",
+      "closing_debt": "9007653372262.48",
+      "opening_record_date": "2006-09-30",
+      "closing_record_date": "2007-09-30",
+      "change": "500679473047.25"
+    },
+    {
+      "fiscal_year": 2008,
+      "president": "George W. Bush",
+      "party": "Republican",
+      "opening_debt": "9007653372262.48",
+      "closing_debt": "10024724896912.49",
+      "opening_record_date": "2007-09-30",
+      "closing_record_date": "2008-09-30",
+      "change": "1017071524650.01"
+    },
+    {
+      "fiscal_year": 2009,
+      "president": "Barack Obama",
+      "party": "Democratic",
+      "opening_debt": "10024724896912.49",
+      "closing_debt": "11909829003511.75",
+      "opening_record_date": "2008-09-30",
+      "closing_record_date": "2009-09-30",
+      "change": "1885104106599.26"
+    },
+    {
+      "fiscal_year": 2010,
+      "president": "Barack Obama",
+      "party": "Democratic",
+      "opening_debt": "11909829003511.75",
+      "closing_debt": "13561623030891.79",
+      "opening_record_date": "2009-09-30",
+      "closing_record_date": "2010-09-30",
+      "change": "1651794027380.04"
+    },
+    {
+      "fiscal_year": 2011,
+      "president": "Barack Obama",
+      "party": "Democratic",
+      "opening_debt": "13561623030891.79",
+      "closing_debt": "14790340328557.15",
+      "opening_record_date": "2010-09-30",
+      "closing_record_date": "2011-09-30",
+      "change": "1228717297665.36"
+    },
+    {
+      "fiscal_year": 2012,
+      "president": "Barack Obama",
+      "party": "Democratic",
+      "opening_debt": "14790340328557.15",
+      "closing_debt": "16066241407385.89",
+      "opening_record_date": "2011-09-30",
+      "closing_record_date": "2012-09-30",
+      "change": "1275901078828.74"
+    },
+    {
+      "fiscal_year": 2013,
+      "president": "Barack Obama",
+      "party": "Democratic",
+      "opening_debt": "16066241407385.89",
+      "closing_debt": "16738183526697.32",
+      "opening_record_date": "2012-09-30",
+      "closing_record_date": "2013-09-30",
+      "change": "671942119311.43"
+    },
+    {
+      "fiscal_year": 2014,
+      "president": "Barack Obama",
+      "party": "Democratic",
+      "opening_debt": "16738183526697.32",
+      "closing_debt": "17824071380733.82",
+      "opening_record_date": "2013-09-30",
+      "closing_record_date": "2014-09-30",
+      "change": "1085887854036.50"
+    },
+    {
+      "fiscal_year": 2015,
+      "president": "Barack Obama",
+      "party": "Democratic",
+      "opening_debt": "17824071380733.82",
+      "closing_debt": "18150617666484.33",
+      "opening_record_date": "2014-09-30",
+      "closing_record_date": "2015-09-30",
+      "change": "326546285750.51"
+    },
+    {
+      "fiscal_year": 2016,
+      "president": "Barack Obama",
+      "party": "Democratic",
+      "opening_debt": "18150617666484.33",
+      "closing_debt": "19573444713936.79",
+      "opening_record_date": "2015-09-30",
+      "closing_record_date": "2016-09-30",
+      "change": "1422827047452.46"
+    },
+    {
+      "fiscal_year": 2017,
+      "president": "Donald Trump (first term)",
+      "party": "Republican",
+      "opening_debt": "19573444713936.79",
+      "closing_debt": "20244900016053.51",
+      "opening_record_date": "2016-09-30",
+      "closing_record_date": "2017-09-30",
+      "change": "671455302116.72"
+    },
+    {
+      "fiscal_year": 2018,
+      "president": "Donald Trump (first term)",
+      "party": "Republican",
+      "opening_debt": "20244900016053.51",
+      "closing_debt": "21516058183180.23",
+      "opening_record_date": "2017-09-30",
+      "closing_record_date": "2018-09-30",
+      "change": "1271158167126.72"
+    },
+    {
+      "fiscal_year": 2019,
+      "president": "Donald Trump (first term)",
+      "party": "Republican",
+      "opening_debt": "21516058183180.23",
+      "closing_debt": "22719401753433.78",
+      "opening_record_date": "2018-09-30",
+      "closing_record_date": "2019-09-30",
+      "change": "1203343570253.55"
+    },
+    {
+      "fiscal_year": 2020,
+      "president": "Donald Trump (first term)",
+      "party": "Republican",
+      "opening_debt": "22719401753433.78",
+      "closing_debt": "26945391194615.15",
+      "opening_record_date": "2019-09-30",
+      "closing_record_date": "2020-09-30",
+      "change": "4225989441181.37"
+    },
+    {
+      "fiscal_year": 2021,
+      "president": "Joe Biden",
+      "party": "Democratic",
+      "opening_debt": "26945391194615.15",
+      "closing_debt": "28428918570048.68",
+      "opening_record_date": "2020-09-30",
+      "closing_record_date": "2021-09-30",
+      "change": "1483527375433.53"
+    },
+    {
+      "fiscal_year": 2022,
+      "president": "Joe Biden",
+      "party": "Democratic",
+      "opening_debt": "28428918570048.68",
+      "closing_debt": "30928911613306.73",
+      "opening_record_date": "2021-09-30",
+      "closing_record_date": "2022-09-30",
+      "change": "2499993043258.05"
+    },
+    {
+      "fiscal_year": 2023,
+      "president": "Joe Biden",
+      "party": "Democratic",
+      "opening_debt": "30928911613306.73",
+      "closing_debt": "33167334044723.16",
+      "opening_record_date": "2022-09-30",
+      "closing_record_date": "2023-09-30",
+      "change": "2238422431416.43"
+    },
+    {
+      "fiscal_year": 2024,
+      "president": "Joe Biden",
+      "party": "Democratic",
+      "opening_debt": "33167334044723.16",
+      "closing_debt": "35464673929171.69",
+      "opening_record_date": "2023-09-30",
+      "closing_record_date": "2024-09-30",
+      "change": "2297339884448.53"
+    },
+    {
+      "fiscal_year": 2025,
+      "president": "Donald Trump (second term)",
+      "party": "Republican",
+      "opening_debt": "35464673929171.69",
+      "closing_debt": "37637553494935.61",
+      "opening_record_date": "2024-09-30",
+      "closing_record_date": "2025-09-30",
+      "change": "2172879565763.92"
+    },
+    {
+      "fiscal_year": 2026,
+      "president": "Donald Trump (second term)",
+      "party": "Republican",
+      "opening_debt": "37637553494935.61",
+      "closing_debt": "40171825101340.31",
+      "opening_record_date": "2025-09-30",
+      "closing_record_date": "2026-09-30",
+      "change": "2534271606404.70"
+    }
+  ],
+  "administrations": {
+    "Jimmy Carter": {
+      "party": "Democratic",
+      "first_fiscal_year": 1977,
+      "last_fiscal_year": 1980,
+      "change": "287268000000.00"
+    },
+    "Ronald Reagan": {
+      "party": "Republican",
+      "first_fiscal_year": 1981,
+      "last_fiscal_year": 1988,
+      "change": "1694636712041.16"
+    },
+    "George H. W. Bush": {
+      "party": "Republican",
+      "first_fiscal_year": 1989,
+      "last_fiscal_year": 1992,
+      "change": "1462282943480.50"
+    },
+    "Bill Clinton": {
+      "party": "Democratic",
+      "first_fiscal_year": 1993,
+      "last_fiscal_year": 2000,
+      "change": "1609557554365.20"
+    },
+    "George W. Bush": {
+      "party": "Republican",
+      "first_fiscal_year": 2001,
+      "last_fiscal_year": 2008,
+      "change": "4350546687025.63"
+    },
+    "Barack Obama": {
+      "party": "Democratic",
+      "first_fiscal_year": 2009,
+      "last_fiscal_year": 2016,
+      "change": "9548719817024.30"
+    },
+    "Donald Trump (first term)": {
+      "party": "Republican",
+      "first_fiscal_year": 2017,
+      "last_fiscal_year": 2020,
+      "change": "7371946480678.36"
+    },
+    "Joe Biden": {
+      "party": "Democratic",
+      "first_fiscal_year": 2021,
+      "last_fiscal_year": 2024,
+      "change": "8519282734556.54"
+    },
+    "Donald Trump (second term)": {
+      "party": "Republican",
+      "first_fiscal_year": 2025,
+      "last_fiscal_year": 2026,
+      "change": "4707151172168.62"
+    }
+  },
+  "parties": {
+    "Democratic": "19964828105946.04",
+    "Republican": "19586563995394.27"
+  }
+}
