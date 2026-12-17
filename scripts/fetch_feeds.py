@@ -1,5 +1,5 @@
 import json, hashlib, re, html
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
@@ -104,6 +104,26 @@ def image_from_article(url):
         pass
     return ""
 
+LOCAL_NEWS_MAX_AGE = timedelta(hours=24)
+
+def parse_local_publication(value):
+    # An update timestamp alone does not establish when an article was first published.
+    if not value:
+        return None
+    try:
+        dt = parsedate_to_datetime(value)
+    except (TypeError, ValueError, OverflowError):
+        try:
+            dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        except (AttributeError, TypeError, ValueError, OverflowError):
+            return None
+    if dt.tzinfo is None or dt.utcoffset() is None:
+        return None
+    return dt.astimezone(timezone.utc)
+
+def fresh_local_publication(dt, now):
+    return dt is not None and timedelta(0) <= now - dt < LOCAL_NEWS_MAX_AGE
+
 for feed in feeds:
     status = {"source": feed["name"], "category": feed["category"], "ok": False, "items": 0, "with_images": 0, "page_image_lookups": 0, "error": None}
     try:
@@ -114,12 +134,18 @@ for feed in feeds:
             raise ValueError(str(parsed.bozo_exception))
         status["items"] = len(parsed.entries)
         page_lookups = 0
-        for entry in parsed.entries[:(12 if feed["category"].startswith("Local:") else 35)]:
+        is_local = feed["category"].startswith("Local:")
+        local_added = 0
+        for entry in (parsed.entries if is_local else parsed.entries[:35]):
             title = (entry.get("title") or "").strip()
             link = (entry.get("link") or "").strip()
             if not title or not link:
                 continue
             category = feed["category"]
+            if is_local:
+                local_published = parse_local_publication(entry.get("published"))
+                if not fresh_local_publication(local_published, datetime.now(timezone.utc)):
+                    continue
             key = hashlib.sha256((re.sub(r"\W+", " ", title.lower()) + "|" + category).encode()).hexdigest()
             if key in seen:
                 continue
@@ -149,17 +175,30 @@ for feed in feeds:
                 except Exception:
                     published = ""
 
+            if is_local:
+                published = local_published.isoformat()
+
             articles.append({
                 "title": title, "link": link, "source": feed["name"],
                 "category": category, "summary": summary,
                 "image": image, "published": published
             })
+            if is_local:
+                local_added += 1
+                if local_added >= 12:
+                    break
+        if is_local:
+            status["fresh_items"] = local_added
         status["page_image_lookups"] = page_lookups
         status["ok"] = True
     except Exception as e:
         status["error"] = str(e)[:240]
     statuses.append(status)
 
+# Apply the cutoff at output time as well, in case collection took a long time.
+output_now = datetime.now(timezone.utc)
+articles = [a for a in articles if not a["category"].startswith("Local:")
+            or fresh_local_publication(parse_local_publication(a["published"]), output_now)]
 articles.sort(key=lambda a: a.get("published") or "", reverse=True)
 balanced = []
 category_counts = {}
