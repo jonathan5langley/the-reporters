@@ -12,7 +12,17 @@ const timeCache=new WeakMap();
 const time=a=>{if(!timeCache.has(a)){const t=Date.parse(a.published||"");timeCache.set(a,Number.isFinite(t)?t:0);}return timeCache.get(a);};
 function card(a,lead=false){if(a.image&&a.image.includes("reason-logo-featured-placeholder"))a={...a,image:""};return `<article class="${lead?"lead-card":"story-card"}"><div class="story-image ${a.image?"has-image":"no-image"}">${a.image?`<img loading="${lead?"eager":"lazy"}" decoding="async" referrerpolicy="no-referrer" ${lead?'fetchpriority="high"':""} src="${esc(a.image)}" alt="">`:`<div class="image-placeholder"><span>THE REPORTERS</span><small>${esc(a.category||"NEWS")}</small></div>`}</div><div class="story-body"><div class="category category-${String(a.category||"news").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}">${esc(a.category)}</div><h2 class="story-title">${safeHeadline(a)}</h2><p class="story-summary">${esc(a.summary||"Read the original report from "+a.source+".")}</p>${a.link?`<a class="read-more" href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">Read More →</a>`:`<span class="read-more">Source link unavailable</span>`}<div class="meta"><span>${esc(a.source)}</span><span>•</span><span>${fmt(a.published)}</span></div></div>${coverageMarkup(a)}</article>`}
 // Compact cross-publisher coverage; conservative event matching.
-let coverageCache=new Map();
+let coverageCache=new Map(),coverageSource=null,coverageByCategory=new Map();
+function prepareCoverageIndex(){
+ if(coverageSource===all)return;
+ coverageSource=all;coverageByCategory=new Map();
+ for(const row of all){
+  if(!coverageByCategory.has(row.category))coverageByCategory.set(row.category,[]);
+  coverageByCategory.get(row.category).push(row);
+ }
+ // Headline-word cache is bounded by the current news snapshot.
+ wordCache.clear();
+}
 function coverageMatch(a,b){
  if(a.category!==b.category||a.category==="Opinion"||!a.link||!b.link||a.link===b.link||!time(a)||!time(b)||Math.abs(time(a)-time(b))>24*3600000)return false;
  if(!/^https?:\/\//i.test(b.link)||!notFeatured(b))return false;
@@ -25,7 +35,7 @@ function coverageMatch(a,b){
 function coverageFor(a){
  if(coverageCache.has(a.link))return coverageCache.get(a.link);
  const seen=new Set([publisherKey(a)]),out=[];
- for(const b of all.filter(b=>coverageMatch(a,b)).sort((x,y)=>time(y)-time(x))){
+ for(const b of (coverageByCategory.get(a.category)||[]).filter(b=>coverageMatch(a,b)).sort((x,y)=>time(y)-time(x))){
  const key=publisherKey(b);if(!key||seen.has(key)||!out.every(c=>coverageMatch(c,b)))continue;
  seen.add(key);out.push(b);
  }
@@ -271,6 +281,7 @@ function renderDominantHeadline(show){
 }
 
 function render(){
+ prepareCoverageIndex();
  coverageCache.clear();
  const q=document.querySelector("#search").value.toLowerCase(),sort=document.querySelector("#sort").value;
  let rows=all.filter(a=>!a.category.startsWith("Local:")&&(active==="All"||a.category===active)&&(`${a.title} ${a.source} ${a.summary||""}`).toLowerCase().includes(q));
