@@ -1,0 +1,54 @@
+name: Phase A isolated Git recovery bundle
+
+on:
+  push:
+    branches:
+      - 'audit/phase-a-git-mirror-20261217-88f76f9'
+    paths:
+      - '.github/workflows/phase-a-recovery-bundle.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  mirror:
+    if: github.ref == 'refs/heads/audit/phase-a-git-mirror-20261217-88f76f9'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Clone all advertised refs and verify Git history
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          mkdir -p recovery
+          git clone --mirror https://github.com/jonathan5langley/the-reporters.git mirror.git
+          git -C mirror.git fsck --full
+          git -C mirror.git cat-file -e '88f76f9c331ebc58d8559ddb40bfe6e4697349c0^{commit}'
+          git -C mirror.git cat-file -e '33e1a48621af9877eb8a1b706b362a555ffc4600^{commit}'
+          git -C mirror.git for-each-ref --format='%(objectname) %(refname)' | LC_ALL=C sort > recovery/refs.txt
+          git -C mirror.git rev-parse refs/heads/main > recovery/main-commit.txt
+          git -C mirror.git rev-list --all --count > recovery/commit-count.txt
+          git -C mirror.git bundle create "$root/recovery/the-reporters.bundle" --all
+          git -C mirror.git bundle verify "$root/recovery/the-reporters.bundle"
+          git clone --mirror "$root/recovery/the-reporters.bundle" restored.git
+          git -C restored.git fsck --full
+          git -C restored.git cat-file -e '88f76f9c331ebc58d8559ddb40bfe6e4697349c0^{commit}'
+          git -C restored.git for-each-ref --format='%(objectname) %(refname)' | LC_ALL=C sort > restored-refs.txt
+          cmp recovery/refs.txt restored-refs.txt
+          git -C restored.git rev-list --all --count > restored-count.txt
+          cmp recovery/commit-count.txt restored-count.txt
+          (cd recovery && sha256sum the-reporters.bundle > SHA256SUMS)
+          printf 'Verified complete reachable Git history across all advertised refs. No credentials, settings, or Actions records are included.\n' > recovery/README.txt
+          echo "Main captured: $(cat recovery/main-commit.txt)"
+          echo "Refs: $(wc -l < recovery/refs.txt)"
+          echo "Reachable commits: $(cat recovery/commit-count.txt)"
+          cat recovery/SHA256SUMS
+      - name: Upload verified recovery archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: reporters-phase-a-git-recovery
+          path: recovery/
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
