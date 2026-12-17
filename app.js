@@ -1,10 +1,16 @@
 const FRONT_ORDER=["U.S. News","Opinion","Politics","Business","International","Health","Technology","Entertainment","Sports"];
 let all=[],active="All";
 const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// Only ordinary external HTTP(S) URLs may enter the rendered news feed.
+function safeExternalURL(value){
+ if(typeof value!=="string"||!/^https?:\/\//i.test(value)||/[\u0000-\u0020\u007f]/.test(value))return "";
+ try{const u=new URL(value);return (u.protocol==="http:"||u.protocol==="https:")&&u.hostname&&!u.username&&!u.password?value:"";}catch{return "";}
+}
+function safeHeadline(a){return a.link?`<a href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a>`:esc(a.title);}
 const fmt=d=>{if(!d)return "Date unavailable";const x=new Date(d);return isNaN(x)?"Date unavailable":x.toLocaleString(undefined,{month:"short",day:"numeric",year:"numeric"})};
 const timeCache=new WeakMap();
 const time=a=>{if(!timeCache.has(a)){const t=Date.parse(a.published||"");timeCache.set(a,Number.isFinite(t)?t:0);}return timeCache.get(a);};
-function card(a,lead=false){if(a.image&&a.image.includes("reason-logo-featured-placeholder"))a={...a,image:""};return `<article class="${lead?"lead-card":"story-card"}"><div class="story-image ${a.image?"has-image":"no-image"}">${a.image?`<img loading="${lead?"eager":"lazy"}" decoding="async" referrerpolicy="no-referrer" ${lead?'fetchpriority="high"':""} src="${esc(a.image)}" alt="">`:`<div class="image-placeholder"><span>THE REPORTERS</span><small>${esc(a.category||"NEWS")}</small></div>`}</div><div class="story-body"><div class="category category-${String(a.category||"news").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}">${esc(a.category)}</div><h2 class="story-title"><a href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h2><p class="story-summary">${esc(a.summary||"Read the original report from "+a.source+".")}</p><a class="read-more" href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">Read More →</a><div class="meta"><span>${esc(a.source)}</span><span>•</span><span>${fmt(a.published)}</span></div></div>${coverageMarkup(a)}</article>`}
+function card(a,lead=false){if(a.image&&a.image.includes("reason-logo-featured-placeholder"))a={...a,image:""};return `<article class="${lead?"lead-card":"story-card"}"><div class="story-image ${a.image?"has-image":"no-image"}">${a.image?`<img loading="${lead?"eager":"lazy"}" decoding="async" referrerpolicy="no-referrer" ${lead?'fetchpriority="high"':""} src="${esc(a.image)}" alt="">`:`<div class="image-placeholder"><span>THE REPORTERS</span><small>${esc(a.category||"NEWS")}</small></div>`}</div><div class="story-body"><div class="category category-${String(a.category||"news").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}">${esc(a.category)}</div><h2 class="story-title">${safeHeadline(a)}</h2><p class="story-summary">${esc(a.summary||"Read the original report from "+a.source+".")}</p>${a.link?`<a class="read-more" href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">Read More →</a>`:`<span class="read-more">Source link unavailable</span>`}<div class="meta"><span>${esc(a.source)}</span><span>•</span><span>${fmt(a.published)}</span></div></div>${coverageMarkup(a)}</article>`}
 // Compact cross-publisher coverage; conservative event matching.
 let coverageCache=new Map();
 function coverageMatch(a,b){
@@ -327,7 +333,7 @@ async function init(){try{const r=await fetch("data/articles.json",{cache:"no-ca
  if(/\b(NFL|NBA|MLB|NHL|Premier League|Champions League|college football|Super Bowl)\b/i.test(h))category="Sports";
  else if(/\b(British (?:PM|prime minister|government|parliament)|UK (?:PM|prime minister|government|parliament)|Keir Starmer|Downing Street|Canadian prime minister|French president|German chancellor|Australian prime minister)\b/i.test(h)&&!/\b(U\.S\. Congress|US Congress|White House)\b/i.test(h))category="International";
  }
- return {...a,category};
+ return {...a,category,link:safeExternalURL(a.link),image:safeExternalURL(a.image)};
  });if(d.updated_at)document.querySelector("#updated").textContent="UPDATED "+fmt(d.updated_at).toUpperCase();document.querySelector("#source-list").innerHTML=[...new Set(all.map(a=>a.source))].sort().map(s=>`<span class="source-pill">${esc(s)}</span>`).join("");}catch(e){document.querySelector("#ticker").textContent="News feed data is not available yet."}render();requestAnimationFrame(()=>requestAnimationFrame(()=>{updateTicker();renderSidebar();}));}
 document.querySelector("#nav").addEventListener("click",e=>{const b=e.target.closest("button[data-category]");if(!b)return;active=b.dataset.category;document.querySelectorAll(".nav-item").forEach(x=>x.classList.toggle("active",x===b));render();});
 let searchTimer;document.querySelector("#search").addEventListener("input",()=>{clearTimeout(searchTimer);searchTimer=setTimeout(render,120);});document.querySelector("#sort").addEventListener("change",render);init();
@@ -337,7 +343,7 @@ async function refreshOpenHomepage(){
  if(Date.now()-lastFeedCheck<15*60000){renderMorningBriefing();return;}
  feedRefreshing=true;
  try{const r=await fetch("data/articles.json",{cache:"no-cache"});if(!r.ok)return;const d=await r.json();if(!Array.isArray(d.articles)||!d.articles.length)return;
- all=d.articles.map(a=>{let category=a.category==="World"?"International":a.category;const h=a.title||"";if(["U.S. News","Politics","Top Stories","International"].includes(category)){if(/\b(NFL|NBA|MLB|NHL|Premier League|Champions League|college football|Super Bowl)\b/i.test(h))category="Sports";else if(/\b(British (?:PM|prime minister|government|parliament)|UK (?:PM|prime minister|government|parliament)|Keir Starmer|Downing Street|Canadian prime minister|French president|German chancellor|Australian prime minister)\b/i.test(h)&&!/\b(U\.S\. Congress|US Congress|White House)\b/i.test(h))category="International";}return {...a,category};});
+ all=d.articles.map(a=>{let category=a.category==="World"?"International":a.category;const h=a.title||"";if(["U.S. News","Politics","Top Stories","International"].includes(category)){if(/\b(NFL|NBA|MLB|NHL|Premier League|Champions League|college football|Super Bowl)\b/i.test(h))category="Sports";else if(/\b(British (?:PM|prime minister|government|parliament)|UK (?:PM|prime minister|government|parliament)|Keir Starmer|Downing Street|Canadian prime minister|French president|German chancellor|Australian prime minister)\b/i.test(h)&&!/\b(U\.S\. Congress|US Congress|White House)\b/i.test(h))category="International";}return {...a,category,link:safeExternalURL(a.link),image:safeExternalURL(a.image)};});
  if(d.updated_at)document.querySelector("#updated").textContent="UPDATED "+fmt(d.updated_at).toUpperCase();lastFeedCheck=Date.now();if(active==="All"&&!document.querySelector("#search").value)render();renderLocalNews();
  }catch(e){}finally{feedRefreshing=false;}
 }
@@ -364,7 +370,7 @@ function renderLocalNews(){
  const now=Date.now();
  const rows=all.filter(a=>a.category==="Local:"+select.value&&isFreshLocalNews(a,now)&&notFeatured(a)).sort((a,b)=>time(b)-time(a));
  const visible=uniqueStories(rows).slice(0,4);
- list.innerHTML=visible.map(a=>'<li><a href="'+esc(a.link)+'" target="_blank" rel="noopener noreferrer">'+esc(a.title)+'</a><small>'+esc(a.source)+' · '+esc(new Date(time(a)).toLocaleString(undefined,{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}))+'</small></li>').join("")||"<li>No local headlines published in the past 24 hours. Check back after the next refresh.</li>";
+ list.innerHTML=visible.map(a=>'<li>'+safeHeadline(a)+'<small>'+esc(a.source)+' · '+esc(new Date(time(a)).toLocaleString(undefined,{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}))+'</small></li>').join("")||"<li>No local headlines published in the past 24 hours. Check back after the next refresh.</li>";
  if(visible.length){
   const expires=Math.min(...visible.map(a=>time(a)+LOCAL_NEWS_MAX_AGE));
   localExpiryTimer=setTimeout(renderLocalNews,Math.max(1,expires-Date.now()));
