@@ -23,10 +23,14 @@ def build(rows, now):
     observations = {}
     for row in rows:
         d = date.fromisoformat(row["record_date"])
-        if (d.month, d.day) != (9, 30) and not (d.year in (1975, 1976) and (d.month, d.day) == (6, 30)):
+        # Some historical observations are reported on the last business day
+        # of September (e.g. September 29, 1989), rather than September 30.
+        september_close = d.month == 9 and 28 <= d.day <= 30
+        june_close = d.year in (1975, 1976) and d.month == 6 and 28 <= d.day <= 30
+        if not (september_close or june_close):
             raise ValueError(f"Unexpected fiscal boundary: {d}")
         amount = Decimal(row["debt_outstanding_amt"])
-        if d > now.date() or not amount.is_finite() or amount <= 0 or d in observations:
+        if d > now.date() or not amount.is_finite() or amount <= 0 or any((x.year, x.month) == (d.year, d.month) for x in observations):
             raise ValueError(f"Invalid or duplicate fiscal boundary: {d}")
         observations[d] = amount
     if not observations:
@@ -62,12 +66,12 @@ def build(rows, now):
             "last_successful_update": now.isoformat(), "stale_after_calendar_days": 400,
             "start_boundary": dates[start].isoformat(), "end_boundary": dates[end].isoformat(),
             "period_count": 50,
-            "methodology": "Nominal gross federal debt changes across 50 successive calendar-year-labeled official fiscal closing boundaries, assigned to the president in office at each closing boundary. Treasury changed its fiscal year from June 30 to September 30 in 1976–77; the last published boundary in each year is used and actual dates are retained (a transition interval may be longer than 12 months). No interpolation. Presidential transition years are not split; attribution is not causation. Congress, inherited budgets, economic conditions and prior policies affect debt. Not deficits or inflation-adjusted amounts. Partial administrations are included only for observed fiscal years.",
+            "methodology": "Nominal gross federal debt changes across 50 successive calendar-year-labeled official fiscal closing boundaries, assigned to the president in office at each closing boundary. Treasury changed its fiscal year from June 30 to September 30 in 1976–77; the last published boundary in each year is used and actual dates (including end-of-month business-day observations) are retained (a transition interval may be longer than 12 months). No interpolation. Presidential transition years are not split; attribution is not causation. Congress, inherited budgets, economic conditions and prior policies affect debt. Not deficits or inflation-adjusted amounts. Partial administrations are included only for observed fiscal years.",
             "annual": annual, "administrations": administrations, "parties": parties}
 
 def refresh():
     now = datetime.now(timezone.utc)
-    url = API + "?filter=record_date:gte:1975-06-30&fields=record_date,debt_outstanding_amt&sort=record_date&page%5Bsize%5D=100"
+    url = API + "?filter=record_date:gte:1975-06-01&fields=record_date,debt_outstanding_amt&sort=record_date&page%5Bsize%5D=100"
     for attempt in range(3):
         try:
             with urlopen(url, timeout=30) as response:
