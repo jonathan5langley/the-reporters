@@ -129,7 +129,18 @@ function farmCard(start,cat){
  if(!farmData){card.innerHTML+='<p>'+(farmLoaded?"Verified court filings temporarily unavailable.":"Loading official bankruptcy data…")+'</p>';el("cards").append(card);return;}
  const all=farmData.annual,rolling=farmData.rolling,last=all.at(-1),previous=all.at(-2);
  const fmt=n=>n.toLocaleString("en-US"),pct=(v,p)=>p>0?100*(v/p-1):null,change=n=>n===null?"Not available":(n>=0?"+":"")+n.toFixed(1)+"%";
- card.innerHTML+='<div class="value">'+fmt(rolling.filings)+'</div><small>Chapter 12 filings · 12 months ending '+rolling.date+'</small><p><b>'+change(pct(rolling.filings,rolling.previous.filings))+'</b> vs. prior 12 months · '+fmt(rolling.previous.filings)+' filings</p><small>Last complete calendar year: <b>'+last.year+' · '+fmt(last.filings)+'</b> ('+change(pct(last.filings,previous.filings))+' year over year)</small>';
+
+ const ytd=farmData.ytd;
+ if(ytd&&Array.isArray(ytd.quarters)&&ytd.quarters.length){
+   const cy=ytd.date.slice(0,4),py=ytd.previous.date.slice(0,4),month=["March","June","September","December"][ytd.quarters.length-1],max=Math.max(1,...ytd.quarters.flatMap(q=>[q.current.filings,q.previous.filings]));
+   card.innerHTML+='<div class="value">'+fmt(ytd.filings)+'</div><small>Chapter 12 filings · January–'+month+' '+cy+' (year to date)</small><p><b>'+change(pct(ytd.filings,ytd.previous.filings))+'</b> vs. '+fmt(ytd.previous.filings)+' in same period of '+py+'</p>';
+   card.innerHTML+='<small style="margin:8px 0"><span style="color:#a51025">■ '+cy+'</span> &nbsp; <span style="color:#17365c">■ '+py+'</span></small>';
+   for(const q of ytd.quarters){
+     card.innerHTML+='<div style="margin:8px 0"><small><b>Q'+q.quarter+'</b> · '+change(pct(q.current.filings,q.previous.filings))+' year over year</small>'+[[q.current.filings,"#a51025"],[q.previous.filings,"#17365c"]].map(([n,color])=>'<div style="display:flex;align-items:center;gap:7px;margin:3px 0"><div style="height:9px;background:#f0f2f5;flex:1"><div style="height:9px;background:'+color+';width:'+100*n/max+'%"></div></div><b style="min-width:28px;font-size:12px;text-align:right">'+fmt(n)+'</b></div>').join("")+'</div>';
+   }
+   card.innerHTML+='<small>Source: <a href="'+ytd.quarters.at(-1).current.source+'">latest quarterly U.S. Courts F-2</a>. Actual filed cases, not an annual forecast.</small><div style="border-top:1px solid #d6dce3;margin:10px 0"></div>';
+ }
+ card.innerHTML+='<div class="'+(ytd?"":"value")+'" style="'+(ytd?"font:bold 22px Georgia;color:#17365c":"")+'">'+fmt(rolling.filings)+'</div><small>Chapter 12 filings · 12 months ending '+rolling.date+'</small><p><b>'+change(pct(rolling.filings,rolling.previous.filings))+'</b> vs. prior 12 months · '+fmt(rolling.previous.filings)+' filings</p><small>Last complete calendar year: <b>'+last.year+' · '+fmt(last.filings)+'</b> ('+change(pct(last.filings,previous.filings))+' year over year)</small>';
  const sw=document.createElement("select");sw.setAttribute("aria-label","Farm bankruptcy chart view");sw.innerHTML='<option value="count">Annual filings</option><option value="change">Year-over-year change</option>';sw.value=farmMode;sw.onchange=()=>{farmMode=sw.value;draw()};card.append(sw);
  const rows=all.map((r,i)=>({...r,yoy:i>0&&r.year===all[i-1].year+1?pct(r.filings,all[i-1].filings):null})).filter(r=>r.year>=start&&(farmMode==="count"||r.yoy!==null));
  if(rows.length>1){
@@ -144,7 +155,7 @@ function farmCard(start,cat){
  // innerHTML reconstructs controls, so restore their handler.
  const restored=card.querySelector("select");restored.value=farmMode;restored.onchange=()=>{farmMode=restored.value;draw()};
  }else card.innerHTML+='<p>Insufficient observations for this range.</p>';
- const note=document.createElement("small");note.textContent="Annual calendar-year Chapter 12 petitions, 1987 onward; latest 12-month count is shown separately. Includes qualifying family fishermen since 2005; not all farm closures or filings under other chapters. Chapter 12 eligibility and temporary expiration changed over time. USDA 1987–2002 excludes territories; 2003, 2005 and 2006 use archived court data compiled by Robert Dinterman. Later reports use U.S. Courts totals.";card.append(note);
+ const note=document.createElement("small");note.textContent="Annual calendar-year Chapter 12 petitions, 1987 onward; year-to-date and latest rolling 12-month counts are shown separately. Includes qualifying family fishermen since 2005; not all farm closures or filings under other chapters. Chapter 12 eligibility and temporary expiration changed over time. USDA 1987–2002 excludes territories; 2003, 2005 and 2006 use archived court data compiled by Robert Dinterman. Later reports use U.S. Courts totals.";card.append(note);
  const btn=document.createElement("button");btn.textContent="Download CSV";btn.onclick=()=>{const url=URL.createObjectURL(new Blob(["year,chapter12_filings,year_over_year_pct,source\n"+all.filter(r=>r.year>=start).map(r=>{const p=all.find(x=>x.year===r.year-1);return [r.year,r.filings,p?pct(r.filings,p.filings).toFixed(2):"",r.source].join(",")}).join("\n")],{type:"text/csv"}));const a=document.createElement("a");a.href=url;a.download="farm-bankruptcies.csv";a.click();URL.revokeObjectURL(url)};card.append(btn);
  const foot=document.createElement("small");foot.innerHTML='<a href="https://www.uscourts.gov/data-table-numbers/f-2">U.S. Courts F-2</a> · <a href="https://www.ers.usda.gov/media/8167/aib-788.pdf">USDA historical data</a> · <a href="https://github.com/rdinter/historical-bankruptcies">Archived court data</a> · <a href="#farm-bankruptcies">Chart link</a>';card.append(foot);el("cards").append(card);
 }
