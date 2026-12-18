@@ -451,3 +451,30 @@ function showCoverStory(){
  function next(){if(stopped||index>=Math.min(rows.length,5))return;const a=rows[index++];photo.onload=()=>{if(photo.naturalWidth<480||photo.naturalHeight<250){next();return;}if(stopped||active!=="All"||document.hidden||document.querySelector("#search").value.trim())return;document.querySelector("#cover-title").textContent=a.title;document.querySelector("#cover-source").textContent=a.source+" · Read the story";document.querySelector("#cover-link").href=a.link;dialog.showModal();try{sessionStorage.setItem("reporters-cover-seen","1");}catch(e){}timer=setTimeout(()=>{dialog.classList.add("cover-fade");fadeTimer=setTimeout(close,250);},4750);};photo.onerror=next;photo.src=a.image;}
  next();
 }
+
+
+/* Congressional trading disclosures: source-labelled ranges and date windows. */
+(()=>{const card=document.getElementById("politics-trading-preview");if(!card)return;
+const body=card.querySelector(".pt-body"),note=card.querySelector(".pt-note");
+if(!body||!note)return;
+const add=(parent,tag,text)=>{let e=document.createElement(tag);e.textContent=text||"";parent.append(e);return e};
+const link=(p,label,url)=>{let a=add(p,"a",label);a.href=url;a.rel="noopener";return a};
+const cash=n=>"$"+Intl.NumberFormat("en-US",{notation:"compact",maximumFractionDigits:1}).format(n);
+const fmt=n=>Number(n).toLocaleString("en-US");
+const status=(d,other)=>{const s=d?.refresh||other?.refresh;if(!s)return "";return (s.status==="ok"?"Source checked ":s.status==="retained"?"Source refresh failed; retained snapshot ":s.status==="seed"?"Source-reviewed snapshot ":"Source check ")+(s.last_success||s.last_attempt||"").slice(0,10)};
+const render=d=>{
+ const y=d.ytd,r=d.rolling;
+ if(!y&&!r){body.replaceChildren();add(body,"strong","Verified data temporarily unavailable");add(body,"p","No amounts have been invented. Source links remain below.");return}
+ body.replaceChildren();note.replaceChildren();
+ const tabs=add(body,"div","");tabs.style.cssText="display:flex;gap:4px;margin-bottom:8px;flex-wrap:wrap";
+ const content=add(body,"div","");
+ const views=[];
+ if(r)views.push(["Rolling 12 months",()=>{add(content,"small",r.start+" – "+r.end+" · captured stock and option trades");let v=add(content,"strong",cash(r.total.low)+(r.total.high==null?"+":"–"+cash(r.total.high)));v.style.fontSize="24px";add(content,"small",fmt(r.total.count)+" disclosed transactions · "+r.source_name);add(content,"small","First captured trade "+r.first_transaction+" · latest filing "+r.latest_filing);const list=add(content,"div","");list.style.marginTop="9px";add(list,"b","Most active by transaction count");for(const m of r.most_active||[]){let row=add(list,"small",m.name+" · "+fmt(m.count)+" · "+cash(m.low)+(m.high==null?"+":"–"+cash(m.high)));if(m.filing&&/^https:\/\/(disclosures-clerk\.house\.gov|efdsearch\.senate\.gov)\//.test(m.filing)){row.append(" · ");link(row,"Filing",m.filing)}}add(content,"small",r.coverage);add(content,"small",status(r,d));}]);
+ if(y)views.push([y.year+" YTD",()=>{add(content,"small","Trades made in "+y.year+" · filings through "+y.end);let v=add(content,"strong",cash(y.low)+"+");v.style.fontSize="24px";add(content,"small","Minimum disclosed value · "+fmt(y.count)+" transactions · "+fmt(y.members)+" members");add(content,"small",cash(y.midpoint)+" estimated using reported range midpoints");if(y.months?.length){let chart=add(content,"div","");chart.setAttribute("role","img");chart.setAttribute("aria-label",y.months.map(m=>m.month+": "+m.count+" trades").join("; "));chart.style.cssText="display:flex;align-items:end;gap:3px;height:52px;margin:9px 0 3px";const max=Math.max(...y.months.map(m=>m.count),1);for(const m of y.months){const bar=add(chart,"span","");bar.title=m.month+": "+fmt(m.count);bar.style.cssText="flex:1;min-width:2px;background:#376ca5;height:"+Math.max(1,m.count/max*100)+"%";}add(content,"small","Monthly transaction count · Jan–Dec");}if(y.most_active?.length){add(content,"b","Most active · by reported lines");for(const m of y.most_active)add(content,"small",m.name+" · "+fmt(m.count)+" trades · "+cash(m.midpoint)+" est.");}add(content,"small",y.coverage);add(content,"small",status(y,d));}]);
+ const choose=i=>{content.replaceChildren();views[i][1]();[...tabs.children].forEach((b,k)=>{b.setAttribute("aria-pressed",String(k===i));b.style.background=k===i?"#17365c":"#fff";b.style.color=k===i?"#fff":"#17365c"});note.replaceChildren();let source=views[i][0].startsWith("Rolling")?r:y;if(source.source&&/^https:\/\//.test(source.source))link(note,source.source_name?.split(" (")[0]||"Data source",source.source);note.append(" · ");link(note,"House filings","https://disclosures-clerk.house.gov/FinancialDisclosure");note.append(" · ");link(note,"Senate filings","https://efdsearch.senate.gov/search/");note.append(". Values are transactions, not profits; filings may be late or amended.");};
+ views.forEach(([label],i)=>{const b=add(tabs,"button",label);b.type="button";b.style.cssText="font:inherit;font-size:11px;padding:4px 6px;border:1px solid #bcc9d5;border-radius:3px;cursor:pointer";b.onclick=()=>choose(i)});choose(0);
+ if(!r){const s=add(content,"small","Rolling 12-month reconciliation not yet available; showing documented calendar-year snapshot instead.");}
+};
+body.replaceChildren();add(body,"strong","Checking congressional disclosures…");
+fetch("/data/congress-trading.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(render).catch(()=>{body.replaceChildren();add(body,"strong","Disclosure data temporarily unavailable");add(body,"p","Check the source links below.")});
+})();

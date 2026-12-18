@@ -1,0 +1,277 @@
+"""Independent, validated health and congressional disclosures refresh.
+Retain last good snapshots; each feed can fail independently."""
+import csv
+import datetime as dt
+import io
+import json
+import math
+import pathlib
+import re
+import statistics
+import time
+import urllib.parse
+import urllib.request
+from collections import defaultdict
+
+NOW = dt.datetime.now(dt.timezone.utc)
+TODAY = NOW.date()
+STAMP = NOW.isoformat()
+ROOT = pathlib.Path("data")
+BLUE = set("California|Colorado|Connecticut|Delaware|Hawaii|Illinois|Maine|Maryland|Massachusetts|Minnesota|New Hampshire|New Jersey|New Mexico|New York|Oregon|Rhode Island|Vermont|Virginia|Washington".split("|"))
+RED = set("Alabama|Alaska|Arizona|Arkansas|Florida|Georgia|Idaho|Indiana|Iowa|Kansas|Kentucky|Louisiana|Michigan|Mississippi|Missouri|Montana|Nebraska|Nevada|North Carolina|North Dakota|Ohio|Oklahoma|Pennsylvania|South Carolina|South Dakota|Tennessee|Texas|Utah|West Virginia|Wisconsin|Wyoming".split("|"))
+STATES=RED|BLUE
+PEERS={"GBR":"United Kingdom","CAN":"Canada","DEU":"Germany","JPN":"Japan","FRA":"France","AUS":"Australia"}
+OWID="https://ourworldindata.org/grapher/"
+CDC="https://data.cdc.gov/resource/489q-934x.json"
+TRADES="https://www.capitolstockwatch.com/data/open-data/congress_trades_latest.csv"
+def get(url):
+    for retry in range(3):
+        try:
+            request=urllib.request.Request(url,headers={"User-Agent":"The Reporters public data research","Accept":"*/*"})
+            with urllib.request.urlopen(request,timeout=60) as r:
+                return r.read().decode("utf-8-sig")
+        except Exception:
+            if retry==2:raise
+            time.sleep(2**retry)
+def norm(s):
+    return re.sub(r"[^a-z0-9]+","",str(s).lower())
+def csvdata(url):
+    return list(csv.DictReader(io.StringIO(get(url))))
+def band(s):
+    # OWID long names include age labels, e.g. "Population - Sex: all - Age: 5-9".
+    s=s.lower().replace("–","-").replace("—","-")
+    if re.search(r"\b(?:under.?5|0\s*-\s*4)\b",s):return 0
+    if re.search(r"\b100\s*(?:\+|and over|plus)",s):return 100
+    m=re.search(r"(?<!\d)(\d{1,2})\s*-\s*(\d{1,2})(?!\d)",s)
+    if m and int(m[2])==int(m[1])+4 and int(m[1])%5==0:return int(m[1])
+def age_table(slug):
+    rows=csvdata(OWID+slug+".csv")
+    if not rows:raise ValueError("Empty OWID data")
+    fields={}
+    for col in rows[0]:
+        age=band(col)
+        if age is not None:
+            if age in fields:raise ValueError("Duplicate age column")
+            fields[age]=col
+    if set(fields)!=set(range(0,101,5)):raise ValueError("Unexpected OWID age bands: "+repr(list(rows[0])))
+    out={}
+    for row in rows:
+        if row.get("Code") not in {"USA",*PEERS}:continue
+        y=int(row["Year"])
+        if y>TODAY.year-1 or y<2000:continue
+        try:vals=[float(row[fields[a]]) for a in range(0,101,5)]
+        except (ValueError,TypeError,KeyError):continue
+        if all(math.isfinite(v) and v>=0 for v in vals):out[row["Code"],y]=vals
+    return out
+def international(old):
+    death=age_table("annual-deaths-by-age")
+    pop=age_table("population-by-five-year-age-group")
+    countries=["USA",*PEERS]
+    years=sorted({y for c,y in death if all((k,y) in death and (k,y) in pop and min(pop[k,y])>0 for k in countries)})
+    if len(years)<10:raise ValueError("Insufficient comparable years")
+    end=years[-1]
+    if any(y not in years for y in range(end-9,end+1)):raise ValueError("Missing year")
+    if old.get("end",0)>end:raise ValueError("Source regressed")
+    rows=[]
+    for y in range(end-9,end+1):
+        observed=sum(death["USA",y]);uspop=sum(pop["USA",y])
+        if not 2e6<observed<5e6 or not 2e8<uspop<5e8:raise ValueError("US units invalid")
+        row={"year":y,"us_deaths":round(observed),"peer":{}}
+        for c in PEERS:
+            expected=sum(p*d/n for p,d,n in zip(pop["USA",y],death[c,y],pop[c,y]))
+            if not 0<expected<5e6:raise ValueError("Implausible counterfactual")
+            row["peer"][c]=round(observed-expected)
+        rows.append(row)
+    return {"study":old.get("study"),"oecd":old.get("oecd"),"start":end-9,"end":end,"countries":PEERS,"rows":rows,"source":"UN World Population Prospects via Our World in Data","death_source":OWID+"annual-deaths-by-age","population_source":OWID+"population-by-five-year-age-group"}
+def state_rows(records,period,kind,source,old):
+    # Records are one rate for each outcome and state. No suppression imputation.
+    by=defaultdict(dict)
+    for state,cause,rate in records:
+        if state not in STATES or not isinstance(cause,str) or not cause.strip():continue
+        try:value=float(rate)
+        except (TypeError,ValueError):continue
+        if not math.isfinite(value) or value<0 or value>2000:continue
+        if state in by[cause] and by[cause][state]!=value:raise ValueError("Conflicting state rates")
+        by[cause][state]=value
+    rows=[]
+    for cause,items in by.items():
+        # Only compare causes with all 50 states represented.
+        if set(items)!=STATES:continue
+        rows.append({"cause":cause,"red":round(statistics.mean(items[s] for s in RED),2),"blue":round(statistics.mean(items[s] for s in BLUE),2),"red_n":31,"blue_n":19,"unit":"per 100,000"})
+    all_rows=[r for r in rows if norm(r["cause"]) in ("allcause","allcauses")]
+    if len(all_rows)!=1 or len(rows)<10:raise ValueError("Insufficient complete state cause coverage")
+    all_rows[0]["cause"]="All causes"
+    if not 400<all_rows[0]["red"]<1400 or not 400<all_rows[0]["blue"]<1400:raise ValueError("Not age-adjusted all-cause death rates")
+    if old.get("period","")>period:raise ValueError("Older state mortality source")
+    # Don't replace a broader data release with a narrower one.
+    if len(rows)<len(old.get("rows",[]))-1:raise ValueError("Cause coverage declined")
+    rows.sort(key=lambda x:(x["cause"]!="All causes",x["cause"]))
+    states=[{"state":s,"party":"D" if s in BLUE else "R","values":{r["cause"]:by[next(k for k in by if norm(k)==norm(r["cause"]) or (r["cause"]=="All causes" and norm(k)=="allcause"))][s] for r in rows}} for s in sorted(STATES)]
+    return {"period":period,"kind":kind,"source":source,"classification":"https://www.archives.gov/electoral-college/2024","rows":rows,"states":states}
+def field(row,*names):
+    m={norm(k):v for k,v in row.items()}
+    for name in names:
+        if norm(name) in m:return m[norm(name)]
+    return ""
+def state_mortality(old):
+    # CDC final annual series, when it extends beyond the archived provisional source.
+    final_error=None
+    try:
+        data=json.loads(get("https://data.cdc.gov/resource/bi63-dtpu.json?$limit=50000"))
+        years=sorted({int(r["year"]) for r in data if r.get("year")},reverse=True)
+        for y in years:
+            if str(y)+" Q4"<old.get("period",""):break
+            try:
+                rec=[(r.get("state"),r.get("cause_name"),r.get("aadr")) for r in data if int(r["year"])==y]
+                return state_rows(rec,str(y)+" Q4","Final calendar year","https://data.cdc.gov/d/bi63-dtpu",old)
+            except ValueError as exc:final_error=exc
+    except Exception as exc:final_error=exc
+    print("Final annual series not suitable:",final_error,flush=True)
+    # Archived VSRR series remains a valid historical source, explicitly labeled.
+    # Read schema to identify its published field names.
+    cols=json.loads(get("https://data.cdc.gov/api/views/489q-934x.json"))["columns"]
+    columns=[c["fieldName"] for c in cols if not c["fieldName"].startswith(":")]
+    print("CDC VSRR columns:",columns,flush=True)
+    yearfield=next((k for k in columns if norm(k) in ("year","datayear")),None)
+    if not yearfield:raise ValueError("No CDC year column")
+    query=urllib.parse.urlencode({"$limit":50000,"$where":yearfield+">=2024"})
+    data=json.loads(get(CDC+"?"+query))
+    periods=defaultdict(list)
+    for r in data:
+        state=field(r,"state","state_name","jurisdiction","geography")
+        if state not in STATES:continue
+        rate_type=field(r,"rate_type","unit","rate","measure","rate_type_name")
+        period_type=field(r,"period","time_period","period_type","time_period_type")
+        indicator=field(r,"indicator","indicator_name","cause_of_death","cause")
+        if "ageadjust" not in norm(rate_type) or "12month" not in norm(period_type):continue
+        if "fall" in norm(indicator):continue # age 65+ different denominator
+        y=field(r,"year","data_year");q=field(r,"quarter","data_quarter")
+        val=field(r,"rate_value","value","death_rate","estimate","data_value")
+        if not val:val=field(r,"rate")
+        if y and q and indicator:periods[str(y)+" Q"+str(q).upper().replace("Q","")].append((state,indicator,val))
+    for p in sorted(periods,reverse=True):
+        try:return state_rows(periods[p],p,"Archived provisional 12-month rate", "https://data.cdc.gov/d/489q-934x",old)
+        except ValueError as exc:print(p,exc,flush=True)
+    raise ValueError("No complete comparable CDC release; retaining source-backed snapshot")
+def trade_date(v):
+    for f in ("%Y-%m-%d","%m/%d/%Y"):
+        try:return dt.datetime.strptime(v.strip()[:10],f).date()
+        except (ValueError,AttributeError):pass
+    raise ValueError("Invalid filing date")
+def rolling_trades(old):
+    rows=csvdata(TRADES)
+    required={"filer_name","chamber","transaction_date","filing_date","transaction_type","amount_min_usd","amount_max_usd","filing_url","security_type"}
+    if not rows or not required.issubset(rows[0]):raise ValueError("Unexpected disclosure schema")
+    start=TODAY-dt.timedelta(days=365)
+    seen=set(); skipped=0; records=[]
+    for r in rows:
+        try:
+            chamber=r["chamber"].strip().lower()
+            if chamber not in ("house","senate"):continue
+            typ=norm(r["transaction_type"])
+            if not (typ.startswith("purchase") or typ.startswith("sale")):continue
+            security=norm(r["security_type"])
+            if security not in ("stock","option","options","equity","commonstock"):continue
+            d,f=trade_date(r["transaction_date"]),trade_date(r["filing_date"])
+            if not start<=d<=f<=TODAY:continue
+            link=urllib.parse.urlparse(r["filing_url"].strip())
+            if link.scheme!="https" or link.hostname not in ("disclosures-clerk.house.gov","efdsearch.senate.gov"):raise ValueError("Missing primary disclosure link")
+            name=r["filer_name"].strip()
+            if not name or len(name)>120:raise ValueError("Missing name")
+            low=float(r["amount_min_usd"].replace(",","").replace("$",""))
+            high=None if not r["amount_max_usd"].strip() else float(r["amount_max_usd"].replace(",","").replace("$",""))
+            if low<0 or not math.isfinite(low) or (high is not None and (not math.isfinite(high) or high<low)):raise ValueError("Unusable value range")
+            key=(chamber,name,str(d),str(f),link.geturl(),r.get("ticker",""),r.get("asset_name",""),typ,low,high,r.get("owner",""))
+            if key in seen:continue
+            seen.add(key)
+            records.append((chamber,name,str(d),str(f),round(low),round(high) if high is not None else None,link.geturl()))
+        except (ValueError,KeyError,TypeError):skipped+=1
+    if len(records)<50 or {r[0] for r in records}!={"house","senate"}:raise ValueError("Insufficient recent two-chamber coverage")
+    latest=max(r[3] for r in records)
+    if old.get("latest_filing","")>latest:raise ValueError("Latest filing regressed")
+    if (TODAY-dt.date.fromisoformat(latest)).days>60:raise ValueError("Recent disclosure feed stale")
+    def total(recs):
+        return {"count":len(recs),"low":sum(r[4] for r in recs),"high":None if any(r[5] is None for r in recs) else sum(r[5] for r in recs)}
+    groups=defaultdict(list)
+    months=defaultdict(list)
+    for r in records:
+        groups[r[0],r[1]].append(r)
+        months[r[2][:7]].append(r)
+    leaders=[]
+    for (chamber,name),rs in groups.items():
+        leaders.append({"chamber":chamber,"name":name,**total(rs),"filing":max(rs,key=lambda r:r[3])[6]})
+    leaders.sort(key=lambda r:(-r["count"],-r["low"],r["name"]))
+    first=min(r[2] for r in records)
+    return {"source":TRADES,"source_name":"CapitolStockWatch (CC BY 4.0); House and Senate PTRs","start":str(start),"end":str(TODAY),"first_transaction":first,"latest_filing":latest,"records_skipped":skipped,"total":total(records),"by_chamber":{c:total([r for r in records if r[0]==c]) for c in ("house","senate")},"most_active":leaders[:2],"months":[{"month":m,**total(v)} for m,v in sorted(months.items())],"coverage":"Feed subset; completeness and amendments not independently reconciled. No claim of full congressional coverage."}
+def published_ytd(old):
+    from html.parser import HTMLParser
+    class Text(HTMLParser):
+        def __init__(self):super().__init__(convert_charrefs=True);self.parts=[]
+        def handle_data(self,data):self.parts.append(data)
+    def plain(html):
+        p=Text();p.feed(html);return re.sub(r"\s+"," "," ".join(p.parts)).strip()
+    def money(v):
+        m=re.fullmatch(r"\$([\d,.]+)([KMB])?",v.strip(),re.I)
+        if not m:raise ValueError("Unexpected dollar format")
+        return round(float(m[1].replace(",",""))*{"K":1e3,"M":1e6,"B":1e9,None:1}[m[2].upper() if m[2] else None])
+    yr=TODAY.year
+    url=f"https://www.congressstock.com/reports/congress-stock-trading-{yr}"
+    doc=get(url);txt=plain(doc)
+    summary=re.search(r"Members of Congress have disclosed ([\d,]+) trades made in (\d{4}).*?by ([\d,]+) members.*?filings through ([A-Za-z]+ \d{1,2}, \d{4})",txt)
+    low=re.search(r"at least (\$[\d,.]+[KMB]?) using range lower bounds",txt,re.I)
+    mid=re.search(r"Estimated value \(midpoints\)\s*(\$[\d,.]+[KMB]?)",txt,re.I)
+    if not (summary and low and mid) or int(summary[2])!=yr:raise ValueError("Published report schema changed")
+    end=dt.datetime.strptime(summary[4],"%B %d, %Y").date()
+    count=int(summary[1].replace(",",""))
+    if end>TODAY or end<dt.date(yr,1,1) or str(end)<old.get("end",""):raise ValueError("Report date regression")
+    if money(low[1])>money(mid[1]) or count<1:raise ValueError("Invalid published totals")
+    months=[];leaders=[]
+    month_map={dt.date(2000,i,1).strftime("%b"):i for i in range(1,13)}
+    for row in re.findall(r"<tr\b[^>]*>(.*?)</tr>",doc,re.I|re.S):
+        cells=[plain(c) for c in re.findall(r"<td\b[^>]*>(.*?)</td>",row,re.I|re.S)]
+        if len(cells)==2 and cells[0] in month_map and re.fullmatch(r"[\d,]+",cells[1]):
+            months.append({"month":f"{yr}-{month_map[cells[0]]:02}","count":int(cells[1].replace(",",""))})
+        if len(cells)==7 and cells[0] in ("1","2") and re.fullmatch(r"[\d,]+",cells[2]) and re.fullmatch(r"\$[\d,.]+[KMB]?",cells[5],re.I):
+            leaders.append({"name":cells[1],"count":int(cells[2].replace(",","")),"midpoint":money(cells[5])})
+    if len(months)!=12 or sum(r["count"] for r in months)!=count:months=[]
+    if len(leaders)!=2 or any(r["count"]>count for r in leaders):leaders=[]
+    return {"year":yr,"start":f"{yr}-01-01","end":str(end),"source":url,"source_name":"Congress Stock Tracker","count":count,"members":int(summary[3].replace(",","")),"low":money(low[1]),"midpoint":money(mid[1]),"most_active":leaders,"months":months,"coverage":"Published aggregation of House and Senate filings; includes other securities transactions. Not independently reconciled. Recent trades are underreported until filed."}
+def congressional(old):
+    result={k:v for k,v in old.items() if k!="refresh"}
+    good=0
+    for key,fn in (("ytd",published_ytd),("rolling",rolling_trades)):
+        previous=old.get(key,{})
+        try:
+            result[key]=fn(previous)
+            result[key]["refresh"]={"status":"ok","last_attempt":STAMP,"last_success":STAMP}
+            good+=1
+        except Exception as exc:
+            print("::warning::Congress "+key+": "+str(exc),flush=True)
+            if previous:
+                result[key]={**previous,"refresh":{"status":"retained","last_attempt":STAMP,"last_success":previous.get("refresh",{}).get("last_success")}}
+    if not good:raise ValueError("Neither disclosure source refreshed")
+    return result
+def run(name,fn):
+    path=ROOT/(name+".json")
+    old=json.loads(path.read_text()) if path.exists() else {}
+    try:
+        result=fn(old)
+        result["refresh"]={"status":"ok","last_attempt":STAMP,"last_success":STAMP}
+        print(name,"validated",flush=True)
+        ok=True
+    except Exception as exc:
+        print("::warning::"+name+" failed: "+str(exc),flush=True)
+        result=old
+        result["refresh"]={"status":"retained" if any(k!="refresh" for k in old) else "missing","last_attempt":STAMP,"last_success":old.get("refresh",{}).get("last_success")}
+        ok=False
+    tmp=path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(result,ensure_ascii=False,separators=(",",":"))+"\n")
+    tmp.replace(path)
+    return ok
+if __name__=="__main__":
+    import sys
+    # Independent schedules: trading daily; health checks weekly.
+    targets={"international-mortality":international,"state-mortality":state_mortality,"congress-trading":congressional}
+    chosen=sys.argv[1:] or list(targets)
+    status=[run(name,targets[name]) for name in chosen]
+    raise SystemExit(0 if all(status) else 1)
