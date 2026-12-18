@@ -268,10 +268,33 @@
     {
       "slug": "corporate-subsidies",
       "category": "Business",
-      "stage": "queued",
-      "sources": [],
+      "stage": "sources_verified",
+      "sources": [
+        {
+          "url": "https://files.gao.gov/reports/GAO-26-109121/index.html",
+          "date": "2026-08-06",
+          "claim": "49 projects across 24 companies by July 15; April disbursements $13.1bn; Intel six projects amended to eligible-cost completion instead of original milestones; distinguish due dates from anticipated dates."
+        },
+        {
+          "url": "https://files.gao.gov/reports/GAO-26-107882/index.html",
+          "date": "2025-12",
+          "claim": "40 projects as of July 2025; milestone-based reimbursement, clawbacks, 27 upside-sharing agreements; distinguish awards from disbursement."
+        },
+        {
+          "url": "https://www.oversight.gov/reports/audit/audit-nists-assessment-applicant-eligibility-chips-incentives-funding",
+          "date": "2026-09-24",
+          "claim": "Commerce OIG found six reviewed applicants eligible; flagged concentration of awards in ten weeks and other risks, no recommendations or questioned costs."
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49031.html",
+          "date": "2026-07",
+          "claim": "CRS independent legislative analysis distinguishes preliminary agreements and final awards, describes supply-chain and national-security rationale."
+        }
+      ],
       "draft_path": "drafts/corporate-subsidies.html",
-      "completed_commits": []
+      "completed_commits": [],
+      "verified": "2026-12-18",
+      "angle": "CHIPS subsidy accountability: distinguish spending, milestones, outcomes and equity; avoid overlap with data center utility costs and Nvidia financing."
     },
     {
       "slug": "maternal-mortality-international",
@@ -381,9 +404,9 @@
   },
   "last_check": {
     "date": "2026-12-18",
-    "main_observed": "72bafec36fbdf9bbb5db62138ad71c83ef7794a4",
+    "main_observed": "18e6b9fd030badb40694866ecf171c83a14a7e34",
     "deployment_error": null,
-    "publication": "One new Original deployed and verified in browser; manual test counts towards cap",
+    "publication": "Nonselected hour; archive history confirms one distinct new article today, two earlier articles dated Dec 17; no catch-up.",
     "category_routes_checked": [
       "category/business/index.html"
     ],
@@ -391,11 +414,14 @@
     "homepage_checked": true,
     "archive_blob": "eb3f2d0ea2c4d4b41dc70ab949008a131cb2fbc3",
     "homepage_blob": "f85a9db15033f56b880d27edfc9c97fad03a2f7c",
-    "local_hour": 7,
+    "local_hour": 15,
     "draft_lookup_error": null,
     "live_archive": "Archive and category and homepage card verified, original thumbnail decoded at deployed URL",
     "draft_lookup_resolution": "draft has never been written; create it on editorial-work rather than treating absent draft as read failure",
-    "archive_thumbnail_backfill": "Both December 17 images verified live on article, archive, relevant category and homepage with publication dates unchanged."
+    "archive_thumbnail_backfill": "Both December 17 images verified live on article, archive, relevant category and homepage with publication dates unchanged.",
+    "image": "No manuscript_ready item; both backlog images already deployment_verified.",
+    "mortality_priority": "Current JSON still missing as of last attempt 17:01 UTC; main has revised widget and parser correction; HMD Oct 26 metadata reports Canada week 1, US week 36, Australia week 22, Germany week 41. Await corrected workflow; no conflicting main write. Historical 2012–2021 remains fallback; 2026 not verified.",
+    "mortality_source": "https://www.mortality.org/Data/STMF"
   },
   "thumbnail_backlog": [
     {
