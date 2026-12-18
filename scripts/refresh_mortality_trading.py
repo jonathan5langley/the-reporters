@@ -127,28 +127,28 @@ def state_mortality(old):
             except ValueError as exc:final_error=exc
     except Exception as exc:final_error=exc
     print("Final annual series not suitable:",final_error,flush=True)
-    # Archived VSRR series remains a valid historical source, explicitly labeled.
-    # Read schema to identify its published field names.
-    cols=json.loads(get("https://data.cdc.gov/api/views/489q-934x.json"))["columns"]
-    columns=[c["fieldName"] for c in cols if not c["fieldName"].startswith(":")]
-    print("CDC VSRR columns:",columns,flush=True)
-    yearfield=next((k for k in columns if norm(k) in ("year","datayear")),None)
-    if not yearfield:raise ValueError("No CDC year column")
-    query=urllib.parse.urlencode({"$limit":50000,"$where":yearfield+">=2024"})
-    data=json.loads(get(CDC+"?"+query))
+    # CDC VSRR is a wide table: one row per cause, quarter, rate type and period;
+    # the state-specific rates are in rate_<state> fields.
+    data=json.loads(get(CDC+"?$limit=50000"))
     periods=defaultdict(list)
     for r in data:
-        state=field(r,"state","state_name","jurisdiction","geography")
-        if state not in STATES:continue
-        rate_type=field(r,"rate_type","unit","rate","measure","rate_type_name")
-        period_type=field(r,"period","time_period","period_type","time_period_type")
-        indicator=field(r,"indicator","indicator_name","cause_of_death","cause")
+        rate_type=field(r,"rate_type")
+        period_type=field(r,"time_period")
+        indicator=field(r,"cause_of_death")
         if "ageadjust" not in norm(rate_type) or "12month" not in norm(period_type):continue
-        if "fall" in norm(indicator):continue # age 65+ different denominator
-        y=field(r,"year","data_year");q=field(r,"quarter","data_quarter")
-        val=field(r,"rate_value","value","death_rate","estimate","data_value")
-        if not val:val=field(r,"rate")
-        if y and q and indicator:periods[str(y)+" Q"+str(q).upper().replace("Q","")].append((state,indicator,val))
+        if not indicator or "fall" in norm(indicator):continue # falls use an age 65+ denominator
+        raw=str(field(r,"year_and_quarter"))
+        m=re.search(r"(20\d{2})\D*(?:Q(?:uarter)?\s*)?([1-4])\b",raw,re.I)
+        if not m:
+            m2=re.search(r"([1-4])(?:st|nd|rd|th)?\s*(?:quarter|q)\D*(20\d{2})",raw,re.I)
+            if not m2:continue
+            y,q=m2[2],m2[1]
+        else:y,q=m[1],m[2]
+        if int(y)>TODAY.year or int(y)<2024:continue
+        for state in STATES:
+            value=r.get("rate_"+state.lower().replace(" ","_"))
+            periods[y+" Q"+q].append((state,indicator,value))
+    print("CDC periods parsed:",sorted(periods),flush=True)
     for p in sorted(periods,reverse=True):
         try:return state_rows(periods[p],p,"Archived provisional 12-month rate", "https://data.cdc.gov/d/489q-934x",old)
         except ValueError as exc:print(p,exc,flush=True)
