@@ -1,0 +1,39 @@
+name: Phase D4 live Lighthouse measurements
+on:
+  push:
+    branches: ['audit/phase-d4-lighthouse-20261217-a07e445']
+    paths: ['.github/workflows/phase-d4-lighthouse.yml']
+permissions:
+  contents: read
+jobs:
+  lighthouse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [mobile, desktop]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Measure deployed homepage
+        env:
+          MODE: ${{ matrix.mode }}
+        run: |
+          set -euo pipefail
+          npm install --no-save --ignore-scripts lighthouse@12.8.2
+          mkdir -p lighthouse-results
+          flags=()
+          if [ "$MODE" = desktop ]; then flags+=(--preset=desktop); fi
+          for attempt in 1 2 3; do
+            npx lighthouse https://the-reporters.pages.dev/ "${flags[@]}" --chrome-flags="--headless --no-sandbox" --output=json --output-path="lighthouse-results/$MODE-$attempt.json" --quiet
+            node -e 'const r=require("./"+process.argv[1]); if(r.runtimeError) throw Error(JSON.stringify(r.runtimeError)); const a=r.audits; console.log("LIGHTHOUSE_RESULT "+JSON.stringify({mode:process.env.MODE,url:r.finalDisplayedUrl,version:r.lighthouseVersion,fetchTime:r.fetchTime,scores:Object.fromEntries(Object.entries(r.categories).map(([k,v])=>[k,v.score])),FCP:a["first-contentful-paint"].numericValue,LCP:a["largest-contentful-paint"].numericValue,CLS:a["cumulative-layout-shift"].numericValue,TBT:a["total-blocking-time"].numericValue,SI:a["speed-index"].numericValue}));' "lighthouse-results/$MODE-$attempt.json"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse-${{ matrix.mode }}
+          path: lighthouse-results/
+          if-no-files-found: ignore
+          retention-days: 7
