@@ -90,7 +90,10 @@ def current_international(old):
     # Use reported weekly deaths and HMD annualized rates, not forecast deaths.
     # For each age group, D/R is proportional to weekly person-time.
     # Infer denominator from the median of valid weekly estimates for each year.
-    data=csvdata(HMD_CSV)
+    lines=get(HMD_CSV).splitlines()
+    header=next((i for i,line in enumerate(lines[:10]) if line.lstrip("\ufeff").strip().startswith("CountryCode,")),None)
+    if header is None:raise ValueError("HMD CSV header not found")
+    data=list(csv.DictReader(lines[header:]))
     required={"CountryCode","Year","Week","Sex",*("D"+a for a in HMD_AGES),*("R"+a for a in HMD_AGES)}
     if not data or not required.issubset(data[0]):raise ValueError("Unexpected HMD schema")
     countries={"USA",*(c for cs in HMD_GROUPS.values() for c in cs)}
