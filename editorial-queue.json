@@ -61,7 +61,7 @@
     {
       "slug": "ai-data-center-water-costs",
       "category": "Business",
-      "stage": "manuscript_ready",
+      "stage": "thumbnail_ready",
       "sources": [
         {
           "url": "https://www.everycrsreport.com/reports/R49057.html",
@@ -138,7 +138,7 @@
       ],
       "draft_path": "drafts/ai-data-center-water-costs.html",
       "completed_commits": [],
-      "next": "Obtain and verify optimized raster thumbnail; then ready for publication on scheduled window. All uncertain $75m plant claims omitted.",
+      "next": "Publication desk: publish at eligible randomized window; use prepared manuscript and thumbnail; verify actual main and live deployment.",
       "title": "The Hidden Water Bill",
       "verified": "2026-12-18",
       "dek": "Artificial intelligence is often described as a race for chips and electricity. In the communities hosting its infrastructure, the economics of water may be just as consequential.",
@@ -148,9 +148,16 @@
       "word_count": 1506,
       "manuscript_verified": "2026-12-18",
       "thumbnail": {
-        "stage": "pending",
-        "alt": "Editorial illustration of a data center and municipal water infrastructure",
-        "credit": "Original generated editorial illustration; not documentary photography"
+        "stage": "verified",
+        "path": "assets/originals/ai-data-center-water-costs.webp",
+        "blob_sha": "497061956e0ae1702d9b47795098473231d262c5",
+        "width": 640,
+        "height": 360,
+        "bytes": 64356,
+        "mime": "image/webp",
+        "alt": "Editorial illustration of a data center and municipal water pipes and meter",
+        "credit": "Original AI-generated editorial illustration by The Reporters, not documentary photography.",
+        "provenance": "Generated for this article on 2026-12-18; image optimized to webp; visually inspected and decoded with Pillow; git blob SHA matches local binary."
       },
       "fact_check": {
         "calculation": "$30m x .04 / (1-(1.04)^-20) = $2,207,452; less $1m = $1,207,452; /10000 = $120.75; hypothetical only.",
@@ -265,7 +272,7 @@
     "date": "2026-12-18",
     "main_observed": "169f9a6d4530a0faff59f3e595f7e97a63426a2b",
     "deployment_error": null,
-    "publication": "none; prepare reserve independent of schedule",
+    "publication": "Manuscript and thumbnail verified on editorial-work; awaiting publication",
     "category_routes_checked": [
       "category/business/index.html"
     ],
