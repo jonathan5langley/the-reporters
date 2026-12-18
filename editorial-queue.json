@@ -399,12 +399,34 @@
     {
       "slug": "the-trillion-dollar-interest-bill",
       "publication_sha": "ac9a93b870a76d4c59086c4061a8c1c20e79ea1b",
-      "stage": "thumbnail_pending"
+      "stage": "asset_ready",
+      "thumbnail": {
+        "path": "assets/originals/the-trillion-dollar-interest-bill.webp",
+        "blob_sha": "b7632cfc2adeadc7b46fc179b1fe7501ee6fdf6d",
+        "width": 640,
+        "height": 360,
+        "bytes": 22806,
+        "mime": "image/webp",
+        "alt": "Editorial illustration of financial paperwork and a calculator with the Capitol in the background",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated 2026-12-18 for archival enhancement. Optimized 640x360 WebP, visually inspected, Pillow decoded, local git hash equals uploaded blob."
+      }
     },
     {
       "slug": "the-price-of-a-hospital-address",
       "publication_sha": "ac9a93b870a76d4c59086c4061a8c1c20e79ea1b",
-      "stage": "thumbnail_pending"
+      "stage": "asset_ready",
+      "thumbnail": {
+        "path": "assets/originals/the-price-of-a-hospital-address.webp",
+        "blob_sha": "b6b75320bddf42d758e055c954765de2a9eb4b24",
+        "width": 640,
+        "height": 360,
+        "bytes": 51570,
+        "mime": "image/webp",
+        "alt": "Editorial illustration of a medical clinic and billing paperwork with a calculator",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated 2026-12-18 for archival enhancement. Optimized 640x360 WebP, visually inspected, Pillow decoded, local git hash equals uploaded blob."
+      }
     }
   ],
   "pipeline": {
