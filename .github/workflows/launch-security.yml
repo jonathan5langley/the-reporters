@@ -42,13 +42,14 @@ jobs:
           policies=['about','contact','editorial-standards','corrections','privacy','terms','copyright','advertising']
           paths=['/','/original/','/original/features.html','/data-center/','/accountability/']+['/category/'+x+'/' for x in sections]+['/'+x+'.html' for x in policies]+originals
           def live(path):
-              with urllib.request.urlopen(base+path,timeout=20) as r:
+              with urllib.request.urlopen(urllib.request.Request(base+path,headers={'User-Agent':'TheReporters-Launch-Audit/1.0'}),timeout=20) as r:
                   assert r.status==200 and 'noindex' in r.headers.get('X-Robots-Tag','').lower(),path
                   check(path,r.read().decode('utf-8'),r.url)
           with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool: list(pool.map(live,paths))
           print('LIVE_HTML_CHECKED',len(paths))
           PY
       - name: Secret scan of reachable history, completely redacted
+        if: always()
         run: docker run --rm -v "$PWD:/repo:ro" zricethezav/gitleaks@sha256:ebfeb6fd4f2c37fa371d3731ebfa662fdf80f93cd37d3b4771bb82263edff8d0 git /repo --log-opts="--all" --redact=100 --no-banner --exit-code=1
   browser:
     runs-on: ubuntu-24.04
