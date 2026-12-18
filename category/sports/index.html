@@ -8,6 +8,13 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 <link rel="preload" href="data/articles.json" as="fetch" crossorigin="anonymous">
 <link rel="stylesheet" href="styles.css?v=reference-20261213">
+<script>document.documentElement.classList.add("news-loading");setTimeout(()=>document.documentElement.classList.remove("news-loading"),10000)</script>
+<style>
+/* Keep the empty footer and below-fold placeholders out of the initial viewport.
+   Actual content and the established layout are unchanged once the feed renders. */
+html.news-loading main.wrap{min-height:100vh}
+html.news-loading .story-section,html.news-loading .sources,html.news-loading #news-sidebar{visibility:hidden}
+</style>
 <style>
 .mobile-sections-toggle{display:none}
 @media(max-width:700px){
@@ -260,7 +267,7 @@
 </main>
 <footer><div class="wrap footer-inner"><div><strong>THE REPORTERS</strong><p>THE NEWS. ALL IN ONE PLACE.</p></div><nav class="footer-links" aria-label="Publication information"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-standards.html">Editorial Standards</a><a href="corrections.html">Corrections</a><a href="privacy.html">Privacy</a></nav><div class="footer-small">Headlines are attributed to their publishers. Full articles remain on the original publisher's website.</div></div></footer>
 <dialog id="cover-story" aria-label="The Reporters Cover Story"><button id="cover-close" aria-label="Close cover story">×</button><a id="cover-link" target="_blank" rel="noopener noreferrer"><img id="cover-photo" alt="" referrerpolicy="no-referrer"><div class="cover-brand">THE REPORTERS</div><div class="cover-copy"><span class="cover-label">THE COVER STORY</span><h2 id="cover-title"></h2><small id="cover-source"></small></div></a></dialog>
-<script src="app.js?v=d4-category-routes-20261217"></script>
+<script src="app.js?v=f1-performance-20261217"></script>
 <script>
 (()=>{
  const nav=document.getElementById("nav"),toggle=nav.querySelector(".mobile-sections-toggle");
@@ -283,7 +290,7 @@ const [id,category,headline,credit,color]=ads[i];
 const panel=slot.querySelector(".photo-ad"),photo=panel.querySelector("img");
 panel.style.background=color;panel.querySelector(".ad-brand").textContent=category;panel.querySelector("strong").textContent=headline;
 const source=slot.querySelector(".photo-credit");source.textContent="Photo: "+credit+" / Pexels";source.href="https://www.pexels.com/photo/"+id+"/";
-photo.alt=category;photo.referrerPolicy="no-referrer";photo.onerror=()=>{slot.style.display="none"};photo.src="https://images.pexels.com/photos/"+id+"/pexels-photo-"+id+".jpeg?auto=compress&cs=tinysrgb&w=900";
+photo.alt=category;photo.loading="lazy";photo.decoding="async";photo.referrerPolicy="no-referrer";photo.onerror=()=>{slot.style.display="none"};photo.src="https://images.pexels.com/photos/"+id+"/pexels-photo-"+id+".jpeg?auto=compress&cs=tinysrgb&w=900";
 try{sessionStorage.setItem("reporters-sample-ad",String(i))}catch(e){}
 })();
 </script><script>(()=>{const layout=document.getElementById("news-layout"),panel=document.getElementById("politics-data-watch"),title=document.getElementById("section-title"),search=document.getElementById("search"),original=document.getElementById("original-editorial"),rail=document.getElementById("news-sidebar"),mobile=matchMedia("(max-width:850px)"),cards=[document.getElementById("wealth-divide"),document.getElementById("politics-trading-preview")];let page=0,x=0;function sync(){const show=title.textContent.trim()==="Politics"&&!search.value;if(show&&mobile.matches){if(panel.nextElementSibling!==original)original.before(panel)}else if(panel.parentElement!==layout)rail.before(panel);panel.hidden=!show;layout.classList.toggle("politics-preview",show&&!mobile.matches);cards.forEach((c,i)=>c.hidden=mobile.matches&&i!==page);document.getElementById("pt-position").textContent="Data Watch · "+(page+1)+" of 2"}function flip(){page=1-page;sync()}document.getElementById("pt-prev").onclick=flip;document.getElementById("pt-next").onclick=flip;panel.addEventListener("touchstart",e=>{x=e.changedTouches[0].clientX},{passive:true});panel.addEventListener("touchend",e=>{if(mobile.matches&&Math.abs(e.changedTouches[0].clientX-x)>50)flip()},{passive:true});new MutationObserver(sync).observe(title,{childList:true,characterData:true,subtree:true});search.addEventListener("input",sync);mobile.addEventListener("change",sync);sync()})();</script><script>(()=>{const p=document.getElementById("business-data-watch"),cards=["treasury-watch","credit-watch"].map(id=>document.getElementById(id)),l=document.getElementById("news-layout"),t=document.getElementById("section-title"),o=document.getElementById("original-editorial"),r=document.getElementById("news-sidebar"),q=document.getElementById("search"),m=matchMedia("(max-width:850px)");let page=0,x=0,y=0,loaded=false,loading=false;const el=id=>document.getElementById(id),fmt=n=>"$"+(n/1e12).toFixed(3)+"T";let lastChecked=0,historical=null,daily=null;
