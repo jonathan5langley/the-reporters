@@ -93,21 +93,31 @@ def state_rows(records,period,kind,source,old):
         if not math.isfinite(value) or value<0 or value>2000:continue
         if state in by[cause] and by[cause][state]!=value:raise ValueError("Conflicting state rates")
         by[cause][state]=value
-    rows=[]
+    rows=[];omitted=[]
     for cause,items in by.items():
-        # Only compare causes with all 50 states represented.
-        if set(items)!=STATES:continue
-        rows.append({"cause":cause,"red":round(statistics.mean(items[s] for s in RED),2),"blue":round(statistics.mean(items[s] for s in BLUE),2),"red_n":31,"blue_n":19,"unit":"per 100,000"})
+        r=RED&set(items);d=BLUE&set(items)
+        # Prefer all states. Where a CDC suppression prevents that, show an
+        # available-state comparison only if at least 80% of BOTH groups remain.
+        if len(r)<25 or len(d)<16:
+            omitted.append({"cause":cause,"red_n":len(r),"blue_n":len(d)})
+            continue
+        rows.append({"cause":cause,"red":round(statistics.mean(items[x] for x in r),2),"blue":round(statistics.mean(items[x] for x in d),2),"red_n":len(r),"blue_n":len(d),"unit":"per 100,000 aged 65+" if "fall" in norm(cause) else "per 100,000"})
     all_rows=[r for r in rows if norm(r["cause"]) in ("allcause","allcauses")]
-    if len(all_rows)!=1 or len(rows)<10:raise ValueError("Insufficient complete state cause coverage")
+    if len(all_rows)!=1 or len(rows)<10 or all_rows[0]["red_n"]!=31 or all_rows[0]["blue_n"]!=19:raise ValueError("Insufficient complete state cause coverage")
     all_rows[0]["cause"]="All causes"
     if not 400<all_rows[0]["red"]<1400 or not 400<all_rows[0]["blue"]<1400:raise ValueError("Not age-adjusted all-cause death rates")
     if old.get("period","")>period:raise ValueError("Older state mortality source")
-    # Don't replace a broader data release with a narrower one.
     if len(rows)<len(old.get("rows",[]))-1:raise ValueError("Cause coverage declined")
     rows.sort(key=lambda x:(x["cause"]!="All causes",x["cause"]))
-    states=[{"state":s,"party":"D" if s in BLUE else "R","values":{r["cause"]:by[next(k for k in by if norm(k)==norm(r["cause"]) or (r["cause"]=="All causes" and norm(k)=="allcause"))][s] for r in rows}} for s in sorted(STATES)]
-    return {"period":period,"kind":kind,"source":source,"classification":"https://www.archives.gov/electoral-college/2024","rows":rows,"states":states}
+    keys={norm(k):k for k in by}
+    states=[]
+    for st in sorted(STATES):
+        vals={}
+        for x in rows:
+            k=keys.get(norm(x["cause"]),keys.get("allcause") if x["cause"]=="All causes" else None)
+            if k and st in by[k]:vals[x["cause"]]=by[k][st]
+        states.append({"state":st,"party":"D" if st in BLUE else "R","values":vals})
+    return {"period":period,"kind":kind,"source":source,"classification":"https://www.archives.gov/electoral-college/2024","rows":rows,"states":states,"omitted":omitted}
 def field(row,*names):
     m={norm(k):v for k,v in row.items()}
     for name in names:
@@ -136,7 +146,7 @@ def state_mortality(old):
         period_type=field(r,"time_period")
         indicator=field(r,"cause_of_death")
         if "ageadjust" not in norm(rate_type) or "12month" not in norm(period_type):continue
-        if not indicator or "fall" in norm(indicator):continue # falls use an age 65+ denominator
+        if not indicator:continue
         raw=str(field(r,"year_and_quarter"))
         m=re.search(r"(20\d{2})\D*(?:Q(?:uarter)?\s*)?([1-4])\b",raw,re.I)
         if not m:
