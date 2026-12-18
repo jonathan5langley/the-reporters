@@ -1,0 +1,35 @@
+name: Phase D4 dependency and route security audit
+on:
+  push:
+    branches: ['audit/phase-d4-dependencies-20261217-6eb884f']
+    paths: ['.github/workflows/phase-d4-dependency-audit.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Resolve feed dependencies without modifying production
+        run: |
+          python -m venv /tmp/feed-venv
+          /tmp/feed-venv/bin/pip install requests feedparser
+          /tmp/feed-venv/bin/pip freeze > /tmp/feed-lock.txt
+          cat /tmp/feed-lock.txt
+      - name: Check resolved dependency set for published vulnerabilities
+        run: |
+          python -m venv /tmp/auditor
+          /tmp/auditor/bin/pip install pip-audit==2.9.0
+          /tmp/auditor/bin/pip-audit -r /tmp/feed-lock.txt --disable-pip --no-deps
+      - name: Verify test indexing header on all new live category paths
+        if: always()
+        run: |
+          set -euo pipefail
+          for stem in us-news opinion politics business international health technology entertainment sports lifestyle; do
+            hdr=$(curl -fsS --max-time 25 -D - -o /dev/null "https://the-reporters.pages.dev/category/$stem/")
+            echo "$hdr" | grep -qi '^x-robots-tag:.*noindex'
+            echo "NOINDEX_OK $stem"
+          done
