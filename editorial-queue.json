@@ -380,7 +380,7 @@
   },
   "last_check": {
     "date": "2026-12-18",
-    "main_observed": "7234a12c0cd84bfa8e9d968c3a66a072f5c65417",
+    "main_observed": "72bafec36fbdf9bbb5db62138ad71c83ef7794a4",
     "deployment_error": null,
     "publication": "One new Original deployed and verified in browser; manual test counts towards cap",
     "category_routes_checked": [
@@ -399,7 +399,7 @@
     {
       "slug": "the-trillion-dollar-interest-bill",
       "publication_sha": "ac9a93b870a76d4c59086c4061a8c1c20e79ea1b",
-      "stage": "asset_ready",
+      "stage": "main_committed_deployment_pending",
       "thumbnail": {
         "path": "assets/originals/the-trillion-dollar-interest-bill.webp",
         "blob_sha": "b7632cfc2adeadc7b46fc179b1fe7501ee6fdf6d",
@@ -410,12 +410,15 @@
         "alt": "Editorial illustration of financial paperwork and a calculator with the Capitol in the background",
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Generated 2026-12-18 for archival enhancement. Optimized 640x360 WebP, visually inspected, Pillow decoded, local git hash equals uploaded blob."
-      }
+      },
+      "backfill_sha": "72bafec36fbdf9bbb5db62138ad71c83ef7794a4",
+      "backup": "backup/main-20261218-originals-thumbnail-backfill-4w2myl",
+      "verification": "GitHub main confirmed at backfill commit; all 17 candidate tree entries read back verified. Original dates remain Dec 17. Initial live browser visits still returned prior article without figures; retry live after deployment. Not a new publication."
     },
     {
       "slug": "the-price-of-a-hospital-address",
       "publication_sha": "ac9a93b870a76d4c59086c4061a8c1c20e79ea1b",
-      "stage": "asset_ready",
+      "stage": "main_committed_deployment_pending",
       "thumbnail": {
         "path": "assets/originals/the-price-of-a-hospital-address.webp",
         "blob_sha": "b6b75320bddf42d758e055c954765de2a9eb4b24",
@@ -426,7 +429,10 @@
         "alt": "Editorial illustration of a medical clinic and billing paperwork with a calculator",
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Generated 2026-12-18 for archival enhancement. Optimized 640x360 WebP, visually inspected, Pillow decoded, local git hash equals uploaded blob."
-      }
+      },
+      "backfill_sha": "72bafec36fbdf9bbb5db62138ad71c83ef7794a4",
+      "backup": "backup/main-20261218-originals-thumbnail-backfill-4w2myl",
+      "verification": "GitHub main confirmed at backfill commit; all 17 candidate tree entries read back verified. Original dates remain Dec 17. Initial live browser visits still returned prior article without figures; retry live after deployment. Not a new publication."
     }
   ],
   "pipeline": {
