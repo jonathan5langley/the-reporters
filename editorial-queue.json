@@ -250,7 +250,7 @@
     },
     {
       "slug": "washington-retirement-age",
-      "category": "Politics",
+      "category": "Opinion",
       "stage": "published_reconciled",
       "sources": [],
       "draft_path": "drafts/washington-retirement-age.html",
@@ -262,7 +262,8 @@
         "verification": "Main archive history reconciled to publication commit; live archive link observed in browser 2026-12-18; direct article and thumbnail not yet verified.",
         "commit_sha": "8d6feb053113d3ca37dab83fb48cde7889a01fdb"
       },
-      "next": "Do not republish; review thumbnail separately."
+      "next": "Do not republish; review thumbnail separately.",
+      "previous_category": "Politics"
     },
     {
       "slug": "corporate-subsidies",
@@ -393,13 +394,14 @@
     "local_hour": 7,
     "draft_lookup_error": null,
     "live_archive": "Archive and category and homepage card verified, original thumbnail decoded at deployed URL",
-    "draft_lookup_resolution": "draft has never been written; create it on editorial-work rather than treating absent draft as read failure"
+    "draft_lookup_resolution": "draft has never been written; create it on editorial-work rather than treating absent draft as read failure",
+    "archive_thumbnail_backfill": "Both December 17 images verified live on article, archive, relevant category and homepage with publication dates unchanged."
   },
   "thumbnail_backlog": [
     {
       "slug": "the-trillion-dollar-interest-bill",
       "publication_sha": "ac9a93b870a76d4c59086c4061a8c1c20e79ea1b",
-      "stage": "main_committed_deployment_pending",
+      "stage": "deployment_verified",
       "thumbnail": {
         "path": "assets/originals/the-trillion-dollar-interest-bill.webp",
         "blob_sha": "b7632cfc2adeadc7b46fc179b1fe7501ee6fdf6d",
@@ -413,12 +415,16 @@
       },
       "backfill_sha": "72bafec36fbdf9bbb5db62138ad71c83ef7794a4",
       "backup": "backup/main-20261218-originals-thumbnail-backfill-4w2myl",
-      "verification": "GitHub main confirmed at backfill commit; all 17 candidate tree entries read back verified. Original dates remain Dec 17. Initial live browser visits still returned prior article without figures; retry live after deployment. Not a new publication."
+      "verification": "Browser verified original direct article with decoded 640x360 image, original December 17 date and noindex,nofollow, matching homepage rail, archive image, and relevant Business/Health category card with decoded image. No new publication and no duplicate card.",
+      "urls": {
+        "article": "https://the-reporters.pages.dev/original/the-trillion-dollar-interest-bill.html",
+        "image": "https://the-reporters.pages.dev/assets/originals/the-trillion-dollar-interest-bill.webp"
+      }
     },
     {
       "slug": "the-price-of-a-hospital-address",
       "publication_sha": "ac9a93b870a76d4c59086c4061a8c1c20e79ea1b",
-      "stage": "main_committed_deployment_pending",
+      "stage": "deployment_verified",
       "thumbnail": {
         "path": "assets/originals/the-price-of-a-hospital-address.webp",
         "blob_sha": "b6b75320bddf42d758e055c954765de2a9eb4b24",
@@ -432,7 +438,11 @@
       },
       "backfill_sha": "72bafec36fbdf9bbb5db62138ad71c83ef7794a4",
       "backup": "backup/main-20261218-originals-thumbnail-backfill-4w2myl",
-      "verification": "GitHub main confirmed at backfill commit; all 17 candidate tree entries read back verified. Original dates remain Dec 17. Initial live browser visits still returned prior article without figures; retry live after deployment. Not a new publication."
+      "verification": "Browser verified original direct article with decoded 640x360 image, original December 17 date and noindex,nofollow, matching homepage rail, archive image, and relevant Business/Health category card with decoded image. No new publication and no duplicate card.",
+      "urls": {
+        "article": "https://the-reporters.pages.dev/original/the-price-of-a-hospital-address.html",
+        "image": "https://the-reporters.pages.dev/assets/originals/the-price-of-a-hospital-address.webp"
+      }
     }
   ],
   "pipeline": {
@@ -457,6 +467,7 @@
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "Single hourly condition-watch due account plan limit of five active tasks; three independent durable logical stages. Existing monitor/Data Center/Data Watch/Launch Stages stay enabled. Paused extra preparation task; image task creation rejected plan limit.",
     "reserve_ready_count": 1,
-    "reserve_verified_as_of": "2026-12-18"
+    "reserve_verified_as_of": "2026-12-18",
+    "queued_subjects": 11
   }
 }
