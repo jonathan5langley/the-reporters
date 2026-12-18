@@ -1,0 +1,41 @@
+name: Phase F1 isolated browser QA
+on:
+  push:
+    branches:
+      - 'audit/phase-f1-browser-20261217-90bf3cd'
+    paths:
+      - '.github/workflows/phase-f1-audit.yml'
+      - 'scripts/phase-f1-browser-audit.cjs'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install pinned test-only dependency
+        run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - name: Install browser
+        run: npx playwright install --with-deps ${{ matrix.engine }}
+      - name: Run isolated local site QA
+        env:
+          ENGINE: ${{ matrix.engine }}
+        run: |
+          python scripts/generate_categories.py --check
+          node --check app.js
+          node scripts/phase-f1-browser-audit.cjs
+      - name: Store results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase-d4-${{ matrix.engine }}
+          path: d4-browser-results.json
+          if-no-files-found: ignore
+          retention-days: 7
