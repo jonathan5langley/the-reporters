@@ -32,13 +32,14 @@
           "claim": "Case study reports positive cash flow and retained outpatient services; not independent audit."
         }
       ],
-      "next": "Do not republish; resolve historical commit and thumbnail provenance.",
+      "next": "Do not republish; review thumbnail separately.",
       "verified": "2026-12-15",
       "previous_stage": "sources_verified",
       "publication": {
         "path": "original/rural-emergency-hospitals.html",
         "blob_sha": "8398196ca60f35738e93a35c010fcf6573f69890",
-        "verification": "main article and archive links confirmed; deployment unverified; publication commit not yet resolved"
+        "verification": "Main archive history reconciled to publication commit; live archive link observed in browser 2026-12-18; direct article and thumbnail not yet verified.",
+        "commit_sha": "29bc395b00869ab3b3875caa16d804f7c5af14de"
       }
     },
     {
@@ -52,14 +53,15 @@
       "publication": {
         "path": "original/congressional-stock-trading-privilege.html",
         "blob_sha": "6076e8dfa58723e8db2fcc8c1fb659dc413a89e2",
-        "verification": "main article and archive links confirmed; deployment unverified; publication commit not yet resolved"
+        "verification": "Main archive history reconciled to publication commit; live archive link observed in browser 2026-12-18; direct article and thumbnail not yet verified.",
+        "commit_sha": "666046e628bf1bf8bed6b3e62dc843515fff5105"
       },
-      "next": "Do not republish; resolve historical commit and thumbnail provenance."
+      "next": "Do not republish; review thumbnail separately."
     },
     {
       "slug": "ai-data-center-water-costs",
       "category": "Business",
-      "stage": "sources_verified_partial",
+      "stage": "sources_verified",
       "sources": [
         {
           "url": "https://www.everycrsreport.com/reports/R49057.html",
@@ -120,11 +122,25 @@
           "url": "https://elkhornmediagroup.com/oregon-data-center-committee-delivers-final-report-to-governor/",
           "date": "2026-12-14",
           "claim": "Independent reporting corroborates water disclosure and NDA recommendations."
+        },
+        {
+          "url": "https://eta-publications.lbl.gov/sites/default/files/2024-12/us_data_center_energy_usage_report_lbnl-2001637_0.pdf#page=56",
+          "date": "2024-12",
+          "claim": "Figure 5.9: modeled 2023 direct consumption 66 billion liters; 2014 21.2 billion liters. Page 57 indirect estimate ~800 billion liters, not metered municipal demand; methodology does not reflect individual PPAs or behind-meter generation.",
+          "rechecked": "2026-12-18"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/the-dalles-data-center-20-years/",
+          "date": "2026-11",
+          "claim": "Company claims $28m water/sewer infrastructure and ASR; no independent audit of costs; avoid using as proof of household savings.",
+          "rechecked": "2026-12-18"
         }
       ],
       "draft_path": "drafts/ai-data-center-water-costs.html",
       "completed_commits": [],
-      "next": "Verify specific municipal contract example and primary energy report, draft, obtain rights-cleared thumbnail."
+      "next": "Draft now from sufficient verified sources. Do not reopen broad research; omit unsettled claims.",
+      "title": "The Hidden Water Bill",
+      "verified": "2026-12-18"
     },
     {
       "slug": "insurance-overriding-doctors",
@@ -145,9 +161,10 @@
       "publication": {
         "path": "original/full-time-work-affordability.html",
         "blob_sha": "6ee81049e63350724a95d62d07b285f90f08ec75",
-        "verification": "main article and archive links confirmed; deployment unverified; publication commit not yet resolved"
+        "verification": "Main archive history reconciled to publication commit; live archive link observed in browser 2026-12-18; direct article and thumbnail not yet verified.",
+        "commit_sha": "9d35398f5d74f9eca6794cdcafbe31af1781c576"
       },
-      "next": "Do not republish; resolve historical commit and thumbnail provenance."
+      "next": "Do not republish; review thumbnail separately."
     },
     {
       "slug": "washington-retirement-age",
@@ -160,9 +177,10 @@
       "publication": {
         "path": "original/why-washington-never-seems-to-retire.html",
         "blob_sha": "bfe3bf903bb847966dbabb7baf7699f2ebc3e25e",
-        "verification": "main article and archive links confirmed; deployment unverified; publication commit not yet resolved"
+        "verification": "Main archive history reconciled to publication commit; live archive link observed in browser 2026-12-18; direct article and thumbnail not yet verified.",
+        "commit_sha": "8d6feb053113d3ca37dab83fb48cde7889a01fdb"
       },
-      "next": "Do not republish; resolve historical commit and thumbnail provenance."
+      "next": "Do not republish; review thumbnail separately."
     },
     {
       "slug": "corporate-subsidies",
@@ -230,22 +248,20 @@
   },
   "last_check": {
     "date": "2026-12-18",
-    "main_observed": "93eb3294785f33c95f0db104124f1ebf247abf7c",
-    "deployment_error": "URL https://the-reporters.pages.dev/original/ is not accessible via this tool.",
-    "publication": "none; selected window but manuscript and verified thumbnail not ready",
+    "main_observed": "169f9a6d4530a0faff59f3e595f7e97a63426a2b",
+    "deployment_error": null,
+    "publication": "none; prepare reserve independent of schedule",
     "category_routes_checked": [
-      "business",
-      "health",
-      "politics",
-      "opinion",
-      "us-news"
+      "category/business/index.html"
     ],
     "archive_checked": true,
     "homepage_checked": true,
     "archive_blob": "eb3f2d0ea2c4d4b41dc70ab949008a131cb2fbc3",
     "homepage_blob": "f85a9db15033f56b880d27edfc9c97fad03a2f7c",
     "local_hour": 7,
-    "draft_lookup_error": "NOT_FOUND: GitHub API error 404 for drafts/ai-data-center-water-costs.html"
+    "draft_lookup_error": null,
+    "live_archive": "Opened successfully in cloud browser; all six listed recent article links visible. Earlier public retrieval tool inaccessible, not evidence of site failure.",
+    "draft_lookup_resolution": "draft has never been written; create it on editorial-work rather than treating absent draft as read failure"
   },
   "thumbnail_backlog": [
     {
@@ -258,5 +274,26 @@
       "publication_sha": "ac9a93b870a76d4c59086c4061a8c1c20e79ea1b",
       "stage": "thumbnail_pending"
     }
-  ]
+  ],
+  "pipeline": {
+    "version": 2,
+    "reserve_target_min": 10,
+    "reserve_target_max": 15,
+    "stages": [
+      "queued",
+      "sources_verified",
+      "manuscript_ready",
+      "thumbnail_ready",
+      "published",
+      "deployment_verified"
+    ],
+    "category_path_pattern": "category/{category-slug}/index.html",
+    "publication_task": "sole main article writer; also owns cadence",
+    "phase_ownership": {
+      "manuscript": "Editorial preparation",
+      "thumbnail": "Image preparation",
+      "publication": "Publication only"
+    },
+    "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation."
+  }
 }
