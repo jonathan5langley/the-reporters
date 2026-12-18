@@ -120,3 +120,5 @@ jobs:
           persist-credentials: false
       - name: Secret scan of reachable history, completely redacted
         run: docker run --rm -v "$PWD:/repo:ro" zricethezav/gitleaks@sha256:ebfeb6fd4f2c37fa371d3731ebfa662fdf80f93cd37d3b4771bb82263edff8d0 git /repo --log-opts="--all" --redact=100 --no-banner --exit-code=1
+
+# Trigger independent verification from the audit branch after merge.
