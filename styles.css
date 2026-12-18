@@ -219,3 +219,27 @@ body{color:#09294c}
 .story-card .story-summary{-webkit-line-clamp:2;font-size:14px}
 @media(max-width:950px){.story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav-item{flex:none}.utility{display:none}}
 @media(max-width:700px){.wrap,.nav{width:calc(100% - 20px)}.masthead{min-height:80px;gap:8px}.masthead:before,.masthead:after{display:none}.brand-name{font-size:clamp(32px,8vw,60px)}.lead-grid{grid-template-columns:1fr;grid-template-rows:auto}.lead-card:first-child{grid-row:auto;min-height:380px}.lead-card:first-child .story-title{font-size:32px}.lead-card:not(:first-child){min-height:205px}.story-grid{grid-template-columns:1fr}.tools{margin:6px 0}.breaking-label{font-size:11px;padding:0 8px}.breaking #ticker{font-size:12px}}
+
+/* Originals: compact editorial listing thumbnails. Full article figures are unaffected. */
+article[data-original-category]:not([hidden]):has(> img.original-thumbnail){display:flow-root}
+article[data-original-category] > small:first-child{display:block;margin-bottom:5px}
+article[data-original-category] > img.original-thumbnail{
+  float:left!important;display:block!important;width:32%!important;max-width:112px!important;
+  height:auto!important;aspect-ratio:16/9;object-fit:cover;border-radius:3px;
+  margin:3px 10px 5px 0!important;
+}
+article[data-original-category]:has(> img.original-thumbnail) > h3{margin:4px 0 5px}
+article[data-original-category]:has(> img.original-thumbnail) > p{margin:5px 0}
+#originals-rail .originals-rail-items{display:block!important;flex:0 0 auto!important}
+#originals-rail .originals-rail-item{display:flow-root!important;flex:0 0 auto!important;padding:8px 0!important}
+#originals-rail .originals-rail-category{display:block;margin-bottom:4px}
+#originals-rail .originals-rail-item > img.original-thumbnail{
+  float:left!important;display:block!important;width:29%!important;max-width:92px!important;
+  height:auto!important;aspect-ratio:16/9;object-fit:cover;border-radius:3px;
+  margin:3px 9px 4px 0!important;
+}
+#originals-rail .originals-rail-item h3{margin:3px 0 4px}
+@media(max-width:550px){
+  article[data-original-category] > img.original-thumbnail{width:30%!important;max-width:96px!important;margin-right:8px!important}
+  #originals-rail .originals-rail-item > img.original-thumbnail{max-width:84px!important}
+}
