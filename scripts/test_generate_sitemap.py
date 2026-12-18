@@ -16,8 +16,10 @@ class SitemapTests(unittest.TestCase):
         urls = [node.text for node in tree.findall(".//{" + sitemap.NS + "}loc")]
         self.assertEqual(len(urls), len(set(urls)))
         self.assertIn(sitemap.BASE + "/", urls)
-        self.assertIn(sitemap.BASE + "/editorial-standards.html", urls)
+        self.assertIn(sitemap.BASE + "/editorial-standards", urls)
         self.assertTrue(all(url.startswith(sitemap.BASE + "/") for url in urls))
+        for slug, _ in sitemap.CATEGORIES:
+            self.assertIn(sitemap.BASE + "/category/" + slug + "/", urls)
 
     def test_missing_target_fails_closed(self):
         with tempfile.TemporaryDirectory() as tmp:
