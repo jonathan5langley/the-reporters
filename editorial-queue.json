@@ -110,6 +110,16 @@
           "url": "https://www.opb.org/pdf/GoogleInfrastructureAgreement_Unsigned_1769199873799.pdf",
           "date": "2021-11-08",
           "claim": "Unsigned copy of exhibit to resolution 21-028 describes nine shared infrastructure projects; not proof of execution."
+        },
+        {
+          "url": "https://www.oregon.gov/energy/data-and-reports/Documents/2026-DCAC-Report-to-the-Governor.pdf#page=50",
+          "date": "2026-12-02",
+          "claim": "Final advisory report recommends monthly intake, evaporative loss and wastewater return disclosure and ending water-related NDAs; proposals, not enacted law."
+        },
+        {
+          "url": "https://elkhornmediagroup.com/oregon-data-center-committee-delivers-final-report-to-governor/",
+          "date": "2026-12-14",
+          "claim": "Independent reporting corroborates water disclosure and NDA recommendations."
         }
       ],
       "draft_path": "drafts/ai-data-center-water-costs.html",
@@ -222,7 +232,7 @@
     "date": "2026-12-18",
     "main_observed": "93eb3294785f33c95f0db104124f1ebf247abf7c",
     "deployment_error": "URL https://the-reporters.pages.dev/original/ is not accessible via this tool.",
-    "publication": "none; outside selected window (04 local)",
+    "publication": "none; selected window but manuscript and verified thumbnail not ready",
     "category_routes_checked": [
       "business",
       "health",
@@ -233,7 +243,9 @@
     "archive_checked": true,
     "homepage_checked": true,
     "archive_blob": "eb3f2d0ea2c4d4b41dc70ab949008a131cb2fbc3",
-    "homepage_blob": "f85a9db15033f56b880d27edfc9c97fad03a2f7c"
+    "homepage_blob": "f85a9db15033f56b880d27edfc9c97fad03a2f7c",
+    "local_hour": 7,
+    "draft_lookup_error": "NOT_FOUND: GitHub API error 404 for drafts/ai-data-center-water-costs.html"
   },
   "thumbnail_backlog": [
     {
