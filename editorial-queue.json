@@ -176,7 +176,7 @@
     {
       "slug": "insurance-overriding-doctors",
       "category": "Health",
-      "stage": "sources_verified",
+      "stage": "manuscript_ready",
       "sources": [
         {
           "url": "https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/",
@@ -206,10 +206,22 @@
       ],
       "draft_path": "drafts/insurance-overriding-doctors.html",
       "completed_commits": [],
-      "next": "Complete manuscript; enough verified evidence; no more broad research.",
+      "next": "Image stage. Do not publish outside selected window.",
       "title": "When Your Insurance Company Overrules Your Doctor",
       "verified": "2026-12-18",
-      "angle": "Pre-service Medicare Advantage authorization, time, clinical review and new 2026 process standards vs published ACA post-service claim dispute article; no duplicate."
+      "angle": "Pre-service Medicare Advantage authorization, time, clinical review and new 2026 process standards vs published ACA post-service claim dispute article; no duplicate.",
+      "dek": "A doctor's order does not always mean treatment can begin. Medicare Advantage's prior authorization system offers a revealing test of whether insurance oversight protects patients or obstructs their care.",
+      "author": "Sarah Mitchell",
+      "role": "Health and Public Policy Editor",
+      "series": "The Cost of Being American",
+      "word_count": 1833,
+      "manuscript_verified": "2026-12-18",
+      "fact_check": {
+        "notes": "KFF 2024 MA claims are pre-service determinations, not patients. 4.1/52.8=7.77%; rounded report 7.7% used. 10,000 x 11.5% = 1,150; x 80%=920 hypothetical. HHS-OIG 13% applies to historical sample denied requests, not extrapolated national/current. CMS timeframes for initial non-drug requests vs appeals distinguished. No individual medical advice; qualified rules and dates."
+      },
+      "thumbnail": {
+        "stage": "pending"
+      }
     },
     {
       "slug": "full-time-work-affordability",
