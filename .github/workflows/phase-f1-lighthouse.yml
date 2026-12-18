@@ -1,0 +1,59 @@
+name: Phase F1 live Lighthouse retest
+on:
+  push:
+    branches: ['audit/phase-f1-lighthouse-20261217-e045a6c']
+    paths: ['.github/workflows/phase-f1-lighthouse.yml']
+permissions:
+  contents: read
+jobs:
+  lighthouse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [mobile, desktop]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify deployed revision and preserved noindex
+        run: |
+          set -euo pipefail
+          expected=d5498b0f7d0d7a302a2d6573c5ef56b03ef189caafb2f52bd568590130113be8
+          for i in $(seq 1 24); do
+            curl -fsSL -D /tmp/site-headers https://the-reporters.pages.dev/ -o /tmp/site.html || true
+            curl -fsSL 'https://the-reporters.pages.dev/app.js?v=f1-performance-20261217' -o /tmp/site-app.js || true
+            if grep -q 'app.js?v=f1-performance-20261217' /tmp/site.html && echo "$expected  /tmp/site-app.js" | sha256sum -c --status; then break; fi
+            sleep 5
+          done
+          grep -q 'app.js?v=f1-performance-20261217' /tmp/site.html
+          echo "$expected  /tmp/site-app.js" | sha256sum -c
+          grep -qi '^x-robots-tag: noindex,nofollow' /tmp/site-headers
+          grep -q 'name="robots" content="noindex,nofollow"' /tmp/site.html
+          for category in us-news opinion politics business international health technology entertainment sports lifestyle; do
+            curl -fsSL -D /tmp/cat-headers "https://the-reporters.pages.dev/category/$category/" -o /tmp/cat.html
+            grep -q 'app.js?v=f1-performance-20261217' /tmp/cat.html
+            grep -qi '^x-robots-tag: noindex,nofollow' /tmp/cat-headers
+          done
+          echo "DEPLOYMENT_VERIFIED e045a6c8bef913fdd97d9344acb7a6f50f6cc3a6; all ten category assets verified; noindex retained"
+      - name: Measure deployed homepage
+        env:
+          MODE: ${{ matrix.mode }}
+        run: |
+          set -euo pipefail
+          npm install --no-save --ignore-scripts lighthouse@12.8.2
+          mkdir -p lighthouse-results
+          flags=()
+          if [ "$MODE" = desktop ]; then flags+=(--preset=desktop); fi
+          for attempt in 1 2 3; do
+            npx lighthouse https://the-reporters.pages.dev/ "${flags[@]}" --chrome-flags="--headless --no-sandbox" --output=json --output-path="lighthouse-results/$MODE-$attempt.json" --quiet
+            node -e 'const r=require("./"+process.argv[1]); if(r.runtimeError) throw Error(JSON.stringify(r.runtimeError)); const a=r.audits; console.log("LIGHTHOUSE_RESULT "+JSON.stringify({mode:process.env.MODE,url:r.finalDisplayedUrl,version:r.lighthouseVersion,fetchTime:r.fetchTime,scores:Object.fromEntries(Object.entries(r.categories).map(([k,v])=>[k,v.score])),FCP:a["first-contentful-paint"].numericValue,LCP:a["largest-contentful-paint"].numericValue,CLS:a["cumulative-layout-shift"].numericValue,TBT:a["total-blocking-time"].numericValue,SI:a["speed-index"].numericValue,bytes:a["total-byte-weight"].numericValue,layoutShifts:a["layout-shifts"]?.displayValue}));' "lighthouse-results/$MODE-$attempt.json"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse-${{ matrix.mode }}
+          path: lighthouse-results/
+          if-no-files-found: ignore
+          retention-days: 7
