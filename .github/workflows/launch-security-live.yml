@@ -1,0 +1,122 @@
+name: Launch security live verification
+on:
+  push:
+    branches: ['audit/security-live-20261217-d20a6fc']
+    paths: ['.github/workflows/launch-security-live.yml']
+permissions:
+  contents: read
+jobs:
+  live-headers:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Wait for deployment and verify security headers
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.parse, time, re, pathlib, concurrent.futures
+          from html.parser import HTMLParser
+          base='https://the-reporters.pages.dev'
+          ua={'User-Agent':'TheReporters-Launch-Audit/1.0'}
+          policy="script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'"
+          def get(url):
+              with urllib.request.urlopen(urllib.request.Request(url,headers=ua),timeout=20) as r:
+                  return r.status,r.url,r.headers,r.read()
+          for i in range(24):
+              try:
+                  s,u,h,b=get(base+'/?launch-security-verification=1')
+                  if h.get('Content-Security-Policy')==policy:
+                      print('DEPLOYMENT_CONFIRMED',s,u);break
+                  print('Awaiting deployed header, attempt',i+1)
+              except Exception as e: print('Awaiting deployed header:',type(e).__name__)
+              time.sleep(5)
+          else: raise RuntimeError('Exact deployed CSP not observed')
+          class Parser(HTMLParser):
+              def __init__(self):super().__init__();self.srcs=[];self.objects=[]
+              def handle_starttag(self,tag,attrs):
+                  d=dict(attrs); k={'script':'src','base':'href','form':'action'}.get(tag)
+                  if k and d.get(k): self.srcs.append(d[k])
+                  if tag in ('object','embed'): self.objects.append(tag)
+          originals=sorted(set(re.findall(r'href="(/original/[^"#?]+\.html)"',pathlib.Path('original/index.html').read_text()))-{'/original/features.html'})
+          sections=['us-news','opinion','politics','business','international','health','technology','entertainment','sports','lifestyle']
+          policies=['about','contact','editorial-standards','corrections','privacy','terms','copyright','advertising']
+          html=['/','/original/','/original/features.html','/data-center/','/accountability/']+['/category/'+x+'/' for x in sections]+['/'+x+'.html' for x in policies]+originals
+          assets=['/data/articles.json','/data/markets.json','/data/accountability-evidence.json','/data/accountability-live.json','/data/data-center.json']
+          def check(path):
+              s,u,h,b=get(base+path)
+              assert s==200 and u.startswith(base), (path,s,u)
+              assert 'noindex' in h.get('X-Robots-Tag','').lower(), (path,'noindex missing')
+              assert h.get('Content-Security-Policy')==policy,(path,'CSP missing')
+              assert h.get('X-Content-Type-Options','').lower()=='nosniff',path
+              assert h.get('Referrer-Policy')=='strict-origin-when-cross-origin',path
+              assert h.get('X-Frame-Options','').upper()=='SAMEORIGIN',path
+              assert all(k in h.get('Permissions-Policy','') for k in ('camera=()','microphone=()','geolocation=()')),path
+              if path in html:
+                  p=Parser();p.feed(b.decode('utf-8'))
+                  assert not p.objects and all(urllib.parse.urlsplit(urllib.parse.urljoin(u,x)).netloc==urllib.parse.urlsplit(base).netloc and urllib.parse.urlsplit(urllib.parse.urljoin(u,x)).scheme=='https' for x in p.srcs),(path,'incompatible markup')
+              print('PASS',path)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:list(pool.map(check,html+assets))
+          print('LIVE_SECURITY_SUMMARY',len(html),'HTML;',len(assets),'JSON; all six headers present; no incompatible static markup')
+          try:
+              s,u,h,b=get('http://the-reporters.pages.dev/')
+              print('HTTP_REDIRECT',u.startswith('https://'),u)
+          except Exception as e: print('HTTP_REDIRECT_UNVERIFIED',type(e).__name__)
+          print('HSTS',get(base+'/')[2].get('Strict-Transport-Security','not observed'))
+          PY
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - name: Verify actual rendered pages with deployed policy
+        run: |
+          node <<'JS'
+          const {chromium}=require('playwright');
+          const base='https://the-reporters.pages.dev',policy="script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'";
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            const ctx=await browser.newContext({userAgent:'TheReporters-Launch-Audit/1.0',viewport:{width:1440,height:900}});
+            const page=await ctx.newPage();
+            let responsive=false;
+            for(let i=0;i<24;i++){try{let res=await page.request.get(base+'/?security-browser=1');if(res.headers()['content-security-policy']===policy){responsive=true;break}}catch{}await new Promise(r=>setTimeout(r,5000))}
+            if(!responsive)throw Error('Deployed CSP not observed');
+            await ctx.close();
+            let checks=0;
+            for(const width of [375,1440]){
+              const c=await browser.newContext({userAgent:'TheReporters-Launch-Audit/1.0',viewport:{width,height:900},reducedMotion:'reduce',isMobile:width<700,hasTouch:width<700});
+              let violations=[],errors=[];
+              await c.exposeBinding('reportPolicyViolation',(_src,v)=>violations.push(v));
+              await c.addInitScript(()=>document.addEventListener('securitypolicyviolation',e=>window.reportPolicyViolation({directive:e.effectiveDirective,blocked:e.blockedURI})));
+              const p=await c.newPage();p.on('pageerror',e=>errors.push(e.message));
+              const routes=[['/','#dominant-link'],['/category/politics/','#politics-data-watch'],['/category/business/','#business-data-watch'],['/category/health/','#uninsured-watch'],['/data-center/','#cards article'],['/accountability/','#promises-list'],['/original/','main']];
+              for(const [path,selector] of routes){
+                const response=await p.goto(base+path,{waitUntil:'domcontentloaded',timeout:30000});
+                if(!response.ok()||response.headers()['content-security-policy']!==policy)throw Error('Header/status mismatch '+path);
+                await p.locator(selector).first().waitFor({state:'visible',timeout:20000});
+                if(path==='/accountability/')await p.waitForFunction(()=>Number(document.querySelector('#promise-count').textContent)>0,null,{timeout:15000});
+                await p.waitForTimeout(300);
+                console.log('BROWSER_PASS',width,path);checks++;
+              }
+              console.log('BROWSER_DIAGNOSTICS',width,JSON.stringify({violations,errors}));
+              if(violations.length||errors.length)throw Error('Unexpected CSP or runtime errors');
+              await c.close();
+            }
+            await browser.close();console.log('LIVE_BROWSER_CHECKS',checks);
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+  secret-scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Secret scan of reachable history, completely redacted
+        run: docker run --rm -v "$PWD:/repo:ro" zricethezav/gitleaks@sha256:ebfeb6fd4f2c37fa371d3731ebfa662fdf80f93cd37d3b4771bb82263edff8d0 git /repo --log-opts="--all" --redact=100 --no-banner --exit-code=1
