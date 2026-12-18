@@ -176,11 +176,40 @@
     {
       "slug": "insurance-overriding-doctors",
       "category": "Health",
-      "stage": "queued",
-      "sources": [],
+      "stage": "sources_verified",
+      "sources": [
+        {
+          "url": "https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/",
+          "date": "2026",
+          "claim": "Analysis of CMS Part C and D reporting: 52.8m determinations, 48.7m fully favorable, 4.1m fully/partially denied (7.7%), 11.5% of denials appealed; >80% appealed denials overturned in 2019–24. Nonrandom appeal population; determinations not unique patients."
+        },
+        {
+          "url": "https://oig.hhs.gov/reports/all/2022/some-medicare-advantage-organization-denials-of-prior-authorization-requests-raise-concerns-about-beneficiary-access-to-medically-necessary-care/",
+          "date": "2022",
+          "claim": "Stratified sample of 250 PA and 250 payment denials at 15 major MAOs June 1–7 2019; 13% of sampled/estimated PA denials met Medicare coverage rules; not current rate or percent of all requests."
+        },
+        {
+          "url": "https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f",
+          "date": "2024",
+          "claim": "Covered payer process standards from 2026: 72h expedited, 7 calendar days standard excluding QHP on FFE for timeframe; specific denial reasons, annual public metrics; drugs excluded; API requirements Jan 2027."
+        },
+        {
+          "url": "https://www.kff.org/patient-consumer-protections/prior-authorization-metrics-provide-new-insights-into-insurer-practices-but-gaps-remain/",
+          "date": "2026",
+          "claim": "First 2025 metrics posted by March 31 2026; study covers 14 insurers, 69% MA enrollment; aggregate metrics gaps, distinguish decision times and standard/expedited requests."
+        },
+        {
+          "url": "https://www.cms.gov/medicare/appeals-grievances/managed-care/reconsideration-advantage-health-plan-part-c",
+          "date": "accessed 2026-12-18",
+          "claim": "Enrollee, representative or physician may request standard or expedited reconsideration; distinguish appeal from initial authorization."
+        }
+      ],
       "draft_path": "drafts/insurance-overriding-doctors.html",
       "completed_commits": [],
-      "next": "Distinguish pre-service prior authorization and appeals from the existing denied-and-unappealed article's post-service claim denials. Read that article first; if overlapping, reframe as verified distinct topic."
+      "next": "Complete manuscript; enough verified evidence; no more broad research.",
+      "title": "When Your Insurance Company Overrules Your Doctor",
+      "verified": "2026-12-18",
+      "angle": "Pre-service Medicare Advantage authorization, time, clinical review and new 2026 process standards vs published ACA post-service claim dispute article; no duplicate."
     },
     {
       "slug": "full-time-work-affordability",
@@ -376,6 +405,7 @@
       "thumbnail": "Image preparation",
       "publication": "Publication only"
     },
-    "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation."
+    "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
+    "schedule_mode": "Single hourly condition-watch due account plan limit of five active tasks; three independent durable logical stages. Existing monitor/Data Center/Data Watch/Launch Stages stay enabled. Paused extra preparation task; image task creation rejected plan limit."
   }
 }
