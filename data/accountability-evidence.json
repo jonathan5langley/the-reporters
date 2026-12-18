@@ -59,7 +59,7 @@
       "person": "Donald Trump",
       "party": "Republican",
       "topic": "Transparency",
-      "title": "Epstein records: first disclosure law and second bill veto",
+      "title": "Epstein records: first disclosure law, second bill veto and override",
       "then": {
         "date": "2025-11-19",
         "text": "Trump signed the first Epstein Files Transparency Act, requiring disclosure of Justice Department records subject to statutory exceptions.",
@@ -71,7 +71,7 @@
         "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
       },
       "assessment": "Different decisions on related but distinct legislation; not proof of a broken promise",
-      "context": "The second bill introduced additional enforcement and disclosure mechanisms. Trump cited victim and witness privacy, executive authority and resource concerns, and asserted that permissible records had already been released. Lawmakers disputed the adequacy of disclosure. The veto is documented; the completeness of disclosure and any override outcome are not established by this record.",
+      "context": "The second bill introduced additional enforcement and disclosure mechanisms. Trump cited victim and witness privacy, executive authority and resource concerns, and asserted that permissible records had already been released. Lawmakers disputed the adequacy of disclosure. On December 17, 2026, the House voted 415–5 and the Senate 98–1 to override the veto, enacting H.R. 185. Enactment does not establish that all required records have been released.",
       "links": [
         [
           "House roll call",
@@ -80,6 +80,18 @@
         [
           "Independent reporting",
           "https://apnews.com/article/14fa6bd167f3d963478b39b570112299"
+        ],
+        [
+          "House veto override, December 17",
+          "https://clerk.house.gov/votes/2026379"
+        ],
+        [
+          "Senate statement on override, December 17",
+          "https://www.reed.senate.gov/news/releases/in-rebuke-to-white-house-congress-overrides-trumps-epstein-files-veto"
+        ],
+        [
+          "Independent confirmation of enactment",
+          "https://apnews.com/article/de06349c70ec020b657821abf48e9105"
         ]
       ]
     }
