@@ -176,7 +176,7 @@
     {
       "slug": "insurance-overriding-doctors",
       "category": "Health",
-      "stage": "manuscript_ready",
+      "stage": "thumbnail_ready",
       "sources": [
         {
           "url": "https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/",
@@ -206,7 +206,7 @@
       ],
       "draft_path": "drafts/insurance-overriding-doctors.html",
       "completed_commits": [],
-      "next": "Image stage. Do not publish outside selected window.",
+      "next": "Publication only on selected hourly window, confirm no duplicates/new material facts.",
       "title": "When Your Insurance Company Overrules Your Doctor",
       "verified": "2026-12-18",
       "angle": "Pre-service Medicare Advantage authorization, time, clinical review and new 2026 process standards vs published ACA post-service claim dispute article; no duplicate.",
@@ -220,7 +220,16 @@
         "notes": "KFF 2024 MA claims are pre-service determinations, not patients. 4.1/52.8=7.77%; rounded report 7.7% used. 10,000 x 11.5% = 1,150; x 80%=920 hypothetical. HHS-OIG 13% applies to historical sample denied requests, not extrapolated national/current. CMS timeframes for initial non-drug requests vs appeals distinguished. No individual medical advice; qualified rules and dates."
       },
       "thumbnail": {
-        "stage": "pending"
+        "stage": "verified",
+        "path": "assets/originals/insurance-overriding-doctors.webp",
+        "blob_sha": "9e2167f7773ed898abc2a5cad4fad2a65b8a2e08",
+        "width": 640,
+        "height": 360,
+        "mime": "image/webp",
+        "bytes": 25058,
+        "alt": "Conceptual editorial illustration of an hourglass, stethoscope and paperwork beside a hospital corridor",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated on 2026-12-18 for this story; optimized 640x360 WebP, decoded and visually inspected with Pillow; local git blob SHA confirmed against uploaded binary."
       }
     },
     {
@@ -418,6 +427,8 @@
       "publication": "Publication only"
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
-    "schedule_mode": "Single hourly condition-watch due account plan limit of five active tasks; three independent durable logical stages. Existing monitor/Data Center/Data Watch/Launch Stages stay enabled. Paused extra preparation task; image task creation rejected plan limit."
+    "schedule_mode": "Single hourly condition-watch due account plan limit of five active tasks; three independent durable logical stages. Existing monitor/Data Center/Data Watch/Launch Stages stay enabled. Paused extra preparation task; image task creation rejected plan limit.",
+    "reserve_ready_count": 1,
+    "reserve_verified_as_of": "2026-12-18"
   }
 }
