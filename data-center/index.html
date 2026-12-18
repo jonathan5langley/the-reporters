@@ -130,7 +130,7 @@ function farmCard(start,cat){
  const card=document.createElement("article");card.id="farm-bankruptcies-history";
  current.innerHTML='<small>ECONOMY</small><h2>U.S. Farm Bankruptcies</h2>';
  card.innerHTML='<small>ECONOMY</small><h2>Farm Bankruptcies: History</h2>';
- pair.append(current,card);el("cards").append(pair);
+ el("cards").append(current,card);
  if(!farmData){const msg='<p>'+(farmLoaded?"Verified court filings temporarily unavailable.":"Loading official bankruptcy data…")+'</p>';current.innerHTML+=msg;card.innerHTML+=msg;return;}
  const all=farmData.annual,rolling=farmData.rolling,last=all.at(-1),previous=all.at(-2);
  const fmt=n=>n.toLocaleString("en-US"),pct=(v,p)=>p>0?100*(v/p-1):null,change=n=>n===null?"Not available":(n>=0?"+":"")+n.toFixed(1)+"%";
