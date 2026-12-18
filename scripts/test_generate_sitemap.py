@@ -25,7 +25,7 @@ class SitemapTests(unittest.TestCase):
             root = Path(tmp)
             (root / "original").mkdir()
             (root / "original/index.html").write_text('<a href="/original/missing.html">Missing</a>', encoding="utf-8")
-            (root / "seo-approved-originals.json").write_text(\'{"approved": ["/original/missing.html"]}\', encoding="utf-8")
+            (root / "seo-approved-originals.json").write_text('{"approved": ["/original/missing.html"]}', encoding="utf-8")
             with self.assertRaises(ValueError):
                 sitemap.build(root)
 
