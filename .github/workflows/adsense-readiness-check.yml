@@ -1,0 +1,63 @@
+name: Verify deployed AdSense readiness safeguards
+on:
+  push:
+    branches: ['audit/adsense-live-20261217-ba26410']
+    paths: ['.github/workflows/adsense-readiness-check.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check deployment and absent ad serving code
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import concurrent.futures, pathlib, re, time, urllib.request, urllib.error
+          base="https://the-reporters.pages.dev"
+          def fetch(path):
+              req=urllib.request.Request(base+path,headers={"User-Agent":"TheReporters-Launch-Audit/1.0"})
+              with urllib.request.urlopen(req,timeout=20) as resp:
+                  return resp.status,resp.headers.get("X-Robots-Tag",""),resp.read()
+          for attempt in range(24):
+              try:
+                  if all(fetch("/"+p)[2]==pathlib.Path(p).read_bytes() for p in ("privacy.html","advertising.html")):
+                      break
+              except Exception as e:
+                  print("Waiting for policy deployment:",type(e).__name__)
+              time.sleep(5)
+          else:
+              raise SystemExit("Deployed policy revision not yet verified")
+          print("POLICY_DEPLOYMENT_VERIFIED ba26410ba58f500cdfb7175f99f3008a14096030")
+          archive=pathlib.Path("original/index.html").read_text()
+          originals=sorted(set(re.findall(r'href="(/original/[^"#?]+\.html)"',archive))-{'/original/features.html'})
+          categories=['us-news','opinion','politics','business','international','health','technology','entertainment','sports','lifestyle']
+          policies=['about','contact','editorial-standards','corrections','privacy','terms','copyright','advertising']
+          paths=['/','/original/','/original/features.html','/data-center/','/accountability/']+['/category/'+x+'/' for x in categories]+['/'+x+'.html' for x in policies]+originals
+          def verify(path):
+              status,robots,raw=fetch(path)
+              html=raw.decode('utf-8')
+              assert status==200, (path,status)
+              assert "noindex" in robots.lower(), (path,robots)
+              # Inspect only script tags and active ad markup; privacy policy mentions AdSense by design.
+              assert not re.search(r'<script[^>]+src=["\'][^"\']*(?:googlesyndication|doubleclick|adsbygoogle)|<ins[^>]+class=["\'][^"\']*adsbygoogle|data-ad-client=["\']ca-pub-',html,re.I),path
+              if path in originals:
+                  assert '/editorial-standards.html' in html,path
+              return path
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+              checked=list(pool.map(verify,paths))
+          assert len(originals)==25
+          for path in checked: print("PASS",path)
+          try:
+              status,_,raw=fetch("/ads.txt")
+              assert not re.search(rb'(?im)^\s*google\.com\s*,\s*pub-[0-9]+\s*,',raw),"Unexpected authorized seller record"
+              print("ads.txt did not contain a Google seller entry; no ID asserted")
+          except urllib.error.HTTPError as e:
+              if e.code!=404: raise
+              print("ads.txt absent (404), expected for pre-launch")
+          print("AUDIT_SUMMARY",len(checked),"live pages checked; noindex maintained; no AdSense script/slot detected; 25 Originals disclosure links.")
+          PY
