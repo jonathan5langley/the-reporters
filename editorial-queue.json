@@ -75,6 +75,21 @@
           "url": "https://www.law.berkeley.edu/wp-content/uploads/2026/02/Regulating-Data-Center-Water-Use-in-CA_Report_CLEE-2026.pdf",
           "date": "2026-02",
           "claim": "Cooling technologies trade off water and energy; local governance options."
+        },
+        {
+          "url": "https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report.pdf",
+          "date": "2024-12",
+          "claim": "Figure 5.9 historical modeled direct consumption; page 57 estimates nearly 800 billion liters indirect electricity-related consumption in 2023; excludes individual power purchase agreements and behind-meter generation."
+        },
+        {
+          "url": "https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use?qt-science_center_objects=0",
+          "date": "2026",
+          "claim": "USGS states no nationwide data-center water-use estimates of its own as of 2026; modeling ongoing."
+        },
+        {
+          "url": "https://www.naco.org/news/water-matters-data-centers",
+          "date": "2026",
+          "claim": "Independent county association corroborates 17.4 billion gallons modeled direct consumption in 2023 and seasonal/local capacity concerns."
         }
       ],
       "draft_path": "drafts/ai-data-center-water-costs.html",
@@ -180,12 +195,33 @@
       ],
       "timezone": "America/Chicago",
       "published_count_observed": 0,
-      "verification": "archive checked; commit history pending"
+      "verification": "Archive and recent main commits checked; no new Originals observed after local midnight."
     }
   },
   "last_check": {
     "date": "2026-12-18",
+    "main_observed": "93eb3294785f33c95f0db104124f1ebf247abf7c",
     "deployment_error": "URL https://the-reporters.pages.dev/original/ is not accessible via this tool.",
-    "publication": "none"
-  }
+    "publication": "none; outside selected window",
+    "category_routes_checked": [
+      "business",
+      "health",
+      "politics",
+      "opinion",
+      "us-news"
+    ],
+    "archive_checked": true
+  },
+  "thumbnail_backlog": [
+    {
+      "slug": "the-trillion-dollar-interest-bill",
+      "publication_sha": "ac9a93b870a76d4c59086c4061a8c1c20e79ea1b",
+      "stage": "thumbnail_pending"
+    },
+    {
+      "slug": "the-price-of-a-hospital-address",
+      "publication_sha": "ac9a93b870a76d4c59086c4061a8c1c20e79ea1b",
+      "stage": "thumbnail_pending"
+    }
+  ]
 }
