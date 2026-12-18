@@ -83,6 +83,67 @@ def international(old):
             row["peer"][c]=round(observed-expected)
         rows.append(row)
     return {"study":old.get("study"),"oecd":old.get("oecd"),"start":end-9,"end":end,"countries":PEERS,"rows":rows,"source":"UN World Population Prospects via Our World in Data","death_source":OWID+"annual-deaths-by-age","population_source":OWID+"population-by-five-year-age-group"}
+HMD_CSV="https://www.mortality.org/File/GetDocument/Public/STMF/Outputs/stmf.csv"
+HMD_GROUPS={"GBR":("GBRTENW","GBR_SCO","GBR_NIR"),"CAN":("CAN",),"DEU":("DEUTNP",),"FRA":("FRATNP",),"AUS":("AUS",)}
+HMD_AGES=("0_14","15_64","65_74","75_84","85p")
+def current_international(old):
+    # Use reported weekly deaths and HMD annualized rates, not forecast deaths.
+    # For each age group, D/R is proportional to weekly person-time.
+    # Infer denominator from the median of valid weekly estimates for each year.
+    data=csvdata(HMD_CSV)
+    required={"CountryCode","Year","Week","Sex",*("D"+a for a in HMD_AGES),*("R"+a for a in HMD_AGES)}
+    if not data or not required.issubset(data[0]):raise ValueError("Unexpected HMD schema")
+    countries={"USA",*(c for cs in HMD_GROUPS.values() for c in cs)}
+    year=TODAY.year
+    counts={}; exposure_samples=defaultdict(list); flags=defaultdict(bool)
+    for row in data:
+        c=row["CountryCode"]
+        if c not in countries or row["Sex"].lower()!="b":continue
+        try:
+            y,w=int(row["Year"]),int(row["Week"])
+            if y<year-11 or y>year or w<1 or w>53:continue
+            if y==year and dt.date.fromisocalendar(y,w,1)>TODAY:continue
+            ds=[float(row["D"+a]) for a in HMD_AGES]
+            rs=[float(row["R"+a]) for a in HMD_AGES]
+            if not all(math.isfinite(x) and x>=0 for x in ds+rs):continue
+            if sum(ds)<=0:continue
+        except (ValueError,TypeError,KeyError):continue
+        key=(c,y,w)
+        if key in counts and counts[key]!=ds:raise ValueError("Duplicate weekly HMD records")
+        counts[key]=ds
+        for i,(d,r) in enumerate(zip(ds,rs)):
+            if d>0 and r>0:exposure_samples[c,y,i].append(d/r)
+        flags[c,y]=flags[c,y] or any(str(row.get(k,"")).strip() in ("1","1.0") for k in ("Forecast","Split","SplitSex"))
+    exposures={k:statistics.median(v) for k,v in exposure_samples.items() if v}
+    def valid(c,y,w):
+        return (c,y,w) in counts and all((c,y,i) in exposures for i in range(5))
+    def comparison(cs,y,partial):
+        # Require consecutive matched weeks from week 1; do not impute missing weeks.
+        weeks=[]
+        for w in range(1,54):
+            if not all(valid(c,y,w) for c in ("USA",*cs)):break
+            weeks.append(w)
+        if not weeks or (not partial and len(weeks)<52):return None
+        if len(weeks)==53 and all(valid(c,y,53) for c in ("USA",*cs)):pass
+        us=[sum(counts["USA",y,w][i] for w in weeks) for i in range(5)]
+        pp=[sum(counts[c,y,w][i] for c in cs for w in weeks) for i in range(5)]
+        ue=[exposures["USA",y,i] for i in range(5)]
+        pe=[sum(exposures[c,y,i] for c in cs) for i in range(5)]
+        od=sum(us); expected=sum(p*u/e for p,u,e in zip(pp,ue,pe))
+        if not 30000*len(weeks)<od<110000*len(weeks) or not 0<expected<140000*len(weeks):raise ValueError("Implausible HMD counterfactual")
+        return {"year":y,"weeks":len(weeks),"us_deaths":round(od),"expected":round(expected),"excess":round(od-expected),"estimated_components":any(flags[c,y] for c in ("USA",*cs))}
+    peers={}
+    for c,cs in HMD_GROUPS.items():
+        years=[comparison(cs,y,False) for y in range(year-10,year)]
+        if any(v is None for v in years):raise ValueError("Incomplete 10-year HMD history for "+c)
+        ytd=comparison(cs,year,True)
+        if not ytd:raise ValueError("Missing current-year HMD coverage for "+c)
+        old_entry=old.get("peers",{}).get(c,{})
+        if old.get("current_year")==year and ytd["weeks"]<old_entry.get("ytd",{}).get("weeks",0):raise ValueError("HMD coverage regressed for "+c)
+        peers[c]={"name":PEERS[c],"annual":years,"ytd":ytd,"full_total":sum(x["excess"] for x in years),"current_total":sum(x["excess"] for x in years[1:])+ytd["excess"]}
+        print("HMD",c,"latest week",ytd["weeks"],"full total",peers[c]["full_total"],"current total",peers[c]["current_total"],flush=True)
+    return {"start":year-10,"end":year-1,"current_year":year,"peers":peers,"source":"https://www.mortality.org/Data/STMF","methods":"https://www.mortality.org/File/GetDocument/Public/STMF/Doc/STMFNote.pdf","csv":HMD_CSV}
+
 def state_rows(records,period,kind,source,old):
     # Records are one rate for each outcome and state. No suppression imputation.
     by=defaultdict(dict)
@@ -281,7 +342,7 @@ def run(name,fn):
 if __name__=="__main__":
     import sys
     # Independent schedules: trading daily; health checks weekly.
-    targets={"international-mortality":international,"state-mortality":state_mortality,"congress-trading":congressional}
+    targets={"international-current-mortality":current_international,"international-mortality":international,"state-mortality":state_mortality,"congress-trading":congressional}
     chosen=sys.argv[1:] or list(targets)
     status=[run(name,targets[name]) for name in chosen]
     raise SystemExit(0 if all(status) else 1)
