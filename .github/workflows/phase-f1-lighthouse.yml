@@ -29,12 +29,12 @@ jobs:
           done
           grep -q 'app.js?v=f1-performance-20261217' /tmp/site.html
           echo "$expected  /tmp/site-app.js" | sha256sum -c
-          grep -qi '^x-robots-tag: noindex,nofollow' /tmp/site-headers
+          grep -Eqi '^x-robots-tag:[[:space:]]*noindex,[[:space:]]*nofollow' /tmp/site-headers
           grep -q 'name="robots" content="noindex,nofollow"' /tmp/site.html
           for category in us-news opinion politics business international health technology entertainment sports lifestyle; do
             curl -fsSL -D /tmp/cat-headers "https://the-reporters.pages.dev/category/$category/" -o /tmp/cat.html
             grep -q 'app.js?v=f1-performance-20261217' /tmp/cat.html
-            grep -qi '^x-robots-tag: noindex,nofollow' /tmp/cat-headers
+            grep -Eqi '^x-robots-tag:[[:space:]]*noindex,[[:space:]]*nofollow' /tmp/cat-headers
           done
           echo "DEPLOYMENT_VERIFIED e045a6c8bef913fdd97d9344acb7a6f50f6cc3a6; all ten category assets verified; noindex retained"
       - name: Measure deployed homepage
