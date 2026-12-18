@@ -254,5 +254,122 @@
         }
       }
     ]
-  }
+  },
+  "quarter_history": [
+    {
+      "date": "2021-03-31",
+      "filings": 98,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2021/03/31/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2021-06-30",
+      "filings": 74,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2021/06/30/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2021-09-30",
+      "filings": 57,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2021/09/30/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2021-12-31",
+      "filings": 47,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2021/12/31/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2022-03-31",
+      "filings": 50,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2022/03/31/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2022-06-30",
+      "filings": 47,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2022/06/30/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2022-09-30",
+      "filings": 38,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2022/09/30/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2022-12-31",
+      "filings": 34,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2022/12/31/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2023-03-31",
+      "filings": 29,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2023/03/31/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2023-06-30",
+      "filings": 44,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2023/06/30/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2023-09-30",
+      "filings": 33,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2023/09/30/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2023-12-31",
+      "filings": 33,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2023/12/31/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2024-03-31",
+      "filings": 45,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2024/03/31/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2024-06-30",
+      "filings": 70,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2024/06/30/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2024-09-30",
+      "filings": 54,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2024/09/30/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2024-12-31",
+      "filings": 47,
+      "source": "https://www.uscourts.gov/data-news/data-tables/2024/12/31/bankruptcy-filings/f-2-three-months"
+    },
+    {
+      "date": "2025-03-31",
+      "filings": 88,
+      "source": "https://www.uscourts.gov/sites/default/files/document/bf_f2.3_0331.2025.pdf"
+    },
+    {
+      "date": "2025-06-30",
+      "filings": 93,
+      "source": "https://www.uscourts.gov/sites/default/files/document/bf_f2.3_0630.2025.pdf"
+    },
+    {
+      "date": "2025-09-30",
+      "filings": 65,
+      "source": "https://www.uscourts.gov/sites/default/files/document/bf_f2.3_0930.2025.pdf"
+    },
+    {
+      "date": "2025-12-31",
+      "filings": 69,
+      "source": "https://www.uscourts.gov/sites/default/files/document/bf_f2.3_1231.2025.pdf"
+    },
+    {
+      "date": "2026-03-31",
+      "filings": 86,
+      "source": "https://www.uscourts.gov/sites/default/files/document/bf_f2.3_0331.2026.pdf"
+    },
+    {
+      "date": "2026-06-30",
+      "filings": 115,
+      "source": "https://www.uscourts.gov/sites/default/files/document/bf_f2.3_0630.2026.pdf"
+    },
+    {
+      "date": "2026-09-30",
+      "filings": 91,
+      "source": "https://www.uscourts.gov/sites/default/files/document/bf_f2.3_0930.2026.pdf"
+    }
+  ]
 }

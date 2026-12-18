@@ -40,7 +40,13 @@ def report(date):
 def quarter(date):
     # Quarterly F-2 reports have a separate three-month table from the rolling 12-month report.
     name=f"bf_f2.3_{date:%m%d}.{date.year}.pdf"
-    urls=[f"https://www.uscourts.gov/sites/default/files/document/{name}"]
+    urls=[f"https://www.uscourts.gov/sites/default/files/document/{name}",f"https://www.uscourts.gov/sites/default/files/data_tables/{name}"]
+    page=f"https://www.uscourts.gov/data-news/data-tables/{date:%Y/%m/%d}/bankruptcy-filings/f-2-three-months"
+    try:
+        html=get(page).decode()
+        urls.extend(urllib.parse.urljoin(page,l) for l in re.findall(r'href="([^"]+\.pdf)"',html,re.I) if "f2.3" in l.lower())
+    except Exception:
+        pass
     try:
         annual=report(date)
         urls.append(annual["source"].rsplit("/",1)[0]+"/"+name)
@@ -99,5 +105,16 @@ def main():
             data["ytd"]=ytd
     except Exception as e:
         print("Year-to-date: preserving previous verified quarter comparison:",e)
+    # Preserve all verified quarterly observations across changes of calendar year.
+    history={r["date"]:r for r in data.get("quarter_history",[])}
+    for q in data.get("ytd",{}).get("quarters",[]):
+        for key in ("current","previous"):
+            if q.get(key): history[q[key]["date"]]=q[key]
+    for y in range(max(2025,TODAY.year-2),TODAY.year):
+        end=f"{y}-12-31"
+        if end not in history:
+            try: history[end]=quarter(datetime.date(y,12,31))
+            except Exception as e: print("Quarter archive",end,e)
+    data["quarter_history"]=sorted(history.values(),key=lambda r:r["date"])
     PATH.write_text(json.dumps(data,indent=2)+"\n")
 if __name__=="__main__":main()
