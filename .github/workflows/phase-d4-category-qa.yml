@@ -1,0 +1,61 @@
+name: Category routes and article metadata QA
+on:
+  push:
+    branches: ['audit/phase-d4-category-retest-20261217-ebefdb7']
+    paths: ['.github/workflows/phase-d4-category-qa.yml']
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate generated routes and offline sitemap
+        run: |
+          python scripts/generate_categories.py --check
+          python -m unittest discover -s scripts -p test_generate_sitemap.py
+          python scripts/generate_sitemap.py --output /tmp/preview-sitemap.xml
+          node --check app.js
+      - name: Install browser for direct-route smoke tests
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Check all ten direct category URLs on mobile and desktop
+        run: |
+          python -m http.server 8080 --bind 127.0.0.1 >/tmp/reporters-http.log 2>&1 &
+          node <<'JS'
+          const {chromium}=require('playwright'),assert=require('assert/strict');
+          (async()=>{
+            const origin='http://127.0.0.1:8080';
+            const cats=[["us-news","U.S. News"],["opinion","Opinion"],["politics","Politics"],["business","Business"],["international","International"],["health","Health"],["technology","Technology"],["entertainment","Entertainment"],["sports","Sports"],["lifestyle","Lifestyle"]];
+            const browser=await chromium.launch();
+            try {
+              for(const width of [375,1440]){
+                const context=await browser.newContext({viewport:{width,height:900}});
+                await context.route('**/*',r=>r.request().url().startsWith(origin)?r.continue():r.abort());
+                const page=await context.newPage(), errors=[];
+                page.on('pageerror',e=>errors.push(e.message));
+                for(const [slug,label] of cats){
+                  const response=await page.goto(origin+'/category/'+slug+'/');
+                  assert(response.ok());
+                  await page.locator('#lead article,#stories article').first().waitFor({timeout:10000});
+                  assert.equal(await page.locator('#section-title').textContent(),label);
+                  assert((await page.title()).startsWith(label+' |'));
+                  assert((await page.locator('meta[name=robots]').getAttribute('content')).includes('noindex'));
+                  assert(!(await page.locator('#dominant-headline').isVisible()));
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1));
+                  for(const [c,id] of [['Politics','#politics-data-watch'],['Business','#business-data-watch'],['Health','#uninsured-watch']])assert.equal(await page.locator(id).isVisible(),c===label);
+                  console.log('CATEGORY_OK',width,slug);
+                }
+                await page.locator('button[data-category=All]').click();
+                await page.waitForURL(origin+'/');
+                await page.locator('#dominant-link').waitFor({state:'visible'});
+                assert.equal(errors.length,0,errors.join('; '));
+                await context.close();
+              }
+            } finally {await browser.close()}
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
