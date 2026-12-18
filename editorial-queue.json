@@ -2,7 +2,7 @@
   "items": [
     {
       "slug": "rural-emergency-hospitals",
-      "stage": "sources_verified",
+      "stage": "published_reconciled",
       "category": "Health",
       "draft_path": "drafts/rural-emergency-hospitals.html",
       "completed_commits": [],
@@ -32,24 +32,54 @@
           "claim": "Case study reports positive cash flow and retained outpatient services; not independent audit."
         }
       ],
-      "next": "Write 1500–2500 word manuscript, add documented real conversion example, save draft HTML before publishing.",
-      "verified": "2026-12-15"
+      "next": "Do not republish; resolve historical commit and thumbnail provenance.",
+      "verified": "2026-12-15",
+      "previous_stage": "sources_verified",
+      "publication": {
+        "path": "original/rural-emergency-hospitals.html",
+        "blob_sha": "8398196ca60f35738e93a35c010fcf6573f69890",
+        "verification": "main article and archive links confirmed; deployment unverified; publication commit not yet resolved"
+      }
     },
     {
       "slug": "congressional-stock-trading-privilege",
       "category": "Politics",
-      "stage": "queued",
+      "stage": "published_reconciled",
       "sources": [],
       "draft_path": "drafts/congressional-stock-trading-privilege.html",
-      "completed_commits": []
+      "completed_commits": [],
+      "previous_stage": "queued",
+      "publication": {
+        "path": "original/congressional-stock-trading-privilege.html",
+        "blob_sha": "6076e8dfa58723e8db2fcc8c1fb659dc413a89e2",
+        "verification": "main article and archive links confirmed; deployment unverified; publication commit not yet resolved"
+      },
+      "next": "Do not republish; resolve historical commit and thumbnail provenance."
     },
     {
       "slug": "ai-data-center-water-costs",
       "category": "Business",
-      "stage": "queued",
-      "sources": [],
+      "stage": "sources_verified_partial",
+      "sources": [
+        {
+          "url": "https://www.everycrsreport.com/reports/R49057.html",
+          "date": "2026-07-31",
+          "claim": "CRS distinguishes direct and indirect water use; local supply and peak demand matter; facility reporting limited."
+        },
+        {
+          "url": "https://pacinst.org/publication/how-much-water-do-data-centers-use-and-why-does-it-matter/",
+          "date": "2026-09-01",
+          "claim": "Independent analysis identifies peak demand and infrastructure cost implications."
+        },
+        {
+          "url": "https://www.law.berkeley.edu/wp-content/uploads/2026/02/Regulating-Data-Center-Water-Use-in-CA_Report_CLEE-2026.pdf",
+          "date": "2026-02",
+          "claim": "Cooling technologies trade off water and energy; local governance options."
+        }
+      ],
       "draft_path": "drafts/ai-data-center-water-costs.html",
-      "completed_commits": []
+      "completed_commits": [],
+      "next": "Verify specific municipal contract example and primary energy report, draft, obtain rights-cleared thumbnail."
     },
     {
       "slug": "insurance-overriding-doctors",
@@ -62,18 +92,32 @@
     {
       "slug": "full-time-work-affordability",
       "category": "U.S. News",
-      "stage": "queued",
+      "stage": "published_reconciled",
       "sources": [],
       "draft_path": "drafts/full-time-work-affordability.html",
-      "completed_commits": []
+      "completed_commits": [],
+      "previous_stage": "queued",
+      "publication": {
+        "path": "original/full-time-work-affordability.html",
+        "blob_sha": "6ee81049e63350724a95d62d07b285f90f08ec75",
+        "verification": "main article and archive links confirmed; deployment unverified; publication commit not yet resolved"
+      },
+      "next": "Do not republish; resolve historical commit and thumbnail provenance."
     },
     {
       "slug": "washington-retirement-age",
       "category": "Politics",
-      "stage": "queued",
+      "stage": "published_reconciled",
       "sources": [],
       "draft_path": "drafts/washington-retirement-age.html",
-      "completed_commits": []
+      "completed_commits": [],
+      "previous_stage": "queued",
+      "publication": {
+        "path": "original/why-washington-never-seems-to-retire.html",
+        "blob_sha": "bfe3bf903bb847966dbabb7baf7699f2ebc3e25e",
+        "verification": "main article and archive links confirmed; deployment unverified; publication commit not yet resolved"
+      },
+      "next": "Do not republish; resolve historical commit and thumbnail provenance."
     },
     {
       "slug": "corporate-subsidies",
@@ -123,5 +167,25 @@
       "draft_path": "drafts/geographic-inequality-outcomes.html",
       "completed_commits": []
     }
-  ]
+  ],
+  "cadence": {
+    "2026-12-18": {
+      "hours": [
+        7,
+        10,
+        13,
+        16,
+        19,
+        22
+      ],
+      "timezone": "America/Chicago",
+      "published_count_observed": 0,
+      "verification": "archive checked; commit history pending"
+    }
+  },
+  "last_check": {
+    "date": "2026-12-18",
+    "deployment_error": "URL https://the-reporters.pages.dev/original/ is not accessible via this tool.",
+    "publication": "none"
+  }
 }
