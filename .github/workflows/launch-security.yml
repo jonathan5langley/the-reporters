@@ -1,0 +1,69 @@
+name: Launch security candidate checks
+on:
+  push:
+    branches: ['audit/security-csp-20261217-7d92729']
+    paths: ['.github/workflows/launch-security.yml']
+permissions:
+  contents: read
+jobs:
+  inventory-and-secret-scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Static and live HTML script inventory
+        run: |
+          python - <<'PY'
+          import pathlib, re, urllib.request, urllib.parse, concurrent.futures
+          from html.parser import HTMLParser
+          class Parser(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.scripts=[]; self.objects=[]; self.forms=[]; self.bases=[]
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=='script' and a.get('src'): self.scripts.append(a['src'])
+                  if tag in ('object','embed'): self.objects.append(tag)
+                  if tag=='form' and a.get('action'): self.forms.append(a['action'])
+                  if tag=='base' and a.get('href'): self.bases.append(a['href'])
+          root=pathlib.Path('.')
+          files=[x for x in root.rglob('*.html') if '.git' not in x.parts]
+          base='https://the-reporters.pages.dev'
+          def check(name,html,url):
+              p=Parser();p.feed(html)
+              external=[x for x in p.scripts+p.forms+p.bases if urllib.parse.urlsplit(urllib.parse.urljoin(url,x)).netloc!=urllib.parse.urlsplit(base).netloc or urllib.parse.urlsplit(urllib.parse.urljoin(url,x)).scheme not in ('http','https')]
+              assert not external and not p.objects,(name,external,p.objects)
+          for f in files: check(str(f),f.read_text(encoding='utf-8'),base+'/'+str(f))
+          print('LOCAL_HTML_CHECKED',len(files))
+          originals=sorted(set(re.findall(r'href="(/original/[^"#?]+\.html)"',pathlib.Path('original/index.html').read_text()))-{'/original/features.html'})
+          sections=['us-news','opinion','politics','business','international','health','technology','entertainment','sports','lifestyle']
+          policies=['about','contact','editorial-standards','corrections','privacy','terms','copyright','advertising']
+          paths=['/','/original/','/original/features.html','/data-center/','/accountability/']+['/category/'+x+'/' for x in sections]+['/'+x+'.html' for x in policies]+originals
+          def live(path):
+              with urllib.request.urlopen(base+path,timeout=20) as r:
+                  assert r.status==200 and 'noindex' in r.headers.get('X-Robots-Tag','').lower(),path
+                  check(path,r.read().decode('utf-8'),r.url)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool: list(pool.map(live,paths))
+          print('LIVE_HTML_CHECKED',len(paths))
+          PY
+      - name: Secret scan of reachable history, completely redacted
+        run: docker run --rm -v "$PWD:/repo:ro" zricethezav/gitleaks@sha256:ebfeb6fd4f2c37fa371d3731ebfa662fdf80f93cd37d3b4771bb82263edff8d0 git /repo --log-opts="--all" --redact=100 --no-banner --exit-code=1
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: npm install --no-save --ignore-scripts playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/launch-security-browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: launch-security-browser
+          path: d4-browser-results.json
+          if-no-files-found: ignore
+          retention-days: 7
