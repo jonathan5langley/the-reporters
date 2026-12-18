@@ -2,7 +2,6 @@
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
 import generate_sitemap as sitemap
 
 class SitemapTests(unittest.TestCase):
@@ -16,17 +15,19 @@ class SitemapTests(unittest.TestCase):
         urls = [node.text for node in tree.findall(".//{" + sitemap.NS + "}loc")]
         self.assertEqual(len(urls), len(set(urls)))
         self.assertIn(sitemap.BASE + "/", urls)
-        self.assertIn(sitemap.BASE + "/editorial-standards.html", urls)
+        self.assertIn(sitemap.BASE + "/editorial-standards", urls)
         self.assertTrue(all(url.startswith(sitemap.BASE + "/") for url in urls))
+        for slug, _ in sitemap.CATEGORIES:
+            self.assertIn(sitemap.BASE + "/category/" + slug + "/", urls)
 
     def test_missing_target_fails_closed(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "original").mkdir()
             (root / "original/index.html").write_text('<a href="/original/missing.html">Missing</a>', encoding="utf-8")
-            with patch.object(sitemap, "ROOT", root):
-                with self.assertRaises(ValueError):
-                    sitemap.build()
+            (root / "seo-approved-originals.json").write_text('{"approved": ["/original/missing.html"]}', encoding="utf-8")
+            with self.assertRaises(ValueError):
+                sitemap.build(root)
 
 if __name__ == "__main__":
     unittest.main()

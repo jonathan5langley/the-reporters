@@ -1,5 +1,7 @@
 const FRONT_ORDER=["U.S. News","Opinion","Politics","Business","International","Health","Technology","Entertainment","Sports"];
-let all=[],active="All";
+const sectionRoutes={"U.S. News":"/category/us-news/","Opinion":"/category/opinion/","Politics":"/category/politics/","Business":"/category/business/","International":"/category/international/","Health":"/category/health/","Technology":"/category/technology/","Entertainment":"/category/entertainment/","Sports":"/category/sports/","Lifestyle":"/category/lifestyle/"};
+const routeCategory=document.documentElement.dataset.pageCategory;
+let all=[],active=Object.hasOwn(sectionRoutes,routeCategory)?routeCategory:"All";
 const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 // Only ordinary external HTTP(S) URLs may enter the rendered news feed.
 function safeExternalURL(value){
@@ -346,7 +348,7 @@ async function init(){try{const r=await fetch("data/articles.json",{cache:"no-ca
  }
  return {...a,category,link:safeExternalURL(a.link),image:safeExternalURL(a.image)};
  });if(d.updated_at)document.querySelector("#updated").textContent="UPDATED "+fmt(d.updated_at).toUpperCase();document.querySelector("#source-list").innerHTML=[...new Set(all.map(a=>a.source))].sort().map(s=>`<span class="source-pill">${esc(s)}</span>`).join("");}catch(e){document.querySelector("#ticker").textContent="News feed data is not available yet."}render();requestAnimationFrame(()=>requestAnimationFrame(()=>{updateTicker();renderSidebar();}));}
-document.querySelector("#nav").addEventListener("click",e=>{const b=e.target.closest("button[data-category]");if(!b)return;active=b.dataset.category;document.querySelectorAll(".nav-item").forEach(x=>x.classList.toggle("active",x===b));render();});
+document.querySelector("#nav").addEventListener("click",e=>{const b=e.target.closest("button[data-category]");if(!b)return;if(routeCategory&&b.dataset.category!==active){location.assign(sectionRoutes[b.dataset.category]||"/");return;}active=b.dataset.category;document.querySelectorAll(".nav-item").forEach(x=>x.classList.toggle("active",x===b));render();});
 let searchTimer;document.querySelector("#search").addEventListener("input",()=>{clearTimeout(searchTimer);searchTimer=setTimeout(render,120);});document.querySelector("#sort").addEventListener("change",render);init();
 let lastFeedCheck=Date.now(),feedRefreshing=false;
 async function refreshOpenHomepage(){

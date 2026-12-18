@@ -11,7 +11,9 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://thereporters.com"
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+from generate_categories import CATEGORIES
 CORE = {
+    **{"/category/"+slug+"/": "category/"+slug+"/index.html" for slug, _ in CATEGORIES},
     "/": "index.html", "/original/": "original/index.html",
     "/original/features": "original/features.html",
     "/data-center/": "data-center/index.html", "/accountability/": "accountability/index.html",
