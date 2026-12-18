@@ -1,0 +1,40 @@
+name: Phase D4 security audit (read-only)
+on:
+  push:
+    branches: ['audit/phase-d4-security-20261217-a07e445']
+    paths: ['.github/workflows/phase-d4-security-audit.yml']
+permissions:
+  contents: read
+jobs:
+  security:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Scan reachable Git history with redaction
+        run: |
+          set -euo pipefail
+          git rev-list --all --count
+          docker run --rm -v "$PWD:/repo:ro" zricethezav/gitleaks:v8.27.2 git /repo --log-opts="--all" --redact=100 --no-banner --exit-code=1
+      - name: Inspect deployed security headers
+        if: always()
+        run: |
+          set -euo pipefail
+          for path in / /data-center/ /accountability/ /original/; do
+            echo "ROUTE $path"
+            curl -fsS -L --max-time 30 -D - -o /dev/null "https://the-reporters.pages.dev$path" | grep -Ei '^(HTTP/|x-robots-tag:|x-content-type-options:|referrer-policy:|x-frame-options:|permissions-policy:|content-security-policy:|strict-transport-security:)'
+          done
+      - name: Check tracked dependency manifests and workflow permissions
+        if: always()
+        run: |
+          git ls-files | grep -Ei '(^|/)(requirements[^/]*\.txt|pyproject\.toml|package(-lock)?\.json|Pipfile(\.lock)?|poetry\.lock)$' || true
+          python - <<'PY'
+          import pathlib
+          for p in pathlib.Path(".github/workflows").glob("*.yml"):
+              if p.name.startswith("phase-d4"): continue
+              text=p.read_text()
+              print(p.name, "has explicit permissions:", "permissions:" in text, "contents write:", "contents: write" in text)
+          PY
