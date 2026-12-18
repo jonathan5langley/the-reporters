@@ -307,3 +307,14 @@ Source: `feeds.json` at [f12bae6](https://github.com/jonathan5langley/the-report
 - For each image, identify rights holder or licensed/public-domain basis, and verify display, caching and attribution conditions. Where unavailable, use a cleared substitute or no image.
 - Verify actual source links and publisher credits, review paywall labeling, and retain takedown/corrections contact and procedure. Do not infer rights from RSS, hotlinking, a successful refresh, or mere linkback.
 - Human editorial and rights sign-off remains outstanding. Do not switch domain or remove test-site noindex on this inventory alone.
+
+## Targeted commercial-use review — December 17, 2026
+
+The feed configuration at [e045a6c](https://github.com/jonathan5langley/the-reporters/commit/e045a6c8bef913fdd97d9344acb7a6f50f6cc3a6) contains 133 feeds, including six BBC-branded and seven Guardian-branded entries. This review records terms evidence, not legal conclusions about any particular display or a finding of infringement. Keep all existing feed records and sources, and do not make arbitrary deletions; the paid-use decision is separate.
+
+| Publisher | Dated official evidence | Review status |
+|---|---|---|
+| BBC | [BBC Terms of Use, September 19, 2022, section 15 (PDF)](https://downloads.bbc.co.uk/usingthebbc/bbc_terms_of_use_19September2022english.pdf#page=20). The published text distinguishes personal use from business use; business RSS use requires permission and business metadata use requires licensing. Confirm currently applicable terms, territory and the specific endpoint. | Explicit restriction identified in the published terms; permission or other legal basis not verified |
+| The Guardian | [Guardian RSS help, October 18, 2008](https://www.theguardian.com/help/feeds). The accessible publisher help page describes feed use for personal, noncommercial purposes under its terms. Confirm current applicable terms and commercial permissions. | Explicit noncommercial limitation identified; paid-use basis not verified |
+
+Other entries remain under review, including intermediaries and underlying image owners. Do not represent these two findings as clearance of the remaining publishers. No requests for licensing have been sent, no fees agreed, no content removed. Before monetization resolve the specific rights and policy issues with the owner and qualified counsel; a general disclaimer is not a commercial license. Keep unresolved surfaces free of Google-served ads; Google reviews the entire site, so ad placement restrictions alone cannot guarantee acceptance.
