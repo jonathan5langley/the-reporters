@@ -61,7 +61,7 @@
     {
       "slug": "ai-data-center-water-costs",
       "category": "Business",
-      "stage": "thumbnail_ready",
+      "stage": "deployment_verified",
       "sources": [
         {
           "url": "https://www.everycrsreport.com/reports/R49057.html",
@@ -138,7 +138,7 @@
       ],
       "draft_path": "drafts/ai-data-center-water-costs.html",
       "completed_commits": [],
-      "next": "Publication desk: publish at eligible randomized window; use prepared manuscript and thumbnail; verify actual main and live deployment.",
+      "next": "Do not republish. Monitor material corrections only.",
       "title": "The Hidden Water Bill",
       "verified": "2026-12-18",
       "dek": "Artificial intelligence is often described as a race for chips and electricity. In the communities hosting its infrastructure, the economics of water may be just as consequential.",
@@ -162,6 +162,15 @@
       "fact_check": {
         "calculation": "$30m x .04 / (1-(1.04)^-20) = $2,207,452; less $1m = $1,207,452; /10000 = $120.75; hypothetical only.",
         "limitations": "The Dalles water volume is city-records metered use, not evaporation; comparative modeled national figures not facility level; reservoir causation disputed; company ASR claim attributed; Oregon recommendations not law."
+      },
+      "publication": {
+        "commit_sha": "7234a12c0cd84bfa8e9d968c3a66a072f5c65417",
+        "path": "original/ai-data-center-water-costs.html",
+        "published_local_date": "2026-12-18",
+        "manual_test": true,
+        "verification": "All 15 expected tree entries matched main; browser verified article, archive card + series link, Business category card and homepage Originals rail, decoded 640x360 image and noindex,nofollow on article and main/category/archives.",
+        "article_url": "https://the-reporters.pages.dev/original/ai-data-center-water-costs.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/ai-data-center-water-costs.webp"
       }
     },
     {
@@ -170,7 +179,8 @@
       "stage": "queued",
       "sources": [],
       "draft_path": "drafts/insurance-overriding-doctors.html",
-      "completed_commits": []
+      "completed_commits": [],
+      "next": "Distinguish pre-service prior authorization and appeals from the existing denied-and-unappealed article's post-service claim denials. Read that article first; if overlapping, reframe as verified distinct topic."
     },
     {
       "slug": "full-time-work-affordability",
@@ -251,6 +261,56 @@
       "sources": [],
       "draft_path": "drafts/geographic-inequality-outcomes.html",
       "completed_commits": []
+    },
+    {
+      "slug": "medical-debt-credit-reporting",
+      "category": "Health",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/medical-debt-credit-reporting.html",
+      "completed_commits": [],
+      "angle": "Medical debt reporting and collections, distinguish law and implementation dates; verify CFPB/courts/current policy.",
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "supreme-court-ethics-enforcement",
+      "category": "Politics",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/supreme-court-ethics-enforcement.html",
+      "completed_commits": [],
+      "angle": "Compare ethics rules, disclosure and enforcement mechanisms, apply consistently across parties and institutions.",
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "generic-drug-shortage-economics",
+      "category": "Health",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/generic-drug-shortage-economics.html",
+      "completed_commits": [],
+      "angle": "FDA drug shortages and incentives to manufacture generic drugs, current data and policy.",
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "child-care-cost-workforce",
+      "category": "U.S. News",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/child-care-cost-workforce.html",
+      "completed_commits": [],
+      "angle": "Child-care burden, household budgets and work; source Census, DOL and BLS.",
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "manufacturing-subsidy-accountability",
+      "category": "Business",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/manufacturing-subsidy-accountability.html",
+      "completed_commits": [],
+      "angle": "Public subsidies vs actual verified factory investment and jobs, distinct from generic corporate-subsidy framework.",
+      "added": "2026-12-18"
     }
   ],
   "cadence": {
@@ -264,15 +324,15 @@
         22
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 0,
-      "verification": "Archive and recent main commits checked; no new Originals observed after local midnight."
+      "published_count_observed": 1,
+      "verification": "User-authorized manual test published and verified; count against 8-article cap; do not backfill missed windows."
     }
   },
   "last_check": {
     "date": "2026-12-18",
-    "main_observed": "169f9a6d4530a0faff59f3e595f7e97a63426a2b",
+    "main_observed": "7234a12c0cd84bfa8e9d968c3a66a072f5c65417",
     "deployment_error": null,
-    "publication": "Manuscript and thumbnail verified on editorial-work; awaiting publication",
+    "publication": "One new Original deployed and verified in browser; manual test counts towards cap",
     "category_routes_checked": [
       "category/business/index.html"
     ],
@@ -282,7 +342,7 @@
     "homepage_blob": "f85a9db15033f56b880d27edfc9c97fad03a2f7c",
     "local_hour": 7,
     "draft_lookup_error": null,
-    "live_archive": "Opened successfully in cloud browser; all six listed recent article links visible. Earlier public retrieval tool inaccessible, not evidence of site failure.",
+    "live_archive": "Archive and category and homepage card verified, original thumbnail decoded at deployed URL",
     "draft_lookup_resolution": "draft has never been written; create it on editorial-work rather than treating absent draft as read failure"
   },
   "thumbnail_backlog": [
