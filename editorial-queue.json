@@ -90,6 +90,26 @@
           "url": "https://www.naco.org/news/water-matters-data-centers",
           "date": "2026",
           "claim": "Independent county association corroborates 17.4 billion gallons modeled direct consumption in 2023 and seasonal/local capacity concerns."
+        },
+        {
+          "url": "https://www.oregon.gov/energy/Get-Involved/Documents/2026-03-27-DCAC-Summary.pdf",
+          "date": "2026-03-27",
+          "claim": "Page 8: city representatives describe developer-funded upgrades, equal water rates and claimed mitigation of 2025 rate increases; attributed statements, not independent audit."
+        },
+        {
+          "url": "https://www.opb.org/article/2026/01/23/the-dalles-mayor-data-center-google/",
+          "date": "2026-01-23",
+          "claim": "Independent reporting based on city records: 434.4 million gallons in 2024; city disputes reservoir expansion causation. Distinguish infrastructure agreement from tax agreement."
+        },
+        {
+          "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/the-dalles-oregon-water/",
+          "date": "2025-10-22",
+          "claim": "Company reports completed aquifer storage system transferred to city and over 100 million gallons annual additional capacity; company claim."
+        },
+        {
+          "url": "https://www.opb.org/pdf/GoogleInfrastructureAgreement_Unsigned_1769199873799.pdf",
+          "date": "2021-11-08",
+          "claim": "Unsigned copy of exhibit to resolution 21-028 describes nine shared infrastructure projects; not proof of execution."
         }
       ],
       "draft_path": "drafts/ai-data-center-water-costs.html",
@@ -202,7 +222,7 @@
     "date": "2026-12-18",
     "main_observed": "93eb3294785f33c95f0db104124f1ebf247abf7c",
     "deployment_error": "URL https://the-reporters.pages.dev/original/ is not accessible via this tool.",
-    "publication": "none; outside selected window",
+    "publication": "none; outside selected window (04 local)",
     "category_routes_checked": [
       "business",
       "health",
@@ -210,7 +230,10 @@
       "opinion",
       "us-news"
     ],
-    "archive_checked": true
+    "archive_checked": true,
+    "homepage_checked": true,
+    "archive_blob": "eb3f2d0ea2c4d4b41dc70ab949008a131cb2fbc3",
+    "homepage_blob": "f85a9db15033f56b880d27edfc9c97fad03a2f7c"
   },
   "thumbnail_backlog": [
     {
