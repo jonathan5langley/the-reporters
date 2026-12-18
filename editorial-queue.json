@@ -61,7 +61,7 @@
     {
       "slug": "ai-data-center-water-costs",
       "category": "Business",
-      "stage": "sources_verified",
+      "stage": "manuscript_ready",
       "sources": [
         {
           "url": "https://www.everycrsreport.com/reports/R49057.html",
@@ -138,9 +138,24 @@
       ],
       "draft_path": "drafts/ai-data-center-water-costs.html",
       "completed_commits": [],
-      "next": "Draft now from sufficient verified sources. Do not reopen broad research; omit unsettled claims.",
+      "next": "Obtain and verify optimized raster thumbnail; then ready for publication on scheduled window. All uncertain $75m plant claims omitted.",
       "title": "The Hidden Water Bill",
-      "verified": "2026-12-18"
+      "verified": "2026-12-18",
+      "dek": "Artificial intelligence is often described as a race for chips and electricity. In the communities hosting its infrastructure, the economics of water may be just as consequential.",
+      "author": "James Callahan",
+      "role": "Business and Economics Editor",
+      "series": "Behind the Billions",
+      "word_count": 1506,
+      "manuscript_verified": "2026-12-18",
+      "thumbnail": {
+        "stage": "pending",
+        "alt": "Editorial illustration of a data center and municipal water infrastructure",
+        "credit": "Original generated editorial illustration; not documentary photography"
+      },
+      "fact_check": {
+        "calculation": "$30m x .04 / (1-(1.04)^-20) = $2,207,452; less $1m = $1,207,452; /10000 = $120.75; hypothetical only.",
+        "limitations": "The Dalles water volume is city-records metered use, not evaporation; comparative modeled national figures not facility level; reservoir causation disputed; company ASR claim attributed; Oregon recommendations not law."
+      }
     },
     {
       "slug": "insurance-overriding-doctors",
