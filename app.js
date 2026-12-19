@@ -187,18 +187,21 @@ function bigStoryMatch(a,b){
 function chooseBigStory(rows,picks){
  const now=Date.now(),age=a=>(now-time(a))/3600000;
  const pool=rows.filter(a=>!["Opinion","Sports","Entertainment"].includes(a.category)&&!a.category.startsWith("Local:")&&age(a)>=-0.083&&age(a)<=24&&!homepagePenalty(a)&&a.link&&!picks.some(b=>leadRelated(a,b)));
- const ranked=pool.slice().sort((a,b)=>(leadScore(b)-age(b)*5)-(leadScore(a)-age(a)*5)).slice(0,120);
+ const rank=(a,b)=>(leadScore(b)-age(b)*5)-(leadScore(a)-age(a)*5);
+ const ranked=["domestic","exception"].flatMap(geo=>pool.filter(a=>dominantGeography(a)===geo).sort(rank).slice(0,120));
  const newest=pool.slice().sort((a,b)=>time(b)-time(a));
- let best=null;
+ let domestic=null,exception=null;
  for(const a of ranked){
  if(!leadPhoto(a)||age(a)>12)continue;
  const members=[a],sources=new Set([publisherKey(a)]);
  for(const b of newest){if(!sources.has(publisherKey(b))&&members.every(m=>bigStoryMatch(m,b))){members.push(b);sources.add(publisherKey(b));}}
  if(members.length<2||members.filter(b=>age(b)<=12).length<2)continue;
  const score=leadScore(a)+Math.min(members.length,5)*6-age(a)*5+Math.max(0,12-Math.min(...members.map(age)))*4;
- if(!best||score>best.score)best={a,members:members.slice(0,6),score};
+ const geo=dominantGeography(a),candidate={a,members:members.slice(0,6),score};
+ if(geo==="domestic"&&(!domestic||score>domestic.score))domestic=candidate;
+ if(geo==="exception"&&(!exception||score>exception.score))exception=candidate;
  }
- return best;
+ return exception&&(!domestic||exception.score>=domestic.score+25)?exception:domestic;
 }
 function renderBigStory(group){
  const el=document.querySelector("#big-story");
@@ -384,7 +387,7 @@ function render(){
   // Limit each category so high-volume feeds (especially Sports) cannot dominate.
   const frontPage=[];
   for(const category of FRONT_ORDER)frontPage.push(...diverseHomepage(rest.filter(a=>a.category===category),picks.concat(frontPage),category==="Sports"?4:5));
-  const spotlight=diverseHomepage(rest.filter(a=>a.image&&!["Opinion","Sports"].includes(a.category)).sort((a,b)=>leadScore(b)-leadScore(a)),picks,3);
+  const spotlight=chooseLeads(rest.filter(a=>a.image&&!picks.some(b=>leadRelated(a,b))));
   document.querySelector("#spotlight").innerHTML=spotlight.map(a=>card(a)).join("");
   stories.innerHTML=uniqueStories(frontPage,true).filter(a=>!spotlight.some(b=>homepageRelated(a,b))).map(a=>card(a)).join("");
   document.querySelector(".section-rule h2").textContent="MORE STORIES";
