@@ -136,7 +136,14 @@ function leadRelated(a,b){
  return [...x].some(n=>y.has(n))&&event.test(a.title)&&event.test(b.title);
 }
 function chooseLeads(rows){
- const ordered=rows.filter(a=>!["Sports","Opinion"].includes(a.category)&&!a.category.startsWith("Local:")&&time(a)>0&&Date.now()-time(a)<72*3600000).sort((a,b)=>(leadScore(b)+(leadPhoto(b)?30:0))-(leadScore(a)+(leadPhoto(a)?30:0)));
+ // Top Stories is a US-first editorial box, not a mirror of publisher categories.
+ const now=Date.now(),pool=rows.filter(a=>["U.S. News","Politics","Business","International","Health","Technology","Top Stories"].includes(a.category)&&time(a)>now-24*3600000&&time(a)<=now+300000&&a.title&&a.link&&!homepagePenalty(a)&&!/\b(sponsored|gift guide|horoscope|quiz|how to watch|shopping deals)\b/i.test(a.title));
+ const domestic=pool.filter(a=>dominantGeography(a)==="domestic");
+ const rank=a=>leadScore(a)+(leadPhoto(a)?30:0);
+ const nationalBest=domestic.reduce((best,a)=>Math.max(best,rank(a)),-Infinity);
+ const exceptions=pool.filter(a=>dominantGeography(a)==="exception"&&rank(a)>=nationalBest+20&&new Set(pool.filter(b=>a===b||sameStory(a,b)||bigStoryMatch(a,b)).map(publisherKey)).size>=2);
+ // Unqualified overseas coverage remains available in its regular sections.
+ const ordered=[...domestic,...exceptions].sort((a,b)=>rank(b)-rank(a)||time(b)-time(a));
  const out=[],sources=new Set(),candidates=[];
  for(const photo of [true,false])for(const diverse of [true,false]){
   const first=photo&&diverse;
@@ -246,12 +253,30 @@ function fitDominantHeadline(){
 window.addEventListener("resize",fitDominantHeadline);
 let featuredStory=null;
 function shortHeadline(title){
- const full=String(title||"").trim();
- const count=t=>t.split(/\s+/).length;
- if(full&&count(full)<=6)return full;
- // Only use complete publisher headlines or explicitly separated opening clauses.
- const first=full.split(/\s+[–—]\s+|;\s+/)[0].trim();
- if(first!==full&&count(first)<=6&&count(first)>=4&&!/\?$/.test(full))return first;
+ const full=String(title||"").trim(),count=t=>t.split(/\s+/).length;
+ if(!full)return "";
+ if(count(full)<=6)return full;
+ // Faithful editorial rewrites for clearly identified, recurring news patterns.
+ // Preserve uncertainty, attribution and the subject; never mechanically truncate.
+ const rewrites=[
+  [/^Trump['’]s D\.?C\.? National Guard mission is poised to rely on fewer Republican-run states for troops\b/i,"Fewer States May Staff D.C. Guard"],
+  [/^A massive storm threatens travel ahead of Christmas across the Eastern half of the US\b/i,"Storm Threatens U.S. Christmas Travel"],
+  [/^CDC reports sharp increase in .*measles-related cases, deaths\b/i,"CDC Reports Rising Measles Cases"],
+  [/^Oklahoma AG sues DOJ to release additional Epstein documents\b/i,"Oklahoma Sues DOJ Over Epstein Files"],
+  [/^US soldier convicted of wire fraud in case involving Polymarket bets\b/i,"U.S. Soldier Convicted of Wire Fraud"],
+  [/^(?:U\.S\.|US) stock futures fall(?:;|,|\s+as\b)/i,"U.S. Stock Futures Fall"],
+  [/^(?:U\.S\.|US) stock futures rise(?:;|,|\s+as\b)/i,"U.S. Stock Futures Rise"]
+ ];
+ for(const [pattern,headline] of rewrites)if(pattern.test(full)&&count(headline)<=6)return headline;
+ // A complete, stand-alone opening clause may be used when the rest is
+ // supplemental rather than a contradiction or qualification.
+ const parts=full.split(/\s+[–—]\s+|;\s+/);
+ const first=parts[0].trim();
+ if(parts.length>1&&count(first)<=6&&count(first)>=4&&!/\?$/.test(full)&&!/\b(?:but|however|not|denies|alleged|unclear|may|could|might|claimed|if|unless|reportedly)\b/i.test(parts.slice(1).join(" ")))return first;
+ // Safe lexical compression keeps the entire proposition and its modifiers.
+ const compact=full.replace(/\bUnited States\b/g,"U.S.").replace(/\bUnited Kingdom\b/g,"UK").replace(/\bNational Guard\b/g,"Guard").replace(/\bis poised to\b/g,"may").replace(/\b(?:in order to)\b/g,"to").replace(/\b(?:a total of)\b/g,"").replace(/\s+/g," ").trim();
+ if(count(compact)<=6)return compact;
+ // If a title cannot be safely condensed, consider another eligible story.
  return "";
 }
 function notFeatured(a){return !featuredStory||!dominantOverlap(a,featuredStory);}
@@ -300,8 +325,8 @@ function selectDominantHeadline(pool,now){
   if(/\b(?:local|preview|recap|explainer|what to know|could|might|prediction|theory)\b/i.test(h))n-=25;
   return n;
  };
- const brevity=a=>shortHeadline(a.title)?12:a.title.trim().split(/\s+/).length<=10&&a.title.trim().length<=80?7:a.title.trim().split(/\s+/).length<=14&&a.title.trim().length<=110?2:0;
- const eligible=pool.map(a=>({a,geo:dominantGeography(a),impact:impact(a)})).filter(x=>Number.isFinite(x.impact));
+ const brevity=a=>shortHeadline(a.title)?12:0;
+ const eligible=pool.map(a=>({a,geo:dominantGeography(a),impact:impact(a)})).filter(x=>Number.isFinite(x.impact)&&shortHeadline(x.a.title));
  // Rank groups independently. Brevity is only a small preference, not a gate.
  const rank=x=>leadScore(x.a)+x.impact+brevity(x.a);
  const bestIn=geo=>{
@@ -325,7 +350,7 @@ function renderDominantHeadline(show){
  const now=Date.now(),pool=all.filter(a=>["U.S. News","Politics","Business","International","Health","Technology","Top Stories"].includes(a.category)&&time(a)>now-24*3600000&&time(a)<=now+300000&&!homepagePenalty(a)&&a.title&&a.source&&["http:","https:"].some(p=>String(a.link||"").startsWith(p+"//"))&&!/\b(sponsored|gift guide|horoscope|quiz|how to watch|shopping deals)\b/i.test(a.title));
  const best=selectDominantHeadline(pool,now);
  if(!best)return;
- const link=document.querySelector("#dominant-link");link.href=best.a.link;link.textContent=shortHeadline(best.a.title)||best.a.title.trim();link.title=best.a.title;featuredStory=best.a;
+ const link=document.querySelector("#dominant-link");link.href=best.a.link;link.textContent=shortHeadline(best.a.title);link.title=best.a.title;featuredStory=best.a;
  document.querySelector("#dominant-source").textContent=best.a.source;
  el.hidden=false;
  fitDominantHeadline();
