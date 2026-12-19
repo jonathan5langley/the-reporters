@@ -173,7 +173,7 @@ function farmCard(start,cat){
 
 
 /* Source-backed mortality comparisons; separate from existing economic series. */
-let mortalityIntl=null,mortalityCurrent=null,mortalityState=null,mortalityDone={international:false,current:false,state:false},mortalityPeer="GBR",mortalityCause="All causes",mortalityMode="current";
+let mortalityIntl=null,mortalityCurrent=null,mortalityState=null,mortalityLatest=null,mortalityDone={international:false,current:false,state:false,latest:false},mortalityPeer="GBR",mortalityCause="All causes",mortalityMode="current";
 const mortNum=n=>Number(n).toLocaleString("en-US",{maximumFractionDigits:1});
 const mortFmt=n=>Math.abs(n)>=1e6?(n/1e6).toFixed(2)+"M":Math.round(n).toLocaleString("en-US");
 function mortNode(parent,tag,txt,cls){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;parent.append(n);return n;}
@@ -202,25 +202,33 @@ function coverageMortalityCard(cat){
 }
 function overallMortalityCard(grid,d){
  const a=document.createElement("article");a.id="overall-excess-mortality";grid.append(a);mortNode(a,"small","HEALTH");mortNode(a,"h2","America’s Excess Deaths");
- const study=d?.study;
- if(!study?.annual_excess){mortNode(a,"p",mortalityDone.international?"Comparable all-cause study unavailable.":"Loading mortality study…");return;}
- mortNode(a,"small",study.year+" · All causes of death · "+study.peer_count+" wealthy nations");
- mortNode(a,"div",mortNum(study.annual_excess),"value").style.fontSize="clamp(32px,6vw,46px)";
- mortNode(a,"p","Estimated fewer Americans would have died in "+study.year+" if U.S. death rates at each age matched the population-weighted average of "+study.peer_count+" other wealthy countries. This includes every cause of death.");
- if(Number.isFinite(study.observed)&&Number.isFinite(study.expected)){
-   mortBar(a,"Actual U.S. deaths",study.observed,study.observed,"#a51025","deaths");
-   mortBar(a,"Expected at peer-country rates",study.expected,study.observed,"#376ca5","deaths");
-   mortNode(a,"b",(100*study.annual_excess/study.observed).toFixed(1)+"% of U.S. deaths in "+study.year+" were above the peer benchmark.");
+ const latest=mortalityLatest,study=d?.study;
+ if(latest?.year&&Number.isFinite(latest.excess)&&Number.isFinite(latest.observed)&&Number.isFinite(latest.expected)&&latest.peers?.length===latest.peer_count&&latest.peer_count>=2){
+   mortNode(a,"small",latest.year+" · ALL CAUSES OF DEATH · "+latest.peer_count+" WEALTHY PEERS");
+   mortNode(a,"div","≈"+mortNum(Math.round(latest.excess/1000)*1000),"value").style.fontSize="clamp(32px,6vw,46px)";
+   mortNode(a,"b","Estimated fewer U.S. deaths in "+latest.year);
+   mortNode(a,"p","If Americans had the same age- and sex-specific death rates as the average of "+latest.peers.map(p=>p.name).join(", ")+".");
+   mortBar(a,"Actual U.S. deaths",latest.observed,Math.max(latest.observed,latest.expected),"#a51025","deaths");
+   mortBar(a,"Expected at peer rates",latest.expected,Math.max(latest.observed,latest.expected),"#376ca5","deaths");
+   mortNode(a,"b",(100*latest.excess/latest.observed).toFixed(1)+"% of actual U.S. deaths above this benchmark.");
+   mortNode(a,"small","Includes every cause of death, not just deaths attributable to healthcare. Based on reported "+latest.year+" deaths and mortality rates, not a forecast.");
+   const method=mortNode(a,"details");mortNode(method,"summary","Country breakdown, calculation inputs and methodology");
+   mortNode(method,"p","Calculated difference: "+mortNum(latest.excess)+". This is an estimate, not an exact count of individually preventable deaths.");
+   for(const p of latest.peers){const row=mortNode(method,"div");row.style.margin="8px 0";mortNode(row,"b",p.name+" · "+mortNum(Math.abs(p.excess))+(p.excess>=0?" fewer":" more")+" U.S. deaths");mortNode(row,"small",p.note);mortLink(row,"Official source",p.source);}
+   mortNode(method,"small",latest.method);mortLink(method,"Download calculation inputs and age-band breakdown","https://the-reporters.pages.dev/data/latest-peer-mortality.json");
+   const src=mortNode(a,"small");mortLink(src,"CDC final 2025 deaths",latest.us_source);src.append(" · ");mortLink(src,"U.S. Census 2025 population",latest.population_source);
+   mortNode(a,"small","2025 data reviewed "+latest.source_reviewed+". Selected four of the earlier study’s 21 peers. Japan’s rates are preliminary. A full 21-country 2025/2026 comparison is not yet verified.");
+ }else{
+   mortNode(a,"p",mortalityDone.latest?"2025 peer comparison temporarily unavailable. No older estimate substituted.":"Loading the 2025 peer comparison…");
+   if(d?.us_latest){mortNode(a,"small",mortNum(d.us_latest.deaths)+" actual U.S. deaths in "+d.us_latest.year+".");mortLink(a,"CDC final mortality data",d.us_latest.source);}
  }
- if(study.age_groups?.length){const sub=mortNode(a,"div");sub.style.cssText="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0";for(const group of study.age_groups){const block=mortNode(sub,"div");block.style.cssText="background:#f2f5f8;padding:9px;border-radius:3px";mortNode(block,"small",group.label);const v=mortNode(block,"b",mortNum(group.excess));v.style.fontSize="18px";mortNode(block,"small","Excess deaths");}}
- mortNode(a,"small","The mortality gap includes healthcare access, chronic disease, injuries, social conditions and other causes. It is not a count of deaths caused solely by inadequate healthcare.");
- const trend=mortNode(a,"details");mortNode(trend,"summary","Annual excess deaths, "+(study.historical_annual?.[0]?.year||study.year)+"–"+study.year);
- const max=Math.max(...(study.historical_annual||[]).map(r=>r.excess),study.annual_excess);for(const r of study.historical_annual||[])mortBar(trend,String(r.year),r.excess,max,r.year===study.year?"#a51025":"#376ca5","deaths");
- const latest=d.us_latest;
- if(latest){const current=mortNode(a,"div");current.style.cssText="border-top:1px solid #d6dce3;margin-top:14px;padding-top:10px";mortNode(current,"b","Latest U.S. mortality · "+latest.year);mortNode(current,"p",mortNum(latest.deaths)+" total U.S. deaths; age-adjusted mortality fell "+latest.rate_change_pct+"% from "+(latest.year-1)+".").style.margin="6px 0";mortNode(current,"small","Final CDC data published "+latest.release+". These are domestic figures, not an updated international excess-death estimate.");mortLink(current,"CDC final mortality data",latest.source);}
- const causes=d.cause_study;if(causes){const detail=mortNode(a,"details");mortNode(detail,"summary","Newer research on causes of the gap (2026)");mortNode(detail,"small","A separate study published "+causes.published+" examined "+causes.peer_count+" peers through "+causes.end+". Circulatory disease was the largest contributor to the excess deaths measured over 1999–2022. Its country group and methods differ from the headline study.");mortLink(detail,"JAMA Network Open, 2026",causes.source);}
- mortNode(a,"small","Latest verified estimate for this 21-country study: "+study.year+". Later comparable data have not been validated; no 2026 projection is substituted. Source reviewed "+(d.study_checked||"2026-12-19")+".");
- mortLink(a,"JAMA Health Forum (published 2025)",study.source);
+ if(study?.annual_excess){
+   const history=mortNode(a,"details");mortNode(history,"summary","Previous 21-country study (through "+study.year+")");
+   mortNode(history,"small",mortNum(study.annual_excess)+" estimated excess deaths in "+study.year+" using the population-weighted mortality rates of "+study.peer_count+" wealthy peers. The 2025 estimate uses only four countries and different rate groupings; do not read these as a like-for-like trend.");
+   const max=Math.max(...(study.historical_annual||[]).map(r=>r.excess),study.annual_excess);for(const r of study.historical_annual||[])mortBar(history,String(r.year),r.excess,max,"#376ca5","deaths");
+   mortLink(history,"JAMA Health Forum (published 2025)",study.source);
+ }
+ const causes=d?.cause_study;if(causes){const detail=mortNode(a,"details");mortNode(detail,"summary","Research on causes of the mortality gap");mortNode(detail,"small","A separate study published "+causes.published+" examined "+causes.peer_count+" peers through "+causes.end+". Circulatory disease was the largest contributor over 1999–2022. Different benchmark and methods.");mortLink(detail,"JAMA Network Open, 2026",causes.source);}
 }
 function mortalityCards(cat){
  if(cat!=="All"&&cat!=="Health")return;
@@ -286,7 +294,7 @@ function mortalityCards(cat){
  const btn=mortNode(b,"button","Download CSV");btn.onclick=()=>{const q=x=>'"'+String(x).replace(/"/g,'""')+'"',rows2=[["state","2024 presidential winner","cause","age-adjusted death rate"],...s.states.flatMap(st=>Object.entries(st.values).map(([c,v])=>[st.state,st.party,c,v]))];const url=URL.createObjectURL(new Blob([rows2.map(row=>row.map(q).join(",")).join("\n")],{type:"text/csv"}));const a=document.createElement("a");a.href=url;a.download="red-blue-mortality.csv";a.click();URL.revokeObjectURL(url)};
  mortStatus(b,s);
 }
-for(const [file,kind] of [["international-current-mortality","current"],["international-mortality","international"],["state-mortality","state"]])fetch("/data/"+file+".json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{if(kind==="international")mortalityIntl=d;else if(kind==="current")mortalityCurrent=d;else mortalityState=d;}).catch(()=>{}).finally(()=>{mortalityDone[kind]=true;draw()});
+for(const [file,kind] of [["latest-peer-mortality","latest"],["international-current-mortality","current"],["international-mortality","international"],["state-mortality","state"]])fetch("/data/"+file+".json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{if(kind==="international")mortalityIntl=d;else if(kind==="current")mortalityCurrent=d;else if(kind==="latest")mortalityLatest=d;else mortalityState=d;}).catch(()=>{}).finally(()=>{mortalityDone[kind]=true;draw()});
 
 // Source release dates and refresh times are separate: an annual observation
 // can be current even when its calendar year is older than today's date.

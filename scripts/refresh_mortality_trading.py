@@ -325,6 +325,52 @@ def congressional(old):
                 result[key]={**previous,"refresh":{"status":"retained","last_attempt":STAMP,"last_success":previous.get("refresh",{}).get("last_success")}}
     if not good:raise ValueError("Neither disclosure source refreshed")
     return result
+
+# Annual all-cause comparison using 2025 published age/sex-specific rates.
+# Frozen year-specific inputs: update from a verified release before changing year.
+PEER_2025_SOURCE="https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table19.pdf"
+PEER_CENSUS="https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv"
+PEER_CDC="https://www.cdc.gov/nchs/products/databriefs/db581.htm"
+def latest_peer_mortality(old):
+    year=2025
+    if int(old.get("year",0))>year:raise ValueError("Refusing benchmark year regression")
+    observed=3096843 # NCHS final mortality, December 17, 2026
+    rows=csvdata(PEER_CENSUS)
+    pop={(int(r["SEX"]),int(r["AGE"])):int(r["POPESTIMATE2025"]) for r in rows}
+    if set(pop)!={(s,a) for s in (0,1,2) for a in (*range(101),999)}:raise ValueError("Unexpected Census age/sex coverage")
+    if any(pop[0,a]!=pop[1,a]+pop[2,a] for a in (*range(101),999)):raise ValueError("Census sex totals do not reconcile")
+    if any(sum(pop[s,a] for a in range(101))!=pop[s,999] for s in (0,1,2)) or pop[0,999]!=341784857:raise ValueError("Census population must match reviewed vintage")
+    # Age 100 means 100+. Rates are mortality rates per resident population,
+    # not age-standardized headline rates or infant deaths per live birth.
+    definitions=[
+      ("Australia","https://www.abs.gov.au/statistics/health/causes-death/causes-death-australia/2025",100000,[0,25,45,65,85],
+       [(37.4,23.2),(91.0,48.4),(438.4,253.7),(2324.3,1568.8),(13442.6,12169.9)],"ABS, all-cause registration rates, five broad age groups"),
+      ("Norway","https://www.ssb.no/en/befolkning/fodte-og-dode/statistikk/dode",100000,list(range(0,91,5)),
+       [(50,37),(7,5),(8,6),(34,15),(42,15),(60,24),(70,34),(75,45),(113,57),(146,100),(233,158),(382,241),(651,440),(1089,757),(1893,1314),(3367,2376),(5886,4363),(11306,8606),(24510,22404)],"Statistics Norway, Table 3, five-year age groups through 90+"),
+      ("New Zealand",PEER_2025_SOURCE,1000,[0,1,*range(5,91,5)],
+       [(5.6,4.0),(.1,.1),(.1,.1),(.1,.1),(.4,.3),(.6,.3),(.7,.3),(.8,.4),(1.0,.6),(1.5,.9),(1.9,1.4),(3.3,2.3),(4.8,3.7),(7.6,5.5),(12.2,8.1),(18.7,12.9),(33.1,22.9),(59.1,42.9),(111.6,83.1),(233.4,203.3)],"UN Demographic Yearbook 2025, Table 19, registered deaths; small-cell estimates flagged by UN"),
+      ("Japan","https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai25/dl/gaikyouR7.pdf",100000,list(range(0,101,5)),
+       [(51.9,44.1),(7.8,6.8),(9.7,9.2),(26.6,22.4),(46.6,28.6),(47.9,26.7),(57.7,32.0),(76.9,46.8),(112.4,66.0),(175.5,103.2),(287.0,162.9),(462.2,231.9),(751.1,337.2),(1248.3,524.2),(2152.0,897.4),(3393.2,1501.7),(6148.2,3069.0),(10788.9,6250.6),(18820.6,12508.1),(29702.3,23046.5),(53866.9,47025.6)],"MHLW 2025 annual preliminary vital statistics, Figure 3-3; Japanese nationals; rates subject to census revision")
+    ]
+    peers=[]
+    raw_expected=[]
+    for name,source,denom,starts,rates,note in definitions:
+        if starts[0]!=0 or len(starts)!=len(rates) or sorted(set(starts))!=starts:raise ValueError("Invalid rate group definition")
+        expected=0.0
+        bands=[]
+        for lo,hi,(male_rate,female_rate) in zip(starts,starts[1:]+[101],rates):
+            male=sum(pop[1,a] for a in range(lo,hi))
+            female=sum(pop[2,a] for a in range(lo,hi))
+            if min(male,female)<=0 or not (0<=male_rate<denom and 0<=female_rate<denom):raise ValueError("Invalid population or rate")
+            value=(male*male_rate+female*female_rate)/denom
+            expected+=value
+            bands.append({"age":str(lo)+"+" if hi==101 else str(lo) if hi==lo+1 else str(lo)+"–"+str(hi-1),"us_male_population":male,"us_female_population":female,"male_rate":male_rate,"female_rate":female_rate,"expected":round(value,2)})
+        if not 1e6<expected<4e6:raise ValueError("Implausible peer expected deaths")
+        raw_expected.append(expected)
+        peers.append({"name":name,"source":source,"note":note,"rate_denominator":denom,"expected":round(expected),"excess":round(observed-expected),"bands":bands})
+    benchmark=round(statistics.mean(raw_expected))
+    return {"year":year,"observed":observed,"expected":benchmark,"excess":observed-benchmark,"us_population":pop[0,999],"peers":peers,"peer_count":len(peers),"population_source":PEER_CENSUS,"us_source":PEER_CDC,"method":"For each peer, multiply published 2025 age- and sex-specific death rates by matching July 2025 U.S. Census population; sum across all ages, then take the unweighted mean across the four selected countries from the original study. Subtract this expected total from final U.S. resident deaths. Sources have different age bands and registration conventions. The UN rates include under-one deaths per population, not per live births. Published rates are rounded; the difference is an estimated counterfactual, not a count of individually preventable deaths.","comparison_note":"Four original-study peers with verified published 2025 rates, not the full 21-country benchmark; not a like-for-like trend. No 2026 extrapolation.","source_reviewed":"2026-12-19"}
+
 def run(name,fn):
     path=ROOT/(name+".json")
     old=json.loads(path.read_text()) if path.exists() else {}
@@ -345,7 +391,7 @@ def run(name,fn):
 if __name__=="__main__":
     import sys
     # Independent schedules: trading daily; health checks weekly.
-    targets={"international-current-mortality":current_international,"international-mortality":international,"state-mortality":state_mortality,"congress-trading":congressional}
+    targets={"latest-peer-mortality":latest_peer_mortality,"international-current-mortality":current_international,"international-mortality":international,"state-mortality":state_mortality,"congress-trading":congressional}
     chosen=sys.argv[1:] or list(targets)
     status=[run(name,targets[name]) for name in chosen]
     raise SystemExit(0 if all(status) else 1)

@@ -36,7 +36,7 @@ jobs:
           if [ "$SCHEDULE" = "22 14 * * *" ]; then
             python scripts/refresh_mortality_trading.py congress-trading
           elif [ "$SCHEDULE" = "37 14 * * 1" ]; then
-            python scripts/refresh_mortality_trading.py international-current-mortality international-mortality state-mortality
+            python scripts/refresh_mortality_trading.py latest-peer-mortality international-current-mortality international-mortality state-mortality
           else
             python scripts/refresh_mortality_trading.py
           fi
