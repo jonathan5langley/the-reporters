@@ -1,10 +1,10 @@
 {
-  "record_date": "2026-12-16",
-  "last_successful_update": "2026-12-18T00:09:59.636029+00:00",
+  "record_date": "2026-12-17",
+  "last_successful_update": "2026-12-19T00:11:56.771800+00:00",
   "source": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/",
   "currency": "USD",
   "stale_after_calendar_days": 5,
-  "debt_held_public_amt": "33090768818881.87",
-  "intragov_hold_amt": "7772956609413.58",
-  "tot_pub_debt_out_amt": "40863725428295.45"
+  "debt_held_public_amt": "33079510784784.59",
+  "intragov_hold_amt": "7779864768993.14",
+  "tot_pub_debt_out_amt": "40859375553777.73"
 }
