@@ -176,7 +176,7 @@
     {
       "slug": "insurance-overriding-doctors",
       "category": "Health",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "sources": [
         {
           "url": "https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/",
@@ -206,7 +206,7 @@
       ],
       "draft_path": "drafts/insurance-overriding-doctors.html",
       "completed_commits": [],
-      "next": "Publication only on selected hourly window, confirm no duplicates/new material facts.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "title": "When Your Insurance Company Overrules Your Doctor",
       "verified": "2026-12-18",
       "angle": "Pre-service Medicare Advantage authorization, time, clinical review and new 2026 process standards vs published ACA post-service claim dispute article; no duplicate.",
@@ -230,6 +230,17 @@
         "alt": "Conceptual editorial illustration of an hourglass, stethoscope and paperwork beside a hospital corridor",
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Generated on 2026-12-18 for this story; optimized 640x360 WebP, decoded and visually inspected with Pillow; local git blob SHA confirmed against uploaded binary."
+      },
+      "publication": {
+        "state": "published",
+        "path": "original/insurance-overriding-doctors.html",
+        "commit_sha": "2f4b7c2a6376c3dfaa6fdcc43b07c2c6942a9e96",
+        "published_local_date": "2026-12-19",
+        "local_hour": 11,
+        "article_url": "https://the-reporters.pages.dev/original/insurance-overriding-doctors.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/insurance-overriding-doctors.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261219-insurance-overriding-doctors-63da50f1"
       }
     },
     {
@@ -417,6 +428,20 @@
       "timezone": "America/Chicago",
       "published_count_observed": 1,
       "verification": "User-authorized manual test published and verified; count against 8-article cap; do not backfill missed windows."
+    },
+    "2026-12-19": {
+      "hours": [
+        6,
+        8,
+        10,
+        12,
+        16,
+        18,
+        20,
+        23
+      ],
+      "timezone": "America/Chicago",
+      "published_count_observed": 1
     }
   },
   "last_check": {
@@ -510,7 +535,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 1,
+    "reserve_ready_count": 0,
     "reserve_verified_as_of": "2026-12-19",
     "queued_subjects": 10
   },
@@ -520,5 +545,25 @@
     "slug": "corporate-subsidies",
     "verified_sources": 3,
     "detail": "Finished substantive Business manuscript; image remains a separate stage."
+  },
+  "last_publisher_check": {
+    "status": "published",
+    "hour": 11,
+    "published_today": 1,
+    "hours": [
+      6,
+      8,
+      10,
+      12,
+      16,
+      18,
+      20,
+      23
+    ],
+    "reserve_ready": 1,
+    "slug": "insurance-overriding-doctors",
+    "commit": "2f4b7c2a6376c3dfaa6fdcc43b07c2c6942a9e96",
+    "checked_at": "2026-12-19T17:30:11.416071+00:00",
+    "local_date": "2026-12-19"
   }
 }
