@@ -67,7 +67,27 @@ def international(old):
     death=age_table("annual-deaths-by-age")
     pop=age_table("population-by-five-year-age-group")
     countries=["USA",*PEERS]
-    years=sorted({y for c,y in death if all((k,y) in death and (k,y) in pop and min(pop[k,y])>0 for k in countries)})
+    # WPP 2024 historical estimates end in 2023; never treat 2024+ projections as observations.
+    def common(d,p):
+        return sorted({y for c,y in d if y<=2023 and all((k,y) in d and (k,y) in p and min(p[k,y])>0 for k in countries)})
+    years=common(death,pop)
+    population_source=OWID+"population-by-five-year-age-group"
+    # OWID also publishes the WPP 2024 age distribution separately by sex.
+    # Try that same-release route if the combined chart lags; aggregate only matched bands.
+    if not years or years[-1]<2023:
+        try:
+            male=age_table("male-population-by-age-group")
+            female=age_table("female-population-by-age-group")
+            alternate={k:[m+f for m,f in zip(male[k],female[k])] for k in male.keys()&female.keys()}
+            ay=common(death,alternate)
+            if ay and (not years or ay[-1]>years[-1]):
+                pop=alternate
+                years=ay
+                population_source=OWID+"male-population-by-age-group"
+                population_source_female=OWID+"female-population-by-age-group"
+        except Exception as exc:
+            print("WPP alternate population source did not validate:",str(exc),flush=True)
+    print("WPP country comparison complete years:",years[-12:],"death max:",max((y for c,y in death),default=None),"population max:",max((y for c,y in pop),default=None),flush=True)
     if len(years)<10:raise ValueError("Insufficient comparable years")
     end=years[-1]
     if any(y not in years for y in range(end-9,end+1)):raise ValueError("Missing year")
@@ -82,7 +102,7 @@ def international(old):
             if not 0<expected<5e6:raise ValueError("Implausible counterfactual")
             row["peer"][c]=round(observed-expected)
         rows.append(row)
-    return {"study":old.get("study"),"study_checked":old.get("study_checked"),"us_latest":old.get("us_latest"),"cause_study":old.get("cause_study"),"oecd":old.get("oecd"),"start":end-9,"end":end,"countries":PEERS,"rows":rows,"source":"UN World Population Prospects via Our World in Data","death_source":OWID+"annual-deaths-by-age","population_source":OWID+"population-by-five-year-age-group"}
+    return {"study":old.get("study"),"study_checked":old.get("study_checked"),"us_latest":old.get("us_latest"),"cause_study":old.get("cause_study"),"oecd":old.get("oecd"),"start":end-9,"end":end,"countries":PEERS,"rows":rows,"source":"UN World Population Prospects via Our World in Data","death_source":OWID+"annual-deaths-by-age","population_source":population_source,**({"population_source_female":population_source_female} if "population_source_female" in locals() else {})}
 HMD_CSV="https://www.mortality.org/File/GetDocument/Public/STMF/Outputs/stmf.csv"
 HMD_GROUPS={"GBR":("GBRTENW","GBR_SCO","GBR_NIR"),"CAN":("CAN",),"DEU":("DEUTNP",),"FRA":("FRATNP",),"AUS":("AUS",)}
 HMD_AGES=("0_14","15_64","65_74","75_84","85p")
