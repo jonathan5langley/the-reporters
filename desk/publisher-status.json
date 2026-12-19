@@ -27,12 +27,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261219-insurance-overriding-doctors-63da50f1",
       "verified_at": "2026-12-19T17:30:34.020826+00:00"
+    },
+    "corporate-subsidies": {
+      "state": "published",
+      "path": "original/corporate-subsidies.html",
+      "commit_sha": "db6ac917fe154d19f30f6bb51b0a53e830dc05a1",
+      "published_local_date": "2026-12-19",
+      "local_hour": 12,
+      "article_url": "https://the-reporters.pages.dev/original/corporate-subsidies.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/corporate-subsidies.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261219-corporate-subsidies-c4b8c46d"
     }
   },
   "last_run": {
-    "status": "deployment_verified",
-    "hour": 11,
-    "published_today": 1,
+    "status": "published",
+    "hour": 12,
+    "published_today": 2,
     "hours": [
       6,
       8,
@@ -44,9 +55,9 @@
       23
     ],
     "reserve_ready": 1,
-    "slug": "insurance-overriding-doctors",
-    "commit": "2f4b7c2a6376c3dfaa6fdcc43b07c2c6942a9e96",
-    "checked_at": "2026-12-19T17:30:34.271437+00:00",
+    "slug": "corporate-subsidies",
+    "commit": "db6ac917fe154d19f30f6bb51b0a53e830dc05a1",
+    "checked_at": "2026-12-19T18:49:48.802037+00:00",
     "local_date": "2026-12-19"
   }
 }

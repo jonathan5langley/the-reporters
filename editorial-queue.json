@@ -280,7 +280,7 @@
     {
       "slug": "corporate-subsidies",
       "category": "Business",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "sources": [
         {
           "url": "https://files.gao.gov/reports/GAO-26-109121/index.html",
@@ -318,7 +318,7 @@
       "series": "Follow the Money",
       "word_count": 1610,
       "manuscript_verified": "2026-12-19",
-      "next": "Await the dedicated GitHub Actions publisher's next eligible randomized slot. Do not publish manually.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "fact_check": {
         "notes": "GAO Aug 2026 detailed disbursement section: $13.1bn paid of $31.2bn direct awards as of April, not July's denominator; 13.1/31.2 = 42.0%. July 15: 49 projects/24 companies. Intel six projects' unachieved milestones removed; $7.865bn eligible cost completion, not operational factories; equity 9.9% valued $8.9bn at time, not realized profit. GAO 2025 27 of 40 upside-sharing agreements as of July 2025. CRS July 2026 identifies supply-chain and project delay factors. OIG report retrieval failed on recheck; no OIG-dependent claims included.",
         "date": "2026-12-19",
@@ -336,7 +336,18 @@
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Generated for this article on 2026-12-19; visually inspected and decoded, resized to 640×360 WebP; local Git blob hash verified."
       },
-      "last_image_check": "2026-12-19"
+      "last_image_check": "2026-12-19",
+      "publication": {
+        "state": "published",
+        "path": "original/corporate-subsidies.html",
+        "commit_sha": "db6ac917fe154d19f30f6bb51b0a53e830dc05a1",
+        "published_local_date": "2026-12-19",
+        "local_hour": 12,
+        "article_url": "https://the-reporters.pages.dev/original/corporate-subsidies.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/corporate-subsidies.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261219-corporate-subsidies-c4b8c46d"
+      }
     },
     {
       "slug": "maternal-mortality-international",
@@ -455,7 +466,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 1
+      "published_count_observed": 2
     }
   },
   "last_check": {
@@ -561,9 +572,9 @@
     "detail": "Finished substantive Business manuscript; image remains a separate stage."
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 11,
-    "published_today": 1,
+    "status": "published",
+    "hour": 12,
+    "published_today": 2,
     "hours": [
       6,
       8,
@@ -575,9 +586,9 @@
       23
     ],
     "reserve_ready": 1,
-    "slug": "insurance-overriding-doctors",
-    "commit": "2f4b7c2a6376c3dfaa6fdcc43b07c2c6942a9e96",
-    "checked_at": "2026-12-19T17:30:34.271437+00:00",
+    "slug": "corporate-subsidies",
+    "commit": "db6ac917fe154d19f30f6bb51b0a53e830dc05a1",
+    "checked_at": "2026-12-19T18:49:48.802037+00:00",
     "local_date": "2026-12-19"
   }
 }
