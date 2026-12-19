@@ -235,7 +235,7 @@ function mortalityCards(cat){
  const grid=el("cards");
  const d=mortalityIntl;
  overallMortalityCard(grid,d);
- const a=document.createElement("article");a.id="international-mortality";grid.append(a);mortNode(a,"small","HEALTH");mortNode(a,"h2","U.S. Excess Deaths by Country");
+ const a=document.createElement("article");a.id="international-mortality";grid.append(a);mortNode(a,"small","HEALTH");mortNode(a,"h2","U.S. Excess Deaths by Country Ten Year Comparison");
  const recent=mortalityCurrent;
  if(recent?.peers){const mode=mortNode(a,"select");mode.setAttribute("aria-label","Select mortality comparison period");mode.add(new Option((recent.current_year-9)+"–"+recent.current_year+" YTD (latest reported weeks)","current"));mode.add(new Option(recent.start+"–"+recent.end+" (ten completed years)","full"));mode.add(new Option("UN historical comparison (includes Japan)","historical"));mode.value=mortalityMode;mode.onchange=()=>{mortalityMode=mode.value;draw()};}
  if(recent?.peers&&mortalityMode!=="historical"){
@@ -256,7 +256,7 @@ function mortalityCards(cat){
    const links=mortNode(a,"small");mortLink(links,"Human Mortality Database / STMF",recent.source);links.append(" · ");mortLink(links,"Methodology",recent.methods);mortStatus(a,recent);
  }
  if(!recent?.peers||!Object.keys(recent.peers).length){
-   mortNode(a,"small","Ten-year comparison · latest validated comparable country data. No current-year projections.");
+   mortNode(a,"small","Latest validated comparable country data. No current-year projections.");
    const availability=mortNode(a,"details");mortNode(availability,"summary","Why 2026 data are not yet comparable");
    mortNode(availability,"small","HMD release dated October 26, 2026: U.S. week 36; Canada week 1; Germany week 41; France week 28; Australia week 22; UK constituent series weeks 41–42. These are release cutoffs, not excess-death counts. The downloadable age-specific series requires HMD account access.");
    mortLink(availability,"HMD reporting availability","https://www.mortality.org/Data/STMF");
