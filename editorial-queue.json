@@ -590,8 +590,8 @@
     "detail": "Saved primary and independent source ledger; full manuscript not yet completed."
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 12,
+    "status": "nonselected_hour",
+    "hour": 13,
     "published_today": 2,
     "hours": [
       6,
@@ -603,10 +603,8 @@
       20,
       23
     ],
-    "reserve_ready": 1,
-    "slug": "corporate-subsidies",
-    "commit": "db6ac917fe154d19f30f6bb51b0a53e830dc05a1",
-    "checked_at": "2026-12-19T18:50:22.119886+00:00",
+    "reserve_ready": 0,
+    "checked_at": "2026-12-19T19:42:50.377055+00:00",
     "local_date": "2026-12-19"
   },
   "last_image_check": {
