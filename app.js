@@ -480,3 +480,53 @@ const render=d=>{
 body.replaceChildren();add(body,"strong","Checking congressional disclosures…");
 fetch("/data/congress-trading.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(render).catch(()=>{body.replaceChildren();add(body,"strong","Disclosure data temporarily unavailable");add(body,"p","Check the source links below.")});
 })();
+
+/* Wealth Divide: render the same Fed snapshot used by Data Center. */
+(()=>{
+ const card=document.getElementById("wealth-divide");if(!card)return;
+ const body=card.querySelector(".pt-body"),note=card.querySelector(".pt-note");
+ if(!body||!note)return;
+ const make=(p,t,txt)=>{const e=document.createElement(t);if(txt!==undefined)e.textContent=txt;p.append(e);return e};
+ const svgNode=(p,t,attrs,txt)=>{const e=document.createElementNS("http://www.w3.org/2000/svg",t);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));if(txt!==undefined)e.textContent=txt;p.append(e);return e};
+ const link=(p,label,id)=>{const a=make(p,"a",label);a.href="https://fred.stlouisfed.org/series/"+id;a.target="_blank";a.rel="noopener";return a};
+ const ids=["WFRBST01134","WFRBSB50215","WFRBLT01026","WFRBLB50107"];
+ const pct=n=>n.toFixed(1)+"%";
+ const quarter=d=>"Q"+(1+Math.floor((Number(d.slice(5,7))-1)/3))+" "+d.slice(0,4);
+ const pointMap=(entry,share)=>new Map((entry?.points||[]).filter(r=>Array.isArray(r)&&/^\d{4}-(01|04|07|10)-01$/.test(r[0])&&Number.isFinite(r[1])&&(share?r[1]>=0&&r[1]<=100:r[1]>=0)));
+ function render(d){
+  const [top,bottom,topDollars,bottomDollars]=ids.map((id,i)=>pointMap(d[id],i<2));
+  const latest=[...top.keys()].sort().at(-1),bottomDate=[...bottom.keys()].sort().at(-1);
+  if(!latest)throw Error("No verified top 1% wealth data");
+  const t=top.get(latest),b=bottom.get(latest);
+  if(Number.isFinite(b)&&t+b>100)throw Error("Invalid wealth shares");
+  body.replaceChildren();note.replaceChildren();
+  make(body,"small","Share of household net worth owned by richest 1%");
+  const headline=make(body,"div");headline.className="pt-top";const lead=make(headline,"div");make(lead,"strong",pct(t));make(lead,"small","Richest 1% · "+quarter(latest));
+  const chart=svgNode(body,"svg",{class:"history-chart",viewBox:"0 0 355 160",width:"100%",role:"img","aria-label":"Historical quarterly wealth shares, "+quarter(latest)});
+  const first="2007-01-01",s=Date.parse(first),e=Date.parse(latest),xp=d=>32+310*(Date.parse(d)-s)/Math.max(1,e-s),yp=v=>134-2.8*v;
+  const bands=[["2007-01-01","2009-01-01","Bush","#f9d9dc","#a51025"],["2009-01-01","2017-01-01","Obama","#dbeafe","#1755a5"],["2017-01-01","2021-01-01","Trump","#f9d9dc","#a51025"],["2021-01-01","2025-01-01","Biden","#dbeafe","#1755a5"],["2025-01-01","2029-01-01","Trump","#f9d9dc","#a51025"]];
+  for(const [a,z,label,fill,color] of bands){if(a>latest)continue;const x=xp(a),end=xp(z>latest?latest:z);if(end<=x)continue;svgNode(chart,"rect",{x,y:22,width:end-x,height:112,fill});if(end-x>=22)svgNode(chart,"text",{x:(x+end)/2,y:14,"text-anchor":"middle","font-size":9,fill:color},label)}
+  for(const n of [0,10,20,30,40]){const y=yp(n);svgNode(chart,"line",{x1:32,x2:342,y1:y,y2:y,stroke:"#94a3b8",opacity:.45});svgNode(chart,"text",{x:27,y:y+3,"text-anchor":"end","font-size":9,fill:"#526477"},n+"%")}
+  for(const [series,c] of [[top,"#17365c"],[bottom,"#a51025"]]){
+   const rows=[...series].filter(([k,v])=>k>=first&&k<=latest).sort((a,b)=>a[0].localeCompare(b[0]));
+   if(!rows.length)continue;const points=rows.map(([date,v])=>xp(date).toFixed(2)+","+yp(v).toFixed(2)).join(" ");
+   if(rows.length>1)svgNode(chart,"polyline",{class:"history-line",pathLength:1,points,fill:"none",stroke:c,"stroke-width":2.6,"stroke-linejoin":"round"});
+   const [date,v]=rows.at(-1);svgNode(chart,"circle",{cx:xp(date),cy:yp(v),r:3,fill:c});
+  }
+  const endYear=Number(latest.slice(0,4));const years=[2007,2014,2017,2021].filter(y=>y<endYear-1);years.push(endYear);
+  for(const y of [...new Set(years)]){const date=y===endYear?latest:y+"-01-01";svgNode(chart,"text",{x:xp(date),y:151,"text-anchor":"middle","font-size":9,fill:"#526477"},String(y))}
+  make(body,"small","Top 1% (navy) · Bottom 50% (red) · quarterly");
+  if(Number.isFinite(b)){
+   const middle=100-t-b;
+   const bar=make(body,"div");bar.style.cssText="display:flex;height:10px;background:#9bbbd8;margin:8px 0";bar.setAttribute("role","img");bar.setAttribute("aria-label","Top 1% "+pct(t)+", middle 49% "+pct(middle)+", bottom 50% "+pct(b));
+   for(const [val,color] of [[t,"#e3b665"],[middle,"#9bbbd8"],[b,"white"]])make(bar,"span").style.cssText="width:"+val+"%;background:"+color;
+  }
+  const totals=make(body,"div");totals.style.cssText="display:flex;justify-content:space-between;gap:8px";
+  function block(label,share,amount,right){const box=make(totals,"div");if(right)box.style.textAlign="right";const name=make(box,"small",label);if(!right)name.style.color="#e3b665";const val=make(box,"b",Number.isFinite(share)?pct(share):"Unavailable");val.style.cssText="font-size:19px;"+(!right?"color:#e3b665":"");if(Number.isFinite(amount))make(box,"small","$"+(amount/1000000).toFixed(2)+" trillion");else make(box,"small","Same-quarter dollars unavailable")}
+  block("RICHEST 1%",t,topDollars.get(latest),false);block("BOTTOM 50%",b,bottomDollars.get(latest),true);
+  if(!Number.isFinite(b)&&bottomDate)make(body,"small","Bottom 50% data not yet reported for "+quarter(latest)+".");
+  link(note,"Federal Reserve · "+quarter(latest),ids[0]);note.append(" · ");link(note,"Bottom 50% source",ids[1]);note.append(" · ");link(note,"Dollar values",ids[2]);note.append(" / ");link(note,"Bottom 50% dollars",ids[3]);
+  const checks=ids.slice(0,2).map(id=>d[id]?.refresh);if(checks.some(r=>r?.status==="retained"))make(body,"small","Source refresh incomplete; retained observations.");
+ }
+ fetch("/data/data-center.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(render).catch(()=>{body.replaceChildren();make(body,"small","Current Federal Reserve wealth data temporarily unavailable.");});
+})();
