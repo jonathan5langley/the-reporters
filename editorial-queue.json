@@ -268,33 +268,50 @@
     {
       "slug": "corporate-subsidies",
       "category": "Business",
-      "stage": "sources_verified",
+      "stage": "manuscript_ready",
       "sources": [
         {
           "url": "https://files.gao.gov/reports/GAO-26-109121/index.html",
           "date": "2026-08-06",
-          "claim": "49 projects across 24 companies by July 15; April disbursements $13.1bn; Intel six projects amended to eligible-cost completion instead of original milestones; distinguish due dates from anticipated dates."
+          "claim": "49 projects across 24 companies by July 15; April disbursements $13.1bn; Intel six projects amended to eligible-cost completion instead of original milestones; distinguish due dates from anticipated dates. Detailed section: $31.2bn direct awards as of April; $13.1bn disbursements (42%); 24 paid milestones, all contractually due dates met, nine milestones past expected dates; Intel eligible costs $7.865bn and 9.9% initially valued $8.9bn.",
+          "rechecked": "2026-12-19"
         },
         {
           "url": "https://files.gao.gov/reports/GAO-26-107882/index.html",
           "date": "2025-12",
-          "claim": "40 projects as of July 2025; milestone-based reimbursement, clawbacks, 27 upside-sharing agreements; distinguish awards from disbursement."
+          "claim": "40 projects as of July 2025; milestone-based reimbursement, clawbacks, 27 upside-sharing agreements; distinguish awards from disbursement.",
+          "rechecked": "2026-12-19"
         },
         {
           "url": "https://www.oversight.gov/reports/audit/audit-nists-assessment-applicant-eligibility-chips-incentives-funding",
           "date": "2026-09-24",
-          "claim": "Commerce OIG found six reviewed applicants eligible; flagged concentration of awards in ten weeks and other risks, no recommendations or questioned costs."
+          "claim": "Commerce OIG found six reviewed applicants eligible; flagged concentration of awards in ten weeks and other risks, no recommendations or questioned costs.",
+          "recheck_note": "Not retrieved on Dec 19; omitted all claims depending on this report."
         },
         {
           "url": "https://www.everycrsreport.com/reports/R49031.html",
           "date": "2026-07",
-          "claim": "CRS independent legislative analysis distinguishes preliminary agreements and final awards, describes supply-chain and national-security rationale."
+          "claim": "CRS independent legislative analysis distinguishes preliminary agreements and final awards, describes supply-chain and national-security rationale. Discusses project schedules and workforce availability, financing, demand and environmental review.",
+          "rechecked": "2026-12-19"
         }
       ],
       "draft_path": "drafts/corporate-subsidies.html",
       "completed_commits": [],
-      "verified": "2026-12-18",
-      "angle": "CHIPS subsidy accountability: distinguish spending, milestones, outcomes and equity; avoid overlap with data center utility costs and Nvidia financing."
+      "verified": "2026-12-19",
+      "angle": "CHIPS subsidy accountability: distinguish spending, milestones, outcomes and equity; avoid overlap with data center utility costs and Nvidia financing.",
+      "title": "America's $31 Billion Semiconductor Question",
+      "dek": "Washington is paying chip companies to rebuild domestic manufacturing. The important test is not how much money has been awarded, but what the public will receive in return.",
+      "author": "James Callahan",
+      "role": "Business and Economics Editor",
+      "series": "Follow the Money",
+      "word_count": 1610,
+      "manuscript_verified": "2026-12-19",
+      "next": "Prepare and verify separate thumbnail on editorial-work; do not publish from the preparation task.",
+      "fact_check": {
+        "notes": "GAO Aug 2026 detailed disbursement section: $13.1bn paid of $31.2bn direct awards as of April, not July's denominator; 13.1/31.2 = 42.0%. July 15: 49 projects/24 companies. Intel six projects' unachieved milestones removed; $7.865bn eligible cost completion, not operational factories; equity 9.9% valued $8.9bn at time, not realized profit. GAO 2025 27 of 40 upside-sharing agreements as of July 2025. CRS July 2026 identifies supply-chain and project delay factors. OIG report retrieval failed on recheck; no OIG-dependent claims included.",
+        "date": "2026-12-19",
+        "status": "verified"
+      }
     },
     {
       "slug": "maternal-mortality-international",
@@ -472,7 +489,7 @@
     }
   ],
   "pipeline": {
-    "version": 2,
+    "version": 3,
     "reserve_target_min": 10,
     "reserve_target_max": 15,
     "stages": [
@@ -484,16 +501,24 @@
       "deployment_verified"
     ],
     "category_path_pattern": "category/{category-slug}/index.html",
-    "publication_task": "sole main article writer; also owns cadence",
+    "publication_task": "GitHub Actions Publish Reporters Originals; sole main article publisher",
     "phase_ownership": {
-      "manuscript": "Editorial preparation",
-      "thumbnail": "Image preparation",
-      "publication": "Publication only"
+      "manuscript": "Editorial preparation automation (editorial-work only)",
+      "thumbnail": "Image preparation automation (editorial-work only)",
+      "publication": "GitHub Actions scripts/publish_originals.py only",
+      "verification": "GitHub Actions direct HTTP plus existing Website Monitor"
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
-    "schedule_mode": "Single hourly condition-watch due account plan limit of five active tasks; three independent durable logical stages. Existing monitor/Data Center/Data Watch/Launch Stages stay enabled. Paused extra preparation task; image task creation rejected plan limit.",
+    "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
     "reserve_ready_count": 1,
-    "reserve_verified_as_of": "2026-12-18",
-    "queued_subjects": 11
+    "reserve_verified_as_of": "2026-12-19",
+    "queued_subjects": 10
+  },
+  "last_preparation_check": {
+    "date": "2026-12-19",
+    "stage": "manuscript_ready",
+    "slug": "corporate-subsidies",
+    "verified_sources": 3,
+    "detail": "Finished substantive Business manuscript; image remains a separate stage."
   }
 }
