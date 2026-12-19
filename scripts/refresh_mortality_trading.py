@@ -351,7 +351,7 @@ def eurostat_fr_age_sex(dataset,year):
     ages={}
     for k in codes["age"]:
         if k in ("Y_LT1","Y0"):a=0
-        elif k=="Y_GE100":a=100
+        elif k in ("Y_GE100","Y_OPEN"):a=100
         elif re.fullmatch(r"Y[1-9][0-9]?",k):a=int(k[1:])
         else:continue
         if a in ages:raise ValueError("Duplicate age")
