@@ -280,7 +280,7 @@
     {
       "slug": "corporate-subsidies",
       "category": "Business",
-      "stage": "manuscript_ready",
+      "stage": "thumbnail_ready",
       "sources": [
         {
           "url": "https://files.gao.gov/reports/GAO-26-109121/index.html",
@@ -318,12 +318,25 @@
       "series": "Follow the Money",
       "word_count": 1610,
       "manuscript_verified": "2026-12-19",
-      "next": "Prepare and verify separate thumbnail on editorial-work; do not publish from the preparation task.",
+      "next": "Await the dedicated GitHub Actions publisher's next eligible randomized slot. Do not publish manually.",
       "fact_check": {
         "notes": "GAO Aug 2026 detailed disbursement section: $13.1bn paid of $31.2bn direct awards as of April, not July's denominator; 13.1/31.2 = 42.0%. July 15: 49 projects/24 companies. Intel six projects' unachieved milestones removed; $7.865bn eligible cost completion, not operational factories; equity 9.9% valued $8.9bn at time, not realized profit. GAO 2025 27 of 40 upside-sharing agreements as of July 2025. CRS July 2026 identifies supply-chain and project delay factors. OIG report retrieval failed on recheck; no OIG-dependent claims included.",
         "date": "2026-12-19",
         "status": "verified"
-      }
+      },
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/corporate-subsidies.webp",
+        "blob_sha": "c16b03b086d98eb24b8475beaeffe340d1e0cf4e",
+        "width": 640,
+        "height": 360,
+        "bytes": 53652,
+        "mime": "image/webp",
+        "alt": "Conceptual editorial illustration of a silicon wafer, semiconductor fabrication cleanroom, financial paperwork and calculator",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated for this article on 2026-12-19; visually inspected and decoded, resized to 640×360 WebP; local Git blob hash verified."
+      },
+      "last_image_check": "2026-12-19"
     },
     {
       "slug": "maternal-mortality-international",
