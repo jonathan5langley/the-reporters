@@ -326,50 +326,86 @@ def congressional(old):
     if not good:raise ValueError("Neither disclosure source refreshed")
     return result
 
-# Annual all-cause comparison using 2025 published age/sex-specific rates.
-# Frozen year-specific inputs: update from a verified release before changing year.
-PEER_2025_SOURCE="https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table19.pdf"
+# Annual all-cause comparison: the four user-selected peers, same reporting year.
+# 2024 UN published age/sex rates (per 1,000) for Canada, UK and Germany;
+# France uses registered age/sex deaths over the average of Jan 1 populations.
+PEER_UN="https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2025/table19.pdf"
 PEER_CENSUS="https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv"
-PEER_CDC="https://www.cdc.gov/nchs/products/databriefs/db581.htm"
+PEER_CDC="https://www.cdc.gov/nchs/products/databriefs/db548.htm"
+PEER_EUROSTAT="https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
+def eurostat_fr_age_sex(dataset,year):
+    url=PEER_EUROSTAT+dataset+"?"+urllib.parse.urlencode({"lang":"EN","geo":"FR","time":year})
+    j=json.loads(get(url))
+    dims=j["id"]; sizes=j["size"]
+    codes={k:j["dimension"][k]["category"]["index"] for k in dims}
+    # JSON-stat index order is row-major; explicit dimensions prevent mixing years/sex/units.
+    def cell(sex,age):
+        wanted={"freq":"A","unit":"NR","geo":"FR","time":str(year),"sex":sex,"age":age}
+        idx=0
+        for k,n in zip(dims,sizes):
+            if k not in wanted or wanted[k] not in codes[k]:raise ValueError("Unexpected Eurostat dimension")
+            idx=idx*n+codes[k][wanted[k]]
+        val=j["value"].get(str(idx)) if isinstance(j["value"],dict) else j["value"][idx]
+        if not isinstance(val,(float,int)) or not math.isfinite(val) or val<0:raise ValueError("Missing Eurostat age/sex observation")
+        return val
+    ages={}
+    for k in codes["age"]:
+        if k in ("Y_LT1","Y0"):a=0
+        elif k=="Y_GE100":a=100
+        elif re.fullmatch(r"Y[1-9][0-9]?",k):a=int(k[1:])
+        else:continue
+        if a in ages:raise ValueError("Duplicate age")
+        ages[a]=k
+    if set(ages)!=set(range(101)):raise ValueError("France single-year age coverage incomplete")
+    result={(sex,a):cell(sex,ages[a]) for sex in ("M","F") for a in range(101)}
+    for sex in ("M","F"):
+        total=cell(sex,"TOTAL")
+        actual=sum(result[sex,a] for a in range(101))
+        if not 0.999*total<=actual<=total:raise ValueError("France age totals do not reconcile")
+    return result
 def latest_peer_mortality(old):
-    year=2025
+    year=2024
     if int(old.get("year",0))>year:raise ValueError("Refusing benchmark year regression")
-    observed=3096843 # NCHS final mortality, December 17, 2026
+    observed=3072666 # NCHS final 2024 resident mortality
     rows=csvdata(PEER_CENSUS)
-    pop={(int(r["SEX"]),int(r["AGE"])):int(r["POPESTIMATE2025"]) for r in rows}
+    pop={(int(r["SEX"]),int(r["AGE"])):int(r["POPESTIMATE2024"]) for r in rows}
     if set(pop)!={(s,a) for s in (0,1,2) for a in (*range(101),999)}:raise ValueError("Unexpected Census age/sex coverage")
     if any(pop[0,a]!=pop[1,a]+pop[2,a] for a in (*range(101),999)):raise ValueError("Census sex totals do not reconcile")
-    if any(sum(pop[s,a] for a in range(101))!=pop[s,999] for s in (0,1,2)) or pop[0,999]!=341784857:raise ValueError("Census population must match reviewed vintage")
-    # Age 100 means 100+. Rates are mortality rates per resident population,
-    # not age-standardized headline rates or infant deaths per live birth.
+    if any(sum(pop[s,a] for a in range(101))!=pop[s,999] for s in (0,1,2)) or not 330e6<pop[0,999]<350e6:raise ValueError("Census totals do not reconcile")
+    starts=[0,1,*range(5,101,5)]
     definitions=[
-      ("Australia","https://www.abs.gov.au/statistics/health/causes-death/causes-death-australia/2025",100000,[0,25,45,65,85],
-       [(37.4,23.2),(91.0,48.4),(438.4,253.7),(2324.3,1568.8),(13442.6,12169.9)],"ABS, all-cause registration rates, five broad age groups"),
-      ("Norway","https://www.ssb.no/en/befolkning/fodte-og-dode/statistikk/dode",100000,list(range(0,91,5)),
-       [(50,37),(7,5),(8,6),(34,15),(42,15),(60,24),(70,34),(75,45),(113,57),(146,100),(233,158),(382,241),(651,440),(1089,757),(1893,1314),(3367,2376),(5886,4363),(11306,8606),(24510,22404)],"Statistics Norway, Table 3, five-year age groups through 90+"),
-      ("New Zealand",PEER_2025_SOURCE,1000,[0,1,*range(5,91,5)],
-       [(5.6,4.0),(.1,.1),(.1,.1),(.1,.1),(.4,.3),(.6,.3),(.7,.3),(.8,.4),(1.0,.6),(1.5,.9),(1.9,1.4),(3.3,2.3),(4.8,3.7),(7.6,5.5),(12.2,8.1),(18.7,12.9),(33.1,22.9),(59.1,42.9),(111.6,83.1),(233.4,203.3)],"UN Demographic Yearbook 2025, Table 19, registered deaths; small-cell estimates flagged by UN"),
-      ("Japan","https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai25/dl/gaikyouR7.pdf",100000,list(range(0,101,5)),
-       [(51.9,44.1),(7.8,6.8),(9.7,9.2),(26.6,22.4),(46.6,28.6),(47.9,26.7),(57.7,32.0),(76.9,46.8),(112.4,66.0),(175.5,103.2),(287.0,162.9),(462.2,231.9),(751.1,337.2),(1248.3,524.2),(2152.0,897.4),(3393.2,1501.7),(6148.2,3069.0),(10788.9,6250.6),(18820.6,12508.1),(29702.3,23046.5),(53866.9,47025.6)],"MHLW 2025 annual preliminary vital statistics, Figure 3-3; Japanese nationals; rates subject to census revision")
+      ("Canada",PEER_UN,[(5.0,4.2),(.2,.1),(.1,.1),(.1,.1),(.4,.3),(.7,.4),(.9,.5),(1.2,.6),(1.5,.8),(1.9,1.1),(2.5,1.5),(3.7,2.2),(5.7,3.3),(8.7,5.5),(13.5,8.4),(20.8,13.5),(32.9,23.2),(56.6,40.8),(102.1,76.4),(190.5,142.9),(303.8,246.4),(507.2,430.8)],"UN Demographic Yearbook 2025, Table 19, Canada 2024 provisional registered death rates"),
+      ("United Kingdom",PEER_UN,[(4.6,3.8),(.2,.1),(.1,.1),(.1,.1),(.3,.2),(.5,.2),(.6,.3),(.9,.4),(1.3,.7),(1.9,1.1),(2.8,1.7),(4.2,2.7),(6.3,3.9),(9.1,5.9),(14.3,9.5),(23.3,15.2),(36.9,25.8),(65.5,48.1),(119.2,90.6),(210.8,174.1),(339.0,285.7),(521.5,447.0)],"UN Demographic Yearbook 2025, Table 19, United Kingdom 2024 registered death rates"),
+      ("Germany",PEER_UN,[(3.5,3.0),(.2,.1),(.1,.1),(.1,.1),(.3,.2),(.5,.2),(.5,.2),(.6,.3),(1.0,.6),(1.5,.8),(2.4,1.3),(3.8,2.1),(6.4,3.5),(11.2,6.0),(18.3,9.9),(27.2,15.7),(42.2,26.6),(69.8,47.3),(131.7,97.6),(249.2,196.0),(398.0,333.8),(518.9,514.0)],"UN Demographic Yearbook 2025, Table 19, Germany 2024 registered death rates")
     ]
-    peers=[]
-    raw_expected=[]
-    for name,source,denom,starts,rates,note in definitions:
-        if starts[0]!=0 or len(starts)!=len(rates) or sorted(set(starts))!=starts:raise ValueError("Invalid rate group definition")
-        expected=0.0
-        bands=[]
+    deaths=eurostat_fr_age_sex("demo_magec",year)
+    p0=eurostat_fr_age_sex("demo_pjan",year)
+    p1=eurostat_fr_age_sex("demo_pjan",year+1)
+    if not 630000<sum(deaths.values())<670000 or not 65e6<sum(p0.values())<70e6 or not 65e6<sum(p1.values())<70e6:raise ValueError("France totals outside documented national coverage")
+    fr=[]
+    for lo,hi in zip(starts,starts[1:]+[101]):
+        rates=[]
+        for sex in ("M","F"):
+            n=sum((p0[sex,a]+p1[sex,a])/2 for a in range(lo,hi))
+            if n<=0:raise ValueError("Missing French exposure")
+            rates.append(1000*sum(deaths[sex,a] for a in range(lo,hi))/n)
+        fr.append(tuple(rates))
+    definitions.append(("France","https://ec.europa.eu/eurostat/databrowser/view/demo_magec/default/table?lang=en",fr,"Eurostat 2024 deaths by age and sex / mean of January 2024 and January 2025 resident populations (demo_pjan); per 1,000"))
+    peers=[]; raw_expected=[]
+    for name,source,rates,note in definitions:
+        if len(starts)!=len(rates):raise ValueError("Invalid rate group definition")
+        expected=0.0; bands=[]
         for lo,hi,(male_rate,female_rate) in zip(starts,starts[1:]+[101],rates):
-            male=sum(pop[1,a] for a in range(lo,hi))
-            female=sum(pop[2,a] for a in range(lo,hi))
-            if min(male,female)<=0 or not (0<=male_rate<denom and 0<=female_rate<denom):raise ValueError("Invalid population or rate")
-            value=(male*male_rate+female*female_rate)/denom
+            male=sum(pop[1,a] for a in range(lo,hi));female=sum(pop[2,a] for a in range(lo,hi))
+            if min(male,female)<=0 or not (0<=male_rate<1000 and 0<=female_rate<1000):raise ValueError("Invalid population or rate")
+            value=(male*male_rate+female*female_rate)/1000
             expected+=value
             bands.append({"age":str(lo)+"+" if hi==101 else str(lo) if hi==lo+1 else str(lo)+"–"+str(hi-1),"us_male_population":male,"us_female_population":female,"male_rate":male_rate,"female_rate":female_rate,"expected":round(value,2)})
         if not 1e6<expected<4e6:raise ValueError("Implausible peer expected deaths")
         raw_expected.append(expected)
-        peers.append({"name":name,"source":source,"note":note,"rate_denominator":denom,"expected":round(expected),"excess":round(observed-expected),"bands":bands})
+        peers.append({"name":name,"source":source,"note":note,"rate_denominator":1000,"expected":round(expected),"excess":round(observed-expected),"bands":bands})
     benchmark=round(statistics.mean(raw_expected))
-    return {"year":year,"observed":observed,"expected":benchmark,"excess":observed-benchmark,"us_population":pop[0,999],"peers":peers,"peer_count":len(peers),"population_source":PEER_CENSUS,"us_source":PEER_CDC,"method":"For each peer, multiply published 2025 age- and sex-specific death rates by matching July 2025 U.S. Census population; sum across all ages, then take the unweighted mean across the four selected countries from the original study. Subtract this expected total from final U.S. resident deaths. Sources have different age bands and registration conventions. The UN rates include under-one deaths per population, not per live births. Published rates are rounded; the difference is an estimated counterfactual, not a count of individually preventable deaths.","comparison_note":"Four original-study peers with verified published 2025 rates, not the full 21-country benchmark; not a like-for-like trend. No 2026 extrapolation.","source_reviewed":"2026-12-19"}
+    return {"year":year,"observed":observed,"expected":benchmark,"excess":observed-benchmark,"us_population":pop[0,999],"peers":peers,"peer_count":4,"comparison_basis":"age and sex","population_source":PEER_CENSUS,"us_source":PEER_CDC,"method":"For each selected country, apply 2024 age- and sex-specific all-cause death rates to matching July 2024 U.S. Census population. Average the four expected totals equally and subtract from final U.S. resident deaths. Canada, UK and Germany use rounded published UN rates; France uses Eurostat deaths and average January populations. Age reporting and registration conventions can differ. This is an estimated counterfactual, not an exact count of preventable deaths or a healthcare-only effect.","comparison_note":"2024 is the latest common reporting year identified for this four-country benchmark. No 2025 or 2026 same-year estimate verified.","source_reviewed":"2026-12-19","france_population_source":"https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=en"}
 
 def run(name,fn):
     path=ROOT/(name+".json")
