@@ -353,10 +353,28 @@
     {
       "slug": "maternal-mortality-international",
       "category": "Health",
-      "stage": "queued",
-      "sources": [],
+      "stage": "sources_verified",
+      "sources": [
+        {
+          "url": "https://www.cdc.gov/nchs/data/hestat/hestat113.htm",
+          "date": "2026-03",
+          "claim": "2024 final: 649 maternal deaths, 17.9 per 100,000 live births; 2023 18.6, difference not statistically significant; Black non-Hispanic 44.8 versus White non-Hispanic 14.2."
+        },
+        {
+          "url": "https://www.cdc.gov/nchs/nvss/vsrr/provisional-maternal-deaths-rates.htm",
+          "date": "accessed 2026-12-19",
+          "claim": "Provisional rolling 12 months ending March 2026: 15.3 per 100,000; not full calendar 2026."
+        },
+        {
+          "url": "https://www.commonwealthfund.org/publications/issue-briefs/2025/oct/maternal-child-mortality-how-do-us-states-compare-internationally",
+          "date": "2025-10",
+          "claim": "International comparison identifies Canada 9.4 and California 9.5; reporting methods and observation periods differ; small state counts pooled."
+        }
+      ],
       "draft_path": "drafts/maternal-mortality-international.html",
-      "completed_commits": []
+      "completed_commits": [],
+      "verified": "2026-12-19",
+      "next": "Write manuscript immediately using saved evidence; distinguish provisional rolling data and cross-country reporting limitations."
     },
     {
       "slug": "political-accountability-opinion",
@@ -567,10 +585,9 @@
   },
   "last_preparation_check": {
     "date": "2026-12-19",
-    "stage": "manuscript_ready",
-    "slug": "corporate-subsidies",
-    "verified_sources": 3,
-    "detail": "Finished substantive Business manuscript; image remains a separate stage."
+    "slug": "maternal-mortality-international",
+    "stage": "sources_verified",
+    "detail": "Saved primary and independent source ledger; full manuscript not yet completed."
   },
   "last_publisher_check": {
     "status": "deployment_verified",
@@ -591,5 +608,9 @@
     "commit": "db6ac917fe154d19f30f6bb51b0a53e830dc05a1",
     "checked_at": "2026-12-19T18:50:22.119886+00:00",
     "local_date": "2026-12-19"
+  },
+  "last_image_check": {
+    "date": "2026-12-19",
+    "detail": "No manuscript_ready item in current queue; no image created."
   }
 }
