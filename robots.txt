@@ -1,0 +1,5 @@
+# Prelaunch: pages remain excluded from indexing by X-Robots-Tag: noindex, nofollow.
+# Permit crawling so compliant search engines can read that directive.
+# Do not submit a sitemap or remove noindex until launch approval.
+User-agent: *
+Disallow:
