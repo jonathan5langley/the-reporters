@@ -453,32 +453,82 @@ function showCoverStory(){
 }
 
 
-/* Congressional trading disclosures: source-labelled ranges and date windows. */
+/* Congressional trading disclosures: prominent money figures and compact mobile layout. */
 (()=>{const card=document.getElementById("politics-trading-preview");if(!card)return;
-const body=card.querySelector(".pt-body"),note=card.querySelector(".pt-note");
-if(!body||!note)return;
-const add=(parent,tag,text)=>{let e=document.createElement(tag);e.textContent=text||"";parent.append(e);return e};
-const link=(p,label,url)=>{let a=add(p,"a",label);a.href=url;a.rel="noopener";return a};
-const cash=n=>"$"+Intl.NumberFormat("en-US",{notation:"compact",maximumFractionDigits:1}).format(n);
+const body=card.querySelector(".pt-body"),note=card.querySelector(".pt-note");if(!body||!note)return;
+const css=document.createElement("style");css.textContent=`
+#politics-trading-preview .ct-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:13px}
+#politics-trading-preview .ct-tabs button{font:inherit;font-size:12px;font-weight:700;min-height:32px;padding:6px 4px;border:1px solid #becfdf;border-radius:3px;background:#f6f9fc;color:#102f50;cursor:pointer}
+#politics-trading-preview .ct-tabs button[aria-pressed=true]{background:#e3b665;color:#102f50;border-color:#e3b665}
+#politics-trading-preview .ct-label{font-size:11px;line-height:1.3;text-transform:uppercase;letter-spacing:.055em;color:#d5e4f2;font-weight:bold}
+#politics-trading-preview .ct-hero{display:block;color:#f5cf83;font-size:clamp(25px,4.5vw,34px)!important;font-weight:800;line-height:1.12;margin:4px 0 3px;letter-spacing:-.025em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#politics-trading-preview .ct-hero.ct-range{font-size:clamp(19px,4.2vw,28px)!important;letter-spacing:-.035em}
+#politics-trading-preview .ct-date{margin-top:6px;color:#d5e4f2;font-size:11px;line-height:1.5}
+#politics-trading-preview .ct-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 10px}
+#politics-trading-preview .ct-stat{border-top:1px solid #607c96;border-bottom:1px solid #607c96;padding:7px 0}
+#politics-trading-preview .ct-stat b{display:block;font-size:21px;line-height:1.2;color:#fff;font-variant-numeric:tabular-nums}
+#politics-trading-preview .ct-stat small{display:block;color:#d5e4f2;font-size:11px;line-height:1.4}
+#politics-trading-preview .ct-list{margin-top:9px}
+#politics-trading-preview .ct-list h3{font:700 12px Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#d5e4f2;margin:0 0 2px}
+#politics-trading-preview .ct-leader{padding:6px 0;border-bottom:1px solid #456480}
+#politics-trading-preview .ct-leader-head{display:flex;justify-content:space-between;gap:8px;font-size:13px;font-weight:700;line-height:1.4}
+#politics-trading-preview .ct-leader-head span:last-child{white-space:nowrap;color:#f5cf83;font-variant-numeric:tabular-nums}
+#politics-trading-preview .ct-leader small{font-size:11px;color:#d5e4f2;line-height:1.4;display:block}
+#politics-trading-preview .ct-leader a{color:#ffdb91;text-decoration:underline}
+#politics-trading-preview .ct-meta{margin-top:8px;color:#d5e4f2;font-size:11px;line-height:1.4}
+#politics-trading-preview .pt-note{line-height:1.5}
+#politics-trading-preview .pt-note a{color:#17365c;text-decoration:underline}
+#politics-trading-preview .pt-note details{margin-top:4px}
+#politics-trading-preview .pt-note summary{font-weight:700;color:#17365c;cursor:pointer}
+#politics-trading-preview .pt-note p{margin:4px 0}
+`;document.head.append(css);
+const add=(p,tag,txt,cls)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;p.append(e);return e};
+const link=(p,label,url)=>{const a=add(p,"a",label);a.href=url;a.rel="noopener";return a};
 const fmt=n=>Number(n).toLocaleString("en-US");
+const cash=n=>"$"+Intl.NumberFormat("en-US",{notation:"compact",maximumFractionDigits:1}).format(n);
 const exactCash=n=>"$"+fmt(n);
-const rangeText=(lo,hi)=>exactCash(lo)+(hi==null?"+":" – "+exactCash(hi));
-const status=(d,other)=>{const s=d?.refresh||other?.refresh;if(!s)return "";return (s.status==="ok"?"Source checked ":s.status==="retained"?"Source refresh failed; retained snapshot ":s.status==="seed"?"Source-reviewed snapshot ":"Source check ")+(s.last_success||s.last_attempt||"").slice(0,10)};
-const render=d=>{
- const y=d.ytd,r=d.rolling;
- if(!y&&!r){body.replaceChildren();add(body,"strong","Verified data temporarily unavailable");add(body,"p","No amounts have been invented. Source links remain below.");return}
+const range=(lo,hi,format)=>format(lo)+(hi==null?"+":" – "+format(hi));
+const status=(d,other)=>{const s=d?.refresh||other?.refresh;if(!s)return "";return (s.status==="ok"?"Source checked ":s.status==="retained"?"Refresh failed; retained data from ":s.status==="seed"?"Source-reviewed snapshot ":"Source check ")+(s.last_success||s.last_attempt||"").slice(0,10)};
+const valid=n=>typeof n==="number"&&Number.isFinite(n)&&n>=0;
+const date=s=>typeof s==="string"?s:"";
+function stat(parent,n,label){const box=add(parent,"div",undefined,"ct-stat");add(box,"b",fmt(n));add(box,"small",label)}
+function leaders(parent,items,rolling){if(!items?.length)return;const list=add(parent,"div",undefined,"ct-list");add(list,"h3","Most active by reported transactions");for(const m of items){const row=add(list,"div",undefined,"ct-leader"),head=add(row,"div",undefined,"ct-leader-head");add(head,"span",m.name);add(head,"span",fmt(m.count)+" trades");if(rolling&&valid(m.low)){const l=add(row,"small",range(m.low,m.high,exactCash));if(m.filing&&/^https:\/\/(disclosures-clerk\.house\.gov|efdsearch\.senate\.gov)\//.test(m.filing)){l.append(" · ");link(l,"Filing",m.filing)}}}}
+function render(d){
+ const y=valid(d.ytd?.low)&&valid(d.ytd?.count)?d.ytd:null;
+ const r=valid(d.rolling?.total?.low)&&valid(d.rolling?.total?.count)?d.rolling:null;
  body.replaceChildren();note.replaceChildren();
- const tabs=add(body,"div","");tabs.style.cssText="display:flex;gap:4px;margin-bottom:8px;flex-wrap:wrap";
- const content=add(body,"div","");
+ if(!y&&!r){add(body,"strong","Verified data temporarily unavailable");add(body,"small","See official congressional disclosure sources.");link(note,"House filings","https://disclosures-clerk.house.gov/FinancialDisclosure");note.append(" · ");link(note,"Senate filings","https://efdsearch.senate.gov/search/");return}
+ const tabs=add(body,"div",undefined,"ct-tabs"),content=add(body,"div");
  const views=[];
- if(r)views.push(["Rolling 12 months",()=>{add(content,"small",r.start+" – "+r.end+" · captured stock and option trades");let v=add(content,"strong",fmt(r.total.count));v.style.fontSize="24px";add(content,"small","Disclosed transaction records captured · "+r.source_name);add(content,"b",rangeText(r.total.low,r.total.high));add(content,"small","Sum of disclosed lower and upper value bounds, not exact trade dollars.");add(content,"small","First captured trade "+r.first_transaction+" · latest filing "+r.latest_filing);const list=add(content,"div","");list.style.marginTop="9px";add(list,"b","Most active by transaction count");for(const m of r.most_active||[]){let row=add(list,"small",m.name+" · "+fmt(m.count)+" · "+rangeText(m.low,m.high));if(m.filing&&/^https:\/\/(disclosures-clerk\.house\.gov|efdsearch\.senate\.gov)\//.test(m.filing)){row.append(" · ");link(row,"Filing",m.filing)}}add(content,"small",r.coverage);add(content,"small",status(r,d));}]);
- if(y)views.push([y.year+" YTD",()=>{add(content,"small","Trades made in "+y.year+" · filings through "+y.end);let v=add(content,"strong",fmt(y.count));v.style.fontSize="24px";add(content,"small","Reported transaction records · "+fmt(y.members)+" members");add(content,"b","At least "+cash(y.low));add(content,"small","Published minimum value (rounded by source); exact trade amounts are not disclosed.");if(y.months?.length){let chart=add(content,"div","");chart.setAttribute("role","img");chart.setAttribute("aria-label",y.months.map(m=>m.month+": "+m.count+" trades").join("; "));chart.style.cssText="display:flex;align-items:end;gap:3px;height:52px;margin:9px 0 3px";const max=Math.max(...y.months.map(m=>m.count),1);for(const m of y.months){const bar=add(chart,"span","");bar.title=m.month+": "+fmt(m.count);bar.style.cssText="flex:1;min-width:2px;background:#376ca5;height:"+Math.max(1,m.count/max*100)+"%";}add(content,"small","Monthly transaction count · Jan–Dec");}if(y.most_active?.length){add(content,"b","Most active · by reported lines");for(const m of y.most_active)add(content,"small",m.name+" · "+fmt(m.count)+" reported trades");}add(content,"small",y.coverage);add(content,"small",status(y,d));}]);
- const choose=i=>{content.replaceChildren();views[i][1]();[...tabs.children].forEach((b,k)=>{b.setAttribute("aria-pressed",String(k===i));b.style.background=k===i?"#17365c":"#fff";b.style.color=k===i?"#fff":"#17365c"});note.replaceChildren();let source=views[i][0].startsWith("Rolling")?r:y;if(source.source&&/^https:\/\//.test(source.source))link(note,source.source_name?.split(" (")[0]||"Data source",source.source);note.append(" · ");link(note,"House filings","https://disclosures-clerk.house.gov/FinancialDisclosure");note.append(" · ");link(note,"Senate filings","https://efdsearch.senate.gov/search/");note.append(". The official forms disclose price ranges rather than exact dollars. Values are transactions, not profits; filings may be late or amended.");};
- views.forEach(([label],i)=>{const b=add(tabs,"button",label);b.type="button";b.style.cssText="font:inherit;font-size:11px;padding:4px 6px;border:1px solid #bcc9d5;border-radius:3px;cursor:pointer";b.onclick=()=>choose(i)});choose(0);
- if(!r){const s=add(content,"small","Rolling 12-month reconciliation not yet available; showing documented calendar-year snapshot instead.");}
-};
+ if(y)views.push({label:y.year+" YTD",source:y,draw:()=>{
+   add(content,"div","Minimum disclosed trading value","ct-label");
+   add(content,"strong",cash(y.low)+"+","ct-hero");
+   add(content,"small","At least "+cash(y.low)+" · published lower bound");
+   add(content,"div","Trades made in "+y.year+" · filings through "+date(y.end),"ct-date");
+   const stats=add(content,"div",undefined,"ct-stats");stat(stats,y.count,"Reported transactions");stat(stats,y.members,"Reporting members");
+   if(y.months?.length){const detail=add(content,"details",undefined,"ct-meta");add(detail,"summary","Monthly transaction counts");const chart=add(detail,"div");chart.setAttribute("role","img");chart.setAttribute("aria-label",y.months.map(m=>m.month+": "+fmt(m.count)+" trades").join("; "));chart.style.cssText="display:flex;align-items:end;gap:3px;height:45px;margin:8px 0";const max=Math.max(...y.months.map(m=>m.count),1);for(const m of y.months){const bar=add(chart,"span");bar.title=m.month+": "+fmt(m.count);bar.style.cssText="flex:1;min-width:2px;background:#e3b665;height:"+Math.max(1,m.count/max*100)+"%";}}
+   leaders(content,y.most_active,false);
+   add(content,"div",status(y,d),"ct-meta");
+ }});
+ if(r)views.push({label:"Rolling 12 months",source:r,draw:()=>{
+   add(content,"div","Disclosed stock & option trading range","ct-label");
+   add(content,"strong",range(r.total.low,r.total.high,cash),"ct-hero ct-range");
+   add(content,"small",range(r.total.low,r.total.high,exactCash));
+   add(content,"div",date(r.start)+" – "+date(r.end)+" · latest filing "+date(r.latest_filing),"ct-date");
+   const stats=add(content,"div",undefined,"ct-stats");stat(stats,r.total.count,"Captured transactions");
+   const second=add(stats,"div",undefined,"ct-stat");add(second,"b","2");add(second,"small","Chambers covered");
+   leaders(content,r.most_active,true);add(content,"div",status(r,d),"ct-meta");
+ }});
+ function choose(i){
+  const view=views[i];content.replaceChildren();view.draw();[...tabs.children].forEach((b,k)=>b.setAttribute("aria-pressed",String(i===k)));
+  note.replaceChildren();const src=view.source;if(src.source&&/^https:\/\//.test(src.source)){link(note,src.source_name?.split(" (")[0]||"Data source",src.source);note.append(" · ")}
+  link(note,"House filings","https://disclosures-clerk.house.gov/FinancialDisclosure");note.append(" · ");link(note,"Senate filings","https://efdsearch.senate.gov/search/");
+  const details=add(note,"details");add(details,"summary","Coverage and methodology");add(details,"p","Official reports disclose dollar ranges, not exact trade amounts. Values are trading volume, not profits. The year-to-date minimum is rounded by its source; the rolling range sums reported bounds. These two feeds cover different security types and may have different coverage.");add(details,"p",src.coverage||"Reporting is subject to filing delays and amendments.");
+ }
+ views.forEach((v,i)=>{const b=add(tabs,"button",v.label);b.type="button";b.onclick=()=>choose(i)});choose(0);
+}
 body.replaceChildren();add(body,"strong","Checking congressional disclosures…");
-fetch("/data/congress-trading.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(render).catch(()=>{body.replaceChildren();add(body,"strong","Disclosure data temporarily unavailable");add(body,"p","Check the source links below.")});
+fetch("/data/congress-trading.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(render).catch(()=>{body.replaceChildren();add(body,"strong","Disclosure data temporarily unavailable");add(body,"small","Check the source links below.")});
 })();
 
 /* Wealth Divide: render the same Fed snapshot used by Data Center. */
