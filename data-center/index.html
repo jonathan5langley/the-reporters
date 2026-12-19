@@ -200,10 +200,34 @@ function coverageMortalityCard(cat){
  const m=mortNode(d,"small");mortLink(m,"HealthCare.gov metal tiers","https://www.healthcare.gov/choose-a-plan/plans-categories/");m.append(" · ");mortLink(m,"Commonwealth Fund 2024 coverage survey","https://www.commonwealthfund.org/publications/surveys/2024/nov/state-health-insurance-coverage-us-2024-biennial-survey");m.append(" · ");mortLink(m,"Department of Labor actuarial value report","https://www.dol.gov/sites/dolgov/files/ebsa/researchers/analysis/health-and-welfare/employer-sponsored-insurance-actuarial-values-and-sensitivity-analysis.pdf");m.append(" · ");mortLink(m,"OPM premium contributions","https://www.opm.gov/frequently-asked-questions/insure-faq/health/how-much-will-the-government-contribute-to-coverage-i-purchase-via-dc-health-link/");
  const l=mortNode(d,"small");mortLink(l,"Pandey et al., 2026 (preprint)","https://doi.org/10.64898/2026.07.22.26358689");l.append(" · ");mortLink(l,"Yale School of Public Health","https://ysph.yale.edu/hrl/news-article/universal-health-coverage-could-save-one-trillion-dollars-and-114000-lives-every-year/");l.append(" · ");mortLink(l,"OPM congressional plan rules","https://www.opm.gov/frequently-asked-questions/insure-faq/health/from-which-metal-level-on-the-dc-shop-will-members-of-congress-and-designated-congressional-staff-choose-their-plans");
 }
+function overallMortalityCard(grid,d){
+ const a=document.createElement("article");a.id="overall-excess-mortality";grid.append(a);mortNode(a,"small","HEALTH");mortNode(a,"h2","America’s Excess Deaths");
+ const study=d?.study;
+ if(!study?.annual_excess){mortNode(a,"p",mortalityDone.international?"Comparable all-cause study unavailable.":"Loading mortality study…");return;}
+ mortNode(a,"small",study.year+" · All causes of death · "+study.peer_count+" wealthy nations");
+ mortNode(a,"div",mortNum(study.annual_excess),"value").style.fontSize="clamp(32px,6vw,46px)";
+ mortNode(a,"p","Estimated fewer Americans would have died in "+study.year+" if U.S. death rates at each age matched the population-weighted average of "+study.peer_count+" other wealthy countries. This includes every cause of death.");
+ if(Number.isFinite(study.observed)&&Number.isFinite(study.expected)){
+   mortBar(a,"Actual U.S. deaths",study.observed,study.observed,"#a51025","deaths");
+   mortBar(a,"Expected at peer-country rates",study.expected,study.observed,"#376ca5","deaths");
+   mortNode(a,"b",(100*study.annual_excess/study.observed).toFixed(1)+"% of U.S. deaths in "+study.year+" were above the peer benchmark.");
+ }
+ if(study.age_groups?.length){const sub=mortNode(a,"div");sub.style.cssText="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0";for(const group of study.age_groups){const block=mortNode(sub,"div");block.style.cssText="background:#f2f5f8;padding:9px;border-radius:3px";mortNode(block,"small",group.label);const v=mortNode(block,"b",mortNum(group.excess));v.style.fontSize="18px";mortNode(block,"small","Excess deaths");}}
+ mortNode(a,"small","The mortality gap includes healthcare access, chronic disease, injuries, social conditions and other causes. It is not a count of deaths caused solely by inadequate healthcare.");
+ const trend=mortNode(a,"details");mortNode(trend,"summary","Annual excess deaths, "+(study.historical_annual?.[0]?.year||study.year)+"–"+study.year);
+ const max=Math.max(...(study.historical_annual||[]).map(r=>r.excess),study.annual_excess);for(const r of study.historical_annual||[])mortBar(trend,String(r.year),r.excess,max,r.year===study.year?"#a51025":"#376ca5","deaths");
+ const latest=d.us_latest;
+ if(latest){const current=mortNode(a,"div");current.style.cssText="border-top:1px solid #d6dce3;margin-top:14px;padding-top:10px";mortNode(current,"b","Latest U.S. mortality · "+latest.year);mortNode(current,"p",mortNum(latest.deaths)+" total U.S. deaths; age-adjusted mortality fell "+latest.rate_change_pct+"% from "+(latest.year-1)+".").style.margin="6px 0";mortNode(current,"small","Final CDC data published "+latest.release+". These are domestic figures, not an updated international excess-death estimate.");mortLink(current,"CDC final mortality data",latest.source);}
+ const causes=d.cause_study;if(causes){const detail=mortNode(a,"details");mortNode(detail,"summary","Newer research on causes of the gap (2026)");mortNode(detail,"small","A separate study published "+causes.published+" examined "+causes.peer_count+" peers through "+causes.end+". Circulatory disease was the largest contributor to the excess deaths measured over 1999–2022. Its country group and methods differ from the headline study.");mortLink(detail,"JAMA Network Open, 2026",causes.source);}
+ mortNode(a,"small","Latest verified estimate for this 21-country study: "+study.year+". Later comparable data have not been validated; no 2026 projection is substituted. Source reviewed "+(d.study_checked||"2026-12-19")+".");
+ mortLink(a,"JAMA Health Forum (published 2025)",study.source);
+}
 function mortalityCards(cat){
  if(cat!=="All"&&cat!=="Health")return;
  const grid=el("cards");
- const a=document.createElement("article");a.id="international-mortality";grid.append(a);mortNode(a,"small","HEALTH");mortNode(a,"h2","America’s Excess Deaths");
+ const d=mortalityIntl;
+ overallMortalityCard(grid,d);
+ const a=document.createElement("article");a.id="international-mortality";grid.append(a);mortNode(a,"small","HEALTH");mortNode(a,"h2","U.S. Excess Deaths by Country");
  const recent=mortalityCurrent;
  if(recent?.peers){const mode=mortNode(a,"select");mode.setAttribute("aria-label","Select mortality comparison period");mode.add(new Option((recent.current_year-9)+"–"+recent.current_year+" YTD (latest reported weeks)","current"));mode.add(new Option(recent.start+"–"+recent.end+" (ten completed years)","full"));mode.add(new Option("UN historical comparison (includes Japan)","historical"));mode.value=mortalityMode;mode.onchange=()=>{mortalityMode=mode.value;draw()};}
  if(recent?.peers&&mortalityMode!=="historical"){
@@ -223,41 +247,31 @@ function mortalityCards(cat){
    mortNode(a,"small","HMD reported deaths in matched weeks, using five broad age groups (0–14, 15–64, 65–74, 75–84, 85+). HMD may estimate population exposures or split age groups. Missing weeks are not projected. All-cause differences are not solely attributable to healthcare.");
    const links=mortNode(a,"small");mortLink(links,"Human Mortality Database / STMF",recent.source);links.append(" · ");mortLink(links,"Methodology",recent.methods);mortStatus(a,recent);
  }
- const d=mortalityIntl;
  if(!recent?.peers||!Object.keys(recent.peers).length){
-   mortNode(a,"p","2026 comparison: verified age-specific counts not yet available to this tracker. The historical country estimates below are not 2026 results.");
-   const availability=mortNode(a,"details");mortNode(availability,"summary","2026 provisional reporting coverage");
+   mortNode(a,"small","Ten-year comparison · latest validated comparable country data. No current-year projections.");
+   const availability=mortNode(a,"details");mortNode(availability,"summary","Why 2026 data are not yet comparable");
    mortNode(availability,"small","HMD release dated October 26, 2026: U.S. week 36; Canada week 1; Germany week 41; France week 28; Australia week 22; UK constituent series weeks 41–42. These are release cutoffs, not excess-death counts. The downloadable age-specific series requires HMD account access.");
    mortLink(availability,"HMD reporting availability","https://www.mortality.org/Data/STMF");
- }
- if(d?.study?.annual_excess){
-   const study=d.study,benchmark=study.annual_excess;
-   if(!recent?.peers) {mortNode(a,"small","Illustrative 2026 annual scenario · 21 wealthy peers");mortNode(a,"div",mortFmt(benchmark),"value");mortNode(a,"small","If the 2023 mortality gap persisted unchanged. Not actual 2026 deaths or a forecast.");}
-   const details=mortNode(a,"details");mortNode(details,"summary","2023 study and scenario methodology");
-   mortNode(details,"div",mortFmt(benchmark),"value");mortNode(details,"small","2023 excess U.S. deaths compared with 21 high-income countries (published 2025).");
-   for(const row of study.historical_annual||[])mortNode(details,"small",row.year+" · "+mortNum(row.excess));
-   mortNode(details,"p","2026 scenario: "+mortNum(benchmark)+" fewer deaths in a full year IF the 2023 annual mortality gap persisted unchanged. Not observed 2026 deaths, a forecast or a country-specific estimate.");
-   mortLink(details,"Bor et al., JAMA Health Forum","https://jamanetwork.com/journals/jama-health-forum/fullarticle/2834281");
  }
  if(!d){mortNode(a,"p",mortalityDone.international?"Data temporarily unavailable.":"Loading international mortality evidence…");}
  else{
   if((!recent?.peers||mortalityMode==="historical")&&d.rows?.length===10&&d.countries){
    const totals=Object.entries(d.countries).map(([code,name])=>({code,name,total:d.rows.reduce((s,r)=>s+r.peer[code],0)})).filter(v=>Number.isFinite(v.total));
    if(totals.length){
-     mortNode(a,"small",d.start+"–"+d.end+" · Estimated U.S. deaths in excess of each peer’s age-specific mortality");
+     mortNode(a,"small",d.start+"–"+d.end+" · 10 completed years · all causes, adjusted for age");
      const select=mortNode(a,"select");select.setAttribute("aria-label","Choose peer country");for(const v of totals)select.add(new Option(v.name,v.code));if(!totals.some(v=>v.code===mortalityPeer))mortalityPeer=totals[0].code;select.value=mortalityPeer;select.onchange=()=>{mortalityPeer=select.value;draw()};
-     const chosen=totals.find(v=>v.code===mortalityPeer);mortNode(a,"div",mortFmt(chosen.total),"value");mortNode(a,"small","Net fewer U.S. deaths if "+chosen.name+"’s age-specific rates had applied");
+     const chosen=totals.find(v=>v.code===mortalityPeer);mortNode(a,"div",mortFmt(chosen.total),"value");mortNode(a,"small","Estimated fewer U.S. deaths over these ten years if "+chosen.name+"’s age-specific death rates had applied.");
+     mortNode(a,"small",d.end+" alone: "+mortNum(d.rows.at(-1).peer[mortalityPeer])+" excess deaths.");
      const max=Math.max(...totals.map(v=>Math.abs(v.total)));for(const v of totals)mortBar(a,v.name,v.total,max,v.code===mortalityPeer?"#a51025":"#376ca5");
      const detail=mortNode(a,"details");mortNode(detail,"summary","Annual estimates");for(const r of d.rows)mortNode(detail,"small",r.year+" · "+mortFmt(r.peer[mortalityPeer]));
      mortNode(a,"small","UN midyear population and death estimates, 5-year age bands. Expected deaths = peer deaths/population × U.S. population in each age band/year; summed over ten years. Net all-cause differences, not a count attributable solely to healthcare or the number alive at the end.");
      const links=mortNode(a,"small");mortLink(links,"UN WPP deaths via Our World in Data",d.death_source);links.append(" · ");mortLink(links,"Population by age",d.population_source);
    }
-  }else if((!recent?.peers||mortalityMode==="historical")&&d.study?.annual_excess){
-   mortNode(a,"div",mortFmt(d.study.annual_excess*10),"value");mortNode(a,"small","Illustrative 10-year scenario · 21 wealthy peers");mortNode(a,"p",mortNum(d.study.annual_excess)+" excess deaths in "+d.study.year+". If that annual gap persisted unchanged for a decade, the total would be about "+mortFmt(d.study.annual_excess*10)+".");mortNode(a,"small","Not an observed 10-year total or a forecast. Individual country estimates will appear after comparable five-year age-group data are validated.");
-   const links=mortNode(a,"small");mortLink(links,"Bor et al., JAMA Health Forum (2025)",d.study.source);
+  }else if(!recent?.peers||mortalityMode==="historical"){
+   mortNode(a,"p","Country-by-country estimates temporarily unavailable. No hypothetical substitute is shown.");
   }
   if(d.oecd?.rows?.length){let details=mortNode(a,"details");mortNode(details,"summary","Healthcare-specific mortality: OECD (2025 edition)");mortNode(details,"small","Age-standardized deaths per 100,000. Treatable and preventable outcomes are distinct; these rates are not actual counts.");for(const r of d.oecd.rows){let p=mortNode(details,"small");mortLink(p,r.country,r.source);p.append(" · Treatable "+r.treatable+" · Preventable "+r.preventable)}}
-  if(!recent?.peers||mortalityMode==="historical")mortStatus(a,d);
+  if(!recent?.peers||mortalityMode==="historical"){mortNode(a,"small","Latest complete comparable period in this tracker: "+d.start+"–"+d.end+". Sources checked regularly; observation years lag release dates.");mortStatus(a,d);}
  }
  const b=document.createElement("article");b.id="red-blue-mortality";grid.append(b);mortNode(b,"small","HEALTH");mortNode(b,"h2","Red States vs. Blue States: Mortality");
  const s=mortalityState;

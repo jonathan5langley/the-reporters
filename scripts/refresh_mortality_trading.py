@@ -40,12 +40,12 @@ def csvdata(url):
 def band(s):
     # OWID long names include age labels, e.g. "Population - Sex: all - Age: 5-9".
     s=s.lower().replace("–","-").replace("—","-")
-    if re.search(r"\b(?:under.?5|0\s*-\s*4)\b",s):return 0
-    if re.search(r"\b100\s*(?:\+|and over|plus)",s):return 100
+    if re.search(r"\b(?:under.?5|before age 5|0\s*-\s*4)\b",s):return 0
+    if re.search(r"\b100\s*(?:years?\s*)?(?:\+|and over|plus)",s):return 100
     m=re.search(r"(?<!\d)(\d{1,2})\s*-\s*(\d{1,2})(?!\d)",s)
     if m and int(m[2])==int(m[1])+4 and int(m[1])%5==0:return int(m[1])
 def age_table(slug):
-    rows=csvdata(OWID+slug+".csv")
+    rows=csvdata(OWID+slug+".csv?v=1&csvType=full&useColumnShortNames=false")
     if not rows:raise ValueError("Empty OWID data")
     fields={}
     for col in rows[0]:
@@ -82,7 +82,7 @@ def international(old):
             if not 0<expected<5e6:raise ValueError("Implausible counterfactual")
             row["peer"][c]=round(observed-expected)
         rows.append(row)
-    return {"study":old.get("study"),"oecd":old.get("oecd"),"start":end-9,"end":end,"countries":PEERS,"rows":rows,"source":"UN World Population Prospects via Our World in Data","death_source":OWID+"annual-deaths-by-age","population_source":OWID+"population-by-five-year-age-group"}
+    return {"study":old.get("study"),"study_checked":old.get("study_checked"),"us_latest":old.get("us_latest"),"cause_study":old.get("cause_study"),"oecd":old.get("oecd"),"start":end-9,"end":end,"countries":PEERS,"rows":rows,"source":"UN World Population Prospects via Our World in Data","death_source":OWID+"annual-deaths-by-age","population_source":OWID+"population-by-five-year-age-group"}
 HMD_CSV="https://www.mortality.org/File/GetDocument/Public/STMF/Outputs/stmf.csv"
 HMD_GROUPS={"GBR":("GBRTENW","GBR_SCO","GBR_NIR"),"CAN":("CAN",),"DEU":("DEUTNP",),"FRA":("FRATNP",),"AUS":("AUS",)}
 HMD_AGES=("0_14","15_64","65_74","75_84","85p")
