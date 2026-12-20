@@ -483,7 +483,7 @@
     {
       "slug": "private-equity-neighborhood-ownership",
       "category": "Business",
-      "stage": "published",
+      "stage": "deployment_verified",
       "sources": [
         {
           "url": "https://www.gao.gov/products/gao-26-108675",
@@ -537,15 +537,16 @@
       },
       "last_image_check": "2026-12-20",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/private-equity-neighborhood-ownership.html",
         "commit_sha": "8dc61b42ef70afeeeb14167e6b297ffab9623a88",
         "published_local_date": "2026-12-20",
         "local_hour": 15,
         "article_url": "https://the-reporters.pages.dev/original/private-equity-neighborhood-ownership.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/private-equity-neighborhood-ownership.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261220-private-equity-neighborhood-ownership-218910dd"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261220-private-equity-neighborhood-ownership-218910dd",
+        "verified_at": "2026-12-20T21:02:54.855796+00:00"
       }
     },
     {
@@ -1145,7 +1146,7 @@
     ]
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 15,
     "published_today": 3,
     "hours": [
@@ -1159,7 +1160,7 @@
     "reserve_ready": 6,
     "slug": "private-equity-neighborhood-ownership",
     "commit": "8dc61b42ef70afeeeb14167e6b297ffab9623a88",
-    "checked_at": "2026-12-20T21:02:12.178305+00:00",
+    "checked_at": "2026-12-20T21:02:55.136996+00:00",
     "local_date": "2026-12-20"
   },
   "last_image_check": {
