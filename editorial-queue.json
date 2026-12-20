@@ -600,8 +600,8 @@
     "word_count": 1700
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 22,
+    "status": "no_valid_ready_article",
+    "hour": 23,
     "published_today": 2,
     "hours": [
       6,
@@ -614,7 +614,8 @@
       23
     ],
     "reserve_ready": 0,
-    "checked_at": "2026-12-20T04:49:59.860745+00:00",
+    "invalid": [],
+    "checked_at": "2026-12-20T05:45:20.057166+00:00",
     "local_date": "2026-12-19"
   },
   "last_image_check": {
