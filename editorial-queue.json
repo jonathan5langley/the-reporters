@@ -1122,7 +1122,7 @@
     ]
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
+    "status": "already_published_this_hour",
     "hour": 11,
     "published_today": 1,
     "hours": [
@@ -1133,10 +1133,8 @@
       15,
       23
     ],
-    "reserve_ready": 5,
-    "slug": "maternal-mortality-international",
-    "commit": "2b9803050803de2a6700122b6405cbf547e30071",
-    "checked_at": "2026-12-20T17:03:50.588671+00:00",
+    "reserve_ready": 7,
+    "checked_at": "2026-12-20T17:56:06.767203+00:00",
     "local_date": "2026-12-20"
   },
   "last_image_check": {
