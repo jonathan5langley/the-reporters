@@ -353,7 +353,7 @@
     {
       "slug": "maternal-mortality-international",
       "category": "Health",
-      "stage": "sources_verified",
+      "stage": "manuscript_ready",
       "sources": [
         {
           "url": "https://www.cdc.gov/nchs/data/hestat/hestat113.htm",
@@ -374,7 +374,17 @@
       "draft_path": "drafts/maternal-mortality-international.html",
       "completed_commits": [],
       "verified": "2026-12-19",
-      "next": "Write manuscript immediately using saved evidence; distinguish provisional rolling data and cross-country reporting limitations."
+      "next": "Prepare verified conceptual thumbnail.",
+      "title": "The Geography of Surviving Motherhood",
+      "dek": "America's maternal mortality figures reveal a national problem, but the differences within the country challenge the idea that a single national average tells the whole story.",
+      "author": "Sarah Mitchell",
+      "role": "Health and Public Policy Editor",
+      "series": "America by the Numbers",
+      "word_count": 1700,
+      "manuscript_verified": "2026-12-19",
+      "fact_check": {
+        "notes": "Saved CDC final 2024 and provisional rolling March 2026 evidence; 44.8/14.2=3.15; difference 30.6; Commonwealth Fund Canada/California comparison not synchronized; no preventability or causal estimate."
+      }
     },
     {
       "slug": "political-accountability-opinion",
@@ -586,8 +596,8 @@
   "last_preparation_check": {
     "date": "2026-12-19",
     "slug": "maternal-mortality-international",
-    "stage": "sources_verified",
-    "detail": "Saved primary and independent source ledger; full manuscript not yet completed."
+    "stage": "manuscript_ready",
+    "word_count": 1700
   },
   "last_publisher_check": {
     "status": "nonselected_hour",
