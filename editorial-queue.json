@@ -542,7 +542,7 @@
     {
       "slug": "supreme-court-ethics-enforcement",
       "category": "Politics",
-      "stage": "manuscript_ready",
+      "stage": "thumbnail_ready",
       "sources": [
         {
           "url": "https://www.supremecourt.gov/about/Code-of-Conduct-for-Justices_November_13_2023.pdf",
@@ -580,7 +580,7 @@
       "angle": "Compare ethics rules, disclosure and enforcement mechanisms, apply consistently across parties and institutions.",
       "added": "2026-12-18",
       "verified": "2026-12-20",
-      "next": "Verify optimized conceptual thumbnail.",
+      "next": "Await automatic publication by GitHub Actions.",
       "title": "Who Reviews the Judges at the Top?",
       "dek": "The Supreme Court adopted a formal ethics code in 2023. The harder institutional question is how Americans can know that those principles are being followed.",
       "author": "Catherine Bennett",
@@ -592,7 +592,20 @@
         "notes": "Court code adopted 2023; cited code and contemporaneous independent reporting establish contents, not any alleged personal violation. §455 applies to justices; §351/official circuit guidance exclude them from that separate complaints process. Recusal replacement and tie described with qualification; proposed reforms are analysis, not enacted requirements. Legal prose avoids personalized advice.",
         "date": "2026-12-20",
         "status": "verified"
-      }
+      },
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/supreme-court-ethics-enforcement.webp",
+        "blob_sha": "80a19bb8541ecf08716ea44084bdc17c45a304fd",
+        "width": 640,
+        "height": 360,
+        "bytes": 38546,
+        "mime": "image/webp",
+        "alt": "Concept illustration of scales, a law book and glasses in front of a courthouse",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated for this article on 2026-12-20; individually reviewed at 640×360, optimized to WebP, decoded, byte count and Git blob hash verified."
+      },
+      "last_image_check": "2026-12-20"
     },
     {
       "slug": "generic-drug-shortage-economics",
@@ -607,7 +620,7 @@
     {
       "slug": "child-care-cost-workforce",
       "category": "U.S. News",
-      "stage": "manuscript_ready",
+      "stage": "thumbnail_ready",
       "sources": [
         {
           "url": "https://info.childcareaware.org/price-and-supply-2025",
@@ -635,7 +648,7 @@
       "angle": "Child-care burden, household budgets and work; source Census, DOL and BLS.",
       "added": "2026-12-18",
       "verified": "2026-12-20",
-      "next": "Verify optimized conceptual thumbnail.",
+      "next": "Await automatic publication by GitHub Actions.",
       "title": "The Bill That Arrives Before the Paycheck",
       "dek": "Child care can consume a substantial part of what an American family earns. Yet the people providing that care are not necessarily sharing in its high price.",
       "author": "Thomas Reed",
@@ -647,7 +660,20 @@
         "notes": "$13,184/12=$1,098.67. Hypothetical $35,000−$13,184=$21,816 gross before taxes/expenses. 6×13,184=$79,104; 2×40×52×16.82=$69,971.20; remainder $9,132.80, rounded to nearest dollar. Report price uses 47-state three-method estimate; 2022 federal county data different units/date. 1% centers and 1.4% family homes counts not places. No extrapolated individual decisions.",
         "date": "2026-12-20",
         "status": "verified"
-      }
+      },
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/child-care-cost-workforce.webp",
+        "blob_sha": "a2795974bc6a076ddc0925b46178e667a2fe6e7c",
+        "width": 640,
+        "height": 360,
+        "bytes": 29188,
+        "mime": "image/webp",
+        "alt": "Concept illustration of a child's backpack and calculator in an empty child care classroom",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated for this article on 2026-12-20; individually reviewed at 640×360, optimized to WebP, decoded, byte count and Git blob hash verified."
+      },
+      "last_image_check": "2026-12-20"
     },
     {
       "slug": "manufacturing-subsidy-accountability",
@@ -658,6 +684,86 @@
       "completed_commits": [],
       "angle": "Public subsidies vs actual verified factory investment and jobs, distinct from generic corporate-subsidy framework.",
       "added": "2026-12-18"
+    },
+    {
+      "slug": "ambulance-billing-ground-transport",
+      "category": "Health",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/ambulance-billing-ground-transport.html",
+      "completed_commits": [],
+      "angle": "Ground ambulance surprise billing and state protections; distinguish air ambulances, emergency transport, network rules and scope of federal law; verify CMS, state law and independent research; separate from medical bill/prior authorization.",
+      "added": "2026-12-20"
+    },
+    {
+      "slug": "congressional-earmark-accountability",
+      "category": "Politics",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/congressional-earmark-accountability.html",
+      "completed_commits": [],
+      "angle": "Congressional directed spending from named allocations to confirmed expenditure and project outcomes; verify official disclosures, appropriations and independent oversight; not general procurement or trading.",
+      "added": "2026-12-20"
+    },
+    {
+      "slug": "bank-branch-deserts",
+      "category": "Business",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/bank-branch-deserts.html",
+      "completed_commits": [],
+      "angle": "Changes in physical bank branch availability in rural and low-income communities, FDIC deposits and branch locations, geographic access and limits of online substitutes.",
+      "added": "2026-12-20"
+    },
+    {
+      "slug": "school-attendance-recovery",
+      "category": "U.S. News",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/school-attendance-recovery.html",
+      "completed_commits": [],
+      "angle": "Chronic absenteeism recovery since pandemic, cohort and measurement, state education data and independent evidence; distinguish enrollment and academic outcomes.",
+      "added": "2026-12-20"
+    },
+    {
+      "slug": "dialysis-treatment-market",
+      "category": "Health",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/dialysis-treatment-market.html",
+      "completed_commits": [],
+      "angle": "Dialysis payment incentives, provider concentration and home vs facility options; use CMS, MedPAC and peer-reviewed research; distinguish treatment modalities without medical advice.",
+      "added": "2026-12-20"
+    },
+    {
+      "slug": "defense-contract-audit-closures",
+      "category": "Politics",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/defense-contract-audit-closures.html",
+      "completed_commits": [],
+      "angle": "Defense financial statement audit results and specific asset or inventory reporting weaknesses, compare DOD OIG and independent sources; distinct from cross-agency recommendation follow-through editorial.",
+      "added": "2026-12-20"
+    },
+    {
+      "slug": "electric-grid-queue-economics",
+      "category": "Business",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/electric-grid-queue-economics.html",
+      "completed_commits": [],
+      "angle": "Interconnection queues and cost of bringing new generating capacity online; FERC, national laboratory and independent research, distinguish applications from completed capacity; no repetition of data center bill.",
+      "added": "2026-12-20"
+    },
+    {
+      "slug": "rural-broadband-adoption-gap",
+      "category": "Technology",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/rural-broadband-adoption-gap.html",
+      "completed_commits": [],
+      "angle": "Separate broadband availability, adoption, affordability and speed using FCC and Census household data and independent measurement; avoid equating deployment announcements with subscriptions.",
+      "added": "2026-12-20"
     }
   ],
   "cadence": {
@@ -792,9 +898,9 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 3,
+    "reserve_ready_count": 5,
     "reserve_verified_as_of": "2026-12-20",
-    "queued_subjects": 10
+    "queued_subjects": 13
   },
   "last_preparation_check": {
     "date": "2026-12-20",
@@ -808,6 +914,16 @@
         "slug": "child-care-cost-workforce",
         "word_count": 1569
       }
+    ],
+    "in_flight_ideas_added": [
+      "ambulance-billing-ground-transport",
+      "congressional-earmark-accountability",
+      "bank-branch-deserts",
+      "school-attendance-recovery",
+      "dialysis-treatment-market",
+      "defense-contract-audit-closures",
+      "electric-grid-queue-economics",
+      "rural-broadband-adoption-gap"
     ]
   },
   "last_publisher_check": {
@@ -831,10 +947,9 @@
     "date": "2026-12-20",
     "stage": "thumbnail_ready",
     "slugs": [
-      "maternal-mortality-international",
-      "political-accountability-opinion",
-      "private-equity-neighborhood-ownership"
+      "supreme-court-ethics-enforcement",
+      "child-care-cost-workforce"
     ],
-    "notes": "All binary images visually inspected, decoded and exact blob hashes verified; validated using the unchanged publisher."
+    "notes": "Both real binary images visually inspected, decoded and exact blob hashes verified; validated using unchanged publisher."
   }
 }
