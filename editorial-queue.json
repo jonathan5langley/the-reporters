@@ -353,7 +353,7 @@
     {
       "slug": "maternal-mortality-international",
       "category": "Health",
-      "stage": "published",
+      "stage": "deployment_verified",
       "sources": [
         {
           "url": "https://www.cdc.gov/nchs/data/hestat/hestat113.htm",
@@ -399,15 +399,16 @@
       },
       "last_image_check": "2026-12-20",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/maternal-mortality-international.html",
         "commit_sha": "2b9803050803de2a6700122b6405cbf547e30071",
         "published_local_date": "2026-12-20",
         "local_hour": 11,
         "article_url": "https://the-reporters.pages.dev/original/maternal-mortality-international.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/maternal-mortality-international.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261220-maternal-mortality-international-53dc3f72"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261220-maternal-mortality-international-53dc3f72",
+        "verified_at": "2026-12-20T17:03:50.289579+00:00"
       }
     },
     {
@@ -938,7 +939,7 @@
     ]
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 11,
     "published_today": 1,
     "hours": [
@@ -952,7 +953,7 @@
     "reserve_ready": 5,
     "slug": "maternal-mortality-international",
     "commit": "2b9803050803de2a6700122b6405cbf547e30071",
-    "checked_at": "2026-12-20T17:02:57.262510+00:00",
+    "checked_at": "2026-12-20T17:03:50.588671+00:00",
     "local_date": "2026-12-20"
   },
   "last_image_check": {
