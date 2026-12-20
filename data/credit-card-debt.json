@@ -1,0 +1,42 @@
+{
+  "latest_period": "Q3 2026",
+  "latest_billions": 1285,
+  "annual_change_billions": 52,
+  "history": [
+    [
+      "2021-09-30",
+      804
+    ],
+    [
+      "2022-09-30",
+      925
+    ],
+    [
+      "2023-09-30",
+      1079
+    ],
+    [
+      "2024-09-30",
+      1166
+    ],
+    [
+      "2025-09-30",
+      1233
+    ],
+    [
+      "2026-09-30",
+      1285
+    ]
+  ],
+  "source": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+  "checked": "2026-12-20",
+  "release": "2026-11-10",
+  "units": "USD billions",
+  "history_note": "2022 = 2023 minus 154; 2021 = 2022 minus 121, official annual changes.",
+  "historical_sources": [
+    "https://www.newyorkfed.org/newsevents/news/research/2022/20221115",
+    "https://www.newyorkfed.org/newsevents/news/research/2023/20231107",
+    "https://www.newyorkfed.org/newsevents/news/research/2024/20241113",
+    "https://www.newyorkfed.org/newsevents/news/research/2025/20251105"
+  ]
+}
