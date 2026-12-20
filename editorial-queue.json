@@ -353,7 +353,7 @@
     {
       "slug": "maternal-mortality-international",
       "category": "Health",
-      "stage": "manuscript_ready",
+      "stage": "thumbnail_ready",
       "sources": [
         {
           "url": "https://www.cdc.gov/nchs/data/hestat/hestat113.htm",
@@ -374,7 +374,7 @@
       "draft_path": "drafts/maternal-mortality-international.html",
       "completed_commits": [],
       "verified": "2026-12-19",
-      "next": "Prepare verified conceptual thumbnail.",
+      "next": "Await automatic publication by GitHub Actions.",
       "title": "The Geography of Surviving Motherhood",
       "dek": "America's maternal mortality figures reveal a national problem, but the differences within the country challenge the idea that a single national average tells the whole story.",
       "author": "Sarah Mitchell",
@@ -384,12 +384,25 @@
       "manuscript_verified": "2026-12-19",
       "fact_check": {
         "notes": "Saved CDC final 2024 and provisional rolling March 2026 evidence; 44.8/14.2=3.15; difference 30.6; Commonwealth Fund Canada/California comparison not synchronized; no preventability or causal estimate."
-      }
+      },
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/maternal-mortality-international.webp",
+        "blob_sha": "83c1a22d429d5ef748aa56638c82ff5f91aa7505",
+        "width": 640,
+        "height": 360,
+        "bytes": 26776,
+        "mime": "image/webp",
+        "alt": "Concept illustration of an empty maternity bassinet beneath a decorative map of the United States",
+        "credit": "Original AI-generated editorial illustration, not documentary photography. Map colors are decorative, not mortality data.",
+        "provenance": "Generated for this article on 2026-12-20; individually reviewed at 640×360, optimized to WebP, decoded, byte count and SHA-1 verified."
+      },
+      "last_image_check": "2026-12-20"
     },
     {
       "slug": "political-accountability-opinion",
       "category": "Opinion",
-      "stage": "manuscript_ready",
+      "stage": "thumbnail_ready",
       "sources": [
         {
           "url": "https://www.gao.gov/products/gao-26-108932",
@@ -415,7 +428,7 @@
       "draft_path": "drafts/political-accountability-opinion.html",
       "completed_commits": [],
       "verified": "2026-12-20",
-      "next": "Verify optimized conceptual thumbnail.",
+      "next": "Await automatic publication by GitHub Actions.",
       "angle": "Follow-through on audit recommendations, not campaign promises; conditional estimated benefits, independent closure verification.",
       "title": "Washington Has Enough Reports. What It Needs Is Receipts.",
       "dek": "The real test of a congressional hearing is what happens after the cameras leave. Washington already has a way to find the work it has left undone.",
@@ -428,12 +441,25 @@
         "notes": "GAO estimate models conditional future benefits, not annual guaranteed savings. GSA arithmetic 8−2−1+6=11; removal of priority designation not implementation. POGO historical sample 4/19 FY2022, not current compliance.",
         "date": "2026-12-20",
         "status": "verified"
-      }
+      },
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/political-accountability-opinion.webp",
+        "blob_sha": "ab87af8ee3c6f062c26eb023914c5dee0c83e0f8",
+        "width": 640,
+        "height": 360,
+        "bytes": 26344,
+        "mime": "image/webp",
+        "alt": "Concept illustration of audit reports and a checklist on a hearing-room desk",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated for this article on 2026-12-20; individually reviewed at 640×360, optimized to WebP, decoded, byte count and SHA-1 verified."
+      },
+      "last_image_check": "2026-12-20"
     },
     {
       "slug": "private-equity-neighborhood-ownership",
       "category": "Business",
-      "stage": "manuscript_ready",
+      "stage": "thumbnail_ready",
       "sources": [
         {
           "url": "https://www.gao.gov/products/gao-26-108675",
@@ -459,7 +485,7 @@
       "draft_path": "drafts/private-equity-neighborhood-ownership.html",
       "completed_commits": [],
       "verified": "2026-12-20",
-      "next": "Verify optimized conceptual thumbnail.",
+      "next": "Await automatic publication by GitHub Actions.",
       "angle": "Local market concentration and different ownership denominators; distinguish institutional landlords from private equity and build-to-rent from acquisition.",
       "title": "Who Owns the House Next Door?",
       "dek": "Large institutional landlords have become a visible part of some American neighborhoods. The national numbers and the local experience tell very different stories.",
@@ -472,7 +498,20 @@
         "notes": "GAO 2026 sample is nongeneralizable; definition ≥5,000 across ≥5 markets. Seattle/Jacksonville percentages refer to rentals, overall stocks <1%–3%. Nashville 35% former owner-occupied, 15% newly built, not all remaining acquisitions from homeowners. Hypothetical 3,000/100,000=3%, 3,000/15,000=20%. Urban uses different coverage; no uniform causal conclusion.",
         "date": "2026-12-20",
         "status": "verified"
-      }
+      },
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/private-equity-neighborhood-ownership.webp",
+        "blob_sha": "4882707e5c46ba3a846dee3dea534cdf583bc953",
+        "width": 640,
+        "height": 360,
+        "bytes": 50484,
+        "mime": "image/webp",
+        "alt": "Concept illustration of suburban houses with a keyring and real estate documents",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated for this article on 2026-12-20; individually reviewed at 640×360, optimized to WebP, decoded, byte count and SHA-1 verified."
+      },
+      "last_image_check": "2026-12-20"
     },
     {
       "slug": "presidential-promises-actions",
@@ -673,7 +712,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 0,
+    "reserve_ready_count": 3,
     "reserve_verified_as_of": "2026-12-20",
     "queued_subjects": 10
   },
@@ -709,9 +748,13 @@
     "local_date": "2026-12-20"
   },
   "last_image_check": {
-    "date": "2026-12-19",
-    "slug": "maternal-mortality-international",
-    "stage": "manuscript_ready",
-    "detail": "Image not completed in this run; no verified image binary available for upload. Retain manuscript_ready and retry image phase."
+    "date": "2026-12-20",
+    "stage": "thumbnail_ready",
+    "slugs": [
+      "maternal-mortality-international",
+      "political-accountability-opinion",
+      "private-equity-neighborhood-ownership"
+    ],
+    "notes": "All binary images visually inspected, decoded and exact blob hashes verified; validated using the unchanged publisher."
   }
 }
