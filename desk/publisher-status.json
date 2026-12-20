@@ -62,12 +62,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261220-maternal-mortality-international-53dc3f72",
       "verified_at": "2026-12-20T17:03:50.289579+00:00"
+    },
+    "political-accountability-opinion": {
+      "state": "published",
+      "path": "original/political-accountability-opinion.html",
+      "commit_sha": "cba034826f183ba05f7ed78345a902cfda0d2593",
+      "published_local_date": "2026-12-20",
+      "local_hour": 13,
+      "article_url": "https://the-reporters.pages.dev/original/political-accountability-opinion.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/political-accountability-opinion.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261220-political-accountability-opinion-03a590d7"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 12,
-    "published_today": 1,
+    "status": "published",
+    "hour": 13,
+    "published_today": 2,
     "hours": [
       7,
       9,
@@ -77,7 +88,9 @@
       23
     ],
     "reserve_ready": 7,
-    "checked_at": "2026-12-20T18:56:46.313388+00:00",
+    "slug": "political-accountability-opinion",
+    "commit": "cba034826f183ba05f7ed78345a902cfda0d2593",
+    "checked_at": "2026-12-20T19:46:48.997839+00:00",
     "local_date": "2026-12-20"
   }
 }
