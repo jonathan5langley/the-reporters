@@ -542,12 +542,45 @@
     {
       "slug": "supreme-court-ethics-enforcement",
       "category": "Politics",
-      "stage": "queued",
-      "sources": [],
+      "stage": "sources_verified",
+      "sources": [
+        {
+          "url": "https://www.supremecourt.gov/about/Code-of-Conduct-for-Justices_November_13_2023.pdf",
+          "date": "2023-11-13",
+          "claim": "Adopted five canons; outside influence, integrity, disqualification, extrajudicial/political activity. Code commentary tailors disqualification to Court; no replacement justice."
+        },
+        {
+          "url": "https://uscode.house.gov/us/usc/119-136/t28/s455/",
+          "date": "through 2026-10-22",
+          "claim": "Federal disqualification statute explicitly includes justices, judges and magistrate judges; impartiality reasonably questioned and specified conflicts."
+        },
+        {
+          "url": "https://uscode.house.gov/us/usc/119-142/t28/s351/",
+          "date": "through 2026-11-10",
+          "claim": "Chapter 16 complaint process and statutory judicial scope."
+        },
+        {
+          "url": "https://www.ca11.uscourts.gov/node/71",
+          "date": "accessed 2026-12-20",
+          "claim": "Official court guidance explicitly excludes Supreme Court justices from Judicial Conduct and Disability Act process."
+        },
+        {
+          "url": "https://www.scotusblog.com/2023/11/justices-issue-official-code-of-conduct/",
+          "date": "2023-11-13",
+          "claim": "Independent legal news reporting: published code lacks enforcement mechanism; recusal generally individual, explanations not required; no substitute justice."
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R47382.html",
+          "date": "2023",
+          "claim": "CRS analysis distinguishes statutes from code, notes no code enforcement mechanism, separation of powers and uncertainties surrounding proposals, recusal may leave divided court."
+        }
+      ],
       "draft_path": "drafts/supreme-court-ethics-enforcement.html",
       "completed_commits": [],
       "angle": "Compare ethics rules, disclosure and enforcement mechanisms, apply consistently across parties and institutions.",
-      "added": "2026-12-18"
+      "added": "2026-12-18",
+      "verified": "2026-12-20",
+      "next": "Draft from verified sources."
     },
     {
       "slug": "generic-drug-shortage-economics",
@@ -562,12 +595,35 @@
     {
       "slug": "child-care-cost-workforce",
       "category": "U.S. News",
-      "stage": "queued",
-      "sources": [],
+      "stage": "sources_verified",
+      "sources": [
+        {
+          "url": "https://info.childcareaware.org/price-and-supply-2025",
+          "date": "2026-05",
+          "claim": "2025 national annual price $13,184, using three methods across 47 states; $13,128 in 2024; 2021–25 23% price growth vs 24% general inflation."
+        },
+        {
+          "url": "https://info.childcareaware.org/blog/limited-supply-high-prices",
+          "date": "2026-05-27",
+          "claim": "2025 average price equivalent to 10% married couples with children median income, 33% single parents with children; 1% decrease in licensed centers, 1.4% increase home-based providers."
+        },
+        {
+          "url": "https://www.dol.gov/newsroom/releases/wb/wb20241119",
+          "date": "2024-11-19",
+          "claim": "Federal NDCP 2022 values: full-day care for one child $6,552–$15,600; 8.9%–16% median income; county median age/setting categories from 48 states DC Puerto Rico."
+        },
+        {
+          "url": "https://www.bls.gov/ooh/personal-care-and-service/childcare-workers.htm",
+          "date": "May 2025 wage, accessed 2026-12-20",
+          "claim": "Median hourly childcare worker wage $16.82; general occupancy across settings, not center operating costs; part-time and irregular working hours common."
+        }
+      ],
       "draft_path": "drafts/child-care-cost-workforce.html",
       "completed_commits": [],
       "angle": "Child-care burden, household budgets and work; source Census, DOL and BLS.",
-      "added": "2026-12-18"
+      "added": "2026-12-18",
+      "verified": "2026-12-20",
+      "next": "Draft from verified sources."
     },
     {
       "slug": "manufacturing-subsidy-accountability",
@@ -718,17 +774,12 @@
   },
   "last_preparation_check": {
     "date": "2026-12-20",
-    "stage": "manuscript_ready",
-    "items": [
-      {
-        "slug": "political-accountability-opinion",
-        "word_count": 1092
-      },
-      {
-        "slug": "private-equity-neighborhood-ownership",
-        "word_count": 1551
-      }
-    ]
+    "stage": "sources_verified",
+    "slugs": [
+      "supreme-court-ethics-enforcement",
+      "child-care-cost-workforce"
+    ],
+    "note": "Prioritized distinct Politics and US News coverage; older presidential promises and geographic inequality remain queued for differentiated treatment."
   },
   "last_publisher_check": {
     "status": "no_valid_ready_article",
