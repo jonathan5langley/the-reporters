@@ -803,12 +803,24 @@
         }
       ],
       "category": "Opinion",
-      "stage": "sources_verified",
+      "stage": "manuscript_ready",
       "verified": "2026-12-20",
       "draft_path": "drafts/tariffs-dont-know-who-you-voted-for.html",
       "completed_commits": [],
       "added": "2026-12-20",
-      "next": "Write column from verified ledger."
+      "next": "Confirm actual thumbnail then await publisher.",
+      "title": "Tariffs Don't Know Who You Voted For",
+      "dek": "Washington can have a serious debate about protecting American industry. It cannot have an honest one while pretending the resulting bill always goes to someone else.",
+      "author": "James Callahan",
+      "role": "Business and Economics Editor",
+      "series": "The Cost of Being American",
+      "word_count": 1079,
+      "manuscript_verified": "2026-12-20",
+      "fact_check": {
+        "notes": "$60 × 25% = $15; $100 + $15 = $115, hypothetical full-dollar pass-through only. USITC historical scoped estimated effects, not overall macro impact. Fed PCE price-level counterfactual through Feb 2026, not annual inflation or current rate. NBER paper working paper relative estimates, no claim of consensus. No present tariff rate alleged.",
+        "date": "2026-12-20",
+        "status": "verified"
+      }
     },
     {
       "slug": "politicians-should-not-pick-their-voters",
@@ -841,12 +853,24 @@
         }
       ],
       "category": "Opinion",
-      "stage": "sources_verified",
+      "stage": "manuscript_ready",
       "verified": "2026-12-20",
       "draft_path": "drafts/politicians-should-not-pick-their-voters.html",
       "completed_commits": [],
       "added": "2026-12-20",
-      "next": "Write column from verified ledger."
+      "next": "Confirm actual thumbnail then await publisher.",
+      "title": "Politicians Shouldn't Get to Pick Their Voters",
+      "dek": "When Republicans redraw congressional districts for political advantage, Democrats condemn the practice. When Democrats do it, too often the principle changes. Democracy deserves a rule that survives a change of party.",
+      "author": "Catherine Bennett",
+      "role": "Investigative Journalism Editor",
+      "series": "The Accountability Project",
+      "word_count": 1022,
+      "manuscript_verified": "2026-12-20",
+      "fact_check": {
+        "notes": "NCSL count 10 states by Dec 14 2026, changed at some point not currently all new maps; reasons differ. California election result and dates verified official. Rucho exactly limited to federal justiciability of partisan claims; other legal claims distinct. Fictional equal-population example not actual districts, no instructions to manipulate elections; proposals apply across parties.",
+        "date": "2026-12-20",
+        "status": "verified"
+      }
     },
     {
       "slug": "child-poverty-is-not-a-natural-disaster",
@@ -884,12 +908,24 @@
         }
       ],
       "category": "Opinion",
-      "stage": "sources_verified",
+      "stage": "manuscript_ready",
       "verified": "2026-12-20",
       "draft_path": "drafts/child-poverty-is-not-a-natural-disaster.html",
       "completed_commits": [],
       "added": "2026-12-20",
-      "next": "Write column from verified ledger."
+      "next": "Confirm actual thumbnail then await publisher.",
+      "title": "Child Poverty Is Not a Natural Disaster",
+      "dek": "America has already demonstrated how strongly public policy can influence the number of children living in poverty. It is time to stop talking about that number as if it were the weather.",
+      "author": "Michael Sullivan",
+      "role": "Opinion Columnist",
+      "series": "America by the Numbers",
+      "word_count": 1094,
+      "manuscript_verified": "2026-12-20",
+      "fact_check": {
+        "notes": "2025 official and SPM child rate both 13.4%, different measures, official historical low, SPM statistically unchanged. Corrected 2019–24 data acknowledged, no superseded exact rates. 2021 multiple programs not single-credit causation. IRS maximum and refundable ceiling subject eligibility, not advice. Columbia 40.8% conditional modeled relative reduction, not observed 2026 or enacted legislation.",
+        "date": "2026-12-20",
+        "status": "verified"
+      }
     }
   ],
   "cadence": {
@@ -1030,13 +1066,21 @@
   },
   "last_preparation_check": {
     "date": "2026-12-20",
-    "stage": "sources_verified",
-    "slugs": [
-      "tariffs-dont-know-who-you-voted-for",
-      "politicians-should-not-pick-their-voters",
-      "child-poverty-is-not-a-natural-disaster"
-    ],
-    "note": "User requested compelling Opinion columns; researched three distinct topics."
+    "stage": "manuscript_ready",
+    "items": [
+      {
+        "slug": "tariffs-dont-know-who-you-voted-for",
+        "word_count": 1079
+      },
+      {
+        "slug": "politicians-should-not-pick-their-voters",
+        "word_count": 1022
+      },
+      {
+        "slug": "child-poverty-is-not-a-natural-disaster",
+        "word_count": 1094
+      }
+    ]
   },
   "last_publisher_check": {
     "status": "deployment_verified",
