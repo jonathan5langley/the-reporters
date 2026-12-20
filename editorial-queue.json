@@ -776,6 +776,120 @@
       "completed_commits": [],
       "angle": "Separate broadband availability, adoption, affordability and speed using FCC and Census household data and independent measurement; avoid equating deployment announcements with subscriptions.",
       "added": "2026-12-20"
+    },
+    {
+      "slug": "tariffs-dont-know-who-you-voted-for",
+      "angle": "Opinion calling for honest tariff cost-benefit accounting across administrations; distinct from G20 trade scorecard. Retrospective 2018–21 and 2025–26 studies, not current rate claim.",
+      "sources": [
+        {
+          "url": "https://www.usitc.gov/press_room/news_release/2023/er0315_63679.htm",
+          "date": "2023-03-15",
+          "claim": "2018–21 studied Section 232/301 tariffs: U.S. importers bore near-full cost at border; steel production +1.9%, domestic steel prices +2.4%; steel/aluminum downstream production -0.6% and prices +0.2% on average; limitations directly affected industries, not overall economy."
+        },
+        {
+          "url": "https://www.federalreserve.gov/econres/notes/feds-notes/detecting-tariff-effects-on-consumer-prices-in-real-time-part-II-20260408.html",
+          "date": "2026-04-08",
+          "claim": "Authors estimate tariffs through Nov 2025 raised core goods PCE price level by 3.1% through Feb 2026; 0.8% core PCE; model not actual overall inflation; researchers' views."
+        },
+        {
+          "url": "https://www.federalreserve.gov/econres/notes/feds-notes/consumer-sentiment-still-matters-how-consumers-responded-to-the-2025-tariffs-20261211.html",
+          "date": "2026-12-11",
+          "claim": "Researchers distinguish retail percentage pass-through from dollar border-cost incidence; foreign-cost portion smaller than shelf price, substantial dollar pass-through; spending behavior varies."
+        },
+        {
+          "url": "https://www.nber.org/papers/w35561",
+          "date": "2026-09 revision",
+          "claim": "Working paper estimates 26% relative consumer-price pass-through in 2025–26; 64% direct effect, 36% indirect via domestic varieties/input and markups; relative to less exposed goods, aggregate conditions fixed; not uniform aggregate inflation."
+        }
+      ],
+      "category": "Opinion",
+      "stage": "sources_verified",
+      "verified": "2026-12-20",
+      "draft_path": "drafts/tariffs-dont-know-who-you-voted-for.html",
+      "completed_commits": [],
+      "added": "2026-12-20",
+      "next": "Write column from verified ledger."
+    },
+    {
+      "slug": "politicians-should-not-pick-their-voters",
+      "angle": "Opinion on conflicts in partisan mid-decade redistricting; apply standard equally to Texas and California, not advocacy for party/candidate. Distinct from Supreme Court ethics.",
+      "sources": [
+        {
+          "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting",
+          "date": "2026-12-14",
+          "claim": "Since summer 2025 ten states changed congressional maps; reasons include court orders, repeals, redistricting; names include Texas and California, not all changes partisan."
+        },
+        {
+          "url": "https://vigarchive.sos.ca.gov/2025/special/proposition/50/title-summary.htm",
+          "date": "2025-11-04 election",
+          "claim": "Official ballot summary explicitly temporary adoption of legislative congressional maps through 2030 in response to Texas; commission retained for return after 2030 census."
+        },
+        {
+          "url": "https://www.sos.ca.gov/elections/california-redistricting",
+          "date": "accessed 2026-12-20",
+          "claim": "California Secretary of State confirms Prop 50 approved Nov 4 2025 and temporary legislative maps beginning 2026 through 2030."
+        },
+        {
+          "url": "https://www.supremecourt.gov/opinions/18pdf/18-422_9ol1.pdf",
+          "date": "2019-06-27",
+          "claim": "Rucho paired North Carolina and Maryland claims; held partisan gerrymandering claims political questions beyond federal courts; racial discrimination and equal population claims distinct; no claim that all maps immune from review."
+        },
+        {
+          "url": "https://www.ncsl.org/redistricting-and-census/how-redistricting-maps-become-law",
+          "date": "2026-09-02",
+          "claim": "State mapmaking authority and procedures differ; commissions may be primary/advisory; tradeoffs expertise, bipartisan requirements, deadlines."
+        }
+      ],
+      "category": "Opinion",
+      "stage": "sources_verified",
+      "verified": "2026-12-20",
+      "draft_path": "drafts/politicians-should-not-pick-their-voters.html",
+      "completed_commits": [],
+      "added": "2026-12-20",
+      "next": "Write column from verified ledger."
+    },
+    {
+      "slug": "child-poverty-is-not-a-natural-disaster",
+      "angle": "Opinion prioritizing measurable child poverty reduction through reliable family policy; acknowledge improvement in 2025 official measure and fiscal/work tradeoffs; December academic memo is conditional model.",
+      "sources": [
+        {
+          "url": "https://www.census.gov/library/publications/2026/demo/p60-290.html",
+          "date": "2026-09-15",
+          "claim": "2025 official child poverty 13.4% historic low; all-ages standard SPM 13.1% not statistically different from prior year; SPM incorporates benefits and expenses and housing geography."
+        },
+        {
+          "url": "https://www.everycrsreport.com/files/2026-11-17_R48854_6132658c3cbe69e590f1342d15f348de2ed33388.pdf",
+          "date": "2026-11-17",
+          "claim": "CRS reports child SPM also 13.4% in 2025, statistically unchanged; distinction from official decline."
+        },
+        {
+          "url": "https://www.census.gov/library/working-papers/2026/demo/sehsd-wp2026-17.html",
+          "date": "2026-08-19",
+          "claim": "2019–24 historical SPM thresholds corrected; no material alteration in overall trend; avoid old precise historical estimates without revised tables."
+        },
+        {
+          "url": "https://www.cbpp.org/blog/analyzing-the-census-bureaus-2025-poverty-income-and-health-insurance-data?entry_uuid=fdf8e5a8-e9c3-44b7-af38-b859d74b6511",
+          "date": "2026-09-15/16",
+          "claim": "Independent policy analysis: child SPM poverty substantially higher 2025 vs record low 2021; pandemic relief including CTC drove large drop, expiration contributed to rise; acknowledge multiple interventions."
+        },
+        {
+          "url": "https://www.irs.gov/irm/part21/irm_21-006-003r",
+          "date": "accessed 2026-12-20",
+          "claim": "2025–26 maximum child tax credit $2,200; up to $1,700 refundable, subject to eligibility; not claim family receives max."
+        },
+        {
+          "url": "https://povertycenter.columbia.edu/2026/memo/antipoverty-impacts-american-family-act",
+          "date": "2026-12-15",
+          "claim": "Columbia policy memo models proposed AFA fully refundable monthly credit in tax year 2026; estimated child poverty reduction 40.8% under age 18, 43.4% under 6. Hypothetical model, not enacted or observed; requested by CSSP."
+        }
+      ],
+      "category": "Opinion",
+      "stage": "sources_verified",
+      "verified": "2026-12-20",
+      "draft_path": "drafts/child-poverty-is-not-a-natural-disaster.html",
+      "completed_commits": [],
+      "added": "2026-12-20",
+      "next": "Write column from verified ledger."
     }
   ],
   "cadence": {
@@ -916,27 +1030,13 @@
   },
   "last_preparation_check": {
     "date": "2026-12-20",
-    "stage": "manuscript_ready",
-    "items": [
-      {
-        "slug": "supreme-court-ethics-enforcement",
-        "word_count": 1395
-      },
-      {
-        "slug": "child-care-cost-workforce",
-        "word_count": 1569
-      }
+    "stage": "sources_verified",
+    "slugs": [
+      "tariffs-dont-know-who-you-voted-for",
+      "politicians-should-not-pick-their-voters",
+      "child-poverty-is-not-a-natural-disaster"
     ],
-    "in_flight_ideas_added": [
-      "ambulance-billing-ground-transport",
-      "congressional-earmark-accountability",
-      "bank-branch-deserts",
-      "school-attendance-recovery",
-      "dialysis-treatment-market",
-      "defense-contract-audit-closures",
-      "electric-grid-queue-economics",
-      "rural-broadband-adoption-gap"
-    ]
+    "note": "User requested compelling Opinion columns; researched three distinct topics."
   },
   "last_publisher_check": {
     "status": "deployment_verified",
