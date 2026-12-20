@@ -619,6 +619,8 @@
   },
   "last_image_check": {
     "date": "2026-12-19",
-    "detail": "No manuscript_ready item in current queue; no image created."
+    "slug": "maternal-mortality-international",
+    "stage": "manuscript_ready",
+    "detail": "Image not completed in this run; no verified image binary available for upload. Retain manuscript_ready and retry image phase."
   }
 }
