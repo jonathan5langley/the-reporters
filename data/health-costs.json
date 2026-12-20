@@ -833,7 +833,91 @@
         "trend_base_source": "https://www.milliman.com/en/insight/2024-milliman-medical-index",
         "trend_current_source": "https://www.milliman.com/en/insight/2026-milliman-medical-index"
       },
-      "source_checked": "2026-12-20"
+      "source_checked": "2026-12-20",
+      "history": {
+        "start": 2016,
+        "source_checked": "2026-12-20",
+        "method": "KFF worker family premiums as published. Historical care costs are modeled from the 2024 KFF family benchmark: reverse its 3.3% inflation adjustment to 2023, then scale by annual KFF per-enrollee cost-sharing relative to 2023 ($869). From 2025, scale 2024 family care by Milliman per-person cost-sharing relative to 2024 ($1,142). KFF premium survey changed from 3+ to 10+ employees in 2025.",
+        "claims_source": "https://datawrapper.dwcdn.net/FHoYv/9/",
+        "premium_sources": [
+          "https://files.kff.org/attachment/Employer-Health-Benefits-Survey-2024-Annual-Survey.pdf#page=88",
+          "https://files.kff.org/attachment/Employer-Health-Benefits-Survey-2023-Annual-Survey.pdf#page=93",
+          "https://www.kff.org/health-costs/2025-employer-health-benefits-survey/"
+        ],
+        "trend_2025_source": "https://media.milliman.com/v1/media/edge/images/millimaninc5660-milliman6442-prod27d5-0001/media/Milliman/PDFs/2025-Articles/2025-Milliman-Medical-Index.pdf#page=7",
+        "rows": [
+          {
+            "year": 2016,
+            "premium": 5277,
+            "care": 2894,
+            "method": "KFF family benchmark scaled by KFF per-enrollee claims",
+            "index": 729
+          },
+          {
+            "year": 2017,
+            "premium": 5714,
+            "care": 3021,
+            "method": "KFF family benchmark scaled by KFF per-enrollee claims",
+            "index": 761
+          },
+          {
+            "year": 2018,
+            "premium": 5547,
+            "care": 3077,
+            "method": "KFF family benchmark scaled by KFF per-enrollee claims",
+            "index": 775
+          },
+          {
+            "year": 2019,
+            "premium": 6015,
+            "care": 3136,
+            "method": "KFF family benchmark scaled by KFF per-enrollee claims",
+            "index": 790
+          },
+          {
+            "year": 2020,
+            "premium": 5588,
+            "care": 2779,
+            "method": "KFF family benchmark scaled by KFF per-enrollee claims",
+            "index": 700
+          },
+          {
+            "year": 2021,
+            "premium": 5969,
+            "care": 3133,
+            "method": "KFF family benchmark scaled by KFF per-enrollee claims",
+            "index": 789
+          },
+          {
+            "year": 2022,
+            "premium": 6106,
+            "care": 3260,
+            "method": "KFF family benchmark scaled by KFF per-enrollee claims",
+            "index": 821
+          },
+          {
+            "year": 2023,
+            "premium": 6575,
+            "care": 3450,
+            "method": "KFF family benchmark scaled by KFF per-enrollee claims",
+            "index": 869
+          },
+          {
+            "year": 2024,
+            "premium": 6296,
+            "care": 3564,
+            "method": "KFF published family benchmark",
+            "index": null
+          },
+          {
+            "year": 2025,
+            "premium": 6850,
+            "care": 3779,
+            "method": "KFF family benchmark scaled by Milliman per-enrollee estimates",
+            "index": 1211
+          }
+        ]
+      }
     }
   }
 }
