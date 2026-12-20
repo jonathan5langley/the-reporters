@@ -353,7 +353,7 @@
     {
       "slug": "maternal-mortality-international",
       "category": "Health",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "sources": [
         {
           "url": "https://www.cdc.gov/nchs/data/hestat/hestat113.htm",
@@ -374,7 +374,7 @@
       "draft_path": "drafts/maternal-mortality-international.html",
       "completed_commits": [],
       "verified": "2026-12-19",
-      "next": "Await automatic publication by GitHub Actions.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "title": "The Geography of Surviving Motherhood",
       "dek": "America's maternal mortality figures reveal a national problem, but the differences within the country challenge the idea that a single national average tells the whole story.",
       "author": "Sarah Mitchell",
@@ -397,7 +397,18 @@
         "credit": "Original AI-generated editorial illustration, not documentary photography. Map colors are decorative, not mortality data.",
         "provenance": "Generated for this article on 2026-12-20; individually reviewed at 640×360, optimized to WebP, decoded, byte count and SHA-1 verified."
       },
-      "last_image_check": "2026-12-20"
+      "last_image_check": "2026-12-20",
+      "publication": {
+        "state": "published",
+        "path": "original/maternal-mortality-international.html",
+        "commit_sha": "2b9803050803de2a6700122b6405cbf547e30071",
+        "published_local_date": "2026-12-20",
+        "local_hour": 11,
+        "article_url": "https://the-reporters.pages.dev/original/maternal-mortality-international.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/maternal-mortality-international.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261220-maternal-mortality-international-53dc3f72"
+      }
     },
     {
       "slug": "political-accountability-opinion",
@@ -804,7 +815,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 0
+      "published_count_observed": 1
     }
   },
   "last_check": {
@@ -898,7 +909,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 5,
+    "reserve_ready_count": 4,
     "reserve_verified_as_of": "2026-12-20",
     "queued_subjects": 13
   },
@@ -927,9 +938,9 @@
     ]
   },
   "last_publisher_check": {
-    "status": "no_valid_ready_article",
-    "hour": 9,
-    "published_today": 0,
+    "status": "published",
+    "hour": 11,
+    "published_today": 1,
     "hours": [
       7,
       9,
@@ -938,9 +949,10 @@
       15,
       23
     ],
-    "reserve_ready": 0,
-    "invalid": [],
-    "checked_at": "2026-12-20T15:46:16.866972+00:00",
+    "reserve_ready": 5,
+    "slug": "maternal-mortality-international",
+    "commit": "2b9803050803de2a6700122b6405cbf547e30071",
+    "checked_at": "2026-12-20T17:02:57.262510+00:00",
     "local_date": "2026-12-20"
   },
   "last_image_check": {
