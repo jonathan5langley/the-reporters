@@ -74,12 +74,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261220-political-accountability-opinion-03a590d7",
       "verified_at": "2026-12-20T19:47:31.739553+00:00"
+    },
+    "private-equity-neighborhood-ownership": {
+      "state": "published",
+      "path": "original/private-equity-neighborhood-ownership.html",
+      "commit_sha": "8dc61b42ef70afeeeb14167e6b297ffab9623a88",
+      "published_local_date": "2026-12-20",
+      "local_hour": 15,
+      "article_url": "https://the-reporters.pages.dev/original/private-equity-neighborhood-ownership.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/private-equity-neighborhood-ownership.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261220-private-equity-neighborhood-ownership-218910dd"
     }
   },
   "last_run": {
-    "status": "deployment_verified",
-    "hour": 13,
-    "published_today": 2,
+    "status": "published",
+    "hour": 15,
+    "published_today": 3,
     "hours": [
       7,
       9,
@@ -88,10 +99,10 @@
       15,
       23
     ],
-    "reserve_ready": 7,
-    "slug": "political-accountability-opinion",
-    "commit": "cba034826f183ba05f7ed78345a902cfda0d2593",
-    "checked_at": "2026-12-20T19:47:32.033925+00:00",
+    "reserve_ready": 6,
+    "slug": "private-equity-neighborhood-ownership",
+    "commit": "8dc61b42ef70afeeeb14167e6b297ffab9623a88",
+    "checked_at": "2026-12-20T21:02:12.178305+00:00",
     "local_date": "2026-12-20"
   }
 }

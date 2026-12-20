@@ -483,7 +483,7 @@
     {
       "slug": "private-equity-neighborhood-ownership",
       "category": "Business",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "sources": [
         {
           "url": "https://www.gao.gov/products/gao-26-108675",
@@ -509,7 +509,7 @@
       "draft_path": "drafts/private-equity-neighborhood-ownership.html",
       "completed_commits": [],
       "verified": "2026-12-20",
-      "next": "Await automatic publication by GitHub Actions.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "angle": "Local market concentration and different ownership denominators; distinguish institutional landlords from private equity and build-to-rent from acquisition.",
       "title": "Who Owns the House Next Door?",
       "dek": "Large institutional landlords have become a visible part of some American neighborhoods. The national numbers and the local experience tell very different stories.",
@@ -535,7 +535,18 @@
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Generated for this article on 2026-12-20; individually reviewed at 640×360, optimized to WebP, decoded, byte count and SHA-1 verified."
       },
-      "last_image_check": "2026-12-20"
+      "last_image_check": "2026-12-20",
+      "publication": {
+        "state": "published",
+        "path": "original/private-equity-neighborhood-ownership.html",
+        "commit_sha": "8dc61b42ef70afeeeb14167e6b297ffab9623a88",
+        "published_local_date": "2026-12-20",
+        "local_hour": 15,
+        "article_url": "https://the-reporters.pages.dev/original/private-equity-neighborhood-ownership.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/private-equity-neighborhood-ownership.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261220-private-equity-neighborhood-ownership-218910dd"
+      }
     },
     {
       "slug": "presidential-promises-actions",
@@ -1017,7 +1028,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 2
+      "published_count_observed": 3
     }
   },
   "last_check": {
@@ -1111,7 +1122,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 6,
+    "reserve_ready_count": 5,
     "reserve_verified_as_of": "2026-12-20",
     "queued_subjects": 13
   },
@@ -1134,9 +1145,9 @@
     ]
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 13,
-    "published_today": 2,
+    "status": "published",
+    "hour": 15,
+    "published_today": 3,
     "hours": [
       7,
       9,
@@ -1145,10 +1156,10 @@
       15,
       23
     ],
-    "reserve_ready": 7,
-    "slug": "political-accountability-opinion",
-    "commit": "cba034826f183ba05f7ed78345a902cfda0d2593",
-    "checked_at": "2026-12-20T19:47:32.033925+00:00",
+    "reserve_ready": 6,
+    "slug": "private-equity-neighborhood-ownership",
+    "commit": "8dc61b42ef70afeeeb14167e6b297ffab9623a88",
+    "checked_at": "2026-12-20T21:02:12.178305+00:00",
     "local_date": "2026-12-20"
   },
   "last_image_check": {
