@@ -414,7 +414,7 @@
     {
       "slug": "political-accountability-opinion",
       "category": "Opinion",
-      "stage": "published",
+      "stage": "deployment_verified",
       "sources": [
         {
           "url": "https://www.gao.gov/products/gao-26-108932",
@@ -468,15 +468,16 @@
       },
       "last_image_check": "2026-12-20",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/political-accountability-opinion.html",
         "commit_sha": "cba034826f183ba05f7ed78345a902cfda0d2593",
         "published_local_date": "2026-12-20",
         "local_hour": 13,
         "article_url": "https://the-reporters.pages.dev/original/political-accountability-opinion.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/political-accountability-opinion.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261220-political-accountability-opinion-03a590d7"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261220-political-accountability-opinion-03a590d7",
+        "verified_at": "2026-12-20T19:47:31.739553+00:00"
       }
     },
     {
@@ -1133,7 +1134,7 @@
     ]
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 13,
     "published_today": 2,
     "hours": [
@@ -1147,7 +1148,7 @@
     "reserve_ready": 7,
     "slug": "political-accountability-opinion",
     "commit": "cba034826f183ba05f7ed78345a902cfda0d2593",
-    "checked_at": "2026-12-20T19:46:48.997839+00:00",
+    "checked_at": "2026-12-20T19:47:32.033925+00:00",
     "local_date": "2026-12-20"
   },
   "last_image_check": {
