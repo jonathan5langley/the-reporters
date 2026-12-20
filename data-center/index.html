@@ -404,6 +404,8 @@ function tariffCostCard(cat){
  if(cat!=="All"&&cat!=="Economy")return;const a=newCard("trump-tariffs-cost","Economy","Cost of Trump’s New Tariffs"),d=tariffSnapshot;
  if(!d||!Number.isFinite(d.gross_additional_billions)){mortNode(a,"p",tariffReady?"Verified estimate unavailable.":"Loading source data…");return}
  mortNode(a,"div",fmtB(d.gross_additional_billions),"value");mortNode(a,"b","Estimated additional gross duties from new tariffs");mortNode(a,"small",d.period+" · Before refunds");
+ const householdCount=134063422,householdEquivalent=d.gross_additional_billions*1e9/householdCount;
+ mortNode(a,"div","$"+Math.round(householdEquivalent).toLocaleString("en-US"),"value");mortNode(a,"b","Equivalent cost per U.S. household");mortNode(a,"small","Cumulative gross duties divided by 134,063,422 U.S. households (2025 ACS). Not an estimate of what each household actually paid.");mortLink(a,"U.S. Census Bureau · 2025 household count","https://data.census.gov/all?q=households+united+states");
  mortNode(a,"small","Paid at the border by U.S. importers. Estimated extra tariff revenue relative to pre-2025 tariffs, not net household or economy-wide costs. IEEPA refunds may substantially reduce the amount ultimately paid.");
  mortLink(a,"Penn Wharton Budget Model · "+d.published,d.source);if(Date.now()-Date.parse(d.published)>120*86400000)mortNode(a,"small","Estimate overdue for review; showing last verified release.","source-check")
 }
