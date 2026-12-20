@@ -70,9 +70,55 @@ def premiums(survey, layout, raw):
         raise ValueError(f"Unexpected CPS totals: {n}, {weight}, {weighted}")
     return dict(year=survey-1, survey_year=survey, mean=round(weighted/weight,2), payer_mean=round(weighted/paid_weight,2), population=round(weight), sample=n)
 
+def household_series(sid):
+    url="https://fred.stlouisfed.org/graph/fredgraph.csv?"+urllib.parse.urlencode({"id":sid})
+    rows=list(csv.DictReader(io.StringIO(get(url).decode("utf-8-sig"))))
+    if not rows or sid not in rows[0]: raise ValueError("Unexpected FRED series header")
+    datefield=next((k for k in ("observation_date","DATE") if k in rows[0]),None)
+    if not datefield: raise ValueError("Missing FRED observation date")
+    points=[]
+    for r in rows:
+        if r[sid] in ("","."): continue
+        date=datetime.date.fromisoformat(r[datefield])
+        value=float(r[sid])
+        if date.month!=1 or date.day!=1 or not 1984<=date.year<TODAY.year or not math.isfinite(value) or not 0<value<50000: raise ValueError("Invalid annual BLS consumer expenditure")
+        points.append(dict(year=date.year,value=round(value)))
+    if len(points)<30 or [p["year"] for p in points]!=list(range(points[0]["year"],points[-1]["year"]+1)): raise ValueError("Incomplete annual consumer expenditure history")
+    # FRED may lag BLS. Query the identical annual series directly for new years.
+    try:
+        api="https://api.bls.gov/publicAPI/v2/timeseries/data/"+sid+"?"+urllib.parse.urlencode({"startyear":points[-1]["year"],"endyear":TODAY.year})
+        response=json.loads(get(api))
+        series=response["Results"]["series"]
+        if response.get("status")!="REQUEST_SUCCEEDED" or len(series)!=1 or series[0]["seriesID"]!=sid: raise ValueError("Unexpected BLS API response")
+        values={p["year"]:p["value"] for p in points}
+        for r in series[0]["data"]:
+            if r.get("period") not in ("A01","M13"): continue
+            y=int(r["year"]);v=float(r["value"])
+            if 1984<=y<TODAY.year and math.isfinite(v) and 0<v<50000: values[y]=round(v)
+        if sorted(values)==list(range(min(values),max(values)+1)): points=[dict(year=y,value=values[y]) for y in sorted(values)]
+    except Exception as exc: print("BLS direct check unavailable for "+sid+": "+str(exc),flush=True)
+    return points
+
+def refresh_household(result):
+    household=result.setdefault("household",{})
+    status=household.setdefault("refresh",{})
+    for key,sid in (("all","CXUHEALTHLB0101M"),("four","CXUHEALTHLB0506M")):
+        previous=household.get(key,[])
+        oldstatus=status.get(key,{})
+        try:
+            points=household_series(sid)
+            if previous and points[-1]["year"]<previous[-1]["year"]: raise ValueError("Source regressed")
+            household[key]=points
+            status[key]=dict(status="ok",last_attempt=str(TODAY),last_success=str(TODAY))
+            print("BLS household healthcare",key,points[-1],flush=True)
+        except Exception as exc:
+            status[key]=dict(status="retained" if previous else "missing",last_attempt=str(TODAY),last_success=oldstatus.get("last_success"))
+            print("::warning::BLS household healthcare "+key+": "+str(exc),flush=True)
+
 def refresh():
     old=json.loads(PATH.read_text()) if PATH.exists() else {}
     result=dict(old)
+    refresh_household(result)
     try:
         page=get(CMS).decode()
         match=re.search(r'href="([^"]*nhe-summary-including-share-gdp[^"]*\.zip)"',page,re.I)
