@@ -240,11 +240,15 @@ function coverageMortalityCard(cat){
 function overallMortalityCard(grid,d){
  const a=document.createElement("article");a.id="overall-excess-mortality";grid.append(a);mortNode(a,"small","HEALTH");mortNode(a,"h2","America’s Excess Deaths");
  const latest=mortalityLatest,study=d?.study;
- if(latest?.year&&Number.isFinite(latest.excess)&&Number.isFinite(latest.observed)&&Number.isFinite(latest.expected)&&latest.peers?.length===4&&latest.peer_count===4&&["Canada","United Kingdom","Germany","France"].every(name=>latest.peers.some(p=>p.name===name))){
+ const fourPeers=["Canada","United Kingdom","Germany","France"],threePeers=["United Kingdom","Germany","France"];
+ const matchesPeers=(names)=>latest?.peer_count===names.length&&latest.peers?.length===names.length&&names.every(name=>latest.peers.some(p=>p.name===name));
+ const threePeer2025=latest?.year===2025&&latest.comparison_basis!=="age only"&&matchesPeers(threePeers);
+ const validPeers=matchesPeers(fourPeers)||threePeer2025;
+ if(latest?.year&&Number.isFinite(latest.excess)&&Number.isFinite(latest.observed)&&Number.isFinite(latest.expected)&&validPeers){
    mortNode(a,"small",latest.year+" · ALL CAUSES OF DEATH · "+latest.peer_count+" WEALTHY PEERS");
    mortNode(a,"div","≈"+mortNum(Math.round(latest.excess/1000)*1000),"value").style.fontSize="clamp(32px,6vw,46px)";
    mortNode(a,"b","Estimated fewer U.S. deaths in "+latest.year);
-   mortNode(a,"p","If Americans had the same "+(latest.comparison_basis==="age only"?"age-specific":"age- and sex-specific")+" death rates as the average of Canada, the UK, Germany and France.");
+   mortNode(a,"p","If Americans had the same "+(latest.comparison_basis==="age only"?"age-specific":"age- and sex-specific")+" death rates as the average of "+(threePeer2025?"the UK, Germany and France.":"Canada, the UK, Germany and France."));
    mortBar(a,"Actual U.S. deaths",latest.observed,Math.max(latest.observed,latest.expected),"#a51025","deaths");
    mortBar(a,"Expected at peer rates",latest.expected,Math.max(latest.observed,latest.expected),"#376ca5","deaths");
    mortNode(a,"b",(100*latest.excess/latest.observed).toFixed(1)+"% of actual U.S. deaths above this benchmark.");
@@ -259,9 +263,17 @@ function overallMortalityCard(grid,d){
    mortNode(a,"p",mortalityDone.latest?"Canada, UK, Germany and France: common-year peer comparison temporarily unavailable.":"Loading the four-country peer comparison…");
    if(d?.us_latest){mortNode(a,"small",mortNum(d.us_latest.deaths)+" actual U.S. deaths in "+d.us_latest.year+".");mortLink(a,"CDC final mortality data",d.us_latest.source);}
  }
+ if(threePeer2025){
+   mortNode(a,"small","2025 footnote: Canada is excluded because its annual 2025 mortality release is scheduled for March 25, 2027. The 2025 estimate uses three equally weighted peers; it is not directly comparable with the 2024 four-peer estimate.");
+   mortLink(a,"Statistics Canada release schedule","https://www150.statcan.gc.ca/n1/daily-quotidien/260709/dq260709a-eng.pdf");
+   const prev=mortNode(a,"details");mortNode(prev,"summary","2024 comparison (four peers)");mortNode(prev,"p","348,026 estimated excess U.S. deaths in 2024, against Canada, the UK, Germany and France (3,072,666 actual; 2,724,640 expected).");mortLink(prev,"Verified 2024 calculation inputs","https://github.com/jonathan5langley/the-reporters/blob/b7c0d72e0da31b11cfb907dfbc109067692e7d8e/data/latest-peer-mortality.json");
+ }else if(!latest?.year||latest.year<2025){
+   mortNode(a,"small","2025 footnote: The next comparison will use the UK, Germany and France, excluding Canada because its annual 2025 mortality release is scheduled for March 25, 2027. The 2025 estimate is awaiting verification of matched age-and-sex mortality and population inputs; the displayed 2024 estimate still includes Canada.");
+   mortLink(a,"Statistics Canada release schedule","https://www150.statcan.gc.ca/n1/daily-quotidien/260709/dq260709a-eng.pdf");
+ }
  if(study?.annual_excess){
    const history=mortNode(a,"details");mortNode(history,"summary","Previous 21-country study (through "+study.year+")");
-   mortNode(history,"small",mortNum(study.annual_excess)+" estimated excess deaths in "+study.year+" using the population-weighted mortality rates of "+study.peer_count+" wealthy peers. The selected four-country estimate uses a different benchmark; do not read these as a like-for-like trend.");
+   mortNode(history,"small",mortNum(study.annual_excess)+" estimated excess deaths in "+study.year+" using the population-weighted mortality rates of "+study.peer_count+" wealthy peers. The selected peer estimate uses a different benchmark; do not read these as a like-for-like trend.");
    const max=Math.max(...(study.historical_annual||[]).map(r=>r.excess),study.annual_excess);for(const r of study.historical_annual||[])mortBar(history,String(r.year),r.excess,max,"#376ca5","deaths");
    mortLink(history,"JAMA Health Forum (published 2025)",study.source);
  }
