@@ -389,7 +389,7 @@
     {
       "slug": "political-accountability-opinion",
       "category": "Opinion",
-      "stage": "sources_verified",
+      "stage": "manuscript_ready",
       "sources": [
         {
           "url": "https://www.gao.gov/products/gao-26-108932",
@@ -415,13 +415,25 @@
       "draft_path": "drafts/political-accountability-opinion.html",
       "completed_commits": [],
       "verified": "2026-12-20",
-      "next": "Write fully linked manuscript from verified source ledger.",
-      "angle": "Follow-through on audit recommendations, not campaign promises; conditional estimated benefits, independent closure verification."
+      "next": "Verify optimized conceptual thumbnail.",
+      "angle": "Follow-through on audit recommendations, not campaign promises; conditional estimated benefits, independent closure verification.",
+      "title": "Washington Has Enough Reports. What It Needs Is Receipts.",
+      "dek": "The real test of a congressional hearing is what happens after the cameras leave. Washington already has a way to find the work it has left undone.",
+      "author": "Michael Sullivan",
+      "role": "Opinion Columnist",
+      "series": "The Accountability Project",
+      "manuscript_verified": "2026-12-20",
+      "word_count": 1092,
+      "fact_check": {
+        "notes": "GAO estimate models conditional future benefits, not annual guaranteed savings. GSA arithmetic 8−2−1+6=11; removal of priority designation not implementation. POGO historical sample 4/19 FY2022, not current compliance.",
+        "date": "2026-12-20",
+        "status": "verified"
+      }
     },
     {
       "slug": "private-equity-neighborhood-ownership",
       "category": "Business",
-      "stage": "sources_verified",
+      "stage": "manuscript_ready",
       "sources": [
         {
           "url": "https://www.gao.gov/products/gao-26-108675",
@@ -447,8 +459,20 @@
       "draft_path": "drafts/private-equity-neighborhood-ownership.html",
       "completed_commits": [],
       "verified": "2026-12-20",
-      "next": "Write fully linked manuscript from verified source ledger.",
-      "angle": "Local market concentration and different ownership denominators; distinguish institutional landlords from private equity and build-to-rent from acquisition."
+      "next": "Verify optimized conceptual thumbnail.",
+      "angle": "Local market concentration and different ownership denominators; distinguish institutional landlords from private equity and build-to-rent from acquisition.",
+      "title": "Who Owns the House Next Door?",
+      "dek": "Large institutional landlords have become a visible part of some American neighborhoods. The national numbers and the local experience tell very different stories.",
+      "author": "James Callahan",
+      "role": "Business and Economics Editor",
+      "series": "Behind the Billions",
+      "manuscript_verified": "2026-12-20",
+      "word_count": 1551,
+      "fact_check": {
+        "notes": "GAO 2026 sample is nongeneralizable; definition ≥5,000 across ≥5 markets. Seattle/Jacksonville percentages refer to rentals, overall stocks <1%–3%. Nashville 35% former owner-occupied, 15% newly built, not all remaining acquisitions from homeowners. Hypothetical 3,000/100,000=3%, 3,000/15,000=20%. Urban uses different coverage; no uniform causal conclusion.",
+        "date": "2026-12-20",
+        "status": "verified"
+      }
     },
     {
       "slug": "presidential-promises-actions",
@@ -655,12 +679,17 @@
   },
   "last_preparation_check": {
     "date": "2026-12-20",
-    "stage": "sources_verified",
-    "slugs": [
-      "political-accountability-opinion",
-      "private-equity-neighborhood-ownership"
-    ],
-    "notes": "Verified GAO and independent policy research; manuscript drafting follows."
+    "stage": "manuscript_ready",
+    "items": [
+      {
+        "slug": "political-accountability-opinion",
+        "word_count": 1092
+      },
+      {
+        "slug": "private-equity-neighborhood-ownership",
+        "word_count": 1551
+      }
+    ]
   },
   "last_publisher_check": {
     "status": "no_valid_ready_article",
