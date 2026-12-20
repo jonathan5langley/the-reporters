@@ -542,7 +542,7 @@
     {
       "slug": "supreme-court-ethics-enforcement",
       "category": "Politics",
-      "stage": "sources_verified",
+      "stage": "manuscript_ready",
       "sources": [
         {
           "url": "https://www.supremecourt.gov/about/Code-of-Conduct-for-Justices_November_13_2023.pdf",
@@ -580,7 +580,19 @@
       "angle": "Compare ethics rules, disclosure and enforcement mechanisms, apply consistently across parties and institutions.",
       "added": "2026-12-18",
       "verified": "2026-12-20",
-      "next": "Draft from verified sources."
+      "next": "Verify optimized conceptual thumbnail.",
+      "title": "Who Reviews the Judges at the Top?",
+      "dek": "The Supreme Court adopted a formal ethics code in 2023. The harder institutional question is how Americans can know that those principles are being followed.",
+      "author": "Catherine Bennett",
+      "role": "Investigative Journalism Editor",
+      "series": "The Accountability Project",
+      "manuscript_verified": "2026-12-20",
+      "word_count": 1395,
+      "fact_check": {
+        "notes": "Court code adopted 2023; cited code and contemporaneous independent reporting establish contents, not any alleged personal violation. §455 applies to justices; §351/official circuit guidance exclude them from that separate complaints process. Recusal replacement and tie described with qualification; proposed reforms are analysis, not enacted requirements. Legal prose avoids personalized advice.",
+        "date": "2026-12-20",
+        "status": "verified"
+      }
     },
     {
       "slug": "generic-drug-shortage-economics",
@@ -595,7 +607,7 @@
     {
       "slug": "child-care-cost-workforce",
       "category": "U.S. News",
-      "stage": "sources_verified",
+      "stage": "manuscript_ready",
       "sources": [
         {
           "url": "https://info.childcareaware.org/price-and-supply-2025",
@@ -623,7 +635,19 @@
       "angle": "Child-care burden, household budgets and work; source Census, DOL and BLS.",
       "added": "2026-12-18",
       "verified": "2026-12-20",
-      "next": "Draft from verified sources."
+      "next": "Verify optimized conceptual thumbnail.",
+      "title": "The Bill That Arrives Before the Paycheck",
+      "dek": "Child care can consume a substantial part of what an American family earns. Yet the people providing that care are not necessarily sharing in its high price.",
+      "author": "Thomas Reed",
+      "role": "Data and Research Editor",
+      "series": "The Cost of Being American",
+      "manuscript_verified": "2026-12-20",
+      "word_count": 1569,
+      "fact_check": {
+        "notes": "$13,184/12=$1,098.67. Hypothetical $35,000−$13,184=$21,816 gross before taxes/expenses. 6×13,184=$79,104; 2×40×52×16.82=$69,971.20; remainder $9,132.80, rounded to nearest dollar. Report price uses 47-state three-method estimate; 2022 federal county data different units/date. 1% centers and 1.4% family homes counts not places. No extrapolated individual decisions.",
+        "date": "2026-12-20",
+        "status": "verified"
+      }
     },
     {
       "slug": "manufacturing-subsidy-accountability",
@@ -774,12 +798,17 @@
   },
   "last_preparation_check": {
     "date": "2026-12-20",
-    "stage": "sources_verified",
-    "slugs": [
-      "supreme-court-ethics-enforcement",
-      "child-care-cost-workforce"
-    ],
-    "note": "Prioritized distinct Politics and US News coverage; older presidential promises and geographic inequality remain queued for differentiated treatment."
+    "stage": "manuscript_ready",
+    "items": [
+      {
+        "slug": "supreme-court-ethics-enforcement",
+        "word_count": 1395
+      },
+      {
+        "slug": "child-care-cost-workforce",
+        "word_count": 1569
+      }
+    ]
   },
   "last_publisher_check": {
     "status": "no_valid_ready_article",
