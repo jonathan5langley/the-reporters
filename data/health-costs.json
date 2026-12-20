@@ -3,398 +3,398 @@
     {
       "year": 1960,
       "billions": 27.1,
-      "gdp_pct": 5.0,
-      "per_capita": 146.0
+      "gdp_pct": 5,
+      "per_capita": 146
     },
     {
       "year": 1961,
       "billions": 29.1,
       "gdp_pct": 5.2,
-      "per_capita": 154.0
+      "per_capita": 154
     },
     {
       "year": 1962,
       "billions": 31.8,
       "gdp_pct": 5.3,
-      "per_capita": 165.0
+      "per_capita": 165
     },
     {
       "year": 1963,
       "billions": 34.6,
       "gdp_pct": 5.4,
-      "per_capita": 178.0
+      "per_capita": 178
     },
     {
       "year": 1964,
       "billions": 38.2,
       "gdp_pct": 5.6,
-      "per_capita": 194.0
+      "per_capita": 194
     },
     {
       "year": 1965,
       "billions": 41.6,
       "gdp_pct": 5.6,
-      "per_capita": 208.0
+      "per_capita": 208
     },
     {
       "year": 1966,
       "billions": 45.8,
       "gdp_pct": 5.6,
-      "per_capita": 227.0
+      "per_capita": 227
     },
     {
       "year": 1967,
       "billions": 51.2,
-      "gdp_pct": 6.0,
-      "per_capita": 251.0
+      "gdp_pct": 6,
+      "per_capita": 251
     },
     {
       "year": 1968,
-      "billions": 58.0,
+      "billions": 58,
       "gdp_pct": 6.2,
-      "per_capita": 282.0
+      "per_capita": 282
     },
     {
       "year": 1969,
       "billions": 65.4,
       "gdp_pct": 6.4,
-      "per_capita": 315.0
+      "per_capita": 315
     },
     {
       "year": 1970,
       "billions": 74.1,
       "gdp_pct": 6.9,
-      "per_capita": 353.0
+      "per_capita": 353
     },
     {
       "year": 1971,
       "billions": 82.4,
       "gdp_pct": 7.1,
-      "per_capita": 387.0
+      "per_capita": 387
     },
     {
       "year": 1972,
       "billions": 92.4,
       "gdp_pct": 7.2,
-      "per_capita": 430.0
+      "per_capita": 430
     },
     {
       "year": 1973,
       "billions": 102.7,
       "gdp_pct": 7.2,
-      "per_capita": 474.0
+      "per_capita": 474
     },
     {
       "year": 1974,
       "billions": 116.3,
       "gdp_pct": 7.5,
-      "per_capita": 533.0
+      "per_capita": 533
     },
     {
       "year": 1975,
       "billions": 132.7,
       "gdp_pct": 7.9,
-      "per_capita": 603.0
+      "per_capita": 603
     },
     {
       "year": 1976,
-      "billions": 152.0,
+      "billions": 152,
       "gdp_pct": 8.1,
-      "per_capita": 685.0
+      "per_capita": 685
     },
     {
       "year": 1977,
       "billions": 172.6,
       "gdp_pct": 8.3,
-      "per_capita": 772.0
+      "per_capita": 772
     },
     {
       "year": 1978,
       "billions": 193.9,
       "gdp_pct": 8.2,
-      "per_capita": 859.0
+      "per_capita": 859
     },
     {
       "year": 1979,
       "billions": 219.7,
       "gdp_pct": 8.4,
-      "per_capita": 963.0
+      "per_capita": 963
     },
     {
       "year": 1980,
       "billions": 253.2,
       "gdp_pct": 8.9,
-      "per_capita": 1099.0
+      "per_capita": 1099
     },
     {
       "year": 1981,
       "billions": 293.6,
       "gdp_pct": 9.2,
-      "per_capita": 1262.0
+      "per_capita": 1262
     },
     {
       "year": 1982,
       "billions": 330.9,
       "gdp_pct": 9.9,
-      "per_capita": 1408.0
+      "per_capita": 1408
     },
     {
       "year": 1983,
       "billions": 364.8,
-      "gdp_pct": 10.0,
-      "per_capita": 1537.0
+      "gdp_pct": 10,
+      "per_capita": 1537
     },
     {
       "year": 1984,
       "billions": 401.9,
-      "gdp_pct": 10.0,
-      "per_capita": 1679.0
+      "gdp_pct": 10,
+      "per_capita": 1679
     },
     {
       "year": 1985,
       "billions": 439.9,
       "gdp_pct": 10.1,
-      "per_capita": 1822.0
+      "per_capita": 1822
     },
     {
       "year": 1986,
       "billions": 472.3,
       "gdp_pct": 10.3,
-      "per_capita": 1937.0
+      "per_capita": 1937
     },
     {
       "year": 1987,
       "billions": 514.5,
       "gdp_pct": 10.6,
-      "per_capita": 2090.0
+      "per_capita": 2090
     },
     {
       "year": 1988,
       "billions": 576.7,
-      "gdp_pct": 11.0,
-      "per_capita": 2321.0
+      "gdp_pct": 11,
+      "per_capita": 2321
     },
     {
       "year": 1989,
       "billions": 642.1,
       "gdp_pct": 11.4,
-      "per_capita": 2560.0
+      "per_capita": 2560
     },
     {
       "year": 1990,
       "billions": 718.7,
       "gdp_pct": 12.1,
-      "per_capita": 2835.0
+      "per_capita": 2835
     },
     {
       "year": 1991,
       "billions": 785.9,
       "gdp_pct": 12.8,
-      "per_capita": 3065.0
+      "per_capita": 3065
     },
     {
       "year": 1992,
       "billions": 852.2,
       "gdp_pct": 13.1,
-      "per_capita": 3284.0
+      "per_capita": 3284
     },
     {
       "year": 1993,
       "billions": 914.9,
       "gdp_pct": 13.3,
-      "per_capita": 3486.0
+      "per_capita": 3486
     },
     {
       "year": 1994,
       "billions": 965.6,
       "gdp_pct": 13.3,
-      "per_capita": 3641.0
+      "per_capita": 3641
     },
     {
       "year": 1995,
-      "billions": 1020.0,
+      "billions": 1020,
       "gdp_pct": 13.4,
-      "per_capita": 3807.0
+      "per_capita": 3807
     },
     {
       "year": 1996,
       "billions": 1073.1,
       "gdp_pct": 13.3,
-      "per_capita": 3966.0
+      "per_capita": 3966
     },
     {
       "year": 1997,
       "billions": 1132.4,
       "gdp_pct": 13.2,
-      "per_capita": 4141.0
+      "per_capita": 4141
     },
     {
       "year": 1998,
       "billions": 1197.8,
       "gdp_pct": 13.2,
-      "per_capita": 4335.0
+      "per_capita": 4335
     },
     {
       "year": 1999,
       "billions": 1272.5,
       "gdp_pct": 13.2,
-      "per_capita": 4559.0
+      "per_capita": 4559
     },
     {
       "year": 2000,
       "billions": 1365.2,
       "gdp_pct": 13.3,
-      "per_capita": 4842.0
+      "per_capita": 4842
     },
     {
       "year": 2001,
       "billions": 1482.5,
-      "gdp_pct": 14.0,
-      "per_capita": 5209.0
+      "gdp_pct": 14,
+      "per_capita": 5209
     },
     {
       "year": 2002,
       "billions": 1630.5,
       "gdp_pct": 14.9,
-      "per_capita": 5678.0
+      "per_capita": 5678
     },
     {
       "year": 2003,
-      "billions": 1770.0,
+      "billions": 1770,
       "gdp_pct": 15.4,
-      "per_capita": 6112.0
+      "per_capita": 6112
     },
     {
       "year": 2004,
       "billions": 1894.2,
       "gdp_pct": 15.5,
-      "per_capita": 6481.0
+      "per_capita": 6481
     },
     {
       "year": 2005,
       "billions": 2026.3,
       "gdp_pct": 15.5,
-      "per_capita": 6871.0
+      "per_capita": 6871
     },
     {
       "year": 2006,
       "billions": 2163.8,
       "gdp_pct": 15.7,
-      "per_capita": 7266.0
+      "per_capita": 7266
     },
     {
       "year": 2007,
       "billions": 2304.2,
       "gdp_pct": 15.9,
-      "per_capita": 7662.0
+      "per_capita": 7662
     },
     {
       "year": 2008,
-      "billions": 2401.0,
+      "billions": 2401,
       "gdp_pct": 16.3,
-      "per_capita": 7907.0
+      "per_capita": 7907
     },
     {
       "year": 2009,
       "billions": 2491.5,
       "gdp_pct": 17.2,
-      "per_capita": 8132.0
+      "per_capita": 8132
     },
     {
       "year": 2010,
       "billions": 2588.7,
       "gdp_pct": 17.2,
-      "per_capita": 8377.0
+      "per_capita": 8377
     },
     {
       "year": 2011,
       "billions": 2676.4,
       "gdp_pct": 17.2,
-      "per_capita": 8590.0
+      "per_capita": 8590
     },
     {
       "year": 2012,
       "billions": 2784.3,
       "gdp_pct": 17.1,
-      "per_capita": 8860.0
+      "per_capita": 8860
     },
     {
       "year": 2013,
       "billions": 2859.1,
       "gdp_pct": 16.9,
-      "per_capita": 9024.0
+      "per_capita": 9024
     },
     {
       "year": 2014,
       "billions": 3010.3,
       "gdp_pct": 17.1,
-      "per_capita": 9421.0
+      "per_capita": 9421
     },
     {
       "year": 2015,
       "billions": 3177.2,
       "gdp_pct": 17.4,
-      "per_capita": 9861.0
+      "per_capita": 9861
     },
     {
       "year": 2016,
-      "billions": 3324.0,
+      "billions": 3324,
       "gdp_pct": 17.7,
-      "per_capita": 10230.0
+      "per_capita": 10230
     },
     {
       "year": 2017,
       "billions": 3464.6,
       "gdp_pct": 17.7,
-      "per_capita": 10584.0
+      "per_capita": 10584
     },
     {
       "year": 2018,
       "billions": 3638.1,
       "gdp_pct": 17.6,
-      "per_capita": 11045.0
+      "per_capita": 11045
     },
     {
       "year": 2019,
-      "billions": 3806.0,
+      "billions": 3806,
       "gdp_pct": 17.7,
-      "per_capita": 11491.0
+      "per_capita": 11491
     },
     {
       "year": 2020,
       "billions": 4206.8,
       "gdp_pct": 19.7,
-      "per_capita": 12646.0
+      "per_capita": 12646
     },
     {
       "year": 2021,
       "billions": 4378.8,
       "gdp_pct": 18.4,
-      "per_capita": 13144.0
+      "per_capita": 13144
     },
     {
       "year": 2022,
       "billions": 4585.9,
       "gdp_pct": 17.6,
-      "per_capita": 13690.0
+      "per_capita": 13690
     },
     {
       "year": 2023,
       "billions": 4910.1,
       "gdp_pct": 17.6,
-      "per_capita": 14540.0
+      "per_capita": 14540
     },
     {
       "year": 2024,
       "billions": 5307.6,
       "gdp_pct": 18.1,
-      "per_capita": 15569.0
+      "per_capita": 15569
     },
     {
       "year": 2025,
       "billions": 5711.6,
       "gdp_pct": 18.5,
-      "per_capita": 16667.0
+      "per_capita": 16667
     }
   ],
   "premiums": [
@@ -816,14 +816,24 @@
         "last_success": "2026-12-20"
       }
     },
-    "model": {
-      "year": 2026,
-      "premium": 7471,
-      "care_per_person": 1266,
-      "persons": 4,
-      "source_checked": "2026-12-20",
-      "premium_source": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
-      "care_source": "https://www.milliman.com/en/insight/2026-milliman-medical-index"
+    "insured_family": {
+      "base": {
+        "year": 2024,
+        "premium": 6296,
+        "care": 3564,
+        "source": "https://www.healthsystemtracker.org/spending/how-much-do-people-with-employer-plans-spend-out-of-pocket-on-cost-sharing/",
+        "method": "KFF family benchmark; 2023 claims inflated to 2024 by KFF"
+      },
+      "projection": {
+        "year": 2026,
+        "premium": 7471,
+        "care_trend_base": 1142,
+        "care_trend_current": 1266,
+        "premium_source": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+        "trend_base_source": "https://www.milliman.com/en/insight/2024-milliman-medical-index",
+        "trend_current_source": "https://www.milliman.com/en/insight/2026-milliman-medical-index"
+      },
+      "source_checked": "2026-12-20"
     }
   }
 }
