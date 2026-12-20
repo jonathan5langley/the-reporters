@@ -1146,7 +1146,7 @@
     ]
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
+    "status": "already_published_this_hour",
     "hour": 15,
     "published_today": 3,
     "hours": [
@@ -1157,10 +1157,8 @@
       15,
       23
     ],
-    "reserve_ready": 6,
-    "slug": "private-equity-neighborhood-ownership",
-    "commit": "8dc61b42ef70afeeeb14167e6b297ffab9623a88",
-    "checked_at": "2026-12-20T21:02:55.136996+00:00",
+    "reserve_ready": 5,
+    "checked_at": "2026-12-20T21:54:46.185853+00:00",
     "local_date": "2026-12-20"
   },
   "last_image_check": {
