@@ -389,18 +389,66 @@
     {
       "slug": "political-accountability-opinion",
       "category": "Opinion",
-      "stage": "queued",
-      "sources": [],
+      "stage": "sources_verified",
+      "sources": [
+        {
+          "url": "https://www.gao.gov/products/gao-26-108932",
+          "date": "2026-05-12",
+          "claim": "October 2025 inventory: GAO simulation estimates $132–251 billion potential future financial benefit; over 1,800 new recommendations in FY2025; actual benefits depend on implementation/timing. Not annual guaranteed savings."
+        },
+        {
+          "url": "https://www.gao.gov/about/what-gao-does/recommendations",
+          "date": "accessed 2026-12-20",
+          "claim": "GAO public searchable database distinguishes closed-implemented from closed-not implemented."
+        },
+        {
+          "url": "https://www.gao.gov/products/gao-26-108996",
+          "date": "2026-07-06",
+          "claim": "GSA had eight priority recommendations in May 2025, implemented two, priority removed from one, six additional priorities identified June 2026, total 11."
+        },
+        {
+          "url": "https://www.pogo.org/analyses/disclosing-oversight-recommendations-how-are-agencies-doing",
+          "date": "2022",
+          "claim": "Independent review of FY2020–22 budget documents from 19 major agencies found four met all three disclosure criteria by FY2022. Analysis of 2019 GAO-IG Act distinguishes reporting and mandatory implementation; historical finding only, not current compliance assessment."
+        }
+      ],
       "draft_path": "drafts/political-accountability-opinion.html",
-      "completed_commits": []
+      "completed_commits": [],
+      "verified": "2026-12-20",
+      "next": "Write fully linked manuscript from verified source ledger.",
+      "angle": "Follow-through on audit recommendations, not campaign promises; conditional estimated benefits, independent closure verification."
     },
     {
       "slug": "private-equity-neighborhood-ownership",
       "category": "Business",
-      "stage": "queued",
-      "sources": [],
+      "stage": "sources_verified",
+      "sources": [
+        {
+          "url": "https://www.gao.gov/products/gao-26-108675",
+          "date": "2026-03-24",
+          "claim": "Six nonrepresentative metropolitan areas 2018–24, defines institutions ≥5,000 homes across ≥5 metros. 2024 rental shares Seattle 4%, Jacksonville 22%; all single-family homes less than 1% Cincinnati/Seattle up to 3%; Nashville 35% acquired from owner-occupants, 15% new construction; sales never above 8% of holdings per year/market."
+        },
+        {
+          "url": "https://www.gao.gov/products/gao-24-106643",
+          "date": "2024-05-22",
+          "claim": "74-study review: bulk foreclosures and capital advantages in early 2010s; evidence of effect on prices, rents, tenants and homeownership is mixed or uncertain."
+        },
+        {
+          "url": "https://www.urban.org/urban-wire/will-regulating-large-institutional-investors-actually-make-housing-more-affordable",
+          "date": "2026-02",
+          "claim": "Urban analysis defines institutions differently, ≥1,000 homes in ≥3 markets; cites 3% of single-family rentals nationally, under 0.5% of all single-family stock, with local concentration; notes confounding and differing repair/new construction models. Numbers not directly comparable to six-metro study."
+        },
+        {
+          "url": "https://www.urban.org/research/publication/institutional-owners-single-family-rental-properties",
+          "date": "2023-08-22",
+          "claim": "Policy review finds concentration in Sun Belt and within metro neighborhoods, possible higher eviction filings, mixed supply evidence and data gaps; not a universal causal finding."
+        }
+      ],
       "draft_path": "drafts/private-equity-neighborhood-ownership.html",
-      "completed_commits": []
+      "completed_commits": [],
+      "verified": "2026-12-20",
+      "next": "Write fully linked manuscript from verified source ledger.",
+      "angle": "Local market concentration and different ownership denominators; distinguish institutional landlords from private equity and build-to-rent from acquisition."
     },
     {
       "slug": "presidential-promises-actions",
@@ -606,10 +654,13 @@
     "queued_subjects": 10
   },
   "last_preparation_check": {
-    "date": "2026-12-19",
-    "slug": "maternal-mortality-international",
-    "stage": "manuscript_ready",
-    "word_count": 1700
+    "date": "2026-12-20",
+    "stage": "sources_verified",
+    "slugs": [
+      "political-accountability-opinion",
+      "private-equity-neighborhood-ownership"
+    ],
+    "notes": "Verified GAO and independent policy research; manuscript drafting follows."
   },
   "last_publisher_check": {
     "status": "no_valid_ready_article",
