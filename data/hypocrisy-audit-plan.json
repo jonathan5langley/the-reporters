@@ -446,6 +446,75 @@
         "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00230.htm"
       ],
       "note": "Verified Supporting child tax relief vs. Senate procedural vote. The 2024 compromise included business incentives and differed from his earlier proposal; the vote supports the general commitment to family tax relief, not an identical plan."
+    },
+    {
+      "subject": "C001035",
+      "area": "Healthcare",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.shaheen.senate.gov/news/press/new-diabetes-caucus-co-chairs-shaheen-and-collins-release-bipartisan-legislation-to-lower-insulin-costs_",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00314.htm"
+      ],
+      "note": "Insulin affordability commitment vs. private-plan insulin cap vote; The proposed reconciliation provision was not identical to the senators' separate INSULIN Act. The private-insurance cap was removed after the procedural vote; the Medicare cap remained."
+    },
+    {
+      "subject": "S001181",
+      "area": "Healthcare",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.shaheen.senate.gov/news/press/new-diabetes-caucus-co-chairs-shaheen-and-collins-release-bipartisan-legislation-to-lower-insulin-costs_",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00314.htm"
+      ],
+      "note": "Insulin affordability commitment vs. private-plan insulin cap vote; The proposed reconciliation provision was not identical to the senators' separate INSULIN Act. The private-insurance cap was removed after the procedural vote; the Medicare cap remained."
+    },
+    {
+      "subject": "K000393",
+      "area": "Climate & environment",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.epw.senate.gov/public/index.cfm/2020/12/senators-announce-historic-bipartisan-agreement-on-environmental-innovation-legislation",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00343.htm"
+      ],
+      "note": "Domestic HFC phasedown commitment vs. international Kigali vote; The international amendment and the domestic legislation differ in legal scope; the vote supports comparable HFC reductions."
+    },
+    {
+      "subject": "W000802",
+      "area": "Climate & environment",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.epw.senate.gov/public/index.cfm/2020/12/senators-announce-historic-bipartisan-agreement-on-environmental-innovation-legislation",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00343.htm",
+        "https://www.whitehouse.senate.gov/news/release/whitehouse-cheers-bipartisan-passage-of-kigali-amendment-to-phase-out-use-of-potent-hfcs-driving-climate-change/"
+      ],
+      "note": "Domestic HFC phasedown commitment vs. international Kigali vote; The international amendment and the domestic legislation differ in legal scope; the vote supports comparable HFC reductions."
+    },
+    {
+      "subject": "B001261",
+      "area": "Climate & environment",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.epw.senate.gov/public/index.cfm/2020/12/senators-announce-historic-bipartisan-agreement-on-environmental-innovation-legislation",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00343.htm",
+        "https://www.barrasso.senate.gov/newsroom-news-releases-barrasso-kigali-amendment-gives-china-a-handout-paid-for-by-american-taxpayers/"
+      ],
+      "note": "Domestic HFC phasedown commitment vs. international Kigali vote; He explained that domestic law already addressed HFCs and objected to treaty obligations and China's treatment. His negative vote is therefore not proof of rejecting HFC reduction."
+    },
+    {
+      "subject": "W000802",
+      "area": "Transparency",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.rules.senate.gov/hearings/the-disclose-act",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00346.htm",
+        "https://www.govinfo.gov/content/pkg/CHRG-117shrg48251/pdf/CHRG-117shrg48251.pdf#page=40"
+      ],
+      "note": "Campaign spending transparency pledge vs. DISCLOSE Act vote; The July hearing concerned S. 443; the September vote was on the updated S. 4822 disclosure bill. This was a procedural effort to advance the policy, not enactment or proof of any donor's influence."
     }
   ],
   "screening_record_schema": {
