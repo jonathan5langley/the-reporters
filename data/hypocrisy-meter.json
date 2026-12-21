@@ -1,0 +1,311 @@
+{
+  "schema": 1,
+  "checked": "2026-12-20",
+  "executive": {
+    "checked": "2026-12-20",
+    "sources": [
+      "https://www.whitehouse.gov/administration/",
+      "https://www.whitehouse.gov/administration/cabinet/"
+    ],
+    "members": [
+      {
+        "id": "exec-donald-trump",
+        "name": "Donald Trump",
+        "role": "President",
+        "party": "Republican",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-jd-vance",
+        "name": "JD Vance",
+        "role": "Vice President",
+        "party": "Republican",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-scott-bessent",
+        "name": "Scott Bessent",
+        "role": "Treasury",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-todd-blanche",
+        "name": "Todd Blanche",
+        "role": "Attorney General",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-doug-burgum",
+        "name": "Doug Burgum",
+        "role": "Interior",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-jay-clayton",
+        "name": "Jay Clayton",
+        "role": "National Intelligence",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-doug-collins",
+        "name": "Doug Collins",
+        "role": "Veterans Affairs",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-sean-duffy",
+        "name": "Sean Duffy",
+        "role": "Transportation",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-jamieson-greer",
+        "name": "Jamieson Greer",
+        "role": "U.S. Trade Representative",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-pete-hegseth",
+        "name": "Pete Hegseth",
+        "role": "Defense",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-robert-kennedy",
+        "name": "Robert F. Kennedy Jr.",
+        "role": "Health and Human Services",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-kelly-loeffler",
+        "name": "Kelly Loeffler",
+        "role": "Small Business Administration",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-howard-lutnick",
+        "name": "Howard Lutnick",
+        "role": "Commerce",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-linda-mcmahon",
+        "name": "Linda McMahon",
+        "role": "Education",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-markwayne-mullin",
+        "name": "Markwayne Mullin",
+        "role": "Homeland Security",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-john-ratcliffe",
+        "name": "John Ratcliffe",
+        "role": "Central Intelligence Agency",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-brooke-rollins",
+        "name": "Brooke Rollins",
+        "role": "Agriculture",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-marco-rubio",
+        "name": "Marco Rubio",
+        "role": "State",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-keith-sonderling",
+        "name": "Keith Sonderling",
+        "role": "Labor",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-scott-turner",
+        "name": "Scott Turner",
+        "role": "Housing and Urban Development",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-russ-vought",
+        "name": "Russ Vought",
+        "role": "Office of Management and Budget",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-chris-wright",
+        "name": "Chris Wright",
+        "role": "Energy",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      },
+      {
+        "id": "exec-lee-zeldin",
+        "name": "Lee Zeldin",
+        "role": "Environmental Protection Agency",
+        "party": "Executive administration",
+        "chamber": "Executive"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "trump-medicaid",
+      "subject": "exec-donald-trump",
+      "topic": "Healthcare",
+      "title": "Protecting Medicaid vs. signing reconciliation",
+      "positionDate": "2025-02-26",
+      "position": "Trump said Medicaid would not be touched apart from addressing fraud and waste.",
+      "recordDate": "2025-07-04",
+      "record": "Signed P.L. 119-21. CBO estimates its Medicaid chapter will increase the number of uninsured by 7.5 million in 2034.",
+      "context": "The administration describes the changes as anti-fraud measures and eligibility reforms. The CBO figure is a projection, not a count of people already losing coverage; the law contains other priorities.",
+      "score": 8,
+      "reason": "A broad assurance of protection conflicts materially with enacted changes projected to reduce coverage. The stated rationale and delayed implementation are relevant context.",
+      "sources": [
+        [
+          "AP reporting of Medicaid statement",
+          "https://apnews.com/article/4a13fc3528d7bf20ea52db4a5551c8bf"
+        ],
+        [
+          "White House signing statement",
+          "https://www.whitehouse.gov/releases/2025/07/president-trumps-one-big-beautiful-bill-is-now-the-law/"
+        ],
+        [
+          "CBO Medicaid estimate",
+          "https://www.cbo.gov/publication/61837"
+        ]
+      ]
+    },
+    {
+      "id": "hawley-medicaid",
+      "subject": "H001089",
+      "topic": "Healthcare",
+      "title": "Protecting working families’ insurance vs. reconciliation vote",
+      "positionDate": "2025-07-01",
+      "position": "Hawley said Republicans should not cut working people's health insurance and promised to pursue reversal of future Medicaid reductions.",
+      "recordDate": "2025-07-01",
+      "record": "Voted for H.R. 1 as amended. The enacted Medicaid chapter is projected by CBO to increase the uninsured population by 7.5 million in 2034.",
+      "context": "He negotiated rural hospital funding and compensation for radiation exposure and introduced a bill on July 15 to reverse future hospital funding cuts. That is meaningful mitigation; a package vote is not endorsement of every provision.",
+      "score": 6,
+      "reason": "The vote creates substantial tension with the coverage commitment, although his negotiated protections and subsequent bill reduce the contradiction.",
+      "sources": [
+        [
+          "Hawley statement",
+          "https://www.hawley.senate.gov/hawley-passes-reca-secures-new-medicaid-funding-in-senate-reconciliation-bill/"
+        ],
+        [
+          "Senate roll call",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.htm"
+        ],
+        [
+          "CBO Medicaid estimate",
+          "https://www.cbo.gov/publication/61837"
+        ],
+        [
+          "Hawley follow-up bill",
+          "https://www.hawley.senate.gov/hawley-introduces-legislation-to-prevent-future-medicaid-cuts-invest-in-rural-hospitals/"
+        ]
+      ]
+    },
+    {
+      "id": "schumer-tariffs",
+      "subject": "S000148",
+      "topic": "Economy & trade",
+      "title": "Support for China tariffs vs. opposition to broad tariffs",
+      "positionDate": "2018-06-15",
+      "position": "Schumer welcomed targeted tariffs on Chinese imports, citing intellectual property and market access concerns.",
+      "recordDate": "2026-01-12",
+      "record": "Opposed Trump’s broader tariff policy, arguing it raised costs and exceeded presidential trade authority.",
+      "context": "Targeted China measures and broad tariffs imposed under contested executive authority are not the same policy. A change in scope is not by itself a contradiction.",
+      "score": 1,
+      "reason": "Limited apparent tension; the differing scope and legal rationale substantially reconcile the positions.",
+      "sources": [
+        [
+          "2018 Senate Democratic statement",
+          "https://www.democrats.senate.gov/newsroom/press-releases/schumer-statement-on-new-tariffs-on-chinese-imports"
+        ],
+        [
+          "2026 Senate floor remarks",
+          "https://www.democrats.senate.gov/news/press-releases/leader-schumer-floor-remarks-on-donald-trumps-chaotic-unconstitutional-tariffs"
+        ]
+      ]
+    },
+    {
+      "id": "dem-medicaid",
+      "subject": "party-democrat",
+      "topic": "Healthcare",
+      "title": "Medicaid access commitment vs. Senate voting record",
+      "positionDate": "2024-08-19",
+      "position": "The Democratic platform supported broader Medicaid-like coverage and easier enrollment for children.",
+      "recordDate": "2025-07-01",
+      "record": "Senate Democrats voted against H.R. 1 as amended; CBO subsequently projected significant coverage losses from the enacted Medicaid chapter.",
+      "context": "This is one vote on a multi-issue package, not an evaluation of every Democratic healthcare policy.",
+      "score": 0,
+      "reason": "The recorded votes align with this stated coverage commitment.",
+      "sources": [
+        [
+          "Democratic Party platform",
+          "https://democrats.org/wp-content/uploads/2025/07/2024-Democratic-Party-Platform.pdf"
+        ],
+        [
+          "Senate roll call",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.htm"
+        ],
+        [
+          "CBO Medicaid estimate",
+          "https://www.cbo.gov/publication/61837"
+        ]
+      ]
+    },
+    {
+      "id": "gop-medicaid",
+      "subject": "party-republican",
+      "topic": "Healthcare",
+      "title": "Republican leadership’s Medicaid assurance vs. Senate voting record",
+      "positionDate": "2025-02-26",
+      "position": "The Republican president said Medicaid would be protected except for fraud and waste; Speaker Mike Johnson emphasized fraud, waste and abuse.",
+      "recordDate": "2025-07-01",
+      "record": "Republican senators supplied all 50 votes in favor of H.R. 1 as amended; three Republican senators voted against. The vice president broke the tie. CBO projects 7.5 million more uninsured in 2034 from the enacted Medicaid chapter.",
+      "context": "This measures a specific leadership assurance against a specific legislative vote, not every Republican member. The law includes rural hospital funds and other provisions; coverage effects are projected, not yet observed.",
+      "score": 7,
+      "reason": "There is a substantial conflict between the leadership assurance and the projected impact of the legislation backed by most Republican senators.",
+      "sources": [
+        [
+          "AP reporting of leadership statements",
+          "https://apnews.com/article/4a13fc3528d7bf20ea52db4a5551c8bf"
+        ],
+        [
+          "Senate roll call",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.htm"
+        ],
+        [
+          "CBO estimate",
+          "https://www.cbo.gov/publication/61837"
+        ]
+      ]
+    }
+  ]
+}
