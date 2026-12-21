@@ -1162,6 +1162,18 @@
       ],
       "timezone": "America/Chicago",
       "published_count_observed": 4
+    },
+    "2026-12-21": {
+      "hours": [
+        7,
+        9,
+        11,
+        14,
+        18,
+        20
+      ],
+      "timezone": "America/Chicago",
+      "published_count_observed": 0
     }
   },
   "last_check": {
@@ -1256,7 +1268,7 @@
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
     "reserve_ready_count": 4,
-    "reserve_verified_as_of": "2026-12-20",
+    "reserve_verified_as_of": "2026-12-21",
     "queued_subjects": 13
   },
   "last_preparation_check": {
@@ -1278,22 +1290,20 @@
     ]
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 23,
-    "published_today": 4,
+    "status": "nonselected_hour",
+    "hour": 0,
+    "published_today": 0,
     "hours": [
       7,
       9,
       11,
-      13,
-      15,
-      23
+      14,
+      18,
+      20
     ],
-    "reserve_ready": 5,
-    "slug": "supreme-court-ethics-enforcement",
-    "commit": "42cb8e859eac158e5bb7c5310d71e89f001aa2a6",
-    "checked_at": "2026-12-21T05:08:33.091880+00:00",
-    "local_date": "2026-12-20"
+    "reserve_ready": 4,
+    "checked_at": "2026-12-21T06:07:05.539514+00:00",
+    "local_date": "2026-12-21"
   },
   "last_image_check": {
     "date": "2026-12-20",
