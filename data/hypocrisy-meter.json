@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "executive": {
     "checked": "2026-12-20",
     "sources": [
@@ -8620,6 +8620,1703 @@
         [
           "April interview",
           "https://www.youtube.com/watch?v=oRXrdI4dIw0"
+        ]
+      ]
+    },
+    {
+      "id": "H000601-genius",
+      "subject": "H000601",
+      "topic": "Financial regulation & cryptocurrency",
+      "title": "Stablecoin rules vs. Senate passage",
+      "positionDate": "2025-02-05",
+      "position": "Joined bipartisan introduction of the GENIUS Act to regulate payment stablecoins.",
+      "recordDate": "2025-06-17",
+      "record": "The Senate passed S.1582 as amended, led by the named sponsors and champions.",
+      "context": "This measures the named legislative commitment and its follow-through, not whether the policy achieved its intended outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.gillibrand.senate.gov/news/press/release/gillibrand-bipartisan-group-of-senators-introduce-legislation-to-establish-stablecoin-regulatory-framework/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.banking.senate.gov/newsroom/majority/scott-champions-historic-senate-passage-of-genius-act/"
+        ],
+        [
+          "Additional evidence",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00318.htm"
+        ]
+      ]
+    },
+    {
+      "id": "S001184-genius",
+      "subject": "S001184",
+      "topic": "Financial regulation & cryptocurrency",
+      "title": "Stablecoin rules vs. Senate passage",
+      "positionDate": "2025-02-05",
+      "position": "Joined bipartisan introduction of the GENIUS Act to regulate payment stablecoins.",
+      "recordDate": "2025-06-17",
+      "record": "The Senate passed S.1582 as amended, led by the named sponsors and champions.",
+      "context": "This measures the named legislative commitment and its follow-through, not whether the policy achieved its intended outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.gillibrand.senate.gov/news/press/release/gillibrand-bipartisan-group-of-senators-introduce-legislation-to-establish-stablecoin-regulatory-framework/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.banking.senate.gov/newsroom/majority/scott-champions-historic-senate-passage-of-genius-act/"
+        ],
+        [
+          "Additional evidence",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00318.htm"
+        ]
+      ]
+    },
+    {
+      "id": "C001098-take-it-down",
+      "subject": "C001098",
+      "topic": "Online privacy & AI abuse",
+      "title": "Protecting victims of nonconsensual imagery",
+      "positionDate": "2025-01-16",
+      "position": "Reintroduced bipartisan legislation targeting nonconsensual intimate images, including AI-generated images.",
+      "recordDate": "2025-05-19",
+      "record": "The two sponsors announced their legislation was signed into law.",
+      "context": "This measures the named legislative commitment and its follow-through, not whether the policy achieved its intended outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.commerce.senate.gov/press/rep/release/sens-cruz-klobuchar-reps-salazar-dean-continue-fight-to-pass-take-it-down-act-2025-1/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.klobuchar.senate.gov/public/index.cfm/news-releases?ID=AA0201AD-B3D4-4D0F-BA2D-2C5A85700371"
+        ]
+      ]
+    },
+    {
+      "id": "K000367-take-it-down",
+      "subject": "K000367",
+      "topic": "Online privacy & AI abuse",
+      "title": "Protecting victims of nonconsensual imagery",
+      "positionDate": "2025-01-16",
+      "position": "Reintroduced bipartisan legislation targeting nonconsensual intimate images, including AI-generated images.",
+      "recordDate": "2025-05-19",
+      "record": "The two sponsors announced their legislation was signed into law.",
+      "context": "This measures the named legislative commitment and its follow-through, not whether the policy achieved its intended outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.commerce.senate.gov/press/rep/release/sens-cruz-klobuchar-reps-salazar-dean-continue-fight-to-pass-take-it-down-act-2025-1/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.klobuchar.senate.gov/public/index.cfm/news-releases?ID=AA0201AD-B3D4-4D0F-BA2D-2C5A85700371"
+        ]
+      ]
+    },
+    {
+      "id": "H001046-halt",
+      "subject": "H001046",
+      "topic": "Drug policy & addiction",
+      "title": "Permanent regulation of fentanyl-related substances",
+      "positionDate": "2025-01-30",
+      "position": "Introduced the HALT Fentanyl Act to make classification of fentanyl-related substances permanent.",
+      "recordDate": "2025-03-14",
+      "record": "Voted Yea on S.331 as amended, roll call 127.",
+      "context": "The later recorded vote concerns the specific negotiated measure, not all policies on this issue.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-cassidy-grassley-introduce-bipartisan-halt-all-lethal-trafficking-of-fentanyl-act"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00127.htm"
+        ]
+      ]
+    },
+    {
+      "id": "C001075-halt",
+      "subject": "C001075",
+      "topic": "Drug policy & addiction",
+      "title": "Permanent regulation of fentanyl-related substances",
+      "positionDate": "2025-01-30",
+      "position": "Introduced the HALT Fentanyl Act to make classification of fentanyl-related substances permanent.",
+      "recordDate": "2025-03-14",
+      "record": "Voted Yea on S.331 as amended, roll call 127.",
+      "context": "The later recorded vote concerns the specific negotiated measure, not all policies on this issue.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-cassidy-grassley-introduce-bipartisan-halt-all-lethal-trafficking-of-fentanyl-act"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00127.htm"
+        ]
+      ]
+    },
+    {
+      "id": "M000934-dole",
+      "subject": "M000934",
+      "topic": "Veterans’ benefits",
+      "title": "Expanding veterans’ home-based care",
+      "positionDate": "2023-02-01",
+      "position": "Introduced the Elizabeth Dole Home Care Act to expand veterans’ in-home care.",
+      "recordDate": "2025-01-02",
+      "record": "The larger Elizabeth Dole veterans healthcare and benefits legislation they helped lead was signed into law.",
+      "context": "This measures the named legislative commitment and its follow-through, not whether the policy achieved its intended outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.veterans.senate.gov/2023/2/sens-moran-tester-hassan-introduce-elizabeth-dole-home-care-act"
+        ],
+        [
+          "Subsequent record",
+          "https://www.hassan.senate.gov/news/press-releases/signed-into-law-senator-hassan-and-colleagues-bipartisan-legislation-to-strengthen-veterans-health-care-and-benefits"
+        ]
+      ]
+    },
+    {
+      "id": "R000122-ss-fairness",
+      "subject": "R000122",
+      "topic": "Social Security & retirement",
+      "title": "Restoring public workers’ Social Security benefits",
+      "positionDate": "2024-12-21",
+      "position": "His office documented his prior original cosponsorship of the Senate bill repealing two provisions reducing certain public workers’ benefits.",
+      "recordDate": "2024-12-21",
+      "record": "Voted Yea on H.R.82, roll call 338.",
+      "context": "The statement was published on passage day and documents earlier sponsorship. This does not measure the bill’s fiscal effects.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.reed.senate.gov/news/releases/reed-backed-bill-to-protect-social-security-benefits-for-public-workers-approved-by-senate"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00338.htm"
+        ]
+      ]
+    },
+    {
+      "id": "W000817-road",
+      "subject": "W000817",
+      "topic": "Housing affordability",
+      "title": "Increasing housing supply and affordability",
+      "positionDate": "2025-07-29",
+      "position": "Led the bipartisan ROAD housing package to expand housing supply and affordability.",
+      "recordDate": "2026-03-12",
+      "record": "Voted Yea on Senate-amended H.R.6644, roll call 53.",
+      "context": "The later recorded vote concerns the specific negotiated measure, not all policies on this issue.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-bipartisan-housing-package-advancing-unanimously-out-of-banking-committee"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00053.htm"
+        ]
+      ]
+    },
+    {
+      "id": "S001184-road",
+      "subject": "S001184",
+      "topic": "Housing affordability",
+      "title": "Increasing housing supply and affordability",
+      "positionDate": "2025-07-29",
+      "position": "Led the bipartisan ROAD housing package to expand housing supply and affordability.",
+      "recordDate": "2026-03-12",
+      "record": "Voted Yea on Senate-amended H.R.6644, roll call 53.",
+      "context": "The later recorded vote concerns the specific negotiated measure, not all policies on this issue.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-bipartisan-housing-package-advancing-unanimously-out-of-banking-committee"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00053.htm"
+        ]
+      ]
+    },
+    {
+      "id": "G000574-laken",
+      "subject": "G000574",
+      "topic": "Immigration & border security",
+      "title": "Supporting the Laken Riley Act",
+      "positionDate": "2025-01-08",
+      "position": "Announced cosponsorship of legislation requiring detention for specified charges.",
+      "recordDate": "2025-01-20",
+      "record": "The official Senate daily record identifies him among Democrats supporting final passage.",
+      "context": "The bill concerns specified detention requirements, not necessarily convictions; it does not measure wider immigration policy.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.gallego.senate.gov/news/press-releases/senator-gallego-cosponsors-laken-riley-act/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.dailypress.senate.gov/monday-january-20-2025/"
+        ]
+      ]
+    },
+    {
+      "id": "B001305-laken",
+      "subject": "B001305",
+      "topic": "Immigration & border security",
+      "title": "Supporting the Laken Riley Act",
+      "positionDate": "2025-01-07",
+      "position": "Joined reintroduction of the Laken Riley Act, proposing detention requirements for specified charges.",
+      "recordDate": "2025-01-20",
+      "record": "Their bill passed 64–35; the Senate daily record names Fetterman among affirmative Democratic votes.",
+      "context": "This assesses the policy sponsorship, not broader immigration or detention outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.britt.senate.gov/news/press-releases/u-s-senators-katie-britt-ted-budd-john-thune-john-fetterman-colleagues-introduce-laken-riley-act-in-119th-congress/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.dailypress.senate.gov/monday-january-20-2025/"
+        ]
+      ]
+    },
+    {
+      "id": "F000479-laken",
+      "subject": "F000479",
+      "topic": "Immigration & border security",
+      "title": "Supporting the Laken Riley Act",
+      "positionDate": "2025-01-07",
+      "position": "Joined reintroduction of the Laken Riley Act, proposing detention requirements for specified charges.",
+      "recordDate": "2025-01-20",
+      "record": "Their bill passed 64–35; the Senate daily record names Fetterman among affirmative Democratic votes.",
+      "context": "This assesses the policy sponsorship, not broader immigration or detention outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.britt.senate.gov/news/press-releases/u-s-senators-katie-britt-ted-budd-john-thune-john-fetterman-colleagues-introduce-laken-riley-act-in-119th-congress/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.dailypress.senate.gov/monday-january-20-2025/"
+        ]
+      ]
+    },
+    {
+      "id": "C001098-no-tips",
+      "subject": "C001098",
+      "topic": "Taxation of workers",
+      "title": "Exempting eligible tips from federal income tax",
+      "positionDate": "2025-01-16",
+      "position": "Joined bipartisan introduction of the No Tax on Tips Act.",
+      "recordDate": "2025-05-20",
+      "record": "The pair went to the floor to secure Senate passage, according to Cruz’s office.",
+      "context": "Later enacted reconciliation provisions were a limited deduction with eligibility and expiration rules, not elimination of all taxes on tips.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.cruz.senate.gov/newsroom/press-releases/sen-cruz-introduces-bipartisan-bicameral-no-tax-on-tips-act"
+        ],
+        [
+          "Subsequent record",
+          "https://www.cruz.senate.gov/newsroom/press-releases/sen-cruzs-no-tax-on-tips-legislation-passes-senate"
+        ]
+      ]
+    },
+    {
+      "id": "R000608-no-tips",
+      "subject": "R000608",
+      "topic": "Taxation of workers",
+      "title": "Exempting eligible tips from federal income tax",
+      "positionDate": "2025-01-16",
+      "position": "Joined bipartisan introduction of the No Tax on Tips Act.",
+      "recordDate": "2025-05-20",
+      "record": "The pair went to the floor to secure Senate passage, according to Cruz’s office.",
+      "context": "Later enacted reconciliation provisions were a limited deduction with eligibility and expiration rules, not elimination of all taxes on tips.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.cruz.senate.gov/newsroom/press-releases/sen-cruz-introduces-bipartisan-bicameral-no-tax-on-tips-act"
+        ],
+        [
+          "Subsequent record",
+          "https://www.cruz.senate.gov/newsroom/press-releases/sen-cruzs-no-tax-on-tips-legislation-passes-senate"
+        ]
+      ]
+    },
+    {
+      "id": "C001047-rural-broadband",
+      "subject": "C001047",
+      "topic": "Rural broadband",
+      "title": "Vetting rural broadband funding applicants",
+      "positionDate": "2025-01-15",
+      "position": "Introduced legislation improving vetting of providers seeking universal-service funding.",
+      "recordDate": "2026-05-11",
+      "record": "Their Rural Broadband Protection Act was signed into law.",
+      "context": "This measures the named legislative commitment and its follow-through, not whether the policy achieved its intended outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.capito.senate.gov/news/press-releases/capito-klobuchar-curtis-introduce-rural-broadband-protection-act"
+        ],
+        [
+          "Subsequent record",
+          "https://www.capito.senate.gov/news/press-releases/icymi-rural-broadband-protection-act-signed-into-law"
+        ]
+      ]
+    },
+    {
+      "id": "K000367-rural-broadband",
+      "subject": "K000367",
+      "topic": "Rural broadband",
+      "title": "Vetting rural broadband funding applicants",
+      "positionDate": "2025-01-15",
+      "position": "Introduced legislation improving vetting of providers seeking universal-service funding.",
+      "recordDate": "2026-05-11",
+      "record": "Their Rural Broadband Protection Act was signed into law.",
+      "context": "This measures the named legislative commitment and its follow-through, not whether the policy achieved its intended outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.capito.senate.gov/news/press-releases/capito-klobuchar-curtis-introduce-rural-broadband-protection-act"
+        ],
+        [
+          "Subsequent record",
+          "https://www.capito.senate.gov/news/press-releases/icymi-rural-broadband-protection-act-signed-into-law"
+        ]
+      ]
+    },
+    {
+      "id": "C001098-rotor",
+      "subject": "C001098",
+      "topic": "Aviation safety",
+      "title": "Advancing aircraft safety reforms",
+      "positionDate": "2025-12-11",
+      "position": "Filed joint amendment and advocated inclusion of the ROTOR Act.",
+      "recordDate": "2026-12-16",
+      "record": "Their bipartisan legislation cleared both chambers and headed to the president.",
+      "context": "Congressional passage is a legislative milestone, not a claim of implementation or an individual roll-call vote when passed by consent.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.commerce.senate.gov/press/rep/release/sens-cruz-and-cantwell-file-amendment-to-strike-section-373-from-ndaa/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.commerce.senate.gov/press/dem/release/rotor-act-heads-to-presidents-desk/"
+        ]
+      ]
+    },
+    {
+      "id": "C000127-rotor",
+      "subject": "C000127",
+      "topic": "Aviation safety",
+      "title": "Advancing aircraft safety reforms",
+      "positionDate": "2025-12-11",
+      "position": "Filed joint amendment and advocated inclusion of the ROTOR Act.",
+      "recordDate": "2026-12-16",
+      "record": "Their bipartisan legislation cleared both chambers and headed to the president.",
+      "context": "Congressional passage is a legislative milestone, not a claim of implementation or an individual roll-call vote when passed by consent.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.commerce.senate.gov/press/rep/release/sens-cruz-and-cantwell-file-amendment-to-strike-section-373-from-ndaa/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.commerce.senate.gov/press/dem/release/rotor-act-heads-to-presidents-desk/"
+        ]
+      ]
+    },
+    {
+      "id": "B001236-farm-bill",
+      "subject": "B001236",
+      "topic": "Agriculture & farm policy",
+      "title": "Bipartisan farm bill support",
+      "positionDate": "2026-12-18",
+      "position": "The Agriculture Committee chair and ranking member publicly supported the negotiated bill, documenting earlier collaboration.",
+      "recordDate": "2026-12-18",
+      "record": "Both voted Yea on H.R.11270, roll call 317.",
+      "context": "The statement was published following the vote. This does not assess every provision or farm incomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.agriculture.senate.gov/newsroom/rep/press/release/boozman-klobuchar-applaud-senate-passage-of-the-farm-bill"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm"
+        ]
+      ]
+    },
+    {
+      "id": "K000367-farm-bill",
+      "subject": "K000367",
+      "topic": "Agriculture & farm policy",
+      "title": "Bipartisan farm bill support",
+      "positionDate": "2026-12-18",
+      "position": "The Agriculture Committee chair and ranking member publicly supported the negotiated bill, documenting earlier collaboration.",
+      "recordDate": "2026-12-18",
+      "record": "Both voted Yea on H.R.11270, roll call 317.",
+      "context": "The statement was published following the vote. This does not assess every provision or farm incomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.agriculture.senate.gov/newsroom/rep/press/release/boozman-klobuchar-applaud-senate-passage-of-the-farm-bill"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm"
+        ]
+      ]
+    },
+    {
+      "id": "C001056-satellite-cyber",
+      "subject": "C001056",
+      "topic": "Cybersecurity",
+      "title": "Strengthening commercial satellite cybersecurity",
+      "positionDate": "2025-12-10",
+      "position": "Reintroduced legislation to help satellite operators defend against cyber threats.",
+      "recordDate": "2026-10-01",
+      "record": "Their bipartisan measure passed the Senate.",
+      "context": "Congressional passage is a legislative milestone, not a claim of implementation or an individual roll-call vote when passed by consent.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.hsgac.senate.gov/media/dems/peters-cornyn-reintroduce-legislation-to-protect-commercial-satellites-from-cybersecurity-threats/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.peters.senate.gov/newsroom/press-releases/senate-passes-peters-and-cornyn-bipartisan-legislation-to-protect-commercial-satellites-from-cybersecurity-threats"
+        ]
+      ]
+    },
+    {
+      "id": "B001236-enable",
+      "subject": "B001236",
+      "topic": "Disability & financial security",
+      "title": "Making ABLE savings account provisions permanent",
+      "positionDate": "2025-02-24",
+      "position": "Introduced bipartisan ENABLE Act to preserve specified tax provisions for disability savings.",
+      "recordDate": "2025-07-04",
+      "record": "ENABLE provisions were enacted within the reconciliation law.",
+      "context": "Sponsorship and enactment do not establish each sponsor supported the full reconciliation package.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.boozman.senate.gov/public/index.cfm/press-releases?ID=3F4A6A37-8BB3-4366-8FCB-EB978E6E8F10"
+        ],
+        [
+          "Subsequent record",
+          "https://www.schmitt.senate.gov/media/press-releases/senator-schmitts-landmark-enable-act-signed-into-law/"
+        ]
+      ]
+    },
+    {
+      "id": "S001227-enable",
+      "subject": "S001227",
+      "topic": "Disability & financial security",
+      "title": "Making ABLE savings account provisions permanent",
+      "positionDate": "2025-02-24",
+      "position": "Introduced bipartisan ENABLE Act to preserve specified tax provisions for disability savings.",
+      "recordDate": "2025-07-04",
+      "record": "ENABLE provisions were enacted within the reconciliation law.",
+      "context": "Sponsorship and enactment do not establish each sponsor supported the full reconciliation package.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.boozman.senate.gov/public/index.cfm/press-releases?ID=3F4A6A37-8BB3-4366-8FCB-EB978E6E8F10"
+        ],
+        [
+          "Subsequent record",
+          "https://www.schmitt.senate.gov/media/press-releases/senator-schmitts-landmark-enable-act-signed-into-law/"
+        ]
+      ]
+    },
+    {
+      "id": "V000128-enable",
+      "subject": "V000128",
+      "topic": "Disability & financial security",
+      "title": "Making ABLE savings account provisions permanent",
+      "positionDate": "2025-02-24",
+      "position": "Introduced bipartisan ENABLE Act to preserve specified tax provisions for disability savings.",
+      "recordDate": "2025-07-04",
+      "record": "ENABLE provisions were enacted within the reconciliation law.",
+      "context": "Sponsorship and enactment do not establish each sponsor supported the full reconciliation package.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.boozman.senate.gov/public/index.cfm/press-releases?ID=3F4A6A37-8BB3-4366-8FCB-EB978E6E8F10"
+        ],
+        [
+          "Subsequent record",
+          "https://www.schmitt.senate.gov/media/press-releases/senator-schmitts-landmark-enable-act-signed-into-law/"
+        ]
+      ]
+    },
+    {
+      "id": "C001056-scam",
+      "subject": "C001056",
+      "topic": "Consumer fraud & scams",
+      "title": "Combating international scam operations",
+      "positionDate": "2025-10-01",
+      "position": "Announced the SCAM Act to target foreign scam networks and related exploitation.",
+      "recordDate": "2025-12-09",
+      "record": "The two sponsors issued a joint statement supporting Senate passage.",
+      "context": "Congressional passage is a legislative milestone, not a claim of implementation or an individual roll-call vote when passed by consent.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.cornyn.senate.gov/news/cornyn-shaheen-introduce-bill-to-counter-foreign-cyber-scams/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.cornyn.senate.gov/news/cornyn-shaheen-bill-to-counter-foreign-cyber-scams-passes-senate/"
+        ]
+      ]
+    },
+    {
+      "id": "S001181-scam",
+      "subject": "S001181",
+      "topic": "Consumer fraud & scams",
+      "title": "Combating international scam operations",
+      "positionDate": "2025-10-01",
+      "position": "Announced the SCAM Act to target foreign scam networks and related exploitation.",
+      "recordDate": "2025-12-09",
+      "record": "The two sponsors issued a joint statement supporting Senate passage.",
+      "context": "Congressional passage is a legislative milestone, not a claim of implementation or an individual roll-call vote when passed by consent.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.cornyn.senate.gov/news/cornyn-shaheen-introduce-bill-to-counter-foreign-cyber-scams/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.cornyn.senate.gov/news/cornyn-shaheen-bill-to-counter-foreign-cyber-scams-passes-senate/"
+        ]
+      ]
+    },
+    {
+      "id": "M001198-small-business",
+      "subject": "M001198",
+      "topic": "Small business financing",
+      "title": "Expanding underserved small-business capital",
+      "positionDate": "2025-05-23",
+      "position": "Introduced legislation to expand small-business investment capital in specified communities and sectors.",
+      "recordDate": "2026-05-19",
+      "record": "Their bipartisan initiative was signed into law, changing leverage-cap treatment of eligible investments.",
+      "context": "This measures the named legislative commitment and its follow-through, not whether the policy achieved its intended outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.marshall.senate.gov/newsroom/press-releases/senators-marshall-hickenlooper-introduce-bipartisan-legislation-to-expand-access-to-capital-for-small-businesses/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.marshall.senate.gov/newsroom/press-releases/senator-marshalls-investing-in-all-of-america-act-signed-into-law/"
+        ]
+      ]
+    },
+    {
+      "id": "S001203-obstetrics",
+      "subject": "S001203",
+      "topic": "Maternal health & rural hospitals",
+      "title": "Preparing rural hospitals for obstetric emergencies",
+      "positionDate": "2025-02-05",
+      "position": "Introduced the Rural Obstetrics Readiness Act for rural maternal healthcare training and support.",
+      "recordDate": "2026-12-14",
+      "record": "Their bipartisan bill passed both chambers.",
+      "context": "Congressional passage is a legislative milestone, not a claim of implementation or an individual roll-call vote when passed by consent.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.collins.senate.gov/newsroom/senators-collins-bipartisan-group-introduce-legislation-to-expand-rural-access-to-maternal-health-care"
+        ],
+        [
+          "Subsequent record",
+          "https://www.collins.senate.gov/newsroom/bill-passed-senator-collins-bipartisan-bill-to-expand-rural-access-to-emergency-maternal-health-care"
+        ]
+      ]
+    },
+    {
+      "id": "B001230-marriage",
+      "subject": "B001230",
+      "topic": "Civil rights & marriage equality",
+      "title": "Protecting marriage recognition",
+      "positionDate": "2022-07-18",
+      "position": "Announced legislation repealing DOMA and protecting federal recognition of valid marriages.",
+      "recordDate": "2022-11-29",
+      "record": "Voted Yea on H.R.8404 as amended, Senate roll call 362.",
+      "context": "The later recorded vote concerns the specific negotiated measure, not all policies on this issue.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.baldwin.senate.gov/news/press-releases/senators-baldwin-feinstein-collins-introduce-bipartisan-respect-for-marriage-act"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00362.htm"
+        ]
+      ]
+    },
+    {
+      "id": "C001056-safer-communities",
+      "subject": "C001056",
+      "topic": "Gun policy & community safety",
+      "title": "Targeted bipartisan gun safety reforms",
+      "positionDate": "2022-06-12",
+      "position": "Announced a bipartisan framework of targeted gun safety and community mental-health measures.",
+      "recordDate": "2022-06-23",
+      "record": "Voted Yea on the motion to concur in the House amendment to S.2938 with amendment 5099, roll call 242.",
+      "context": "The later recorded vote concerns the specific negotiated measure, not all policies on this issue.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.cornyn.senate.gov/news/cornyn-bipartisan-senators-announce-agreement/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00242.htm"
+        ]
+      ]
+    },
+    {
+      "id": "B001277-russia-sanctions",
+      "subject": "B001277",
+      "topic": "Russia sanctions & Ukraine",
+      "title": "Restricting revenue supporting Russia’s war",
+      "positionDate": "2026-07-16",
+      "position": "Jointly introduced sanctions legislation targeting major purchasers of Russian oil and gas.",
+      "recordDate": "2026-08-07",
+      "record": "Voted Yea on H.R.5334 as amended, roll call 224.",
+      "context": "The later recorded vote concerns the specific negotiated measure, not all policies on this issue.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.wicker.senate.gov/2026/07/16/wicker-darline-graham-blumenthal-and-shaheen-introduce-legislation-to-hold-purchasers-of-russian-oil-accountable/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00224.htm"
+        ]
+      ]
+    },
+    {
+      "id": "S001181-russia-sanctions",
+      "subject": "S001181",
+      "topic": "Russia sanctions & Ukraine",
+      "title": "Restricting revenue supporting Russia’s war",
+      "positionDate": "2026-07-16",
+      "position": "Jointly introduced sanctions legislation targeting major purchasers of Russian oil and gas.",
+      "recordDate": "2026-08-07",
+      "record": "Voted Yea on H.R.5334 as amended, roll call 224.",
+      "context": "The later recorded vote concerns the specific negotiated measure, not all policies on this issue.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.wicker.senate.gov/2026/07/16/wicker-darline-graham-blumenthal-and-shaheen-introduce-legislation-to-hold-purchasers-of-russian-oil-accountable/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00224.htm"
+        ]
+      ]
+    },
+    {
+      "id": "H001089-stock-restrictions",
+      "subject": "H001089",
+      "topic": "Congressional stock trading",
+      "title": "Restricting members’ stock trading",
+      "positionDate": "2025-07-30",
+      "position": "Voted in committee to advance his proposal restricting congressional stock ownership and trading.",
+      "recordDate": "2026-09-30",
+      "record": "Voted Yea on cloture on the motion to proceed to H.R.7008, a different stock restrictions bill.",
+      "context": "The later bill is narrower and includes other provisions; procedural support is not final passage.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.hawley.senate.gov/hawley-advances-pelosi-act-to-ban-congressional-stock-trading-out-of-committee/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00253.htm"
+        ]
+      ]
+    },
+    {
+      "id": "O000174-stock-restrictions",
+      "subject": "O000174",
+      "topic": "Congressional stock trading",
+      "title": "Supporting a trading ban vs. vote against advancing another bill",
+      "positionDate": "2025-05-22",
+      "position": "Reintroduced legislation requiring lawmakers and immediate family to divest stocks or use blind trusts.",
+      "recordDate": "2026-09-30",
+      "record": "Voted Nay on cloture on the motion to proceed to H.R.7008, imposing different stock restrictions.",
+      "context": "Ossoff objected to voter-ID provisions in the package and said his own proposal was stronger. The vote does not establish opposition to all stock restrictions.",
+      "score": 3,
+      "reason": "The recorded action creates qualified tension with the stated position; differences in scope and procedural context matter.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.kelly.senate.gov/newsroom/press-releases/kelly-ossoff-reintroduce-congressional-stock-trading-ban/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00253.htm"
+        ],
+        [
+          "Additional evidence",
+          "https://www.ajc.com/politics/2026/10/why-did-ossoff-oppose-a-congressional-stock-trading-ban-its-complicated/"
+        ]
+      ]
+    },
+    {
+      "id": "C001098-ivf",
+      "subject": "C001098",
+      "topic": "Reproductive healthcare & IVF",
+      "title": "Protecting IVF vs. vote on broader IVF protections",
+      "positionDate": "2024-05-20",
+      "position": "Introduced a bill with Katie Britt seeking to prevent state bans on IVF.",
+      "recordDate": "2024-06-13",
+      "record": "Voted Nay on cloture on the motion to proceed to Senate Democrats’ IVF legislation.",
+      "context": "Cruz argued the alternative was overbroad and affected abortion policy; the two bills differ in scope and mechanism.",
+      "score": 3,
+      "reason": "The recorded action creates qualified tension with the stated position; differences in scope and procedural context matter.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.cruz.senate.gov/newsroom/press-releases/sens-cruz-britt-introduce-legislation-protecting-ivf"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00197.htm"
+        ],
+        [
+          "Additional evidence",
+          "https://www.cruz.senate.gov/newsroom/press-releases/sen-cruz-statement-on-senate-ivf-legislation-and-vote"
+        ]
+      ]
+    },
+    {
+      "id": "D000622-ivf",
+      "subject": "D000622",
+      "topic": "Reproductive healthcare & IVF",
+      "title": "Nationwide right to IVF vs. vote to advance protections",
+      "positionDate": "2024-06-03",
+      "position": "Announced legislation seeking nationwide access to IVF and lower costs for families.",
+      "recordDate": "2024-06-13",
+      "record": "Voted Yea on cloture on the motion to proceed to the bill.",
+      "context": "Cloture is procedural and not enactment.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.duckworth.senate.gov/news/press-releases/duckworth-murray-booker-unveil-sweeping-legislative-package-to-establish-a-nationwide-right-to-ivf-and-lower-ivf-costs-for-families"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00197.htm"
+        ]
+      ]
+    },
+    {
+      "id": "S000148-funding-reversal",
+      "subject": "S000148",
+      "topic": "Government spending",
+      "title": "Opposing the House funding bill then advancing it",
+      "positionDate": "2025-03-12",
+      "position": "Argued for a shorter bipartisan resolution and said Republicans lacked votes for cloture on the House bill.",
+      "recordDate": "2025-03-14",
+      "record": "Voted for cloture on H.R.1968, allowing the House bill to advance.",
+      "context": "Schumer publicly explained that a shutdown would be more damaging than the bill; this was a procedural vote and a tactical change.",
+      "score": 4,
+      "reason": "The recorded action creates qualified tension with the stated position; differences in scope and procedural context matter.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.democrats.senate.gov/news/press-releases/leader-schumer-floor-remarks-on-republicans-partisan-government-funding-bill"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00128.htm"
+        ],
+        [
+          "Additional evidence",
+          "https://www.democrats.senate.gov/news/press-releases/leader-schumer-floor-remarks-on-the-need-to-avoid-a-devastating-government-shutdown-that-trump-and-musk-would-exploit"
+        ]
+      ]
+    },
+    {
+      "id": "F000479-funding",
+      "subject": "F000479",
+      "topic": "Government spending",
+      "title": "Opposing shutdowns across funding disputes",
+      "positionDate": "2025-03-14",
+      "position": "Said he voted to prevent a shutdown and criticized disruption.",
+      "recordDate": "2025-10-16",
+      "record": "His office reported repeated votes for both Democratic and Republican funding resolutions and a vote to consider defense appropriations.",
+      "context": "The later recorded vote concerns the specific negotiated measure, not all policies on this issue.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.fetterman.senate.gov/fetterman-rejects-chaos-votes-to-prevent-government-shutdown/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.fetterman.senate.gov/fetterman-statement-on-vote-to-consider-houses-defense-appropriations-bill/"
+        ]
+      ]
+    },
+    {
+      "id": "G000555-genius",
+      "subject": "G000555",
+      "topic": "Financial regulation & cryptocurrency",
+      "title": "Stablecoin rules vs. Senate passage",
+      "positionDate": "2025-02-05",
+      "position": "Joined bipartisan introduction of the GENIUS Act to regulate payment stablecoins.",
+      "recordDate": "2025-06-17",
+      "record": "The Senate passed S.1582 as amended, led by the named sponsors and champions.",
+      "context": "This measures the named legislative commitment and its follow-through, not whether the policy achieved its intended outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.gillibrand.senate.gov/news/press/release/gillibrand-bipartisan-group-of-senators-introduce-legislation-to-establish-stablecoin-regulatory-framework/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.banking.senate.gov/newsroom/majority/scott-champions-historic-senate-passage-of-genius-act/"
+        ],
+        [
+          "Additional evidence",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00318.htm"
+        ]
+      ]
+    },
+    {
+      "id": "L000571-genius",
+      "subject": "L000571",
+      "topic": "Financial regulation & cryptocurrency",
+      "title": "Stablecoin rules vs. Senate passage",
+      "positionDate": "2025-02-05",
+      "position": "Joined bipartisan introduction of the GENIUS Act to regulate payment stablecoins.",
+      "recordDate": "2025-06-17",
+      "record": "The Senate passed S.1582 as amended, led by the named sponsors and champions.",
+      "context": "This measures the named legislative commitment and its follow-through, not whether the policy achieved its intended outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.gillibrand.senate.gov/news/press/release/gillibrand-bipartisan-group-of-senators-introduce-legislation-to-establish-stablecoin-regulatory-framework/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.banking.senate.gov/newsroom/majority/scott-champions-historic-senate-passage-of-genius-act/"
+        ],
+        [
+          "Additional evidence",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00318.htm"
+        ]
+      ]
+    },
+    {
+      "id": "G000386-halt",
+      "subject": "G000386",
+      "topic": "Drug policy & addiction",
+      "title": "Permanent regulation of fentanyl-related substances",
+      "positionDate": "2025-01-30",
+      "position": "Introduced the HALT Fentanyl Act to make classification of fentanyl-related substances permanent.",
+      "recordDate": "2025-03-14",
+      "record": "Voted Yea on S.331 as amended, roll call 127.",
+      "context": "The later recorded vote concerns the specific negotiated measure, not all policies on this issue.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-cassidy-grassley-introduce-bipartisan-halt-all-lethal-trafficking-of-fentanyl-act"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00127.htm"
+        ]
+      ]
+    },
+    {
+      "id": "H001076-dole",
+      "subject": "H001076",
+      "topic": "Veterans’ benefits",
+      "title": "Expanding veterans’ home-based care",
+      "positionDate": "2023-02-01",
+      "position": "Introduced the Elizabeth Dole Home Care Act to expand veterans’ in-home care.",
+      "recordDate": "2025-01-02",
+      "record": "The larger Elizabeth Dole veterans healthcare and benefits legislation they helped lead was signed into law.",
+      "context": "This measures the named legislative commitment and its follow-through, not whether the policy achieved its intended outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.veterans.senate.gov/2023/2/sens-moran-tester-hassan-introduce-elizabeth-dole-home-care-act"
+        ],
+        [
+          "Subsequent record",
+          "https://www.hassan.senate.gov/news/press-releases/signed-into-law-senator-hassan-and-colleagues-bipartisan-legislation-to-strengthen-veterans-health-care-and-benefits"
+        ]
+      ]
+    },
+    {
+      "id": "B001319-laken",
+      "subject": "B001319",
+      "topic": "Immigration & border security",
+      "title": "Supporting the Laken Riley Act",
+      "positionDate": "2025-01-08",
+      "position": "Announced cosponsorship of legislation requiring detention for specified charges.",
+      "recordDate": "2025-01-20",
+      "record": "The official Senate daily record identifies him among Democrats supporting final passage.",
+      "context": "The bill concerns specified detention requirements, not necessarily convictions; it does not measure wider immigration policy.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.gallego.senate.gov/news/press-releases/senator-gallego-cosponsors-laken-riley-act/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.dailypress.senate.gov/monday-january-20-2025/"
+        ]
+      ]
+    },
+    {
+      "id": "C001114-rural-broadband",
+      "subject": "C001114",
+      "topic": "Rural broadband",
+      "title": "Vetting rural broadband funding applicants",
+      "positionDate": "2025-01-15",
+      "position": "Introduced legislation improving vetting of providers seeking universal-service funding.",
+      "recordDate": "2026-05-11",
+      "record": "Their Rural Broadband Protection Act was signed into law.",
+      "context": "This measures the named legislative commitment and its follow-through, not whether the policy achieved its intended outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.capito.senate.gov/news/press-releases/capito-klobuchar-curtis-introduce-rural-broadband-protection-act"
+        ],
+        [
+          "Subsequent record",
+          "https://www.capito.senate.gov/news/press-releases/icymi-rural-broadband-protection-act-signed-into-law"
+        ]
+      ]
+    },
+    {
+      "id": "P000595-satellite-cyber",
+      "subject": "P000595",
+      "topic": "Cybersecurity",
+      "title": "Strengthening commercial satellite cybersecurity",
+      "positionDate": "2025-12-10",
+      "position": "Reintroduced legislation to help satellite operators defend against cyber threats.",
+      "recordDate": "2026-10-01",
+      "record": "Their bipartisan measure passed the Senate.",
+      "context": "Congressional passage is a legislative milestone, not a claim of implementation or an individual roll-call vote when passed by consent.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.hsgac.senate.gov/media/dems/peters-cornyn-reintroduce-legislation-to-protect-commercial-satellites-from-cybersecurity-threats/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.peters.senate.gov/newsroom/press-releases/senate-passes-peters-and-cornyn-bipartisan-legislation-to-protect-commercial-satellites-from-cybersecurity-threats"
+        ]
+      ]
+    },
+    {
+      "id": "H000273-small-business",
+      "subject": "H000273",
+      "topic": "Small business financing",
+      "title": "Expanding underserved small-business capital",
+      "positionDate": "2025-05-23",
+      "position": "Introduced legislation to expand small-business investment capital in specified communities and sectors.",
+      "recordDate": "2026-05-19",
+      "record": "Their bipartisan initiative was signed into law, changing leverage-cap treatment of eligible investments.",
+      "context": "This measures the named legislative commitment and its follow-through, not whether the policy achieved its intended outcomes.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.marshall.senate.gov/newsroom/press-releases/senators-marshall-hickenlooper-introduce-bipartisan-legislation-to-expand-access-to-capital-for-small-businesses/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.marshall.senate.gov/newsroom/press-releases/senator-marshalls-investing-in-all-of-america-act-signed-into-law/"
+        ]
+      ]
+    },
+    {
+      "id": "C001035-obstetrics",
+      "subject": "C001035",
+      "topic": "Maternal health & rural hospitals",
+      "title": "Preparing rural hospitals for obstetric emergencies",
+      "positionDate": "2025-02-05",
+      "position": "Introduced the Rural Obstetrics Readiness Act for rural maternal healthcare training and support.",
+      "recordDate": "2026-12-14",
+      "record": "Their bipartisan bill passed both chambers.",
+      "context": "Congressional passage is a legislative milestone, not a claim of implementation or an individual roll-call vote when passed by consent.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.collins.senate.gov/newsroom/senators-collins-bipartisan-group-introduce-legislation-to-expand-rural-access-to-maternal-health-care"
+        ],
+        [
+          "Subsequent record",
+          "https://www.collins.senate.gov/newsroom/bill-passed-senator-collins-bipartisan-bill-to-expand-rural-access-to-emergency-maternal-health-care"
+        ]
+      ]
+    },
+    {
+      "id": "H001076-obstetrics",
+      "subject": "H001076",
+      "topic": "Maternal health & rural hospitals",
+      "title": "Preparing rural hospitals for obstetric emergencies",
+      "positionDate": "2025-02-05",
+      "position": "Introduced the Rural Obstetrics Readiness Act for rural maternal healthcare training and support.",
+      "recordDate": "2026-12-14",
+      "record": "Their bipartisan bill passed both chambers.",
+      "context": "Congressional passage is a legislative milestone, not a claim of implementation or an individual roll-call vote when passed by consent.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.collins.senate.gov/newsroom/senators-collins-bipartisan-group-introduce-legislation-to-expand-rural-access-to-maternal-health-care"
+        ],
+        [
+          "Subsequent record",
+          "https://www.collins.senate.gov/newsroom/bill-passed-senator-collins-bipartisan-bill-to-expand-rural-access-to-emergency-maternal-health-care"
+        ]
+      ]
+    },
+    {
+      "id": "B001319-obstetrics",
+      "subject": "B001319",
+      "topic": "Maternal health & rural hospitals",
+      "title": "Preparing rural hospitals for obstetric emergencies",
+      "positionDate": "2025-02-05",
+      "position": "Introduced the Rural Obstetrics Readiness Act for rural maternal healthcare training and support.",
+      "recordDate": "2026-12-14",
+      "record": "Their bipartisan bill passed both chambers.",
+      "context": "Congressional passage is a legislative milestone, not a claim of implementation or an individual roll-call vote when passed by consent.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.collins.senate.gov/newsroom/senators-collins-bipartisan-group-introduce-legislation-to-expand-rural-access-to-maternal-health-care"
+        ],
+        [
+          "Subsequent record",
+          "https://www.collins.senate.gov/newsroom/bill-passed-senator-collins-bipartisan-bill-to-expand-rural-access-to-emergency-maternal-health-care"
+        ]
+      ]
+    },
+    {
+      "id": "C001035-marriage",
+      "subject": "C001035",
+      "topic": "Civil rights & marriage equality",
+      "title": "Protecting marriage recognition",
+      "positionDate": "2022-07-18",
+      "position": "Announced legislation repealing DOMA and protecting federal recognition of valid marriages.",
+      "recordDate": "2022-11-29",
+      "record": "Voted Yea on H.R.8404 as amended, Senate roll call 362.",
+      "context": "The later recorded vote concerns the specific negotiated measure, not all policies on this issue.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.baldwin.senate.gov/news/press-releases/senators-baldwin-feinstein-collins-introduce-bipartisan-respect-for-marriage-act"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00362.htm"
+        ]
+      ]
+    },
+    {
+      "id": "M001169-safer-communities",
+      "subject": "M001169",
+      "topic": "Gun policy & community safety",
+      "title": "Targeted bipartisan gun safety reforms",
+      "positionDate": "2022-06-12",
+      "position": "Announced a bipartisan framework of targeted gun safety and community mental-health measures.",
+      "recordDate": "2022-06-23",
+      "record": "Voted Yea on the motion to concur in the House amendment to S.2938 with amendment 5099, roll call 242.",
+      "context": "The later recorded vote concerns the specific negotiated measure, not all policies on this issue.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.cornyn.senate.gov/news/cornyn-bipartisan-senators-announce-agreement/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00242.htm"
+        ]
+      ]
+    },
+    {
+      "id": "W000437-russia-sanctions",
+      "subject": "W000437",
+      "topic": "Russia sanctions & Ukraine",
+      "title": "Restricting revenue supporting Russia’s war",
+      "positionDate": "2026-07-16",
+      "position": "Jointly introduced sanctions legislation targeting major purchasers of Russian oil and gas.",
+      "recordDate": "2026-08-07",
+      "record": "Voted Yea on H.R.5334 as amended, roll call 224.",
+      "context": "The later recorded vote concerns the specific negotiated measure, not all policies on this issue.",
+      "score": 0,
+      "reason": "The documented legislative follow-through aligns with the specific position; this is not a general character assessment.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.wicker.senate.gov/2026/07/16/wicker-darline-graham-blumenthal-and-shaheen-introduce-legislation-to-hold-purchasers-of-russian-oil-accountable/"
+        ],
+        [
+          "Subsequent record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00224.htm"
+        ]
+      ]
+    },
+    {
+      "id": "C001035-ss-fairness",
+      "subject": "C001035",
+      "topic": "Social Security & retirement",
+      "title": "Restoring public workers’ Social Security benefits",
+      "positionDate": "2024-12-18",
+      "position": "Advocated passage of her bipartisan legislation repealing two provisions that reduce certain public workers’ benefits.",
+      "recordDate": "2024-12-21",
+      "record": "Voted Yea on H.R.82, Senate roll call 338.",
+      "context": "This measures the specified legislation, not all Social Security policies or the bill’s fiscal cost.",
+      "score": 0,
+      "reason": "The documented subsequent action aligns with this specific policy position.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.collins.senate.gov/newsroom/senate-overwhelmingly-advances-senator-collins-social-security-fairness-act"
+        ],
+        [
+          "Subsequent official record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00338.htm"
+        ]
+      ]
+    },
+    {
+      "id": "G000555-trafficking",
+      "subject": "G000555",
+      "topic": "Human trafficking & survivor rights",
+      "title": "Relief from offenses survivors were compelled to commit",
+      "positionDate": "2025-12-01",
+      "position": "The co-sponsors publicly supported their Trafficking Survivors Relief Act after House passage.",
+      "recordDate": "2025-12-18",
+      "record": "Both lead sponsors welcomed unanimous Senate approval and called on the president to sign the measure.",
+      "context": "This assesses the named legislative initiative, not outcomes for survivors or an individual Senate roll-call vote.",
+      "score": 0,
+      "reason": "The documented subsequent action aligns with this specific policy position.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.gillibrand.senate.gov/news/press/release/gillibrand-hyde-smith-statement-on-house-passage-of-their-legislation-to-s/"
+        ],
+        [
+          "Subsequent official record",
+          "https://www.hydesmith.senate.gov/hyde-smith-gillibrand-applaud-passage-bill-support-victims-human-trafficking"
+        ]
+      ]
+    },
+    {
+      "id": "H001079-trafficking",
+      "subject": "H001079",
+      "topic": "Human trafficking & survivor rights",
+      "title": "Relief from offenses survivors were compelled to commit",
+      "positionDate": "2025-12-01",
+      "position": "The co-sponsors publicly supported their Trafficking Survivors Relief Act after House passage.",
+      "recordDate": "2025-12-18",
+      "record": "Both lead sponsors welcomed unanimous Senate approval and called on the president to sign the measure.",
+      "context": "This assesses the named legislative initiative, not outcomes for survivors or an individual Senate roll-call vote.",
+      "score": 0,
+      "reason": "The documented subsequent action aligns with this specific policy position.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.gillibrand.senate.gov/news/press/release/gillibrand-hyde-smith-statement-on-house-passage-of-their-legislation-to-s/"
+        ],
+        [
+          "Subsequent official record",
+          "https://www.hydesmith.senate.gov/hyde-smith-gillibrand-applaud-passage-bill-support-victims-human-trafficking"
+        ]
+      ]
+    },
+    {
+      "id": "K000384-warpowers",
+      "subject": "K000384",
+      "topic": "War powers & congressional oversight",
+      "title": "Requiring congressional authorization for hostilities",
+      "positionDate": "2025-06-27",
+      "position": "Spoke in support of Kaine’s war-powers resolution regarding Iran before the Senate vote.",
+      "recordDate": "2025-06-27",
+      "record": "Voted Yea on the motion to discharge S.J.Res.59, Senate roll call 328.",
+      "context": "The motion failed; this assesses congressional authorization rather than the merits of hostilities or every military policy.",
+      "score": 0,
+      "reason": "The documented subsequent action aligns with this specific policy position.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.dailypress.senate.gov/friday-june-27-2025/"
+        ],
+        [
+          "Subsequent official record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00328.htm"
+        ]
+      ]
+    },
+    {
+      "id": "P000603-warpowers",
+      "subject": "P000603",
+      "topic": "War powers & congressional oversight",
+      "title": "Requiring congressional authorization for hostilities",
+      "positionDate": "2025-06-27",
+      "position": "Spoke in support of Kaine’s war-powers resolution regarding Iran before the Senate vote.",
+      "recordDate": "2025-06-27",
+      "record": "Voted Yea on the motion to discharge S.J.Res.59, Senate roll call 328.",
+      "context": "The motion failed; this assesses congressional authorization rather than the merits of hostilities or every military policy.",
+      "score": 0,
+      "reason": "The documented subsequent action aligns with this specific policy position.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.dailypress.senate.gov/friday-june-27-2025/"
+        ],
+        [
+          "Subsequent official record",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00328.htm"
+        ]
+      ]
+    },
+    {
+      "id": "D000618-parks",
+      "subject": "D000618",
+      "topic": "Public lands & national parks",
+      "title": "Reauthorizing national parks maintenance funding",
+      "positionDate": "2025-05-02",
+      "position": "Joined introduction of the America the Beautiful Act to reauthorize the Legacy Restoration Fund.",
+      "recordDate": "2026-12-15",
+      "record": "The two National Parks Subcommittee leaders’ bill passed the Senate.",
+      "context": "Senate passage does not establish enactment or completion of maintenance projects.",
+      "score": 0,
+      "reason": "The documented subsequent action aligns with this specific policy position.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.warner.senate.gov/newsroom/press-releases/warner-colleagues-introduce-legislation-to-expand-great-american-outdoors-act-protect-public-lands/"
+        ],
+        [
+          "Subsequent official record",
+          "https://www.daines.senate.gov/2026/12/15/daines-king-america-the-beautiful-act-passes-u-s-senate/"
+        ]
+      ]
+    },
+    {
+      "id": "exec-donald-trump-transparency",
+      "subject": "exec-donald-trump",
+      "topic": "Transparency & public records",
+      "title": "Epstein records: first disclosure law, second bill veto and override",
+      "positionDate": "2025-11-19",
+      "position": "Trump signed the first Epstein Files Transparency Act, requiring disclosure of Justice Department records subject to statutory exceptions.",
+      "recordDate": "2026-12-16",
+      "record": "Trump vetoed H.R. 185, the second transparency bill, after the House passed it 419–4 on December 1.",
+      "context": "The second bill introduced additional enforcement and disclosure mechanisms. Trump cited victim and witness privacy, executive authority and resource concerns, and asserted that permissible records had already been released. Lawmakers disputed the adequacy of disclosure. On December 17, 2026, the House voted 415–5 and the Senate 98–1 to override the veto, enacting H.R. 185. Enactment does not establish that all required records have been released.",
+      "score": 4,
+      "reason": "The comparison shows qualified tension; the stated explanation and differing scope matter.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.govinfo.gov/content/pkg/FR-2026-08-27/pdf/2026-17533.pdf"
+        ],
+        [
+          "Subsequent official record",
+          "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
+        ],
+        [
+          "Additional evidence",
+          "https://clerk.house.gov/Votes/2026333"
+        ],
+        [
+          "Additional evidence",
+          "https://apnews.com/article/14fa6bd167f3d963478b39b570112299"
+        ],
+        [
+          "Additional evidence",
+          "https://clerk.house.gov/votes/2026379"
+        ],
+        [
+          "Additional evidence",
+          "https://www.reed.senate.gov/news/releases/in-rebuke-to-white-house-congress-overrides-trumps-epstein-files-veto"
+        ],
+        [
+          "Additional evidence",
+          "https://apnews.com/article/de06349c70ec020b657821abf48e9105"
+        ]
+      ]
+    },
+    {
+      "id": "exec-donald-trump-tiktok",
+      "subject": "exec-donald-trump",
+      "topic": "Social media & national security",
+      "title": "TikTok restrictions vs. later divestiture arrangement",
+      "positionDate": "2020-08-14",
+      "position": "Ordered ByteDance to divest interests used in TikTok’s US operations, citing national security.",
+      "recordDate": "2025-09-25",
+      "record": "Issued an order supporting a proposed restructuring to allow TikTok to continue operating while addressing national security concerns.",
+      "context": "Both positions involved divestiture and security concerns. The terms and legal framework differed; continued operation is not itself evidence that security concerns were abandoned.",
+      "score": 2,
+      "reason": "The comparison shows qualified tension; the stated explanation and differing scope matter.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.supremecourt.gov/opinions/24pdf/24-656_ca7d.pdf"
+        ],
+        [
+          "Subsequent official record",
+          "https://www.whitehouse.gov/presidential-actions/2025/09/saving-tiktok-while-protecting-national-security/"
+        ]
+      ]
+    },
+    {
+      "id": "exec-donald-trump-no-new-wars",
+      "subject": "exec-donald-trump",
+      "topic": "War powers & congressional oversight",
+      "title": "No-new-wars campaign language vs. subsequent military action",
+      "positionDate": "2024-11-06",
+      "position": "In his election victory speech, Trump said he would not start wars and would stop wars.",
+      "recordDate": "2026-06-07",
+      "record": "Defended the conflict with Iran and denied that he had pledged no new wars in a June interview.",
+      "context": "The administration argued its action addressed a security threat. This measures a public policy reversal and denial, not the military merits or consequences.",
+      "score": 8,
+      "reason": "The comparison shows qualified tension; the stated explanation and differing scope matter.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.factcheck.org/2026/06/factchecking-trumps-contentious-meet-the-press-interview/"
+        ],
+        [
+          "Subsequent official record",
+          "https://apnews.com/article/a0517d4d0f0d38abd8d403b42ef5da0e"
+        ]
+      ]
+    },
+    {
+      "id": "W000805-parks",
+      "subject": "W000805",
+      "topic": "Public lands & national parks",
+      "title": "Reauthorizing national parks maintenance funding",
+      "positionDate": "2025-05-02",
+      "position": "Joined introduction of the America the Beautiful Act to reauthorize the Legacy Restoration Fund.",
+      "recordDate": "2026-12-16",
+      "record": "Warner publicly welcomed unanimous Senate passage of the bill he had helped lead.",
+      "context": "Senate passage does not establish enactment or completion of maintenance projects.",
+      "score": 0,
+      "reason": "The documented subsequent action aligns with this specific policy position.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.warner.senate.gov/newsroom/press-releases/warner-colleagues-introduce-legislation-to-expand-great-american-outdoors-act-protect-public-lands/"
+        ],
+        [
+          "Subsequent official record",
+          "https://www.warner.senate.gov/newsroom/press-releases/senate-passes-warner-led-bill-to-protect-national-parks-and-public-lands/"
+        ]
+      ]
+    },
+    {
+      "id": "K000383-parks",
+      "subject": "K000383",
+      "topic": "Public lands & national parks",
+      "title": "Reauthorizing national parks maintenance funding",
+      "positionDate": "2025-05-02",
+      "position": "Joined introduction of the America the Beautiful Act to reauthorize the Legacy Restoration Fund.",
+      "recordDate": "2026-12-15",
+      "record": "The two National Parks Subcommittee leaders’ bill passed the Senate.",
+      "context": "Senate passage does not establish enactment or completion of maintenance projects.",
+      "score": 0,
+      "reason": "The documented subsequent action aligns with this specific policy position.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.warner.senate.gov/newsroom/press-releases/warner-colleagues-introduce-legislation-to-expand-great-american-outdoors-act-protect-public-lands/"
+        ],
+        [
+          "Subsequent official record",
+          "https://www.daines.senate.gov/2026/12/15/daines-king-america-the-beautiful-act-passes-u-s-senate/"
+        ]
+      ]
+    },
+    {
+      "id": "W000805-tiktok",
+      "subject": "W000805",
+      "topic": "Social media & national security",
+      "title": "TikTok divestiture and oversight",
+      "positionDate": "2024-03-13",
+      "position": "Supported the House measure requiring divestiture of foreign-adversary-controlled applications.",
+      "recordDate": "2025-04-07",
+      "record": "Pressed the administration for information on an extension and possible divestiture arrangement.",
+      "context": "This evaluates oversight of the divestiture requirement, not whether a deal has eliminated security risks.",
+      "score": 0,
+      "reason": "The documented subsequent action aligns with this specific policy position.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.warner.senate.gov/newsroom/press-releases/warner-rubio-applaud-house-passage-of-bill-to-protect-americans-from-foreign-adversary-controlled-applications-including-tiktok/"
+        ],
+        [
+          "Subsequent official record",
+          "https://www.warner.senate.gov/newsroom/press-releases/senate-intel-vice-chair-warner-presses-trump-administration-on-tiktok-extension-potential-divestiture-deal/"
+        ]
+      ]
+    },
+    {
+      "id": "W000802-water",
+      "subject": "W000802",
+      "topic": "Infrastructure",
+      "title": "Water infrastructure investment",
+      "positionDate": "2026-12-09",
+      "position": "Announced bipartisan agreement to improve drinking water, coastal restoration, and flood risk management.",
+      "recordDate": "2026-12-19",
+      "record": "Spoke in support of the legislation in the Senate, which passed the measure.",
+      "context": "This is legislative follow-through, not a report on completed infrastructure.",
+      "score": 0,
+      "reason": "The documented subsequent action aligns with this specific policy position.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.epw.senate.gov/press/rep/senate-and-house-committee-leaders-announce-water-resources-infrastructure-agreement/"
+        ],
+        [
+          "Subsequent official record",
+          "https://www.dailypress.senate.gov/saturday-december-19-2026/"
+        ]
+      ]
+    },
+    {
+      "id": "C000127-college-sports",
+      "subject": "C000127",
+      "topic": "College sports & athlete rights",
+      "title": "Athlete compensation and protections",
+      "positionDate": "2026-09-28",
+      "position": "Co-led and publicly welcomed passage of the Protect College Sports Act, supporting athlete compensation and protections.",
+      "recordDate": "2026-12-20",
+      "record": "The co-led legislation cleared final Senate passage after the House amended it.",
+      "context": "This assesses follow-through on a specific bill, not the eventual effect on athletes or schools.",
+      "score": 0,
+      "reason": "The documented subsequent action aligns with this specific policy position.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.commerce.senate.gov/press/dem/release/senate-passes-protect-college-sports-act-77-22/"
+        ],
+        [
+          "Subsequent official record",
+          "https://www.commerce.senate.gov/press/dem/release/protect-college-sports-act-sent-to-presidents-desk/"
+        ],
+        [
+          "Additional evidence",
+          "https://www.commerce.senate.gov/press/rep/release/protect-college-sports-act-heads-to-president-trumps-desk/"
+        ]
+      ]
+    },
+    {
+      "id": "C001098-college-sports",
+      "subject": "C001098",
+      "topic": "College sports & athlete rights",
+      "title": "Athlete compensation and protections",
+      "positionDate": "2026-09-28",
+      "position": "Co-led and publicly welcomed passage of the Protect College Sports Act, supporting athlete compensation and protections.",
+      "recordDate": "2026-12-20",
+      "record": "The co-led legislation cleared final Senate passage after the House amended it.",
+      "context": "This assesses follow-through on a specific bill, not the eventual effect on athletes or schools.",
+      "score": 0,
+      "reason": "The documented subsequent action aligns with this specific policy position.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://www.commerce.senate.gov/press/dem/release/senate-passes-protect-college-sports-act-77-22/"
+        ],
+        [
+          "Subsequent official record",
+          "https://www.commerce.senate.gov/press/dem/release/protect-college-sports-act-sent-to-presidents-desk/"
+        ],
+        [
+          "Additional evidence",
+          "https://www.commerce.senate.gov/press/rep/release/protect-college-sports-act-heads-to-president-trumps-desk/"
+        ]
+      ]
+    },
+    {
+      "id": "D000096-child-welfare",
+      "subject": "D000096",
+      "topic": "Child welfare & foster care",
+      "title": "Reauthorization of child welfare programs",
+      "positionDate": "2024-09-18",
+      "position": "Led the bipartisan Supporting America’s Children and Families Act, which passed the House.",
+      "recordDate": "2025-01-04",
+      "record": "The measure led by both lawmakers was signed into law.",
+      "context": "This measures follow-through on Title IV-B reauthorization, not actual program outcomes.",
+      "score": 0,
+      "reason": "The documented subsequent action aligns with this specific policy position.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://lahood.house.gov/2024/9/lahood-s-supporting-america-s-children-and-families-act-passes-the-u-s-house-of-representatives"
+        ],
+        [
+          "Subsequent official record",
+          "https://lahood.house.gov/news?ID=4D39C736-5126-402E-A5D1-4C49A0555350"
+        ],
+        [
+          "Additional evidence",
+          "https://clerk.house.gov/Votes/2024423"
+        ]
+      ]
+    },
+    {
+      "id": "L000585-child-welfare",
+      "subject": "L000585",
+      "topic": "Child welfare & foster care",
+      "title": "Reauthorization of child welfare programs",
+      "positionDate": "2024-09-18",
+      "position": "Led the bipartisan Supporting America’s Children and Families Act, which passed the House.",
+      "recordDate": "2025-01-04",
+      "record": "The measure led by both lawmakers was signed into law.",
+      "context": "This measures follow-through on Title IV-B reauthorization, not actual program outcomes.",
+      "score": 0,
+      "reason": "The documented subsequent action aligns with this specific policy position.",
+      "sources": [
+        [
+          "Position or sponsorship",
+          "https://lahood.house.gov/2024/9/lahood-s-supporting-america-s-children-and-families-act-passes-the-u-s-house-of-representatives"
+        ],
+        [
+          "Subsequent official record",
+          "https://lahood.house.gov/news?ID=4D39C736-5126-402E-A5D1-4C49A0555350"
+        ],
+        [
+          "Additional evidence",
+          "https://clerk.house.gov/Votes/2024423"
+        ]
+      ]
+    },
+    {
+      "id": "S000148-transparency",
+      "subject": "S000148",
+      "topic": "Transparency & public records",
+      "title": "Epstein disclosure and veto override",
+      "positionDate": "2026-12-16",
+      "position": "Called on both chambers to override the veto of the second Epstein Files Transparency Act.",
+      "recordDate": "2026-12-17",
+      "record": "Voted to override the veto; the Senate recorded 98 votes in favor and one against.",
+      "context": "This compares the specific call to override with the recorded vote. It does not establish that all records were released.",
+      "score": 0,
+      "reason": "The recorded vote aligns with the stated position.",
+      "sources": [
+        [
+          "Public statement",
+          "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-slamming-president-trumps-veto-of-the-epstein-files-transparency-act-ii"
+        ],
+        [
+          "Senate roll call",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.htm"
         ]
       ]
     }
