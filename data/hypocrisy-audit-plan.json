@@ -1800,7 +1800,131 @@
     "maximum_single_group_share": 0.4,
     "minimum_qualified_areas_for_preliminary": 30,
     "minimum_meaningful_coverage_fraction": 0.9,
-    "comparison_groups": [],
+    "comparison_groups": [
+      {
+        "action_id": "senate-117-2022-rules-voting-rights-exception",
+        "area": "Congressional procedure",
+        "case_ids": [
+          "S000148-legislative-filibuster-2017-2022",
+          "C001088-legislative-filibuster-2017-2022",
+          "B001267-legislative-filibuster-2017-2022",
+          "K000367-legislative-filibuster-2017-2022",
+          "W000805-legislative-filibuster-2017-2022",
+          "H001046-legislative-filibuster-2017-2022",
+          "S001181-legislative-filibuster-2017-2022",
+          "G000555-legislative-filibuster-2017-2022",
+          "S001194-legislative-filibuster-2017-2022",
+          "B001288-legislative-filibuster-2017-2022",
+          "C000127-legislative-filibuster-2017-2022",
+          "H001042-legislative-filibuster-2017-2022",
+          "H001076-legislative-filibuster-2017-2022",
+          "D000622-legislative-filibuster-2017-2022",
+          "K000384-legislative-filibuster-2017-2022",
+          "R000122-legislative-filibuster-2017-2022",
+          "M000133-legislative-filibuster-2017-2022",
+          "W000802-legislative-filibuster-2017-2022",
+          "B000944-legislative-filibuster-2017-2022",
+          "C001035-legislative-filibuster-2017-2022",
+          "M001153-legislative-filibuster-2017-2022",
+          "W000437-legislative-filibuster-2017-2022",
+          "M000934-legislative-filibuster-2017-2022",
+          "B001236-legislative-filibuster-2017-2022",
+          "T000476-legislative-filibuster-2017-2022",
+          "C001047-legislative-filibuster-2017-2022",
+          "T000250-legislative-filibuster-2017-2022",
+          "C001075-legislative-filibuster-2017-2022",
+          "G000386-legislative-filibuster-2017-2022",
+          "K000393-legislative-filibuster-2017-2022",
+          "Y000064-legislative-filibuster-2017-2022",
+          "L000577-legislative-filibuster-2017-2022"
+        ],
+        "sources": [
+          "https://www.democrats.senate.gov/schumer-floor-remarks-on-the-vote-to-confirm-judge-gorsuch-and-recent-us-military-action-in-syria",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00010.htm",
+          "https://www.democrats.senate.gov/newsroom/press-releases/majority-leader-schumer-floor-remarks-we-will-keep-working-until-voting-rights-are-protected-for-every-american",
+          "https://www.collins.senate.gov/newsroom/senators-collins-coons-lead-effort-preserve-60-vote-threshold-legislation"
+        ],
+        "checked": "2026-12-21",
+        "note": "Rechecked the signed 2017 Collins–Coons letter and separate Schumer floor remarks, the complete official Senate roll call 10 (100 records, 52–48), and Schumer’s stated limited voting-rights exception. One action; the vote did not change the rule. Named cases matched to current roster and actual ballots."
+      },
+      {
+        "action_id": "117-electoral-count-reform-S4573-HR2617",
+        "area": "Congressional procedure",
+        "case_ids": [
+          "S001181-eca-2022",
+          "W000805-eca-2022",
+          "M001169-eca-2022",
+          "C001088-eca-2022",
+          "C001035-eca-2022",
+          "M001153-eca-2022",
+          "C001047-eca-2022",
+          "Y000064-eca-2022"
+        ],
+        "sources": [
+          "https://www.hsgac.senate.gov/media/reps/portman-collins-manchin-lead-introduction-of-reforms-to-the-electoral-count-act-of-1887/",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00421.htm",
+          "https://www.govinfo.gov/app/details/COMPS-1612/"
+        ],
+        "checked": "2026-12-21",
+        "note": "Rechecked named original Electoral Count Reform Act cosponsors in the July 20, 2022 committee release and Senate roll call 421 (100 records, 68–29, three not voting). H.R.2617 enacted the specific reform in a larger omnibus; count the underlying reform only once, not separate procedural/final votes."
+      },
+      {
+        "action_id": "118-S316-iraq-aumf-repeal",
+        "area": "Foreign policy & national security",
+        "case_ids": [
+          "K000384-aumf-repeal-2023",
+          "D000563-aumf-repeal-2023",
+          "D000622-aumf-repeal-2023",
+          "H001042-aumf-repeal-2023",
+          "M001169-aumf-repeal-2023",
+          "V000128-aumf-repeal-2023",
+          "B001288-aumf-repeal-2023",
+          "Y000064-aumf-repeal-2023",
+          "G000386-aumf-repeal-2023",
+          "L000577-aumf-repeal-2023",
+          "P000603-aumf-repeal-2023",
+          "D000618-aumf-repeal-2023",
+          "M001198-aumf-repeal-2023",
+          "M001153-aumf-repeal-2023",
+          "M000934-aumf-repeal-2023",
+          "C001035-aumf-repeal-2023",
+          "L000571-aumf-repeal-2023"
+        ],
+        "sources": [
+          "https://www.young.senate.gov/newsroom/press-releases/young-kaine-bipartisan-group-introduce-bill-to-repeal-1991-and-2002-aumfs-formally-ending-gulf-and-iraq-wars/",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00077.htm"
+        ],
+        "checked": "2026-12-21",
+        "note": "Rechecked named original S.316 sponsors, including both party leads, and Senate roll call 77 (100 records, 66–30, four not voting). Only repeal of 1991 and 2002 Iraq AUMFs; Senate passage alone was not enactment. One distinct underlying bill."
+      },
+      {
+        "action_id": "117-postal-service-reform-HR3076",
+        "area": "Transparency",
+        "case_ids": [
+          "P000595-postal-2022",
+          "H001076-postal-2022",
+          "R000608-postal-2022",
+          "P000145-postal-2022",
+          "W000779-postal-2022",
+          "S001194-postal-2022",
+          "S001203-postal-2022",
+          "T000476-postal-2022",
+          "C001047-postal-2022",
+          "D000618-postal-2022",
+          "C001035-postal-2022",
+          "S001198-postal-2022",
+          "H001089-postal-2022",
+          "R000605-postal-2022"
+        ],
+        "sources": [
+          "https://www.hsgac.senate.gov/media/dems/peters-and-portman-introduce-bipartisan-bill-to-stabilize-usps-and-promote-long-term-sustainable-service/",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00071.htm",
+          "https://www.hsgac.senate.gov/media/reps/senate-passes-portman-peters-historic-bipartisan-postal-service-reform-act/"
+        ],
+        "checked": "2026-12-21",
+        "note": "Rechecked named original bipartisan Postal Service reform bill sponsors, Senate roll call 71 (100 records, 79–19, two not voting), and committee final-bill description confirming public performance reporting. Companion bills represent one action, not separate comparisons."
+      }
+    ],
     "group_schema": {
       "action_id": "Unique stable identifier for the underlying legislative or other substantive action; related procedural/final/resubmission votes are one action, not separate groups.",
       "area": "Exact fixed core area",

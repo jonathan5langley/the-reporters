@@ -110,10 +110,11 @@ function depthAudit(standard,areas,officials,records,resolveArea,asOf){
 }
 const depth=depthAudit(audit?.depth,audit?.areas||[],congress,cases,coreArea,today);
 const comparable=depth.comparable;
+const auditedSharedActions=depth.valid?[...depth.areas.values()].reduce((n,g)=>n+g.shared,0):null;
 const auditStatus=$('hm-audit-status'),auditDetails=$('hm-audit-details');
 if(audit&&congressOK){
   const distinctScreened=new Set(audit.log.filter(x=>people.has(x.subject)&&matched.has(x.area)&&typeof x.checked==='string'&&x.checked<=today&&['evidence_found','no_comparable_evidence','not_applicable','source_unavailable'].includes(x.outcome)&&Array.isArray(x.sources)&&x.sources.length&&x.sources.every(u=>typeof u==='string'&&/^https:\/\//.test(u))&&x.note).map(x=>JSON.stringify([x.subject,x.area])));
-  auditStatus.textContent=(depth.valid?comparable.length+' / '+audit.areas.length+' core areas meet the deeper evidence standard':'Depth audit unavailable; ratings withheld')+' · '+breadth.length+' / '+audit.areas.length+' areas meet the earlier breadth-only floor · '+reviewed.size+' of '+members.length+' current officials have verified evidence · '+activeCases.length+' individual comparisons (research target '+(audit.targets?.individual_comparisons||5000).toLocaleString('en-US')+') · '+distinctScreened.size+' official–area screening records logged separately. Coverage is not a statistical confidence level.';
+  auditStatus.textContent=(depth.valid?comparable.length+' / '+audit.areas.length+' core areas meet the deeper evidence standard':'Depth audit unavailable; ratings withheld')+' · '+breadth.length+' / '+audit.areas.length+' areas meet the earlier breadth-only floor · '+(auditedSharedActions===null?'Audited actions unavailable':auditedSharedActions+' independently audited common actions')+' · '+reviewed.size+' of '+members.length+' current officials have verified evidence · '+activeCases.length+' individual comparisons (research target '+(audit.targets?.individual_comparisons||5000).toLocaleString('en-US')+') · '+distinctScreened.size+' official–area screening records logged separately. Coverage is not a statistical confidence level.';
   const list=E('ul');for(const [area,g] of matched){const q=depth.areas.get(area);list.append(E('li',area+': recorded groups D '+g.Democrat.size+' / R '+g.Republican.size+' · audited common actions '+q.shared+'/5 · distinct officials D '+q.counts.Democrat+'/'+Math.ceil(congress.filter(m=>m.party==='Democrat').length*0.10)+' / R '+q.counts.Republican+'/'+Math.ceil(congress.filter(m=>m.party==='Republican').length*0.10)+' · largest group share D '+Math.round(q.concentration.Democrat*100)+'% / R '+Math.round(q.concentration.Republican*100)+'% · '+(q.pass?'Depth qualified':'More evidence needed')));}auditDetails.append(list);
 }else auditStatus.textContent='Matched audit coverage unavailable; no missing evidence is treated as zero.';
 function summary(p){
@@ -169,9 +170,16 @@ function summary(p){
     E('div',audit?comparable.length+' / '+audit.areas.length+' shared core areas meet deeper standard · '+partyCoreCovered+' areas have party evidence':'Matched evidence unavailable','hm-meta'),
     E('div',undefined,'hm-frequency'));
    const matchedBox=a.lastElementChild;
-   matchedBox.append(E('div','Depth-qualified areas with documented contradictions','hm-gauge-label'),
-     E('div',comparable.length?matchedAreasWithContradictions+' / '+comparable.length:'N/R','hm-frequency-number'),
-     E('div',comparable.length?'Areas with at least one material contradiction among the same reviewed core areas for both parties.':'Not rated until common actions and individual coverage meet the deeper standard.','hm-meta'));
+   if(comparable.length){
+     matchedBox.append(E('div','Depth-qualified areas with documented contradictions','hm-gauge-label'),
+       E('div',matchedAreasWithContradictions+' / '+comparable.length,'hm-frequency-number'),
+       E('div','Areas with at least one material contradiction among the same depth-qualified core areas for both parties.','hm-meta'));
+   }else{
+     const caucus=eligible.filter(m=>m.chamber!=='Executive'), covered=caucus.filter(m=>reviewed.has(m.id)).length;
+     matchedBox.append(E('div','Congressional evidence coverage','hm-gauge-label'),
+       E('div',caucus.length?covered+' / '+caucus.length:'Coverage unavailable','hm-frequency-number'),
+       E('div','Current members with at least one verified comparison; research coverage only, not a contradiction rate.','hm-meta'));
+   }
    a.append(E('p','The research is incomplete. A missing contradiction is not proof of consistency; these counts describe reviewed evidence, not the percentage of politicians or policies that are hypocritical.','hm-rate-context'));
    const congressional=eligible.filter(m=>m.chamber!=='Executive'), administration=eligible.filter(m=>m.chamber==='Executive');
   a.append(E('p',breakdown.length+' topics · '+totals.groups+' distinct comparison groups · '+pool.length+' documented cases'),
