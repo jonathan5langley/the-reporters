@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "established": "2026-12-21",
-  "description": "Fixed shared audit framework. Evidence-backed coverage is distinct from screening progress and from statistical confidence. Topic aliases consolidate existing labels without changing individual evidence records.",
+  "description": "Fixed shared audit framework. Evidence-backed coverage is distinct from screening progress and from statistical confidence. Topic aliases consolidate existing labels without changing individual evidence records. Breadth (two recorded groups per party) is a legacy screening milestone only. Depth-qualified areas use the separately audited matched action groups and fixed thresholds below.",
   "minimum_groups_per_party": 2,
   "targets": {
     "individual_comparisons": 5000,
@@ -1790,5 +1790,24 @@
     "outcome": "evidence_found | no_comparable_evidence | not_applicable | source_unavailable",
     "sources": "Array of actual checked source URLs",
     "note": "Brief reason and limitations; no evidence is never scored zero"
+  },
+  "depth_standard": {
+    "version": 1,
+    "reviewed": "2026-12-21",
+    "minimum_shared_independent_groups": 5,
+    "minimum_officials_per_party_per_group": 3,
+    "minimum_party_caucus_fraction": 0.1,
+    "maximum_single_group_share": 0.4,
+    "minimum_qualified_areas_for_preliminary": 30,
+    "minimum_meaningful_coverage_fraction": 0.9,
+    "comparison_groups": [],
+    "group_schema": {
+      "action_id": "Unique stable identifier for the underlying legislative or other substantive action; related procedural/final/resubmission votes are one action, not separate groups.",
+      "area": "Exact fixed core area",
+      "case_ids": "Array of existing verified individual case IDs; each assigned to one action only",
+      "sources": "At least two distinct HTTPS source URLs supporting independent action and comparable commitments",
+      "checked": "YYYY-MM-DD",
+      "note": "Explain matching commitment/action context, independence from other groups and treatment of material exceptions."
+    }
   }
 }

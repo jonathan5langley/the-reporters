@@ -48,7 +48,7 @@ if(plan.status==='fulfilled'){
   const a=plan.value,areas=a.areas||[],aliases=new Map();
   if(a.schema===1&&areas.length>=30&&areas.every(t=>typeof t.name==='string'&&Array.isArray(t.aliases))&&Number.isInteger(a.minimum_groups_per_party)&&a.minimum_groups_per_party>=2){
     let unique=true;for(const t of areas)for(const label of t.aliases){if(aliases.has(label))unique=false;aliases.set(label,t.name);}
-    if(unique&&new Set(areas.map(t=>t.name)).size===areas.length)audit={areas,aliases,min:a.minimum_groups_per_party,log:Array.isArray(a.screening_records)?a.screening_records:[],targets:a.targets};
+    if(unique&&new Set(areas.map(t=>t.name)).size===areas.length)audit={areas,aliases,min:a.minimum_groups_per_party,log:Array.isArray(a.screening_records)?a.screening_records:[],targets:a.targets,depth:a.depth_standard};
   }
 }
 // Shared votes/letters are counted once per comparison group, per party.
@@ -64,12 +64,57 @@ if(audit&&congressOK){
     if(!groups.has(key))groups.set(key,[]);groups.get(key).push(c.score);
   }
 }
-const comparable=[...matched].filter(([,g])=>g.Democrat.size>=audit.min&&g.Republican.size>=audit.min);
+// Depth v1: audited common actions only. Legacy title/date counts remain breadth diagnostics.
+const breadth=[...matched].filter(([,g])=>g.Democrat.size>=audit.min&&g.Republican.size>=audit.min);
+function depthAudit(standard,areas,officials,records,resolveArea,asOf){
+  const parties=['Democrat','Republican'];
+  const empty=new Map(areas.map(x=>[x.name,{Democrat:new Map(),Republican:new Map(),shared:0,counts:{Democrat:0,Republican:0},concentration:{Democrat:0,Republican:0},pass:false}]));
+  const result={valid:false,areas:empty,comparable:[]};
+  // Fail closed if policy configuration is absent, relaxed or malformed.
+  if(!standard||standard.version!==1||standard.minimum_shared_independent_groups!==5||standard.minimum_officials_per_party_per_group!==3||standard.minimum_party_caucus_fraction!==0.10||standard.maximum_single_group_share!==0.40||standard.minimum_qualified_areas_for_preliminary!==30||standard.minimum_meaningful_coverage_fraction!==0.90||!Array.isArray(standard.comparison_groups))return result;
+  const people=new Map(officials.map(m=>[m.id,m.party])),byId=new Map(records.map(c=>[c.id,c]));
+  const sizes=Object.fromEntries(parties.map(p=>[p,officials.filter(m=>m.party===p).length]));
+  if(parties.some(p=>!sizes[p]))return result;
+  const ids=new Set(),assigned=new Set();
+  const staged=[];
+  for(const g of standard.comparison_groups){
+    if(!g||typeof g.action_id!=='string'||!g.action_id.trim()||ids.has(g.action_id)||!empty.has(g.area)||!Array.isArray(g.case_ids)||!g.case_ids.length||!Array.isArray(g.sources)||new Set(g.sources).size<2||g.sources.some(u=>typeof u!=='string'||!/^https:\/\//.test(u))||typeof g.note!=='string'||!g.note.trim()||!/^\d{4}-\d{2}-\d{2}$/.test(g.checked)||g.checked>asOf)return result;
+    ids.add(g.action_id);
+    const b={Democrat:new Map(),Republican:new Map()};
+    for(const id of g.case_ids){
+      if(assigned.has(id)||!byId.has(id)||resolveArea(byId.get(id).topic)!==g.area)return result;
+      assigned.add(id);
+      const c=byId.get(id),party=people.get(c.subject);if(!parties.includes(party))continue;
+      // Each official contributes once per independent action.
+      if(b[party].has(c.subject))return result;
+      b[party].set(c.subject,c.score);
+    }
+    staged.push([g,b]);
+  }
+  for(const [g,b] of staged){
+    if(parties.some(p=>b[p].size<standard.minimum_officials_per_party_per_group))continue;
+    const area=empty.get(g.area);area.shared++;
+    for(const p of parties)area[p].set(g.action_id,b[p]);
+  }
+  for(const area of empty.values()){
+    for(const p of parties){
+      const all=[...area[p].values()],unique=new Set(all.flatMap(b=>[...b.keys()]));
+      const n=all.reduce((s,b)=>s+b.size,0);
+      area.counts[p]=unique.size;area.concentration[p]=n?Math.max(...all.map(b=>b.size))/n:0;
+    }
+    area.pass=area.shared>=standard.minimum_shared_independent_groups&&parties.every(p=>area.counts[p]>=Math.ceil(sizes[p]*standard.minimum_party_caucus_fraction)&&area.concentration[p]<=standard.maximum_single_group_share);
+  }
+  result.valid=true;
+  result.comparable=[...empty].filter(([,g])=>g.pass).map(([name,g])=>[name,Object.fromEntries(parties.map(p=>[p,new Map([...g[p]].map(([id,b])=>[id,[...b.values()]]))]))]);
+  return result;
+}
+const depth=depthAudit(audit?.depth,audit?.areas||[],congress,cases,coreArea,today);
+const comparable=depth.comparable;
 const auditStatus=$('hm-audit-status'),auditDetails=$('hm-audit-details');
 if(audit&&congressOK){
   const distinctScreened=new Set(audit.log.filter(x=>people.has(x.subject)&&matched.has(x.area)&&typeof x.checked==='string'&&x.checked<=today&&['evidence_found','no_comparable_evidence','not_applicable','source_unavailable'].includes(x.outcome)&&Array.isArray(x.sources)&&x.sources.length&&x.sources.every(u=>typeof u==='string'&&/^https:\/\//.test(u))&&x.note).map(x=>JSON.stringify([x.subject,x.area])));
-  auditStatus.textContent=comparable.length+' / '+audit.areas.length+' core areas qualify for the matched congressional index · '+reviewed.size+' of '+members.length+' current officials have verified evidence · '+activeCases.length+' individual comparisons (research target '+(audit.targets?.individual_comparisons||5000).toLocaleString('en-US')+') · '+distinctScreened.size+' official–area screening records logged separately. Coverage is not a statistical confidence level.';
-  const list=E('ul');for(const [area,g] of matched){const included=g.Democrat.size>=audit.min&&g.Republican.size>=audit.min;list.append(E('li',area+': Democrats '+g.Democrat.size+' groups · Republicans '+g.Republican.size+' groups · '+(included?'Included':'More evidence needed')));}auditDetails.append(list);
+  auditStatus.textContent=(depth.valid?comparable.length+' / '+audit.areas.length+' core areas meet the deeper evidence standard':'Depth audit unavailable; ratings withheld')+' · '+breadth.length+' / '+audit.areas.length+' areas meet the earlier breadth-only floor · '+reviewed.size+' of '+members.length+' current officials have verified evidence · '+activeCases.length+' individual comparisons (research target '+(audit.targets?.individual_comparisons||5000).toLocaleString('en-US')+') · '+distinctScreened.size+' official–area screening records logged separately. Coverage is not a statistical confidence level.';
+  const list=E('ul');for(const [area,g] of matched){const q=depth.areas.get(area);list.append(E('li',area+': recorded groups D '+g.Democrat.size+' / R '+g.Republican.size+' · audited common actions '+q.shared+'/5 · distinct officials D '+q.counts.Democrat+'/'+Math.ceil(congress.filter(m=>m.party==='Democrat').length*0.10)+' / R '+q.counts.Republican+'/'+Math.ceil(congress.filter(m=>m.party==='Republican').length*0.10)+' · largest group share D '+Math.round(q.concentration.Democrat*100)+'% / R '+Math.round(q.concentration.Republican*100)+'% · '+(q.pass?'Depth qualified':'More evidence needed')));}auditDetails.append(list);
 }else auditStatus.textContent='Matched audit coverage unavailable; no missing evidence is treated as zero.';
 function summary(p){
   const a=E('article',undefined,'hm-card hm-party'+(p.party==='Republican'?' hm-rep':''));
@@ -121,12 +166,12 @@ function summary(p){
   a.append(gauge(totals.severity,true),E('div',totals.severity===null?'Documented contradiction severity · not rated':'Documented contradiction severity','hm-gauge-label'),
     E('p',totals.severity===null?'No material contradiction in reviewed groups; this does not establish consistency.':'Average seriousness of the '+totals.contradictions+' qualifying comparison groups (scores 5–10). This is severity, not how often contradictions occur.','hm-rate-context'),
     E('div','Overall party rating: not established','hm-gauge-label'),
-    E('div',audit?comparable.length+' / '+audit.areas.length+' shared core areas qualify · '+partyCoreCovered+' areas have party evidence':'Matched evidence unavailable','hm-meta'),
+    E('div',audit?comparable.length+' / '+audit.areas.length+' shared core areas meet deeper standard · '+partyCoreCovered+' areas have party evidence':'Matched evidence unavailable','hm-meta'),
     E('div',undefined,'hm-frequency'));
    const matchedBox=a.lastElementChild;
-   matchedBox.append(E('div','Shared policy areas with documented contradictions','hm-gauge-label'),
+   matchedBox.append(E('div','Depth-qualified areas with documented contradictions','hm-gauge-label'),
      E('div',comparable.length?matchedAreasWithContradictions+' / '+comparable.length:'N/R','hm-frequency-number'),
-     E('div',comparable.length?'Areas with at least one material contradiction among the same reviewed core areas for both parties.':'No sufficiently reviewed shared areas.','hm-meta'));
+     E('div',comparable.length?'Areas with at least one material contradiction among the same reviewed core areas for both parties.':'Not rated until common actions and individual coverage meet the deeper standard.','hm-meta'));
    a.append(E('p','The research is incomplete. A missing contradiction is not proof of consistency; these counts describe reviewed evidence, not the percentage of politicians or policies that are hypocritical.','hm-rate-context'));
    const congressional=eligible.filter(m=>m.chamber!=='Executive'), administration=eligible.filter(m=>m.chamber==='Executive');
   a.append(E('p',breakdown.length+' topics · '+totals.groups+' distinct comparison groups · '+pool.length+' documented cases'),
@@ -134,7 +179,7 @@ function summary(p){
   const details=E('details');details.append(E('summary','See comparison rates, coverage, topic breakdown and sources'));
    details.append(E('p','Unadjusted case counts (not comparable party-wide rates): repeated votes and unequal research coverage can dominate these percentages.'));
    details.append(rate('Raw individual case contradiction rate',individualContradictions,individual.length,'individual cases'),context,rate('Raw comparison-group contradiction rate',totals.contradictions,totals.groups,'distinct comparison groups'));
-   const matchedList=E('ul');for(const [area,g] of comparable){const m=metrics(g[p.party].values());matchedList.append(E('li',area+': '+m.contradictions+' / '+m.groups+' material comparison groups'));}details.append(E('p','Same shared congressional policy areas, excluding executive and party leadership cases:'),matchedList);
+   const matchedList=E('ul');for(const [area,g] of comparable){const m=metrics(g[p.party].values());matchedList.append(E('li',area+': '+m.contradictions+' / '+m.groups+' material comparison groups'));}details.append(E('p','Depth-qualified shared congressional policy areas, excluding executive and party leadership cases:'),matchedList);
   details.append(E('p','Matched congressional areas only ('+comparable.length+' qualifying areas): '+(matchedIndex===null?'not rated':matchedIndex.toFixed(1)+'/10 average of all reviewed scores')+'. This includes consistent cases and limited tensions; it is not a severity score or overall party rating.'));
   details.append(E('p','Matched-area contradiction frequency (each qualifying area weighted equally): '+(matchedRate===null?'not rated':Math.round(matchedRate*100)+'%')+'; matched-area severity (only areas with qualifying contradictions): '+(matchedSeverity===null?'not rated':matchedSeverity.toFixed(1)+'/10')+'.'));
   details.append(E('p','All-reviewed average score, including leadership'+(p.party==='Republican'?' and administration':'')+': '+index.toFixed(1)+'/10. Not a definitive party rating.'));
