@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "established": "2026-12-21",
+  "description": "Fixed shared audit framework. Evidence-backed coverage is distinct from screening progress and from statistical confidence. Topic aliases consolidate existing labels without changing individual evidence records.",
+  "minimum_groups_per_party": 2,
+  "targets": {
+    "individual_comparisons": 5000,
+    "comparisons_per_official_where_applicable": 10
+  },
+  "areas": [
+    {
+      "name": "Healthcare",
+      "aliases": [
+        "Healthcare"
+      ]
+    },
+    {
+      "name": "Reproductive rights & IVF",
+      "aliases": [
+        "Reproductive rights & IVF",
+        "Abortion & reproductive rights",
+        "Reproductive healthcare & IVF"
+      ]
+    },
+    {
+      "name": "Child welfare & foster care",
+      "aliases": [
+        "Child welfare & foster care"
+      ]
+    },
+    {
+      "name": "Food security & poverty",
+      "aliases": [
+        "Food security & poverty",
+        "Pro-life commitments & food assistance"
+      ]
+    },
+    {
+      "name": "Fiscal responsibility",
+      "aliases": [
+        "Fiscal responsibility",
+        "Deficit & debt",
+        "Federal debt & budget",
+        "Government spending"
+      ]
+    },
+    {
+      "name": "Taxation",
+      "aliases": [
+        "Taxation",
+        "Taxation of workers"
+      ]
+    },
+    {
+      "name": "Economy & trade",
+      "aliases": [
+        "Economy & trade"
+      ]
+    },
+    {
+      "name": "Labor & wages",
+      "aliases": [
+        "Labor & wages"
+      ]
+    },
+    {
+      "name": "Congressional stock trading",
+      "aliases": [
+        "Congressional stock trading"
+      ]
+    },
+    {
+      "name": "Government ethics",
+      "aliases": [
+        "Government ethics",
+        "Government ethics & information security"
+      ]
+    },
+    {
+      "name": "Transparency",
+      "aliases": [
+        "Transparency",
+        "Transparency & public records"
+      ]
+    },
+    {
+      "name": "Veterans",
+      "aliases": [
+        "Veterans",
+        "Veterans’ benefits",
+        "Veterans healthcare"
+      ]
+    },
+    {
+      "name": "Immigration & border security",
+      "aliases": [
+        "Immigration & border security"
+      ]
+    },
+    {
+      "name": "Education",
+      "aliases": [
+        "Education"
+      ]
+    },
+    {
+      "name": "Social Security & retirement",
+      "aliases": [
+        "Social Security & retirement"
+      ]
+    },
+    {
+      "name": "Disability & financial security",
+      "aliases": [
+        "Disability & financial security"
+      ]
+    },
+    {
+      "name": "Drug policy & addiction",
+      "aliases": [
+        "Drug policy & addiction"
+      ]
+    },
+    {
+      "name": "Agriculture & farm policy",
+      "aliases": [
+        "Agriculture & farm policy"
+      ]
+    },
+    {
+      "name": "Aviation safety",
+      "aliases": [
+        "Aviation safety"
+      ]
+    },
+    {
+      "name": "Civil rights & marriage equality",
+      "aliases": [
+        "Civil rights & marriage equality"
+      ]
+    },
+    {
+      "name": "College sports & athlete rights",
+      "aliases": [
+        "College sports & athlete rights"
+      ]
+    },
+    {
+      "name": "Consumer fraud & scams",
+      "aliases": [
+        "Consumer fraud & scams"
+      ]
+    },
+    {
+      "name": "Cybersecurity",
+      "aliases": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "name": "Energy & household costs",
+      "aliases": [
+        "Energy & household costs"
+      ]
+    },
+    {
+      "name": "Climate & environment",
+      "aliases": [
+        "Climate & environment",
+        "Energy & environment"
+      ]
+    },
+    {
+      "name": "Financial regulation & cryptocurrency",
+      "aliases": [
+        "Financial regulation & cryptocurrency"
+      ]
+    },
+    {
+      "name": "Foreign policy & national security",
+      "aliases": [
+        "Foreign policy & national security",
+        "Foreign policy",
+        "Russia sanctions & Ukraine"
+      ]
+    },
+    {
+      "name": "Gun policy & community safety",
+      "aliases": [
+        "Gun policy & community safety"
+      ]
+    },
+    {
+      "name": "Housing affordability",
+      "aliases": [
+        "Housing affordability"
+      ]
+    },
+    {
+      "name": "Human trafficking & survivor rights",
+      "aliases": [
+        "Human trafficking & survivor rights"
+      ]
+    },
+    {
+      "name": "Infrastructure & broadband",
+      "aliases": [
+        "Infrastructure & broadband",
+        "Infrastructure",
+        "Rural broadband"
+      ]
+    },
+    {
+      "name": "Judicial appointments",
+      "aliases": [
+        "Judicial appointments"
+      ]
+    },
+    {
+      "name": "Maternal health & rural hospitals",
+      "aliases": [
+        "Maternal health & rural hospitals"
+      ]
+    },
+    {
+      "name": "Online privacy & technology",
+      "aliases": [
+        "Online privacy & technology",
+        "Online privacy & AI abuse",
+        "Social media & national security"
+      ]
+    },
+    {
+      "name": "Public lands & national parks",
+      "aliases": [
+        "Public lands & national parks"
+      ]
+    },
+    {
+      "name": "Congressional procedure",
+      "aliases": [
+        "Congressional procedure",
+        "Senate rules & filibuster",
+        "War powers & congressional oversight"
+      ]
+    },
+    {
+      "name": "Small business financing",
+      "aliases": [
+        "Small business financing"
+      ]
+    },
+    {
+      "name": "Infant mortality & child health",
+      "aliases": [
+        "Infant mortality & child health"
+      ]
+    },
+    {
+      "name": "Personal conduct & double standards",
+      "aliases": [
+        "Personal conduct & double standards"
+      ]
+    }
+  ],
+  "screening_records": [],
+  "screening_record_schema": {
+    "subject": "Current roster ID",
+    "area": "Exact canonical area name",
+    "checked": "YYYY-MM-DD",
+    "outcome": "evidence_found | no_comparable_evidence | not_applicable | source_unavailable",
+    "sources": "Array of actual checked source URLs",
+    "note": "Brief reason and limitations; no evidence is never scored zero"
+  }
+}

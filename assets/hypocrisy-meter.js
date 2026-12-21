@@ -17,13 +17,49 @@ function metrics(groups){
   const all=[...groups], qualifying=all.map(scores=>scores.filter(material)).filter(scores=>scores.length);
   return {groups:all.length,contradictions:qualifying.length,severity:qualifying.length?mean(qualifying.map(mean)):null};
 }
+let audit=null;
+const coreArea=topic=>audit?.aliases.get(topic);
+function coverageBox(cs){
+  const box=E('div',undefined,'hm-audit-coverage');
+  if(!audit){box.append(E('div','Audit coverage unavailable','hm-meta'));return box;}
+  const n=new Set(cs.map(c=>coreArea(c.topic)).filter(Boolean)).size,total=audit.areas.length;
+  const label=n===0?'No verified core-area evidence':n<5?'Limited evidence':n<10?'Developing evidence':'Broader evidence';
+  box.append(E('strong',label),E('div',n+' / '+total+' core areas with evidence · '+cs.length+' comparisons','hm-meta'));
+  const bar=E('progress');bar.setAttribute('value',n);bar.setAttribute('max',total);bar.setAttribute('aria-label','Core areas with verified evidence');box.append(bar);
+  return box;
+}
 function personIndex(cs){const topics=new Map();for(const c of cs){if(!topics.has(c.topic))topics.set(c.topic,new Map());const groups=topics.get(c.topic),key=JSON.stringify([c.title,c.recordDate]);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(c);}const breakdown=[...topics].map(([topic,groups])=>({topic,score:mean([...groups.values()].map(g=>mean(g.map(c=>c.score)))),cases:[...groups.values()].flat()})).sort((a,b)=>a.topic.localeCompare(b.topic));const evidence=metrics([...topics.values()].flatMap(groups=>[...groups.values()].map(g=>g.map(c=>c.score))));return {breakdown,score:breakdown.length?mean(breakdown.map(t=>t.score)):null,...evidence};}
-function card(person,cs,index,selectedTopic){const a=E('article',undefined,'hm-card');a.append(E('div',[person.party,person.role||person.chamber,person.state].filter(Boolean).join(' · '),'hm-meta'));const details=E('details',undefined,'hm-person');const summary=E('summary');summary.append(E('h3',person.id==='S000148'?'Chuck Schumer':person.name),gauge(index.severity,true),E('div',index.severity===null?(cs.length?'No material contradiction established':'Not rated'):'Average severity of documented contradictions','hm-gauge-label'),E('div',index.score===null?'Overall evidence index: not rated':'Overall evidence index (all reviewed topics): '+index.score.toFixed(1)+'/10','hm-gauge-label'),E('div',cs.length?index.breakdown.length+' reviewed topic'+(index.breakdown.length===1?'':'s')+' · '+cs.length+' documented comparison'+(cs.length===1?'':'s'):'No verified comparisons','hm-meta'),E('div',cs.length?index.contradictions+' of '+index.groups+' distinct reviewed groups show material contradiction · '+Math.round(index.contradictions/index.groups*100)+'%':'No rating until evidence is reviewed','hm-meta'),E('div',cs.length?'View issues and sources':'View coverage status','hm-open-label'));details.append(summary);if(!cs.length){details.append(E('p','Not reviewed or insufficient evidence. This is not a score of zero.'));}else{details.append(E('p',index.breakdown.length===1?'Limited coverage: this score reflects just one reviewed topic.':'The overall index weights each reviewed topic equally. The severity gauge averages only material contradictions (5–10); unreviewed issues are excluded from both.'));for(const t of index.breakdown){const topic=E('details',undefined,'hm-topic-detail');topic.open=t.topic===selectedTopic;topic.append(E('summary',t.topic+' · '+t.score.toFixed(1)+'/10 ('+t.cases.length+')'));for(const c of t.cases)topic.append(caseDetail(c));details.append(topic);}}a.append(details);return a;}
-Promise.allSettled([json('/data/hypocrisy-meter.json'),json('/data/accountability-live.json')]).then(([d,r])=>{if(d.status!=='fulfilled')throw Error('Evidence unavailable');const data=d.value,dir=r.status==='fulfilled'?r.value.directory:null,congressOK=fresh(dir?.checked)&&Array.isArray(dir?.members),execOK=fresh(data.executive?.checked)&&Array.isArray(data.executive?.members),cases=(data.cases||[]).filter(valid),members=[...(congressOK?dir.members.filter(m=>m.id&&m.term_start<=today&&m.term_end>today):[]),...(execOK?data.executive.members:[])];
+function card(person,cs,index,selectedTopic){const a=E('article',undefined,'hm-card');a.append(E('div',[person.party,person.role||person.chamber,person.state].filter(Boolean).join(' · '),'hm-meta'));const details=E('details',undefined,'hm-person');const summary=E('summary');summary.append(E('h3',person.id==='S000148'?'Chuck Schumer':person.name),gauge(index.severity,true),E('div',index.severity===null?(cs.length?'No material contradiction established':'Not rated'):'Average severity of documented contradictions','hm-gauge-label'),E('div',index.score===null?'Overall evidence index: not rated':'Overall evidence index (all reviewed topics): '+index.score.toFixed(1)+'/10','hm-gauge-label'),E('div',cs.length?index.breakdown.length+' reviewed topic'+(index.breakdown.length===1?'':'s')+' · '+cs.length+' documented comparison'+(cs.length===1?'':'s'):'No verified comparisons','hm-meta'),E('div',cs.length?index.contradictions+' of '+index.groups+' distinct reviewed groups show material contradiction · '+Math.round(index.contradictions/index.groups*100)+'%':'No rating until evidence is reviewed','hm-meta'),coverageBox(cs),E('div',cs.length?'View issues and sources':'View coverage status','hm-open-label'));details.append(summary);if(!cs.length){details.append(E('p','Not reviewed or insufficient evidence. This is not a score of zero.'));}else{details.append(E('p',index.breakdown.length===1?'Limited coverage: this score reflects just one reviewed topic.':'The overall index weights each reviewed topic equally. The severity gauge averages only material contradictions (5–10); unreviewed issues are excluded from both.'));for(const t of index.breakdown){const topic=E('details',undefined,'hm-topic-detail');topic.open=t.topic===selectedTopic;topic.append(E('summary',t.topic+' · '+t.score.toFixed(1)+'/10 ('+t.cases.length+')'));for(const c of t.cases)topic.append(caseDetail(c));details.append(topic);}}a.append(details);return a;}
+Promise.allSettled([json('/data/hypocrisy-meter.json'),json('/data/accountability-live.json'),json('/data/hypocrisy-audit-plan.json')]).then(([d,r,plan])=>{if(d.status!=='fulfilled')throw Error('Evidence unavailable');const data=d.value,dir=r.status==='fulfilled'?r.value.directory:null,congressOK=fresh(dir?.checked)&&Array.isArray(dir?.members),execOK=fresh(data.executive?.checked)&&Array.isArray(data.executive?.members),cases=(data.cases||[]).filter(valid),members=[...(congressOK?dir.members.filter(m=>m.id&&m.term_start<=today&&m.term_end>today):[]),...(execOK?data.executive.members:[])];
 const people=new Set(members.map(m=>m.id));const activeCases=cases.filter(c=>people.has(c.subject));const reviewed=new Set(activeCases.map(c=>c.subject));const count=(list)=>list.filter(m=>reviewed.has(m.id)).length+'/'+list.length;const congress=members.filter(m=>m.chamber!=='Executive'),executive=members.filter(m=>m.chamber==='Executive');const group=p=>count(congress.filter(m=>m.party===p));$('hm-status').textContent=members.length+' current officials · '+reviewed.size+' with at least one verified comparison · Congress '+count(congress)+' (Democrats '+group('Democrat')+', Republicans '+group('Republican')+', Independents '+group('Independent')+') · Executive '+count(executive)+' · '+activeCases.length+' individual comparisons. Evidence checked '+data.checked+'. Congress roster '+(congressOK?dir.checked:'missing or stale; withheld')+' · White House roster '+(execOK?data.executive.checked:'missing or stale; withheld')+'. Shared signed statements and roll calls count as one comparison per named official. Each official has an overall index across reviewed topics, plus contradiction severity and frequency; coverage is incomplete and not a representative sample. Click a name to see topic scores and source evidence.';
+// A fixed framework is shared across the parties; missing configuration never means zero evidence.
+if(plan.status==='fulfilled'){
+  const a=plan.value,areas=a.areas||[],aliases=new Map();
+  if(a.schema===1&&areas.length>=30&&areas.every(t=>typeof t.name==='string'&&Array.isArray(t.aliases))&&Number.isInteger(a.minimum_groups_per_party)&&a.minimum_groups_per_party>=2){
+    let unique=true;for(const t of areas)for(const label of t.aliases){if(aliases.has(label))unique=false;aliases.set(label,t.name);}
+    if(unique&&new Set(areas.map(t=>t.name)).size===areas.length)audit={areas,aliases,min:a.minimum_groups_per_party,log:Array.isArray(a.screening_records)?a.screening_records:[],targets:a.targets};
+  }
+}
 // Shared votes/letters are counted once per comparison group, per party.
 // Qualifying severity uses only material comparisons, not unreviewed issues or consistent cases.
 const partyDefs=[{id:'party-democrat',name:'Democratic Party',party:'Democrat'},{id:'party-republican',name:'Republican Party',party:'Republican'}];
+// Congress-only evidence makes the headline comparison symmetric; executive and leadership cases remain in the supplemental measures.
+const matched=new Map();
+if(audit&&congressOK){
+  const ids=new Map(congress.map(m=>[m.id,m.party]));
+  for(const area of audit.areas)matched.set(area.name,{Democrat:new Map(),Republican:new Map()});
+  for(const c of activeCases){const party=ids.get(c.subject),area=coreArea(c.topic);if(!area||!['Democrat','Republican'].includes(party))continue;
+    const groups=matched.get(area)[party],key=JSON.stringify([c.title,c.recordDate]);
+    if(!groups.has(key))groups.set(key,[]);groups.get(key).push(c.score);
+  }
+}
+const comparable=[...matched].filter(([,g])=>g.Democrat.size>=audit.min&&g.Republican.size>=audit.min);
+const auditStatus=$('hm-audit-status'),auditDetails=$('hm-audit-details');
+if(audit&&congressOK){
+  const distinctScreened=new Set(audit.log.filter(x=>people.has(x.subject)&&matched.has(x.area)&&typeof x.checked==='string'&&x.checked<=today&&['evidence_found','no_comparable_evidence','not_applicable','source_unavailable'].includes(x.outcome)&&Array.isArray(x.sources)&&x.sources.length&&x.sources.every(u=>typeof u==='string'&&/^https:\/\//.test(u))&&x.note).map(x=>JSON.stringify([x.subject,x.area])));
+  auditStatus.textContent=comparable.length+' / '+audit.areas.length+' core areas qualify for the matched congressional index · '+reviewed.size+' of '+members.length+' current officials have verified evidence · '+activeCases.length+' individual comparisons (research target '+(audit.targets?.individual_comparisons||5000).toLocaleString('en-US')+') · '+distinctScreened.size+' official–area screening records logged separately. Coverage is not a statistical confidence level.';
+  const list=E('ul');for(const [area,g] of matched){const included=g.Democrat.size>=audit.min&&g.Republican.size>=audit.min;list.append(E('li',area+': Democrats '+g.Democrat.size+' groups · Republicans '+g.Republican.size+' groups · '+(included?'Included':'More evidence needed')));}auditDetails.append(list);
+}else auditStatus.textContent='Matched audit coverage unavailable; no missing evidence is treated as zero.';
 function summary(p){
   const a=E('article',undefined,'hm-card hm-party'+(p.party==='Republican'?' hm-rep':''));
   const eligible=members.filter(m=>m.party===p.party||(p.party==='Republican'&&m.chamber==='Executive'&&m.party==='Executive administration'));
@@ -41,6 +77,8 @@ function summary(p){
   a.append(E('div',p.party==='Republican'?'Congress, party leadership & current Republican administration':'Congress & party leadership','hm-meta'),E('h3',p.name));
   if(!ready){a.append(E('p','Summary withheld: a current roster or verified evidence is unavailable. Unreviewed evidence is not scored zero.'));return a;}
   const index=mean(breakdown.map(t=>t.score));
+  const matchedIndex=comparable.length?mean(comparable.map(([,g])=>mean([...g[p.party].values()].map(mean)))):null;
+  const partyCoreCovered=audit?[...matched.values()].filter(g=>g[p.party].size>0).length:0;
   const individualContradictions=individual.filter(c=>material(c.score)).length;
   function rate(label,n,d,description){
     const box=E('div',undefined,'hm-frequency');
@@ -49,7 +87,9 @@ function summary(p){
       E('div',d?n+' / '+d+' '+description:'No reviewed cases','hm-meta'));
     return box;
   }
-  a.append(gauge(index,true),E('div','Overall Hypocrisy Index · reviewed evidence','hm-gauge-label'),
+  a.append(gauge(matchedIndex,true),E('div','Overall Hypocrisy Index · matched congressional evidence','hm-gauge-label'),
+    E('div',audit?comparable.length+' / '+audit.areas.length+' shared core areas qualify · '+partyCoreCovered+' areas have party evidence':'Matched evidence unavailable','hm-meta'),
+    E('div','All reviewed evidence index (including leadership'+(p.party==='Republican'?' and administration':'')+'): '+index.toFixed(1)+'/10','hm-gauge-label'),
     rate('Individual contradiction rate',individualContradictions,individual.length,'individual cases'),
     rate('Policy contradiction rate',totals.contradictions,totals.groups,'distinct comparison groups'),
     E('div',totals.severity===null?'Contradiction severity: not rated':'Average severity of material contradictions: '+totals.severity.toFixed(1)+'/10','hm-meta'));
