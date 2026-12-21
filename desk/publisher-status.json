@@ -161,8 +161,8 @@
     }
   },
   "last_run": {
-    "status": "deployment_verified",
-    "hour": 14,
+    "status": "nonselected_hour",
+    "hour": 15,
     "published_today": 4,
     "hours": [
       7,
@@ -172,10 +172,8 @@
       18,
       20
     ],
-    "reserve_ready": 1,
-    "slug": "child-poverty-is-not-a-natural-disaster",
-    "commit": "c11b183422ca6442a78efc414250ebebf20fd862",
-    "checked_at": "2026-12-21T20:53:41.099559+00:00",
+    "reserve_ready": 0,
+    "checked_at": "2026-12-21T21:50:21.136268+00:00",
     "local_date": "2026-12-21"
   }
 }
