@@ -149,8 +149,8 @@
     }
   },
   "last_run": {
-    "status": "deployment_verified",
-    "hour": 11,
+    "status": "nonselected_hour",
+    "hour": 12,
     "published_today": 3,
     "hours": [
       7,
@@ -160,10 +160,8 @@
       18,
       20
     ],
-    "reserve_ready": 2,
-    "slug": "politicians-should-not-pick-their-voters",
-    "commit": "b6bfa826e44d973b79f3604057ee38bf90872641",
-    "checked_at": "2026-12-21T17:51:46.441502+00:00",
+    "reserve_ready": 1,
+    "checked_at": "2026-12-21T18:58:05.407165+00:00",
     "local_date": "2026-12-21"
   }
 }
