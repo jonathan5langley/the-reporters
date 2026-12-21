@@ -121,12 +121,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261221-child-care-cost-workforce-9cce98ec",
       "verified_at": "2026-12-21T13:13:00.566044+00:00"
+    },
+    "tariffs-dont-know-who-you-voted-for": {
+      "state": "published",
+      "path": "original/tariffs-dont-know-who-you-voted-for.html",
+      "commit_sha": "2b313595b6055b5170e67efdf1c851caa96341b4",
+      "published_local_date": "2026-12-21",
+      "local_hour": 9,
+      "article_url": "https://the-reporters.pages.dev/original/tariffs-dont-know-who-you-voted-for.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/tariffs-dont-know-who-you-voted-for.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261221-tariffs-dont-know-who-you-voted-for-cd3d80ca"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 8,
-    "published_today": 1,
+    "status": "published",
+    "hour": 9,
+    "published_today": 2,
     "hours": [
       7,
       9,
@@ -136,7 +147,9 @@
       20
     ],
     "reserve_ready": 3,
-    "checked_at": "2026-12-21T14:13:57.749604+00:00",
+    "slug": "tariffs-dont-know-who-you-voted-for",
+    "commit": "2b313595b6055b5170e67efdf1c851caa96341b4",
+    "checked_at": "2026-12-21T15:02:25.150703+00:00",
     "local_date": "2026-12-21"
   }
 }
