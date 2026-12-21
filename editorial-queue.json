@@ -927,7 +927,7 @@
         }
       ],
       "category": "Opinion",
-      "stage": "published",
+      "stage": "deployment_verified",
       "verified": "2026-12-20",
       "draft_path": "drafts/politicians-should-not-pick-their-voters.html",
       "completed_commits": [],
@@ -959,15 +959,16 @@
       },
       "last_image_check": "2026-12-20",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/politicians-should-not-pick-their-voters.html",
         "commit_sha": "b6bfa826e44d973b79f3604057ee38bf90872641",
         "published_local_date": "2026-12-21",
         "local_hour": 11,
         "article_url": "https://the-reporters.pages.dev/original/politicians-should-not-pick-their-voters.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/politicians-should-not-pick-their-voters.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261221-politicians-should-not-pick-their-voters-71a479ad"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261221-politicians-should-not-pick-their-voters-71a479ad",
+        "verified_at": "2026-12-21T17:51:46.071447+00:00"
       }
     },
     {
@@ -1326,7 +1327,7 @@
     ]
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 11,
     "published_today": 3,
     "hours": [
@@ -1340,7 +1341,7 @@
     "reserve_ready": 2,
     "slug": "politicians-should-not-pick-their-voters",
     "commit": "b6bfa826e44d973b79f3604057ee38bf90872641",
-    "checked_at": "2026-12-21T17:51:22.516429+00:00",
+    "checked_at": "2026-12-21T17:51:46.441502+00:00",
     "local_date": "2026-12-21"
   },
   "last_image_check": {
