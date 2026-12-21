@@ -263,7 +263,191 @@
       ]
     }
   ],
-  "screening_records": [],
+  "screening_records": [
+    {
+      "subject": "R000608",
+      "area": "Infrastructure & broadband",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.rosen.senate.gov/2021/07/28/rosen-bipartisan-senators-statement-on-infrastructure/",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00314.htm"
+      ],
+      "note": "Verified Bipartisan infrastructure investment agreement vs. Senate passage. The bill covered multiple infrastructure provisions. This tests the announced agreement against the passage vote, not whether projects were delivered."
+    },
+    {
+      "subject": "W000805",
+      "area": "Infrastructure & broadband",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.rosen.senate.gov/2021/07/28/rosen-bipartisan-senators-statement-on-infrastructure/",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00314.htm"
+      ],
+      "note": "Verified Bipartisan infrastructure investment agreement vs. Senate passage. The bill covered multiple infrastructure provisions. This tests the announced agreement against the passage vote, not whether projects were delivered."
+    },
+    {
+      "subject": "C001075",
+      "area": "Infrastructure & broadband",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.rosen.senate.gov/2021/07/28/rosen-bipartisan-senators-statement-on-infrastructure/",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00314.htm"
+      ],
+      "note": "Verified Bipartisan infrastructure investment agreement vs. Senate passage. The bill covered multiple infrastructure provisions. This tests the announced agreement against the passage vote, not whether projects were delivered."
+    },
+    {
+      "subject": "C001035",
+      "area": "Infrastructure & broadband",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.rosen.senate.gov/2021/07/28/rosen-bipartisan-senators-statement-on-infrastructure/",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00314.htm"
+      ],
+      "note": "Verified Bipartisan infrastructure investment agreement vs. Senate passage. The bill covered multiple infrastructure provisions. This tests the announced agreement against the passage vote, not whether projects were delivered."
+    },
+    {
+      "subject": "L000575",
+      "area": "Immigration & border security",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.lankford.senate.gov/news/press-releases/lankford-releases-border-security-package-with-huge-wins-for-securing-the-border/",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00039.htm"
+      ],
+      "note": "Verified Bipartisan border compromise vs. vote to advance it. This was a procedural vote on a combined package, not a vote enacting the border agreement."
+    },
+    {
+      "subject": "M001169",
+      "area": "Immigration & border security",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.murphy.senate.gov/newsroom/press-releases/murphy-we-produced-a-bipartisan-agreement-to-help-fix-our-broken-asylum-system",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00039.htm"
+      ],
+      "note": "Verified Bipartisan border compromise vs. vote to advance it. This was a procedural vote on a combined package, not a vote enacting the border agreement."
+    },
+    {
+      "subject": "G000555",
+      "area": "Veterans",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.gillibrand.senate.gov/news/press/release/gillibrand-memo-upcoming-burn-pits-vote/",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00280.htm"
+      ],
+      "note": "Verified Toxic-exposed veterans’ benefits commitment vs. final PACT Act vote. Final passage is distinct from the earlier procedural votes. The vote establishes legislative support, not delivery of individual benefits."
+    },
+    {
+      "subject": "M000934",
+      "area": "Veterans",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.moran.senate.gov/public/index.cfm/news-releases?id=046B71CA-052A-41EC-AFBA-46229CB0E362",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00280.htm"
+      ],
+      "note": "Verified Toxic-exposed veterans’ benefits commitment vs. final PACT Act vote. Final passage is distinct from the earlier procedural votes. The vote establishes legislative support, not delivery of individual benefits."
+    },
+    {
+      "subject": "B001243",
+      "area": "Online privacy & technology",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.blackburn.senate.gov/index.php/2024/2/issues/technology/growing-momentum-for-the-kids-online-safety-act-blackburn-blumenthal-announce-60-cosponsors-supporters",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00221.htm",
+        "https://www.govinfo.gov/content/pkg/BILLS-118s2073eas/html/BILLS-118s2073eas.htm"
+      ],
+      "note": "Verified Kids Online Safety Act support vs. Senate passage. The vote advanced the Senate package; it does not establish enactment or effectiveness. The amended bill text confirms its contents."
+    },
+    {
+      "subject": "B001277",
+      "area": "Online privacy & technology",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.blackburn.senate.gov/index.php/2024/2/issues/technology/growing-momentum-for-the-kids-online-safety-act-blackburn-blumenthal-announce-60-cosponsors-supporters",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00221.htm",
+        "https://www.govinfo.gov/content/pkg/BILLS-118s2073eas/html/BILLS-118s2073eas.htm"
+      ],
+      "note": "Verified Kids Online Safety Act support vs. Senate passage. The vote advanced the Senate package; it does not establish enactment or effectiveness. The amended bill text confirms its contents."
+    },
+    {
+      "subject": "C001098",
+      "area": "Online privacy & technology",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.blackburn.senate.gov/index.php/2024/2/issues/technology/growing-momentum-for-the-kids-online-safety-act-blackburn-blumenthal-announce-60-cosponsors-supporters",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00221.htm",
+        "https://www.govinfo.gov/content/pkg/BILLS-118s2073eas/html/BILLS-118s2073eas.htm"
+      ],
+      "note": "Verified Kids Online Safety Act support vs. Senate passage. The vote advanced the Senate package; it does not establish enactment or effectiveness. The amended bill text confirms its contents."
+    },
+    {
+      "subject": "C001056",
+      "area": "Gun policy & community safety",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.murphy.senate.gov/newsroom/press-releases/cornyn-murphy-scott-blumenthal-introduce-fix-nics-act-to-enhance-compliance-ensure-accuracy-of-existing-background-check-system-for-firearms-purchases-",
+        "https://www.murphy.senate.gov/newsroom/press-releases/murphy-statement-on-gun-violence-provisions-in-fy18-appropriations-bill",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00063.htm"
+      ],
+      "note": "Verified Fix NICS background-check reporting commitment vs. omnibus vote. This is a narrow background-check reporting commitment tested against a broad appropriations vote, not a judgment on all firearm policies."
+    },
+    {
+      "subject": "S001184",
+      "area": "Gun policy & community safety",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.murphy.senate.gov/newsroom/press-releases/cornyn-murphy-scott-blumenthal-introduce-fix-nics-act-to-enhance-compliance-ensure-accuracy-of-existing-background-check-system-for-firearms-purchases-",
+        "https://www.murphy.senate.gov/newsroom/press-releases/murphy-statement-on-gun-violence-provisions-in-fy18-appropriations-bill",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00063.htm"
+      ],
+      "note": "Verified Fix NICS background-check reporting commitment vs. omnibus vote. This is a narrow background-check reporting commitment tested against a broad appropriations vote, not a judgment on all firearm policies."
+    },
+    {
+      "subject": "M001169",
+      "area": "Gun policy & community safety",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.murphy.senate.gov/newsroom/press-releases/cornyn-murphy-scott-blumenthal-introduce-fix-nics-act-to-enhance-compliance-ensure-accuracy-of-existing-background-check-system-for-firearms-purchases-",
+        "https://www.murphy.senate.gov/newsroom/press-releases/murphy-statement-on-gun-violence-provisions-in-fy18-appropriations-bill",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00063.htm"
+      ],
+      "note": "Verified Fix NICS background-check reporting commitment vs. omnibus vote. This is a narrow background-check reporting commitment tested against a broad appropriations vote, not a judgment on all firearm policies."
+    },
+    {
+      "subject": "B001277",
+      "area": "Gun policy & community safety",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.murphy.senate.gov/newsroom/press-releases/cornyn-murphy-scott-blumenthal-introduce-fix-nics-act-to-enhance-compliance-ensure-accuracy-of-existing-background-check-system-for-firearms-purchases-",
+        "https://www.murphy.senate.gov/newsroom/press-releases/murphy-statement-on-gun-violence-provisions-in-fy18-appropriations-bill",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00063.htm"
+      ],
+      "note": "Verified Fix NICS background-check reporting commitment vs. omnibus vote. This is a narrow background-check reporting commitment tested against a broad appropriations vote, not a judgment on all firearm policies."
+    },
+    {
+      "subject": "H001089",
+      "area": "Taxation",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.hawley.senate.gov/senator-hawley-introduces-parent-tax-credit-historic-relief-working-families/",
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00230.htm"
+      ],
+      "note": "Verified Supporting child tax relief vs. Senate procedural vote. The 2024 compromise included business incentives and differed from his earlier proposal; the vote supports the general commitment to family tax relief, not an identical plan."
+    }
+  ],
   "screening_record_schema": {
     "subject": "Current roster ID",
     "area": "Exact canonical area name",
