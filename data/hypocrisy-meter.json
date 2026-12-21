@@ -16277,6 +16277,597 @@
           "https://www.cbo.gov/publication/61569"
         ]
       ]
+    },
+    {
+      "id": "exec-robert-kennedy-cdc-autism-messaging-2025",
+      "subject": "exec-robert-kennedy",
+      "topic": "Healthcare",
+      "title": "Assurance on CDC vaccine messaging vs. revised website",
+      "positionDate": "2025-02-04",
+      "position": "Senator Cassidy publicly described Kennedy's confirmation commitment that CDC would retain statements explaining that vaccines do not cause autism.",
+      "recordDate": "2025-11-21",
+      "record": "Kennedy acknowledged personally directing the November 19 revision that undermined the agency's previous message. The heading itself remained with a disclaimer referring to his agreement with Cassidy.",
+      "context": "Kennedy said more research was needed and HHS defended the revision as scientific inquiry. WHO's December 2025 review reaffirmed that the high-quality evidence does not support a causal link. The heading was technically retained.",
+      "score": 8,
+      "reason": "The substantive message was reversed despite the confirmation assurance; literal retention of the heading and his stated rationale qualify the assessment.",
+      "sources": [
+        [
+          "Cassidy confirmation speech",
+          "https://www.cassidy.senate.gov/newsroom/press-releases/cassidy-delivers-floor-speech-in-support-of-rfk-jr-to-be-hhs-secretary/"
+        ],
+        [
+          "AP: Kennedy acknowledges directing change",
+          "https://apnews.com/article/4747916739c4bfeadaa7f209e81bae3d"
+        ],
+        [
+          "WHO evidence assessment",
+          "https://www.who.int/news/item/11-12-2025-statement-gacvs-vaccines-autism"
+        ]
+      ]
+    },
+    {
+      "id": "exec-donald-trump-debt-ceiling-leverage",
+      "subject": "exec-donald-trump",
+      "topic": "Federal debt & budget",
+      "title": "Rejecting debt-ceiling leverage vs. endorsing it",
+      "positionDate": "2019-07-19",
+      "position": "As president, Trump rejected using the statutory debt limit as leverage in negotiations.",
+      "recordDate": "2023-05-10",
+      "record": "At a CNN town hall, Trump urged congressional Republicans to seek major spending cuts even if failure to obtain them meant default. Asked about his former position, he distinguished the period when he was president.",
+      "context": "The 2019 and 2023 negotiations involved different spending packages. His 2023 remarks were advocacy as a former president, not a vote or an actual default.",
+      "score": 9,
+      "reason": "The stated principle reversed depending on who occupied the presidency, and Trump explicitly acknowledged that distinction.",
+      "sources": [
+        [
+          "2019 remarks reported by CNN",
+          "https://www.kxlf.com/cnn-us-politics/2019/07/19/trump-flip-flops-on-use-of-debt-ceiling-in-negotiations/"
+        ],
+        [
+          "Reuters reporting of 2023 town hall",
+          "https://www.investing.com/news/economy/trump-plays-down-consequences-of-a-us-default-could-be-maybe-nothing-3079386"
+        ],
+        [
+          "Town hall exchange",
+          "https://www.realclearpolitics.com/video/2023/05/10/trump_republicans_should_threaten_to_default_if_they_dont_get_massive_cuts.html"
+        ]
+      ]
+    },
+    {
+      "id": "exec-jd-vance-national-abortion-position",
+      "subject": "exec-jd-vance",
+      "topic": "Abortion & reproductive rights",
+      "title": "National abortion restrictions vs. denial of prior support",
+      "positionDate": "2024-07-17",
+      "position": "CNN documented Vance's January 2022 podcast statement favoring abortion being illegal nationally and expressing sympathy for restricting interstate circumvention.",
+      "recordDate": "2024-10-01",
+      "record": "In the vice-presidential debate Vance denied ever supporting a national ban while acknowledging he had advocated a national minimum standard in 2022.",
+      "context": "He differentiated a minimum national restriction from a total ban and cited Ohio's 2023 referendum as a reason to change course. A changed policy preference alone is not hypocrisy; the denial of the previous position is the relevant tension.",
+      "score": 8,
+      "reason": "The earlier statement and later denial are materially at odds, even allowing for the distinction between a total ban and gestational limits.",
+      "sources": [
+        [
+          "CNN reporting of 2022 recording",
+          "https://ktvz.com/politics/cnn-us-politics/2024/07/17/jd-vance-said-in-2022-he-would-like-abortion-to-be-illegal-nationally/"
+        ],
+        [
+          "CBS debate transcript",
+          "https://www.cbsnews.com/news/full-vp-debate-transcript-walz-vance-2024/"
+        ]
+      ]
+    },
+    {
+      "id": "J000299-life-snap-2025",
+      "subject": "J000299",
+      "topic": "Pro-life commitments & food assistance",
+      "title": "Protecting innocent life vs. SNAP restrictions",
+      "positionDate": "2025-01-24",
+      "position": "At the March for Life, Johnson pledged to defend innocent life and affirmed children's right to life.",
+      "recordDate": "2025-07-03",
+      "record": "Voted for the final reconciliation law. CBO projected its work-rule changes would reduce SNAP participation by roughly 2.4 million in an average month across 2025–2034, including some parents with older children.",
+      "context": "The speech primarily concerns abortion, not a promise to preserve SNAP. The legislation includes tax benefits and supporters argue work conditions target eligibility. CBO's estimate is a projection, not a measured mortality effect.",
+      "score": 4,
+      "reason": "There is a meaningful editorial question about the breadth of protecting life, but the speech was not an explicit food-assistance pledge.",
+      "sources": [
+        [
+          "Johnson's March for Life remarks",
+          "https://mikejohnson.house.gov/news/documentsingle.aspx?DocumentID=1539"
+        ],
+        [
+          "House final reconciliation vote",
+          "https://clerk.house.gov/Votes/2025190"
+        ],
+        [
+          "CBO estimates of SNAP participation and benefits",
+          "https://www.cbo.gov/system/files/2025-08/61367-SNAP.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "S000148-debt-limit-vote-2006-2023",
+      "subject": "S000148",
+      "topic": "Federal debt & budget",
+      "title": "Debt-limit opposition under Bush vs. bipartisan passage under Biden",
+      "positionDate": "2006-03-16",
+      "position": "Schumer voted against the joint resolution increasing the debt limit; the measure passed 52–48.",
+      "recordDate": "2023-06-01",
+      "record": "Schumer voted to pass the Fiscal Responsibility Act increasing the debt ceiling after warning against using the debt limit as a bargaining chip.",
+      "context": "The 2006 vote was a straightforward opposition vote on a measure expected to pass; it does not alone prove that Schumer sought default or used procedural leverage. The 2023 bill also capped some spending.",
+      "score": 4,
+      "reason": "The voting positions differ under different presidents, although distinct circumstances and the absence of evidence of a 2006 default threat preclude a stronger conclusion.",
+      "sources": [
+        [
+          "2006 Senate vote",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1092/vote_109_2_00054.htm"
+        ],
+        [
+          "Schumer January 2023 statement",
+          "https://www.democrats.senate.gov/about-senate-dems/dpcc/press-releases/majority-leader-schumer-statement-on-the-debt-limit"
+        ],
+        [
+          "2023 Senate final vote",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00146.htm"
+        ]
+      ]
+    },
+    {
+      "id": "J000294-funding-2023-2025",
+      "subject": "J000294",
+      "topic": "Government spending",
+      "title": "Avoiding shutdowns vs. opposing full-year funding",
+      "positionDate": "2023-11-14",
+      "position": "Joint leadership statement said shutdowns must be avoided, explicitly supporting the continuing resolution because it preserved spending levels and avoided harmful cuts and policy riders.",
+      "recordDate": "2025-03-11",
+      "record": "Voted against H.R. 1968, a full-year continuing appropriations bill; the House passed it 217–213.",
+      "context": "On March 8 the leaders objected to the bill's provisions, and on March 12 supported a four-week bipartisan alternative. The 2023 position was conditional rather than a pledge to vote for every funding measure.",
+      "score": 3,
+      "reason": "Some tension with the broad shutdown-avoidance language, substantially qualified by differing bill content and their proposed alternative.",
+      "sources": [
+        [
+          "2023 joint leadership statement",
+          "https://democrats.house.gov/newsroom/press-releases/joint-house-democratic-leadership-statement-on-the-continuing-resolution"
+        ],
+        [
+          "2023 continuing resolution vote",
+          "https://clerk.house.gov/Votes/2023658"
+        ],
+        [
+          "2025 vote",
+          "https://clerk.house.gov/Votes/202570"
+        ],
+        [
+          "March 2025 alternative",
+          "https://jeffries.house.gov/2025/03/12/house-democratic-leadership-statement-on-government-funding-legislation/"
+        ]
+      ]
+    },
+    {
+      "id": "J000294-nutrition-reconciliation-2025",
+      "subject": "J000294",
+      "topic": "Healthcare",
+      "title": "Protecting health and nutrition assistance vs. reconciliation vote",
+      "positionDate": "2025-03-08",
+      "position": "Joint Democratic leadership statement opposed cuts to healthcare and nutrition assistance and called for protection of Medicare and Medicaid.",
+      "recordDate": "2025-07-03",
+      "record": "Voted against the final reconciliation bill containing Medicaid and SNAP restrictions.",
+      "context": "The March and July bills differ; the July recorded vote is consistent with the stated policy preference. Opposition to this package does not establish consistency on other measures.",
+      "score": 0,
+      "reason": "The vote opposed the legislation containing the types of cuts previously criticized.",
+      "sources": [
+        [
+          "March joint leadership position",
+          "https://jeffries.house.gov/2025/03/08/democratic-leadership-statement-on-partisan-government-funding-legislation/"
+        ],
+        [
+          "House final reconciliation vote",
+          "https://clerk.house.gov/Votes/2025190"
+        ],
+        [
+          "CBO Medicaid estimate",
+          "https://www.cbo.gov/publication/61837"
+        ],
+        [
+          "CBO estimates of SNAP participation and benefits",
+          "https://www.cbo.gov/system/files/2025-08/61367-SNAP.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "C001101-funding-2023-2025",
+      "subject": "C001101",
+      "topic": "Government spending",
+      "title": "Avoiding shutdowns vs. opposing full-year funding",
+      "positionDate": "2023-11-14",
+      "position": "Joint leadership statement said shutdowns must be avoided, explicitly supporting the continuing resolution because it preserved spending levels and avoided harmful cuts and policy riders.",
+      "recordDate": "2025-03-11",
+      "record": "Voted against H.R. 1968, a full-year continuing appropriations bill; the House passed it 217–213.",
+      "context": "On March 8 the leaders objected to the bill's provisions, and on March 12 supported a four-week bipartisan alternative. The 2023 position was conditional rather than a pledge to vote for every funding measure.",
+      "score": 3,
+      "reason": "Some tension with the broad shutdown-avoidance language, substantially qualified by differing bill content and their proposed alternative.",
+      "sources": [
+        [
+          "2023 joint leadership statement",
+          "https://democrats.house.gov/newsroom/press-releases/joint-house-democratic-leadership-statement-on-the-continuing-resolution"
+        ],
+        [
+          "2023 continuing resolution vote",
+          "https://clerk.house.gov/Votes/2023658"
+        ],
+        [
+          "2025 vote",
+          "https://clerk.house.gov/Votes/202570"
+        ],
+        [
+          "March 2025 alternative",
+          "https://jeffries.house.gov/2025/03/12/house-democratic-leadership-statement-on-government-funding-legislation/"
+        ]
+      ]
+    },
+    {
+      "id": "C001101-nutrition-reconciliation-2025",
+      "subject": "C001101",
+      "topic": "Healthcare",
+      "title": "Protecting health and nutrition assistance vs. reconciliation vote",
+      "positionDate": "2025-03-08",
+      "position": "Joint Democratic leadership statement opposed cuts to healthcare and nutrition assistance and called for protection of Medicare and Medicaid.",
+      "recordDate": "2025-07-03",
+      "record": "Voted against the final reconciliation bill containing Medicaid and SNAP restrictions.",
+      "context": "The March and July bills differ; the July recorded vote is consistent with the stated policy preference. Opposition to this package does not establish consistency on other measures.",
+      "score": 0,
+      "reason": "The vote opposed the legislation containing the types of cuts previously criticized.",
+      "sources": [
+        [
+          "March joint leadership position",
+          "https://jeffries.house.gov/2025/03/08/democratic-leadership-statement-on-partisan-government-funding-legislation/"
+        ],
+        [
+          "House final reconciliation vote",
+          "https://clerk.house.gov/Votes/2025190"
+        ],
+        [
+          "CBO Medicaid estimate",
+          "https://www.cbo.gov/publication/61837"
+        ],
+        [
+          "CBO estimates of SNAP participation and benefits",
+          "https://www.cbo.gov/system/files/2025-08/61367-SNAP.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "A000371-funding-2023-2025",
+      "subject": "A000371",
+      "topic": "Government spending",
+      "title": "Avoiding shutdowns vs. opposing full-year funding",
+      "positionDate": "2023-11-14",
+      "position": "Joint leadership statement said shutdowns must be avoided, explicitly supporting the continuing resolution because it preserved spending levels and avoided harmful cuts and policy riders.",
+      "recordDate": "2025-03-11",
+      "record": "Voted against H.R. 1968, a full-year continuing appropriations bill; the House passed it 217–213.",
+      "context": "On March 8 the leaders objected to the bill's provisions, and on March 12 supported a four-week bipartisan alternative. The 2023 position was conditional rather than a pledge to vote for every funding measure.",
+      "score": 3,
+      "reason": "Some tension with the broad shutdown-avoidance language, substantially qualified by differing bill content and their proposed alternative.",
+      "sources": [
+        [
+          "2023 joint leadership statement",
+          "https://democrats.house.gov/newsroom/press-releases/joint-house-democratic-leadership-statement-on-the-continuing-resolution"
+        ],
+        [
+          "2023 continuing resolution vote",
+          "https://clerk.house.gov/Votes/2023658"
+        ],
+        [
+          "2025 vote",
+          "https://clerk.house.gov/Votes/202570"
+        ],
+        [
+          "March 2025 alternative",
+          "https://jeffries.house.gov/2025/03/12/house-democratic-leadership-statement-on-government-funding-legislation/"
+        ]
+      ]
+    },
+    {
+      "id": "A000371-nutrition-reconciliation-2025",
+      "subject": "A000371",
+      "topic": "Healthcare",
+      "title": "Protecting health and nutrition assistance vs. reconciliation vote",
+      "positionDate": "2025-03-08",
+      "position": "Joint Democratic leadership statement opposed cuts to healthcare and nutrition assistance and called for protection of Medicare and Medicaid.",
+      "recordDate": "2025-07-03",
+      "record": "Voted against the final reconciliation bill containing Medicaid and SNAP restrictions.",
+      "context": "The March and July bills differ; the July recorded vote is consistent with the stated policy preference. Opposition to this package does not establish consistency on other measures.",
+      "score": 0,
+      "reason": "The vote opposed the legislation containing the types of cuts previously criticized.",
+      "sources": [
+        [
+          "March joint leadership position",
+          "https://jeffries.house.gov/2025/03/08/democratic-leadership-statement-on-partisan-government-funding-legislation/"
+        ],
+        [
+          "House final reconciliation vote",
+          "https://clerk.house.gov/Votes/2025190"
+        ],
+        [
+          "CBO Medicaid estimate",
+          "https://www.cbo.gov/publication/61837"
+        ],
+        [
+          "CBO estimates of SNAP participation and benefits",
+          "https://www.cbo.gov/system/files/2025-08/61367-SNAP.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "T000250-child-tax-credit-2024",
+      "subject": "T000250",
+      "topic": "Child welfare & foster care",
+      "title": "Supporting child tax relief vs. blocking proposed expansion",
+      "positionDate": "2023-07-13",
+      "position": "Thune emphasized the importance of the child tax credit for working families and criticized the 2021 expansion for removing work incentives.",
+      "recordDate": "2024-08-01",
+      "record": "Voted against cloture on the motion to proceed to H.R. 7024, which proposed expanding the child tax credit alongside business tax relief.",
+      "context": "The 2024 bill would expand the credit but retain an earnings-based structure. Thune previously objected to expansions that weaken work incentives; the package included other tax provisions.",
+      "score": 4,
+      "reason": "The vote prevented debate on a policy partly aligned with the prior position, but the proposals and their conditions differ.",
+      "sources": [
+        [
+          "Thune's 2023 hearing remarks",
+          "https://www.thune.senate.gov/news/press-releases/thune-co-leads-finance-subcommittee-hearing-to-examine-the-importance-of-the-child-tax-credit/"
+        ],
+        [
+          "Senate procedural vote",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00230.htm"
+        ],
+        [
+          "Senate Finance Committee bill summary",
+          "https://www.finance.senate.gov/chairmans-news/fact-sheet-on-the-wyden-smith-tax-relief-for-american-workers-and-families-act"
+        ]
+      ]
+    },
+    {
+      "id": "B001261-child-tax-credit-2024",
+      "subject": "B001261",
+      "topic": "Child welfare & foster care",
+      "title": "Supporting child tax relief vs. blocking proposed expansion",
+      "positionDate": "2017-12-20",
+      "position": "Barrasso praised the 2017 tax bill for doubling the child tax credit and helping working families retain earnings.",
+      "recordDate": "2024-08-01",
+      "record": "Voted against cloture on the motion to proceed to H.R. 7024, which proposed expanding the child tax credit alongside business tax relief.",
+      "context": "The 2024 bill had a different refundability design and corporate tax provisions. Support for the 2017 credit does not imply support for every expansion.",
+      "score": 4,
+      "reason": "The vote prevented debate on a policy partly aligned with the prior position, but the proposals and their conditions differ.",
+      "sources": [
+        [
+          "Barrasso's 2017 statement",
+          "https://www.barrasso.senate.gov/newsroom-news-releases-barrasso-statement-on-passage-of-historic-tax-reform-bill/"
+        ],
+        [
+          "Senate procedural vote",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00230.htm"
+        ],
+        [
+          "Senate Finance Committee bill summary",
+          "https://www.finance.senate.gov/chairmans-news/fact-sheet-on-the-wyden-smith-tax-relief-for-american-workers-and-families-act"
+        ]
+      ]
+    },
+    {
+      "id": "D000216-child-tax-credit-2024",
+      "subject": "D000216",
+      "topic": "Child welfare & foster care",
+      "title": "Supporting child tax relief vs. opposing proposed expansion",
+      "positionDate": "2024-01-31",
+      "position": "DeLauro reaffirmed support for the larger monthly child tax credit enacted in 2021 and said the pending compromise would not restore that benefit.",
+      "recordDate": "2024-01-31",
+      "record": "Voted against H.R. 7024, which would have expanded the child tax credit more modestly while also providing business tax incentives.",
+      "context": "DeLauro explained that she considered the package disproportionately beneficial to corporations. The bipartisan bill passed the House but failed to advance in the Senate.",
+      "score": 3,
+      "reason": "The vote opposed a partial improvement on her stated priority, but her objection to the package was explicit and consistent with her preferred larger credit.",
+      "sources": [
+        [
+          "DeLauro vote explanation",
+          "https://www.legistorm.com/stormfeed/view_rss/2339440/member/203/title/delauro-statement-on-tax-package-vote.html"
+        ],
+        [
+          "House tax bill vote",
+          "https://clerk.house.gov/evs/2024/roll030"
+        ],
+        [
+          "Senate Finance Committee bill summary",
+          "https://www.finance.senate.gov/chairmans-news/fact-sheet-on-the-wyden-smith-tax-relief-for-american-workers-and-families-act"
+        ]
+      ]
+    },
+    {
+      "id": "M001160-child-tax-credit-2024",
+      "subject": "M001160",
+      "topic": "Child welfare & foster care",
+      "title": "Supporting child tax relief vs. opposing proposed expansion",
+      "positionDate": "2024-01-31",
+      "position": "Moore has advocated expanding the child tax credit, especially for children in the poorest families.",
+      "recordDate": "2024-01-31",
+      "record": "Voted against H.R. 7024, which would have expanded eligibility and benefits for some low-income families.",
+      "context": "Moore told the Milwaukee Journal Sentinel the compromise did too little for children in the poorest households because of earnings requirements; she favored a different design.",
+      "score": 3,
+      "reason": "Opposition to a partial expansion creates limited tension, but the policy design and stated rationale matter.",
+      "sources": [
+        [
+          "Milwaukee Journal Sentinel interview",
+          "https://www.yahoo.com/news/bipartisan-child-tax-credit-passed-103031172.html"
+        ],
+        [
+          "House tax bill vote",
+          "https://clerk.house.gov/evs/2024/roll030"
+        ],
+        [
+          "Senate Finance Committee bill summary",
+          "https://www.finance.senate.gov/chairmans-news/fact-sheet-on-the-wyden-smith-tax-relief-for-american-workers-and-families-act"
+        ]
+      ]
+    },
+    {
+      "id": "W000779-child-tax-credit-2024",
+      "subject": "W000779",
+      "topic": "Taxation of workers",
+      "title": "Supporting child tax relief vs. Senate procedural vote",
+      "positionDate": "2024-07-31",
+      "position": "As Finance Committee chair, Wyden promoted the negotiated tax bill that included a child credit expansion and business tax incentives.",
+      "recordDate": "2024-08-01",
+      "record": "Voted for cloture on the motion to proceed to H.R. 7024; the Senate rejected the motion 48–44.",
+      "context": "The package was a bipartisan compromise and less expansive than the 2021 child credit. This comparison concerns his position on this specific bill.",
+      "score": 0,
+      "reason": "The vote was consistent with the stated support for the legislation.",
+      "sources": [
+        [
+          "Senate Finance Committee bill summary",
+          "https://www.finance.senate.gov/chairmans-news/fact-sheet-on-the-wyden-smith-tax-relief-for-american-workers-and-families-act"
+        ],
+        [
+          "Senate procedural vote",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00230.htm"
+        ]
+      ]
+    },
+    {
+      "id": "C001035-whpa-2022",
+      "subject": "C001035",
+      "topic": "Abortion & reproductive rights",
+      "title": "Supporting Roe protections vs. opposing broader abortion bill",
+      "positionDate": "2022-02-28",
+      "position": "Co-introduced the Reproductive Choice Act to codify the core protections of Roe and Casey, while preserving conscience protections.",
+      "recordDate": "2022-05-11",
+      "record": "Voted against cloture on the Women's Health Protection Act. On August 1, co-introduced a bipartisan alternative to restore Roe-era protections.",
+      "context": "Both senators explicitly objected that WHPA extended beyond their preferred framework. Their alternative was a concrete legislative action, not just rhetoric; neither proposal became law.",
+      "score": 3,
+      "reason": "The vote did not advance a major abortion-rights bill, but their consistent narrower position and alternative substantially qualify the tension.",
+      "sources": [
+        [
+          "Collins and Murkowski February bill",
+          "https://www.collins.senate.gov/newsroom/senators-collins-and-murkowski-introduce-bill-to-codify-supreme-court-decisions-on-reproductive-rights_roe-v-wade-and-planned-parenthood-v-casey"
+        ],
+        [
+          "Senate May vote",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00170.htm"
+        ],
+        [
+          "Bipartisan August alternative",
+          "https://www.murkowski.senate.gov/press/release/kaine-murkowski-sinema-and-collins-introduce-legislation-to-codify-roe-v-wade"
+        ]
+      ]
+    },
+    {
+      "id": "M001153-whpa-2022",
+      "subject": "M001153",
+      "topic": "Abortion & reproductive rights",
+      "title": "Supporting Roe protections vs. opposing broader abortion bill",
+      "positionDate": "2022-02-28",
+      "position": "Co-introduced the Reproductive Choice Act to codify the core protections of Roe and Casey, while preserving conscience protections.",
+      "recordDate": "2022-05-11",
+      "record": "Voted against cloture on the Women's Health Protection Act. On August 1, co-introduced a bipartisan alternative to restore Roe-era protections.",
+      "context": "Both senators explicitly objected that WHPA extended beyond their preferred framework. Their alternative was a concrete legislative action, not just rhetoric; neither proposal became law.",
+      "score": 3,
+      "reason": "The vote did not advance a major abortion-rights bill, but their consistent narrower position and alternative substantially qualify the tension.",
+      "sources": [
+        [
+          "Collins and Murkowski February bill",
+          "https://www.collins.senate.gov/newsroom/senators-collins-and-murkowski-introduce-bill-to-codify-supreme-court-decisions-on-reproductive-rights_roe-v-wade-and-planned-parenthood-v-casey"
+        ],
+        [
+          "Senate May vote",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00170.htm"
+        ],
+        [
+          "Bipartisan August alternative",
+          "https://www.murkowski.senate.gov/press/release/kaine-murkowski-sinema-and-collins-introduce-legislation-to-codify-roe-v-wade"
+        ]
+      ]
+    },
+    {
+      "id": "D000622-foster-snap-2025",
+      "subject": "D000622",
+      "topic": "Child welfare & foster care",
+      "title": "Protecting former foster youth and veterans from SNAP restrictions",
+      "positionDate": "2025-06-30",
+      "position": "Duckworth proposed instructing the Agriculture Committee to prevent SNAP benefit reductions for veterans, people experiencing homelessness, former foster youth and parents of minors.",
+      "recordDate": "2025-06-30",
+      "record": "Her motion was voted down 49–51; she voted for it and later opposed final reconciliation.",
+      "context": "The motion also included other beneficiary groups and was not enacted. CBO projects the SNAP eligibility changes will reduce participation.",
+      "score": 0,
+      "reason": "Her recorded votes aligned with her stated protections for these groups.",
+      "sources": [
+        [
+          "Duckworth statement",
+          "https://www.duckworth.senate.gov/news/press-releases/senate-republicans-block-duckworth-effort-to-protect-veterans-and-other-americans-from-going-hungry-as-a-result-of-trumps-big-beautiful-betrayal"
+        ],
+        [
+          "Senate motion vote",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00350.htm"
+        ],
+        [
+          "Senate final reconciliation vote",
+          "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.htm"
+        ],
+        [
+          "CBO estimates of SNAP participation and benefits",
+          "https://www.cbo.gov/system/files/2025-08/61367-SNAP.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "S000148-salt-top-income",
+      "subject": "S000148",
+      "topic": "Taxation of workers",
+      "title": "Opposing tax cuts for the top one percent vs. supporting SALT cap repeal",
+      "positionDate": "2017-08-30",
+      "position": "Schumer outlined tax reform principles, including no tax cut for the richest one percent.",
+      "recordDate": "2024-09-18",
+      "record": "Schumer reaffirmed his support for eliminating the federal state and local tax deduction cap. Tax Policy Center's 2018 model estimated more than 56% of the benefit from full repeal would go to the highest-income one percent.",
+      "context": "Schumer argues the cap also burdens homeowners in expensive, high-tax states and penalizes state and local services. The model evaluates repeal in isolation, not the net distribution of a complete tax package. Repeal was a proposal, not an enacted full repeal.",
+      "score": 6,
+      "reason": "Support for an isolated tax change with substantial benefits for the top one percent conflicts with the earlier broad principle, although the regional policy rationale and possible offsets matter.",
+      "sources": [
+        [
+          "Schumer 2017 tax principles",
+          "https://www.democrats.senate.gov/newsroom/press-releases/schumer-remarks-ahead-of-president-trumps-tax-address"
+        ],
+        [
+          "Schumer 2024 SALT remarks",
+          "https://www.democrats.senate.gov/news/press-releases/majority-leader-schumer-floor-remarks-on-the-former-president-promising-to-reverse-the-cap-on-salt-deductions-that-same-former-president-signed-into"
+        ],
+        [
+          "TPC distributional model",
+          "https://taxpolicycenter.org/daily-deduction/what-if-we-went-salt-cap-free"
+        ]
+      ]
+    },
+    {
+      "id": "exec-donald-trump-salt-cap-reversal",
+      "subject": "exec-donald-trump",
+      "topic": "Taxation of workers",
+      "title": "Imposing a SALT deduction cap vs. promising to restore the deduction",
+      "positionDate": "2017-12-22",
+      "position": "Trump signed the Tax Cuts and Jobs Act establishing a $10,000 cap on the federal state and local tax deduction.",
+      "recordDate": "2025-07-04",
+      "record": "After campaigning in September 2024 to restore SALT deductions, Trump signed reconciliation increasing the 2025 cap to $40,000 for most households below $500,000 income, with phase-down at higher income and a temporary increase through 2029.",
+      "context": "This is a conscious policy change, and the later law partially delivered on the campaign commitment. The cap is not fully removed, and the new rules target benefits differently than unrestricted repeal.",
+      "score": 5,
+      "reason": "The policy direction reversed and the pledge was only partially delivered, but enacting a higher cap is meaningful follow-through rather than simply abandoning the promise.",
+      "sources": [
+        [
+          "Congressional Research Service: SALT cap overview",
+          "https://www.everycrsreport.com/files/2026-12-08_R46246_bf8f9615a0e69dd6bde5ac6609f198f4dab8bc1c.pdf"
+        ],
+        [
+          "September 2024 campaign statement reported by Newsday",
+          "https://suozzi.house.gov/media/in-the-news/trump-signals-hed-restore-full-salt-deduction-democrats-are-skeptical"
+        ],
+        [
+          "IRS 2025 instructions",
+          "https://www.irs.gov/instructions/i1040sca"
+        ],
+        [
+          "IRS duration of revised cap",
+          "https://apps.irs.gov/app/vita/content/00/00_13_005.jsp"
+        ]
+      ]
     }
   ]
 }
