@@ -1007,12 +1007,12 @@
         }
       ],
       "category": "Opinion",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "verified": "2026-12-20",
       "draft_path": "drafts/child-poverty-is-not-a-natural-disaster.html",
       "completed_commits": [],
       "added": "2026-12-20",
-      "next": "Await automatic publication by GitHub Actions.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "title": "Child Poverty Is Not a Natural Disaster",
       "dek": "America has already demonstrated how strongly public policy can influence the number of children living in poverty. It is time to stop talking about that number as if it were the weather.",
       "author": "Michael Sullivan",
@@ -1037,7 +1037,18 @@
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Generated for this article on 2026-12-20; optimized to WebP, decoded and visually inspected at 640×360; Git blob SHA and byte count verified locally."
       },
-      "last_image_check": "2026-12-20"
+      "last_image_check": "2026-12-20",
+      "publication": {
+        "state": "published",
+        "path": "original/child-poverty-is-not-a-natural-disaster.html",
+        "commit_sha": "c11b183422ca6442a78efc414250ebebf20fd862",
+        "published_local_date": "2026-12-21",
+        "local_hour": 14,
+        "article_url": "https://the-reporters.pages.dev/original/child-poverty-is-not-a-natural-disaster.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/child-poverty-is-not-a-natural-disaster.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261221-child-poverty-is-not-a-natural-disaster-8143e30a"
+      }
     },
     {
       "slug": "nfl-fourth-down-decision",
@@ -1210,7 +1221,7 @@
         20
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 3
+      "published_count_observed": 4
     }
   },
   "last_check": {
@@ -1304,7 +1315,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 1,
+    "reserve_ready_count": 0,
     "reserve_verified_as_of": "2026-12-21",
     "queued_subjects": 13
   },
@@ -1327,9 +1338,9 @@
     ]
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 13,
-    "published_today": 3,
+    "status": "published",
+    "hour": 14,
+    "published_today": 4,
     "hours": [
       7,
       9,
@@ -1339,7 +1350,9 @@
       20
     ],
     "reserve_ready": 1,
-    "checked_at": "2026-12-21T19:52:35.104418+00:00",
+    "slug": "child-poverty-is-not-a-natural-disaster",
+    "commit": "c11b183422ca6442a78efc414250ebebf20fd862",
+    "checked_at": "2026-12-21T20:53:07.954809+00:00",
     "local_date": "2026-12-21"
   },
   "last_image_check": {
