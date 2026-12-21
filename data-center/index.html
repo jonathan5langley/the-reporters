@@ -415,6 +415,8 @@ function tariffCostCard(cat){
    Ten most recent comparable annual observations; 2024 is not a live daily estimate. */
 const foodSecurityHistory=[[2015,42238,14633,13.4,4.6],[2016,41204,14648,12.9,4.6],[2017,40044,12885,12.5,4],[2018,37227,12650,11.5,3.9],[2019,35207,11845,10.9,3.7],[2020,38287,12413,11.8,3.8],[2021,33844,11118,10.4,3.4],[2022,44151,15986,13.5,4.9],[2023,47389,16472,14.3,5],[2024,47900,16532,14.4,5]];
 const foodSecurityReview={published:"2025-12-30",checked:"2026-12-21",report:"https://www.ers.usda.gov/publications/113622",table:"https://ers.usda.gov/sites/default/files/_laserfiche/publications/113623/ERR-358.pdf#page=18",seriesStatus:"USDA announced the end of future annual reports in September 2025.",pulse:"https://www.census.gov/programs-surveys/household-pulse-survey/data/tables.html"};
+// U.S. Census HTOPS Food Table 1, US total row (weighted estimates of adults 18+).
+const foodPulseLatest={"period":"October 26–November 23, 2026","release":"2026-12-16","adults":261534494,"enoughPreferred":184407669,"enoughOther":38702064,"insufficient":12398002,"notReported":26026759,"source":"https://www.census.gov/data/tables/2026/demo/hhp/2611.html","table":"https://www2.census.gov/programs-surveys/demo/tables/hhp/2026/2611/food1.xlsx"};
 function foodSecurityCard(cat){
  if(cat!=="All"&&cat!=="Household costs"&&cat!=="Health")return;
  const a=newCard("us-food-insecurity","Household costs","Hunger & Food Insecurity in America");
@@ -424,6 +426,14 @@ function foodSecurityCard(cat){
  const p=mortNode(a,"p");p.style.margin="10px 0";
  mortNode(p,"b",fmt(last[2]));p.append(" lived in households with very low food security.");
  const child=mortNode(a,"small","14.1 million children lived in food-insecure households in 2024.");
+ const pulse=foodPulseLatest;
+ const latestPulse=mortNode(a,"div");latestPulse.style.cssText="border:1px solid #d6dce3;border-left:3px solid #a51025;padding:9px 10px;margin:12px 0;background:#f8fafc";
+ mortNode(latestPulse,"small","MORE RECENT SNAPSHOT · 7-DAY FOOD INSUFFICIENCY");
+ mortNode(latestPulse,"div",(pulse.insufficient/1e6).toFixed(1)+" million","value");
+ mortNode(latestPulse,"small","U.S. adults living in households that sometimes or often did not have enough to eat in the previous seven days.");
+ mortNode(latestPulse,"small",pulse.period+" · Census HTOPS release "+pulse.release+" · Experimental survey estimate, not directly comparable with the annual USDA series.");
+ const pulseLink=mortNode(latestPulse,"small");mortLink(pulseLink,"Census release",pulse.source);pulseLink.append(" · ");mortLink(pulseLink,"Food Table 1",pulse.table);
+
  const x=i=>38+30*i,y=v=>135-v/50000*115;
  let chart='<svg viewBox="0 0 340 162" role="img" aria-label="Annual numbers of people living in food-insecure households and the very-low-food-security subset, 2015 to 2024, in millions.">';
  for(const v of [0,10000,20000,30000,40000,50000])chart+='<line x1="34" x2="333" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#d6dce3" stroke-dasharray="2 3"/><text x="30" y="'+(y(v)+3)+'" text-anchor="end" font-size="9" fill="#526477">'+v/1000+'M</text>';
@@ -449,6 +459,8 @@ function foodSecurityCard(cat){
  const tbody=mortNode(table,"tbody");
  for(const r of rows){const tr=mortNode(tbody,"tr");for(const val of [r[0],(r[1]*1000).toLocaleString("en-US"),(r[2]*1000).toLocaleString("en-US")]){const td=mortNode(tr,"td",String(val));td.style.cssText="text-align:right;padding:4px;border-bottom:1px solid #edf0f4";}}
  mortNode(d,"small","Survey estimates, rounded to the nearest thousand in USDA Table 1A. Severe food insecurity is a subset of the total. The survey covers the civilian noninstitutionalized population. The full 2024 report was published December 30, 2025.");
+ mortNode(d,"small","Census HTOPS: "+pulse.insufficient.toLocaleString("en-US")+" adults in the insufficient-food category, out of "+pulse.adults.toLocaleString("en-US")+" weighted adults age 18+, including "+pulse.notReported.toLocaleString("en-US")+" not reporting food sufficiency. No imputation for nonresponse. Survey periods, population coverage, and methods differ from USDA; the 7-day estimate is not a new point on the annual chart.");
+
  const b=mortNode(d,"button","Download CSV");b.type="button";b.onclick=()=>{
    const csv=["year,people_in_food_insecure_households,people_in_very_low_food_security_households,food_insecure_population_pct,very_low_food_security_population_pct",...rows.map(r=>[r[0],r[1]*1000,r[2]*1000,r[3],r[4]].join(","))].join("\n");
    const url=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));const l=document.createElement("a");l.href=url;l.download="us-food-insecurity.csv";l.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
