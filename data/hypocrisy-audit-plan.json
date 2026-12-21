@@ -1660,6 +1660,127 @@
         "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00121.htm"
       ],
       "note": "Verified named commitment and individual Senate roll call; Permanent Land and Water Conservation Fund support vs. Senate vote. Existing other cases retained."
+    },
+    {
+      "subject": "D000197",
+      "area": "Maternal health & rural hospitals",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.govinfo.gov/app/details/BILLS-118hr3838ih",
+        "https://clerk.house.gov/Votes/2024061"
+      ],
+      "note": "Verified Maternal death prevention support vs. House passage. This compares support for the specific reauthorization with the recorded House vote, not all maternal health policy or observed mortality outcomes."
+    },
+    {
+      "subject": "C001103",
+      "area": "Maternal health & rural hospitals",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.govinfo.gov/app/details/BILLS-118hr3838ih",
+        "https://clerk.house.gov/Votes/2024061"
+      ],
+      "note": "Verified Maternal death prevention support vs. House passage. This compares support for the specific reauthorization with the recorded House vote, not all maternal health policy or observed mortality outcomes."
+    },
+    {
+      "subject": "K000385",
+      "area": "Maternal health & rural hospitals",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.govinfo.gov/app/details/BILLS-118hr3838ih",
+        "https://clerk.house.gov/Votes/2024061"
+      ],
+      "note": "Verified Maternal death prevention support vs. House passage. This compares support for the specific reauthorization with the recorded House vote, not all maternal health policy or observed mortality outcomes."
+    },
+    {
+      "subject": "C001039",
+      "area": "Maternal health & rural hospitals",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.govinfo.gov/app/details/BILLS-118hr3838ih",
+        "https://clerk.house.gov/Votes/2024061"
+      ],
+      "note": "Verified Maternal death prevention support vs. House passage. This compares support for the specific reauthorization with the recorded House vote, not all maternal health policy or observed mortality outcomes."
+    },
+    {
+      "subject": "C001066",
+      "area": "Maternal health & rural hospitals",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.govinfo.gov/app/details/BILLS-118hr3838ih",
+        "https://clerk.house.gov/Votes/2024061"
+      ],
+      "note": "Verified Maternal death prevention support vs. House passage. This compares support for the specific reauthorization with the recorded House vote, not all maternal health policy or observed mortality outcomes."
+    },
+    {
+      "subject": "G000558",
+      "area": "Drug policy & addiction",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.govinfo.gov/app/details/BILLS-119hr2483ih",
+        "https://clerk.house.gov/Votes/2025151"
+      ],
+      "note": "Verified Opioid prevention and treatment reauthorization vs. House passage. This tests support for the specific reauthorization measure. It does not imply agreement with every drug policy or that treatment outcomes improved."
+    },
+    {
+      "subject": "P000620",
+      "area": "Drug policy & addiction",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.govinfo.gov/app/details/BILLS-119hr2483ih",
+        "https://clerk.house.gov/Votes/2025151"
+      ],
+      "note": "Verified Opioid prevention and treatment reauthorization vs. House passage. This tests support for the specific reauthorization measure. It does not imply agreement with every drug policy or that treatment outcomes improved."
+    },
+    {
+      "subject": "S000522",
+      "area": "Disability & financial security",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.govinfo.gov/app/details/BILLS-118hr7213ih",
+        "https://clerk.house.gov/Votes/2024424"
+      ],
+      "note": "Verified Autism research and services reauthorization vs. House passage. This is a specific disability-related legislative commitment, not a claim about all disability benefits or actual changes in services."
+    },
+    {
+      "subject": "C001063",
+      "area": "Disability & financial security",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.govinfo.gov/app/details/BILLS-118hr7213ih",
+        "https://clerk.house.gov/Votes/2024424"
+      ],
+      "note": "Verified Autism research and services reauthorization vs. House passage. This is a specific disability-related legislative commitment, not a claim about all disability benefits or actual changes in services."
+    },
+    {
+      "subject": "G000568",
+      "area": "Labor & wages",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.govinfo.gov/app/details/BILLS-117hr4445ih",
+        "https://clerk.house.gov/Votes/202233"
+      ],
+      "note": "Verified Ending forced arbitration for sexual misconduct claims vs. House passage. The measure covers workplace and other eligible disputes; the comparison concerns this specific labor-rights protection, not minimum wages or all employment policy."
+    },
+    {
+      "subject": "J000298",
+      "area": "Labor & wages",
+      "checked": "2026-12-21",
+      "outcome": "evidence_found",
+      "sources": [
+        "https://www.govinfo.gov/app/details/BILLS-117hr4445ih",
+        "https://clerk.house.gov/Votes/202233"
+      ],
+      "note": "Verified Ending forced arbitration for sexual misconduct claims vs. House passage. The measure covers workplace and other eligible disputes; the comparison concerns this specific labor-rights protection, not minimum wages or all employment policy."
     }
   ],
   "screening_record_schema": {
