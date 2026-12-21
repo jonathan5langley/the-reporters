@@ -668,7 +668,7 @@
     {
       "slug": "child-care-cost-workforce",
       "category": "U.S. News",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "sources": [
         {
           "url": "https://info.childcareaware.org/price-and-supply-2025",
@@ -696,7 +696,7 @@
       "angle": "Child-care burden, household budgets and work; source Census, DOL and BLS.",
       "added": "2026-12-18",
       "verified": "2026-12-20",
-      "next": "Await automatic publication by GitHub Actions.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "title": "The Bill That Arrives Before the Paycheck",
       "dek": "Child care can consume a substantial part of what an American family earns. Yet the people providing that care are not necessarily sharing in its high price.",
       "author": "Thomas Reed",
@@ -721,7 +721,18 @@
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Generated for this article on 2026-12-20; individually reviewed at 640×360, optimized to WebP, decoded, byte count and Git blob hash verified."
       },
-      "last_image_check": "2026-12-20"
+      "last_image_check": "2026-12-20",
+      "publication": {
+        "state": "published",
+        "path": "original/child-care-cost-workforce.html",
+        "commit_sha": "6286ab01fafce7792dcb014dab995b82954a7f26",
+        "published_local_date": "2026-12-21",
+        "local_hour": 7,
+        "article_url": "https://the-reporters.pages.dev/original/child-care-cost-workforce.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/child-care-cost-workforce.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261221-child-care-cost-workforce-9cce98ec"
+      }
     },
     {
       "slug": "manufacturing-subsidy-accountability",
@@ -1173,7 +1184,7 @@
         20
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 0
+      "published_count_observed": 1
     }
   },
   "last_check": {
@@ -1267,7 +1278,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 4,
+    "reserve_ready_count": 3,
     "reserve_verified_as_of": "2026-12-21",
     "queued_subjects": 13
   },
@@ -1290,9 +1301,9 @@
     ]
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 5,
-    "published_today": 0,
+    "status": "published",
+    "hour": 7,
+    "published_today": 1,
     "hours": [
       7,
       9,
@@ -1302,7 +1313,9 @@
       20
     ],
     "reserve_ready": 4,
-    "checked_at": "2026-12-21T11:54:22.826989+00:00",
+    "slug": "child-care-cost-workforce",
+    "commit": "6286ab01fafce7792dcb014dab995b82954a7f26",
+    "checked_at": "2026-12-21T13:12:37.808870+00:00",
     "local_date": "2026-12-21"
   },
   "last_image_check": {
