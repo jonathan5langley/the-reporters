@@ -86,12 +86,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261220-private-equity-neighborhood-ownership-218910dd",
       "verified_at": "2026-12-20T21:02:54.855796+00:00"
+    },
+    "supreme-court-ethics-enforcement": {
+      "state": "published",
+      "path": "original/supreme-court-ethics-enforcement.html",
+      "commit_sha": "42cb8e859eac158e5bb7c5310d71e89f001aa2a6",
+      "published_local_date": "2026-12-20",
+      "local_hour": 23,
+      "article_url": "https://the-reporters.pages.dev/original/supreme-court-ethics-enforcement.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/supreme-court-ethics-enforcement.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261220-supreme-court-ethics-enforcement-20af5d53"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 22,
-    "published_today": 3,
+    "status": "published",
+    "hour": 23,
+    "published_today": 4,
     "hours": [
       7,
       9,
@@ -101,7 +112,9 @@
       23
     ],
     "reserve_ready": 5,
-    "checked_at": "2026-12-21T04:02:25.168215+00:00",
+    "slug": "supreme-court-ethics-enforcement",
+    "commit": "42cb8e859eac158e5bb7c5310d71e89f001aa2a6",
+    "checked_at": "2026-12-21T05:07:58.332153+00:00",
     "local_date": "2026-12-20"
   }
 }

@@ -578,7 +578,7 @@
     {
       "slug": "supreme-court-ethics-enforcement",
       "category": "Politics",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "sources": [
         {
           "url": "https://www.supremecourt.gov/about/Code-of-Conduct-for-Justices_November_13_2023.pdf",
@@ -616,7 +616,7 @@
       "angle": "Compare ethics rules, disclosure and enforcement mechanisms, apply consistently across parties and institutions.",
       "added": "2026-12-18",
       "verified": "2026-12-20",
-      "next": "Await automatic publication by GitHub Actions.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "title": "Who Reviews the Judges at the Top?",
       "dek": "The Supreme Court adopted a formal ethics code in 2023. The harder institutional question is how Americans can know that those principles are being followed.",
       "author": "Catherine Bennett",
@@ -641,7 +641,18 @@
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Generated for this article on 2026-12-20; individually reviewed at 640×360, optimized to WebP, decoded, byte count and Git blob hash verified."
       },
-      "last_image_check": "2026-12-20"
+      "last_image_check": "2026-12-20",
+      "publication": {
+        "state": "published",
+        "path": "original/supreme-court-ethics-enforcement.html",
+        "commit_sha": "42cb8e859eac158e5bb7c5310d71e89f001aa2a6",
+        "published_local_date": "2026-12-20",
+        "local_hour": 23,
+        "article_url": "https://the-reporters.pages.dev/original/supreme-court-ethics-enforcement.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/supreme-court-ethics-enforcement.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261220-supreme-court-ethics-enforcement-20af5d53"
+      }
     },
     {
       "slug": "generic-drug-shortage-economics",
@@ -1149,7 +1160,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 3
+      "published_count_observed": 4
     }
   },
   "last_check": {
@@ -1243,7 +1254,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 5,
+    "reserve_ready_count": 4,
     "reserve_verified_as_of": "2026-12-20",
     "queued_subjects": 13
   },
@@ -1266,9 +1277,9 @@
     ]
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 22,
-    "published_today": 3,
+    "status": "published",
+    "hour": 23,
+    "published_today": 4,
     "hours": [
       7,
       9,
@@ -1278,7 +1289,9 @@
       23
     ],
     "reserve_ready": 5,
-    "checked_at": "2026-12-21T04:02:25.168215+00:00",
+    "slug": "supreme-court-ethics-enforcement",
+    "commit": "42cb8e859eac158e5bb7c5310d71e89f001aa2a6",
+    "checked_at": "2026-12-21T05:07:58.332153+00:00",
     "local_date": "2026-12-20"
   },
   "last_image_check": {
