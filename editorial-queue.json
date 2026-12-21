@@ -927,12 +927,12 @@
         }
       ],
       "category": "Opinion",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "verified": "2026-12-20",
       "draft_path": "drafts/politicians-should-not-pick-their-voters.html",
       "completed_commits": [],
       "added": "2026-12-20",
-      "next": "Await automatic publication by GitHub Actions.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "title": "Politicians Shouldn't Get to Pick Their Voters",
       "dek": "When Republicans redraw congressional districts for political advantage, Democrats condemn the practice. When Democrats do it, too often the principle changes. Democracy deserves a rule that survives a change of party.",
       "author": "Catherine Bennett",
@@ -957,7 +957,18 @@
         "credit": "Original AI-generated editorial illustration, not documentary photography. District boundaries are fictional, not a real electoral map.",
         "provenance": "Generated for this article on 2026-12-20; optimized to WebP, decoded and visually inspected at 640×360; Git blob SHA and byte count verified locally."
       },
-      "last_image_check": "2026-12-20"
+      "last_image_check": "2026-12-20",
+      "publication": {
+        "state": "published",
+        "path": "original/politicians-should-not-pick-their-voters.html",
+        "commit_sha": "b6bfa826e44d973b79f3604057ee38bf90872641",
+        "published_local_date": "2026-12-21",
+        "local_hour": 11,
+        "article_url": "https://the-reporters.pages.dev/original/politicians-should-not-pick-their-voters.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/politicians-should-not-pick-their-voters.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261221-politicians-should-not-pick-their-voters-71a479ad"
+      }
     },
     {
       "slug": "child-poverty-is-not-a-natural-disaster",
@@ -1198,7 +1209,7 @@
         20
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 2
+      "published_count_observed": 3
     }
   },
   "last_check": {
@@ -1292,7 +1303,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 2,
+    "reserve_ready_count": 1,
     "reserve_verified_as_of": "2026-12-21",
     "queued_subjects": 13
   },
@@ -1315,9 +1326,9 @@
     ]
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 10,
-    "published_today": 2,
+    "status": "published",
+    "hour": 11,
+    "published_today": 3,
     "hours": [
       7,
       9,
@@ -1327,7 +1338,9 @@
       20
     ],
     "reserve_ready": 2,
-    "checked_at": "2026-12-21T16:57:01.005943+00:00",
+    "slug": "politicians-should-not-pick-their-voters",
+    "commit": "b6bfa826e44d973b79f3604057ee38bf90872641",
+    "checked_at": "2026-12-21T17:51:22.516429+00:00",
     "local_date": "2026-12-21"
   },
   "last_image_check": {

@@ -134,12 +134,23 @@
       "backup_branch": "backup/main-originals-20261221-tariffs-dont-know-who-you-voted-for-cd3d80ca",
       "last_attempt": "2026-12-21T15:03:16.959689+00:00",
       "verified_at": "2026-12-21T15:56:50.857885+00:00"
+    },
+    "politicians-should-not-pick-their-voters": {
+      "state": "published",
+      "path": "original/politicians-should-not-pick-their-voters.html",
+      "commit_sha": "b6bfa826e44d973b79f3604057ee38bf90872641",
+      "published_local_date": "2026-12-21",
+      "local_hour": 11,
+      "article_url": "https://the-reporters.pages.dev/original/politicians-should-not-pick-their-voters.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/politicians-should-not-pick-their-voters.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261221-politicians-should-not-pick-their-voters-71a479ad"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 10,
-    "published_today": 2,
+    "status": "published",
+    "hour": 11,
+    "published_today": 3,
     "hours": [
       7,
       9,
@@ -149,7 +160,9 @@
       20
     ],
     "reserve_ready": 2,
-    "checked_at": "2026-12-21T16:57:01.005943+00:00",
+    "slug": "politicians-should-not-pick-their-voters",
+    "commit": "b6bfa826e44d973b79f3604057ee38bf90872641",
+    "checked_at": "2026-12-21T17:51:22.516429+00:00",
     "local_date": "2026-12-21"
   }
 }
