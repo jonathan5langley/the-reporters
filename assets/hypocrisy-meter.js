@@ -81,7 +81,8 @@ function summary(p){
   const partyCoreCovered=audit?[...matched.values()].filter(g=>g[p.party].size>0).length:0;
   const matchedMetrics=comparable.map(([,g])=>metrics(g[p.party].values()));
   const matchedRate=matchedMetrics.length?mean(matchedMetrics.map(m=>m.contradictions/m.groups)):null;
-  const matchedSeverities=matchedMetrics.map(m=>m.severity).filter(n=>n!==null);
+  const matchedAreasWithContradictions=matchedMetrics.filter(m=>m.contradictions>0).length;
+   const matchedSeverities=matchedMetrics.map(m=>m.severity).filter(n=>n!==null);
   const matchedSeverity=matchedSeverities.length?mean(matchedSeverities):null;
   const individualContradictions=individual.filter(c=>material(c.score)).length;
   // Describe concentration across related case titles even when House/Senate vote dates differ.
@@ -110,13 +111,19 @@ function summary(p){
     E('p',totals.severity===null?'No material contradiction in reviewed groups; this does not establish consistency.':'Average seriousness of the '+totals.contradictions+' qualifying comparison groups (scores 5–10). This is severity, not how often contradictions occur.','hm-rate-context'),
     E('div','Overall party rating: not established','hm-gauge-label'),
     E('div',audit?comparable.length+' / '+audit.areas.length+' shared core areas qualify · '+partyCoreCovered+' areas have party evidence':'Matched evidence unavailable','hm-meta'),
-    rate('Individual contradiction rate',individualContradictions,individual.length,'individual cases'),
-    context,
-    rate('Policy contradiction rate',totals.contradictions,totals.groups,'distinct comparison groups'));
-  const congressional=eligible.filter(m=>m.chamber!=='Executive'), administration=eligible.filter(m=>m.chamber==='Executive');
+    E('div',undefined,'hm-frequency'));
+   const matchedBox=a.lastElementChild;
+   matchedBox.append(E('div','Shared policy areas with documented contradictions','hm-gauge-label'),
+     E('div',comparable.length?matchedAreasWithContradictions+' / '+comparable.length:'N/R','hm-frequency-number'),
+     E('div',comparable.length?'Areas with at least one material contradiction among the same reviewed core areas for both parties.':'No sufficiently reviewed shared areas.','hm-meta'));
+   a.append(E('p','The research is incomplete. A missing contradiction is not proof of consistency; these counts describe reviewed evidence, not the percentage of politicians or policies that are hypocritical.','hm-rate-context'));
+   const congressional=eligible.filter(m=>m.chamber!=='Executive'), administration=eligible.filter(m=>m.chamber==='Executive');
   a.append(E('p',breakdown.length+' topics · '+totals.groups+' distinct comparison groups · '+pool.length+' documented cases'),
     E('p','Congressional coverage: '+count(congressional)+(administration.length?' · Executive coverage: '+count(administration):''),'hm-meta'));
-  const details=E('details');details.append(E('summary','See matched-area diagnostics, topic breakdown and sources'));
+  const details=E('details');details.append(E('summary','See comparison rates, coverage, topic breakdown and sources'));
+   details.append(E('p','Unadjusted case counts (not comparable party-wide rates): repeated votes and unequal research coverage can dominate these percentages.'));
+   details.append(rate('Raw individual case contradiction rate',individualContradictions,individual.length,'individual cases'),context,rate('Raw comparison-group contradiction rate',totals.contradictions,totals.groups,'distinct comparison groups'));
+   const matchedList=E('ul');for(const [area,g] of comparable){const m=metrics(g[p.party].values());matchedList.append(E('li',area+': '+m.contradictions+' / '+m.groups+' material comparison groups'));}details.append(E('p','Same shared congressional policy areas, excluding executive and party leadership cases:'),matchedList);
   details.append(E('p','Matched congressional areas only ('+comparable.length+' qualifying areas): '+(matchedIndex===null?'not rated':matchedIndex.toFixed(1)+'/10 average of all reviewed scores')+'. This includes consistent cases and limited tensions; it is not a severity score or overall party rating.'));
   details.append(E('p','Matched-area contradiction frequency (each qualifying area weighted equally): '+(matchedRate===null?'not rated':Math.round(matchedRate*100)+'%')+'; matched-area severity (only areas with qualifying contradictions): '+(matchedSeverity===null?'not rated':matchedSeverity.toFixed(1)+'/10')+'.'));
   details.append(E('p','All-reviewed average score, including leadership'+(p.party==='Republican'?' and administration':'')+': '+index.toFixed(1)+'/10. Not a definitive party rating.'));
