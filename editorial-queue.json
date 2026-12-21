@@ -1007,7 +1007,7 @@
         }
       ],
       "category": "Opinion",
-      "stage": "published",
+      "stage": "deployment_verified",
       "verified": "2026-12-20",
       "draft_path": "drafts/child-poverty-is-not-a-natural-disaster.html",
       "completed_commits": [],
@@ -1039,15 +1039,16 @@
       },
       "last_image_check": "2026-12-20",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/child-poverty-is-not-a-natural-disaster.html",
         "commit_sha": "c11b183422ca6442a78efc414250ebebf20fd862",
         "published_local_date": "2026-12-21",
         "local_hour": 14,
         "article_url": "https://the-reporters.pages.dev/original/child-poverty-is-not-a-natural-disaster.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/child-poverty-is-not-a-natural-disaster.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261221-child-poverty-is-not-a-natural-disaster-8143e30a"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261221-child-poverty-is-not-a-natural-disaster-8143e30a",
+        "verified_at": "2026-12-21T20:53:40.907179+00:00"
       }
     },
     {
@@ -1338,7 +1339,7 @@
     ]
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 14,
     "published_today": 4,
     "hours": [
@@ -1352,7 +1353,7 @@
     "reserve_ready": 1,
     "slug": "child-poverty-is-not-a-natural-disaster",
     "commit": "c11b183422ca6442a78efc414250ebebf20fd862",
-    "checked_at": "2026-12-21T20:53:07.954809+00:00",
+    "checked_at": "2026-12-21T20:53:41.099559+00:00",
     "local_date": "2026-12-21"
   },
   "last_image_check": {
