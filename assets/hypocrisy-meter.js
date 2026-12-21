@@ -35,19 +35,29 @@ function summary(p){
     if(!groups.has(key))groups.set(key,[]);
     groups.get(key).push(c.score);
   }
-  const breakdown=[...byTopic].map(([topic,groups])=>({topic,...metrics(groups.values())})).sort((a,b)=>a.topic.localeCompare(b.topic));
+  const breakdown=[...byTopic].map(([topic,groups])=>({topic,score:mean([...groups.values()].map(mean)),...metrics(groups.values())})).sort((a,b)=>a.topic.localeCompare(b.topic));
   const totals=metrics([...byTopic.values()].flatMap(groups=>[...groups.values()]));
   const ready=congressOK&&execOK&&totals.groups>0;
   a.append(E('div',p.party==='Republican'?'Congress, party leadership & current Republican administration':'Congress & party leadership','hm-meta'),E('h3',p.name));
   if(!ready){a.append(E('p','Summary withheld: a current roster or verified evidence is unavailable. Unreviewed evidence is not scored zero.'));return a;}
-  const freq=E('div',undefined,'hm-frequency');
-  freq.append(E('div',totals.contradictions+' / '+totals.groups,'hm-frequency-number'),E('div','Reviewed groups with material contradictions · '+Math.round(totals.contradictions/totals.groups*100)+'%','hm-gauge-label'));
-  a.append(freq,gauge(totals.severity,true),E('div',totals.severity===null?'Severity not rated: no qualifying case':'Average severity of documented contradictions','hm-gauge-label'));
+  const index=mean(breakdown.map(t=>t.score));
+  const individualContradictions=individual.filter(c=>material(c.score)).length;
+  function rate(label,n,d,description){
+    const box=E('div',undefined,'hm-frequency');
+    box.append(E('div',label,'hm-gauge-label'),
+      E('div',d?Math.round(n/d*100)+'%':'N/R','hm-frequency-number'),
+      E('div',d?n+' / '+d+' '+description:'No reviewed cases','hm-meta'));
+    return box;
+  }
+  a.append(gauge(index,true),E('div','Overall Hypocrisy Index · reviewed evidence','hm-gauge-label'),
+    rate('Individual contradiction rate',individualContradictions,individual.length,'individual cases'),
+    rate('Policy contradiction rate',totals.contradictions,totals.groups,'distinct comparison groups'),
+    E('div',totals.severity===null?'Contradiction severity: not rated':'Average severity of material contradictions: '+totals.severity.toFixed(1)+'/10','hm-meta'));
   const congressional=eligible.filter(m=>m.chamber!=='Executive'), administration=eligible.filter(m=>m.chamber==='Executive');
   a.append(E('p',breakdown.length+' topics · '+totals.groups+' distinct comparison groups · '+pool.length+' documented cases'),
     E('p','Congressional coverage: '+count(congressional)+(administration.length?' · Executive coverage: '+count(administration):''),'hm-meta'));
   const details=E('details');details.append(E('summary','See topic breakdown and party-level sources'));
-  const list=E('ul');for(const t of breakdown)list.append(E('li',t.topic+': '+t.contradictions+'/'+t.groups+' material groups · '+(t.severity===null?'severity not rated':t.severity.toFixed(1)+'/10 severity')));details.append(list);
+  const list=E('ul');for(const t of breakdown)list.append(E('li',t.topic+': '+t.score.toFixed(1)+'/10 overall · '+t.contradictions+'/'+t.groups+' material groups · '+(t.severity===null?'severity not rated':t.severity.toFixed(1)+'/10 severity')));details.append(list);
   if(leadership.length){const sources=E('ul');for(const c of leadership){const li=E('li');li.append(E('strong',c.title+' · '+c.score+'/10'),E('p',c.context));for(const [label,url] of c.sources){const row=E('p'),link=E('a',label);link.href=url;link.target='_blank';link.rel='noopener noreferrer';row.append(link);li.append(row);}sources.append(li);}details.append(E('p','Party-level documented cases:'),sources);}
   a.append(details);return a;
 }
