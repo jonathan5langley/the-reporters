@@ -989,6 +989,126 @@
         "provenance": "Generated for this article on 2026-12-20; optimized to WebP, decoded and visually inspected at 640×360; Git blob SHA and byte count verified locally."
       },
       "last_image_check": "2026-12-20"
+    },
+    {
+      "slug": "nfl-fourth-down-decision",
+      "title": "The Most Expensive Punt in Football",
+      "dek": "Why a coach can make the right fourth-down decision and still lose, and why that distinction matters more than any Sunday highlight.",
+      "author": "Thomas Reed",
+      "role": "Data and Research Editor",
+      "series": "America by the Numbers",
+      "angle": "NFL strategy, evaluate fourth-down decision quality before outcome",
+      "sources": [
+        {
+          "url": "https://www.nfl.com/news/introducing-the-next-gen-stats-decision-guide-a-new-analytics-tool-for-fourth-do",
+          "date": "2021-09-07",
+          "claim": "NFL Next Gen Stats separates estimated conversion and win probabilities for fourth-down choices."
+        },
+        {
+          "url": "https://www.nber.org/papers/w9024",
+          "date": "2002-06",
+          "claim": "David Romer used 1998–2000 NFL play-by-play and found systematic deviations from model-preferred decisions."
+        },
+        {
+          "url": "https://www.journals.uchicago.edu/doi/10.1086/501171",
+          "date": "2006-04",
+          "claim": "Peer-reviewed published version of Romer's research."
+        }
+      ],
+      "category": "Sports",
+      "stage": "manuscript_ready",
+      "verified": "2026-12-20",
+      "manuscript_verified": "2026-12-20",
+      "draft_path": "drafts/nfl-fourth-down-decision.html",
+      "completed_commits": [],
+      "added": "2026-12-20",
+      "next": "Prepare and verify 640×360 WebP thumbnail; then await existing GitHub publisher.",
+      "word_count": 780,
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-20",
+        "notes": "NFL framework and historic Romer study verified; illustrative conversion/win probabilities explicitly hypothetical, no current coach ranking."
+      }
+    },
+    {
+      "slug": "college-sports-new-payroll",
+      "title": "College Football Has a Payroll Now. Who Gets the Money?",
+      "dek": "The House settlement changed the economics of college athletics, but a spending ceiling is not the same thing as a fair contract.",
+      "author": "James Callahan",
+      "role": "Business and Economics Editor",
+      "series": "Follow the Money",
+      "angle": "College sports revenue sharing, institutional cap vs actual distribution, non-revenue sports and transparency",
+      "sources": [
+        {
+          "url": "https://www.collegesportscommission.org/about/the-house-settlement/",
+          "date": "accessed 2026-12-20",
+          "claim": "Court approval June 6 2025; participating institutions can share revenue; estimated 2026–27 cap $21.3m; reporting threshold for third-party NIL $600."
+        },
+        {
+          "url": "https://www.collegesportscommission.org/resources/rules-policies-2/",
+          "date": "accessed 2026-12-20",
+          "claim": "2025–26 benefits cap $20.5m; based on 22% of average eligible revenues; institutional benefits rules."
+        },
+        {
+          "url": "https://apnews.com/article/4355c0db8bb2eaa4248650594f157053",
+          "date": "2025-06-07",
+          "claim": "Independent reporting on approval, back payments and concerns about walk-ons."
+        }
+      ],
+      "category": "Sports",
+      "stage": "manuscript_ready",
+      "verified": "2026-12-20",
+      "manuscript_verified": "2026-12-20",
+      "draft_path": "drafts/college-sports-new-payroll.html",
+      "completed_commits": [],
+      "added": "2026-12-20",
+      "next": "Prepare and verify 640×360 WebP thumbnail; then await existing GitHub publisher.",
+      "word_count": 778,
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-20",
+        "notes": "2025–26 official cap and estimated 2026–27 cap separated; example allocations explicitly hypothetical, no individual payments claimed."
+      }
+    },
+    {
+      "slug": "stadium-taxpayer-scorecard",
+      "title": "Your Team Won. Did Your City?",
+      "dek": "The financial scoreboard for a publicly supported NFL stadium is very different from the one hanging above the field.",
+      "author": "Catherine Bennett",
+      "role": "Investigative Journalism Editor",
+      "series": "The Accountability Project",
+      "angle": "Sports stadium financing using documented Buffalo agreement and research; distinguish civic benefits and net fiscal returns",
+      "sources": [
+        {
+          "url": "https://www4.erie.gov/exec/sites/www4.erie.gov.exec/files/archive/indexd2c0.html?q=press%2Fpoloncarz-details-erie-county-investment-new-buffalo-bills-agreement",
+          "date": "2022-03-28",
+          "claim": "Announced Buffalo stadium deal $250m Erie County, $600m state entity, team pays remainder and bears construction overruns."
+        },
+        {
+          "url": "https://www3.erie.gov/law/sites/www3.erie.gov.law/files/2025-05/new-stadium-resolution-may-4-2023.pdf",
+          "date": "2023-05-04",
+          "claim": "County resolution states $250m contribution, planned financing up to $150m obligations and at least $100m available funds; surcharge-funded capital improvement fund."
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/pam.22534",
+          "date": "2024",
+          "claim": "Research review finds limited economic development and social benefits from stadium subsidies; public spending persists."
+        }
+      ],
+      "category": "Sports",
+      "stage": "manuscript_ready",
+      "verified": "2026-12-20",
+      "manuscript_verified": "2026-12-20",
+      "draft_path": "drafts/stadium-taxpayer-scorecard.html",
+      "completed_commits": [],
+      "added": "2026-12-20",
+      "next": "Prepare and verify 640×360 WebP thumbnail; then await existing GitHub publisher.",
+      "word_count": 778,
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-20",
+        "notes": "2022 funding commitments and 2023 county resolution verified; not presented as disbursements or final cost. General research distinguished from local project outcome."
+      }
     }
   ],
   "cadence": {
