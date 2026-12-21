@@ -1302,8 +1302,8 @@
     ]
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 7,
+    "status": "nonselected_hour",
+    "hour": 8,
     "published_today": 1,
     "hours": [
       7,
@@ -1313,10 +1313,8 @@
       18,
       20
     ],
-    "reserve_ready": 4,
-    "slug": "child-care-cost-workforce",
-    "commit": "6286ab01fafce7792dcb014dab995b82954a7f26",
-    "checked_at": "2026-12-21T13:13:00.889953+00:00",
+    "reserve_ready": 3,
+    "checked_at": "2026-12-21T14:13:57.749604+00:00",
     "local_date": "2026-12-21"
   },
   "last_image_check": {
