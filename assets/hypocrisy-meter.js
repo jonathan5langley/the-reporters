@@ -80,6 +80,21 @@ function summary(p){
   const matchedIndex=comparable.length?mean(comparable.map(([,g])=>mean([...g[p.party].values()].map(mean)))):null;
   const partyCoreCovered=audit?[...matched.values()].filter(g=>g[p.party].size>0).length:0;
   const individualContradictions=individual.filter(c=>material(c.score)).length;
+  // Describe concentration across related case titles even when House/Senate vote dates differ.
+  // This is descriptive only, not a change to the scoring denominator.
+  const clusters=new Map();
+  for(const c of individual){
+    const key=JSON.stringify([c.topic,c.title]),g=clusters.get(key)||{title:c.title,n:0,contradictions:0};
+    g.n++;if(material(c.score))g.contradictions++;clusters.set(key,g);
+  }
+  const shortTitles={
+    'Medicaid coverage pledge and recorded reconciliation vote':'Medicaid pledge / House vote',
+    'Medicaid access commitment vs. Senate voting record':'Medicaid pledge / Senate vote',
+    'Support for mothers and children before and after birth vs. SNAP provisions':'family-support pledge / SNAP provisions',
+    'Deficit-neutral reconciliation pledge vs. final vote':'deficit-neutral pledge / final vote'
+  };
+  const topClusters=[...clusters.values()].sort((a,b)=>b.n-a.n||a.title.localeCompare(b.title)).slice(0,2);
+  const context=topClusters.length?E('p','Largest case groups: '+topClusters.map(g=>(shortTitles[g.title]||g.title)+' ('+g.contradictions+'/'+g.n+' contradictions)').join('; ')+'. Shared votes count per official; these are not population estimates.','hm-rate-context'):E('p','No individual evidence available.','hm-rate-context');
   function rate(label,n,d,description){
     const box=E('div',undefined,'hm-frequency');
     box.append(E('div',label,'hm-gauge-label'),
@@ -91,6 +106,7 @@ function summary(p){
     E('div',audit?comparable.length+' / '+audit.areas.length+' shared core areas qualify · '+partyCoreCovered+' areas have party evidence':'Matched evidence unavailable','hm-meta'),
     E('div','All reviewed evidence index (including leadership'+(p.party==='Republican'?' and administration':'')+'): '+index.toFixed(1)+'/10','hm-gauge-label'),
     rate('Individual contradiction rate',individualContradictions,individual.length,'individual cases'),
+    context,
     rate('Policy contradiction rate',totals.contradictions,totals.groups,'distinct comparison groups'),
     E('div',totals.severity===null?'Contradiction severity: not rated':'Average severity of material contradictions: '+totals.severity.toFixed(1)+'/10','hm-meta'));
   const congressional=eligible.filter(m=>m.chamber!=='Executive'), administration=eligible.filter(m=>m.chamber==='Executive');
