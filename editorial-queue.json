@@ -1077,19 +1077,32 @@
         }
       ],
       "category": "Sports",
-      "stage": "manuscript_ready",
+      "stage": "thumbnail_ready",
       "verified": "2026-12-20",
       "manuscript_verified": "2026-12-20",
       "draft_path": "drafts/nfl-fourth-down-decision.html",
       "completed_commits": [],
       "added": "2026-12-20",
-      "next": "Prepare and verify 640×360 WebP thumbnail; then await existing GitHub publisher.",
+      "next": "Await automatic publication by GitHub Actions.",
       "word_count": 780,
       "fact_check": {
         "status": "verified",
         "date": "2026-12-20",
         "notes": "NFL framework and historic Romer study verified; illustrative conversion/win probabilities explicitly hypothetical, no current coach ranking."
-      }
+      },
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/nfl-fourth-down-decision.webp",
+        "blob_sha": "7aa19cec4b5115373ba7330a08082191eb6b6188",
+        "width": 640,
+        "height": 360,
+        "bytes": 49926,
+        "mime": "image/webp",
+        "alt": "Football and coaching clipboard on a generic playing field",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Original concept image generated 2026-12-22; cropped from a multi-panel editorial contact sheet, visually reviewed, decoded, optimized to WebP, SHA verified against repository blob."
+      },
+      "last_image_check": "2026-12-22"
     },
     {
       "slug": "college-sports-new-payroll",
@@ -1117,19 +1130,32 @@
         }
       ],
       "category": "Sports",
-      "stage": "manuscript_ready",
+      "stage": "thumbnail_ready",
       "verified": "2026-12-20",
       "manuscript_verified": "2026-12-20",
       "draft_path": "drafts/college-sports-new-payroll.html",
       "completed_commits": [],
       "added": "2026-12-20",
-      "next": "Prepare and verify 640×360 WebP thumbnail; then await existing GitHub publisher.",
+      "next": "Await automatic publication by GitHub Actions.",
       "word_count": 778,
       "fact_check": {
         "status": "verified",
         "date": "2026-12-20",
         "notes": "2025–26 official cap and estimated 2026–27 cap separated; example allocations explicitly hypothetical, no individual payments claimed."
-      }
+      },
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/college-sports-new-payroll.webp",
+        "blob_sha": "9ff93307b4ca9aeee87dfcfc62d0b148ea6d6b00",
+        "width": 640,
+        "height": 360,
+        "bytes": 33012,
+        "mime": "image/webp",
+        "alt": "College football helmet and financial paperwork in an athletic office",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Original concept image generated 2026-12-22; cropped from a multi-panel editorial contact sheet, visually reviewed, decoded, optimized to WebP, SHA verified against repository blob."
+      },
+      "last_image_check": "2026-12-22"
     },
     {
       "slug": "stadium-taxpayer-scorecard",
@@ -1157,19 +1183,32 @@
         }
       ],
       "category": "Sports",
-      "stage": "manuscript_ready",
+      "stage": "thumbnail_ready",
       "verified": "2026-12-20",
       "manuscript_verified": "2026-12-20",
       "draft_path": "drafts/stadium-taxpayer-scorecard.html",
       "completed_commits": [],
       "added": "2026-12-20",
-      "next": "Prepare and verify 640×360 WebP thumbnail; then await existing GitHub publisher.",
+      "next": "Await automatic publication by GitHub Actions.",
       "word_count": 778,
       "fact_check": {
         "status": "verified",
         "date": "2026-12-20",
         "notes": "2022 funding commitments and 2023 county resolution verified; not presented as disbursements or final cost. General research distinguished from local project outcome."
-      }
+      },
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/stadium-taxpayer-scorecard.webp",
+        "blob_sha": "4e4601e324f2a2c7fe74683ebc44a5178d7c89ce",
+        "width": 640,
+        "height": 360,
+        "bytes": 88008,
+        "mime": "image/webp",
+        "alt": "Conceptual aerial view of a generic football stadium and surrounding infrastructure",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Original concept image generated 2026-12-22; cropped from a multi-panel editorial contact sheet, visually reviewed, decoded, optimized to WebP, SHA verified against repository blob."
+      },
+      "last_image_check": "2026-12-22"
     }
   ],
   "cadence": {
@@ -1329,7 +1368,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 0,
+    "reserve_ready_count": 3,
     "reserve_verified_as_of": "2026-12-22",
     "queued_subjects": 13
   },
@@ -1369,13 +1408,13 @@
     "local_date": "2026-12-22"
   },
   "last_image_check": {
-    "date": "2026-12-20",
+    "date": "2026-12-22",
     "stage": "thumbnail_ready",
     "slugs": [
-      "tariffs-dont-know-who-you-voted-for",
-      "politicians-should-not-pick-their-voters",
-      "child-poverty-is-not-a-natural-disaster"
+      "nfl-fourth-down-decision",
+      "college-sports-new-payroll",
+      "stadium-taxpayer-scorecard"
     ],
-    "notes": "All three real binary images visually inspected, decoded, exact repository blob hashes verified; validated using unchanged publisher."
+    "notes": "Visual, binary hash, draft and publisher validation passed."
   }
 }
