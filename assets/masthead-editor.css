@@ -1,0 +1,15 @@
+/* Editorial credit: shared by the homepage, section pages, Originals and data desks. */
+@import url('https://fonts.googleapis.com/css2?family=Allura&display=swap');
+.masthead-editor {
+  display: block;
+  width: 100%;
+  text-align: center;
+  font: 400 clamp(21px, 2.4vw, 36px)/1.05 "Allura", "Segoe Script", "Apple Chancery", "URW Chancery L", cursive;
+  color: #082e55;
+  letter-spacing: 0;
+  margin: 3px 0 4px;
+  white-space: nowrap;
+}
+@media(max-width:480px) {
+  .masthead-editor { font-size: 23px; margin: 2px 0 3px; }
+}
