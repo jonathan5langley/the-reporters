@@ -44,6 +44,8 @@ jobs:
               echo "Concurrent Data Center change; refusing to overwrite"
               exit 1
             fi
+            backup="backup/data-center-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}-${attempt}"
+            git push origin "refs/remotes/origin/main:refs/heads/${backup}" || exit 1
             if git push origin HEAD:main; then exit 0; fi
             sleep $((attempt * 5))
           done
