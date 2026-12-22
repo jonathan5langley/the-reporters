@@ -195,12 +195,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261222-geographic-inequality-outcomes-e6bb9ee2",
       "verified_at": "2026-12-22T21:47:45.477493+00:00"
+    },
+    "medical-debt-credit-reporting": {
+      "state": "published",
+      "path": "original/medical-debt-credit-reporting.html",
+      "commit_sha": "eedd00774c61a9e80c976dd21317eb44e359133f",
+      "published_local_date": "2026-12-22",
+      "local_hour": 17,
+      "article_url": "https://the-reporters.pages.dev/original/medical-debt-credit-reporting.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/medical-debt-credit-reporting.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261222-medical-debt-credit-reporting-d48880f5"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 16,
-    "published_today": 2,
+    "status": "published",
+    "hour": 17,
+    "published_today": 3,
     "hours": [
       7,
       9,
@@ -211,7 +222,9 @@
       23
     ],
     "reserve_ready": 13,
-    "checked_at": "2026-12-22T22:48:10.920965+00:00",
+    "slug": "medical-debt-credit-reporting",
+    "commit": "eedd00774c61a9e80c976dd21317eb44e359133f",
+    "checked_at": "2026-12-22T23:45:36.488815+00:00",
     "local_date": "2026-12-22"
   }
 }
