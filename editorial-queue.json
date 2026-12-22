@@ -1695,6 +1695,146 @@
         "provenance": "Original concept image generated 2026-12-22; cropped from a multi-panel editorial contact sheet, visually reviewed, decoded, optimized to WebP, SHA verified against repository blob."
       },
       "last_image_check": "2026-12-22"
+    },
+    {
+      "slug": "nursing-home-staffing-enforcement",
+      "category": "Health",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/nursing-home-staffing-enforcement.html",
+      "completed_commits": [],
+      "angle": "Nursing home staffing and oversight: compare payroll-based staffing measures, inspection deficiencies, and actual enforcement; check CMS rules and current litigation.",
+      "added": "2026-12-22"
+    },
+    {
+      "slug": "maternity-leave-policy-gap",
+      "category": "Health",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/maternity-leave-policy-gap.html",
+      "completed_commits": [],
+      "angle": "Paid parental leave and maternal mental health and return-to-work; compare BLS and peer reviewed evidence, no causal overreach.",
+      "added": "2026-12-22"
+    },
+    {
+      "slug": "fiscal-tax-expenditures-sunset",
+      "category": "Opinion",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/fiscal-tax-expenditures-sunset.html",
+      "completed_commits": [],
+      "angle": "Tax expenditures deserve the same sunset and outcome reviews as direct spending; Treasury and JCT estimates with counterarguments.",
+      "added": "2026-12-22"
+    },
+    {
+      "slug": "congressional-committee-attendance",
+      "category": "Politics",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/congressional-committee-attendance.html",
+      "completed_commits": [],
+      "angle": "Congressional committee attendance and public hearing participation, distinguish vote attendance from committee attendance and unavailable records.",
+      "added": "2026-12-22"
+    },
+    {
+      "slug": "government-contract-competition",
+      "category": "Politics",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/government-contract-competition.html",
+      "completed_commits": [],
+      "angle": "Actual competitive vs sole-source procurement, distinguish appropriate exceptions from unjustified awards; USAspending and GAO.",
+      "added": "2026-12-22"
+    },
+    {
+      "slug": "electricity-rate-fixed-charges",
+      "category": "Business",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/electricity-rate-fixed-charges.html",
+      "completed_commits": [],
+      "angle": "Fixed charges in household electricity bills, compare tariff filings, impacts by consumption level distinct from interconnection queues.",
+      "added": "2026-12-22"
+    },
+    {
+      "slug": "auto-insurance-premium-costs",
+      "category": "Business",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/auto-insurance-premium-costs.html",
+      "completed_commits": [],
+      "angle": "Vehicle insurance costs, repair/labor costs and state regulation using BLS and insurance department, distinguish premium and claims.",
+      "added": "2026-12-22"
+    },
+    {
+      "slug": "flood-insurance-affordability",
+      "category": "U.S. News",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/flood-insurance-affordability.html",
+      "completed_commits": [],
+      "angle": "Flood insurance premium affordability vs coverage and physical risk; FEMA and independent flood risk studies.",
+      "added": "2026-12-22"
+    },
+    {
+      "slug": "public-transit-job-access",
+      "category": "U.S. News",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/public-transit-job-access.html",
+      "completed_commits": [],
+      "angle": "Transit access to job opportunities, distinction frequency, geographic access and commuting; Census and transportation research.",
+      "added": "2026-12-22"
+    },
+    {
+      "slug": "hospital-price-transparency-use",
+      "category": "Health",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/hospital-price-transparency-use.html",
+      "completed_commits": [],
+      "angle": "Hospital posted price files and accessible patient estimates; CMS compliance and independent evidence, distinct from prior medical bill coverage.",
+      "added": "2026-12-22"
+    },
+    {
+      "slug": "wnba-revenue-and-labor",
+      "category": "Sports",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/wnba-revenue-and-labor.html",
+      "completed_commits": [],
+      "angle": "WNBA media revenue and player labor arrangements; verify operative collective agreement and actual league disclosures.",
+      "added": "2026-12-22"
+    },
+    {
+      "slug": "mlb-payroll-playoffs",
+      "category": "Sports",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/mlb-payroll-playoffs.html",
+      "completed_commits": [],
+      "angle": "MLB team payroll and playoff performance with historical season data, avoid causal overclaim and betting advice.",
+      "added": "2026-12-22"
+    },
+    {
+      "slug": "repairability-consumer-costs",
+      "category": "Technology",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/repairability-consumer-costs.html",
+      "completed_commits": [],
+      "angle": "Right-to-repair rules, actual access to parts and documentation; FTC, state laws and independent research.",
+      "added": "2026-12-22"
+    },
+    {
+      "slug": "local-news-coverage-democracy",
+      "category": "Opinion",
+      "stage": "queued",
+      "sources": [],
+      "draft_path": "drafts/local-news-coverage-democracy.html",
+      "completed_commits": [],
+      "angle": "Economic incentives behind the shrinking local reporting ecosystem; cite research and independent data; separate from news aggregation ethics.",
+      "added": "2026-12-22"
     }
   ],
   "cadence": {
@@ -1856,7 +1996,7 @@
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
     "reserve_ready_count": 15,
     "reserve_verified_as_of": "2026-12-22",
-    "queued_subjects": 13
+    "queued_subjects": 15
   },
   "last_preparation_check": {
     "date": "2026-12-22",
@@ -1902,5 +2042,11 @@
       "dialysis-treatment-market"
     ],
     "notes": "Visual, binary hash, draft and publisher validation passed."
+  },
+  "last_reserve_recovery": {
+    "date": "2026-12-22",
+    "new_ready": 15,
+    "ready_at_commit": 15,
+    "notes": "15 manuscripts validated against unchanged publisher and real WebP images; new independent research ideas added, not counted as ready. Sustainable daily target >=9 when reserve below 15; future actual rate not yet proven."
   }
 }
