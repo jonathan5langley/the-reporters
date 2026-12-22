@@ -183,12 +183,23 @@
       "backup_branch": "backup/main-originals-20261222-presidential-promises-actions-d877d681",
       "last_attempt": "2026-12-22T15:57:37.307200+00:00",
       "verified_at": "2026-12-22T16:03:57.571384+00:00"
+    },
+    "geographic-inequality-outcomes": {
+      "state": "published",
+      "path": "original/geographic-inequality-outcomes.html",
+      "commit_sha": "62486aea4bc7df0c6f43689cbcaa66f51fc7a72c",
+      "published_local_date": "2026-12-22",
+      "local_hour": 15,
+      "article_url": "https://the-reporters.pages.dev/original/geographic-inequality-outcomes.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/geographic-inequality-outcomes.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261222-geographic-inequality-outcomes-e6bb9ee2"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 14,
-    "published_today": 1,
+    "status": "published",
+    "hour": 15,
+    "published_today": 2,
     "hours": [
       7,
       9,
@@ -199,7 +210,9 @@
       23
     ],
     "reserve_ready": 14,
-    "checked_at": "2026-12-22T20:53:55.377019+00:00",
+    "slug": "geographic-inequality-outcomes",
+    "commit": "62486aea4bc7df0c6f43689cbcaa66f51fc7a72c",
+    "checked_at": "2026-12-22T21:47:11.963342+00:00",
     "local_date": "2026-12-22"
   }
 }
