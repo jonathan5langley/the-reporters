@@ -551,11 +551,54 @@
     },
     {
       "slug": "presidential-promises-actions",
-      "category": "Politics",
-      "stage": "queued",
-      "sources": [],
+      "category": "Opinion",
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://www.cbo.gov/publication/61986",
+          "date": "2026-11-09",
+          "claim": "FY2026 deficit $2.0 trillion, up $217 billion; receipts up $169bn, outlays up $386bn."
+        },
+        {
+          "url": "https://fiscaldata.treasury.gov/static-data/published-reports/combined-statements/cs2026/2026_cs-final.pdf",
+          "date": "2026-11-03",
+          "claim": "FY2026 receipts $5,403bn, outlays $7,396bn, deficit $1,993bn, figures may be revised."
+        },
+        {
+          "url": "https://www.cbo.gov/system/files/2025-11/61307-MBR-FY25-final.pdf",
+          "date": "2025-11",
+          "claim": "FY2022 deficit $1.376tn, FY2023 $1.694tn, FY2024 $1.817tn, FY2025 $1.775tn; pandemic fiscal years distinguish."
+        }
+      ],
       "draft_path": "drafts/presidential-promises-actions.html",
-      "completed_commits": []
+      "completed_commits": [],
+      "title": "The Deficit Has No Party Registration",
+      "dek": "Washington's fiscal arithmetic would be a great deal more convincing if politicians applied the same standards when their own party controlled the White House.",
+      "author": "James Callahan",
+      "role": "Business and Economics Editor",
+      "series": "The Accountability Project",
+      "word_count": 1007,
+      "verified": "2026-12-22",
+      "manuscript_verified": "2026-12-22",
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-22",
+        "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
+      },
+      "next": "Await automatic publication by GitHub Actions.",
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/presidential-promises-actions.webp",
+        "blob_sha": "06ad0da360bf9b33db68d61f7fc53069c6fda8e1",
+        "width": 640,
+        "height": 360,
+        "bytes": 14480,
+        "mime": "image/webp",
+        "alt": "Government budget binder and calculator with the Capitol dome in the background",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
+      },
+      "last_image_check": "2026-12-22"
     },
     {
       "slug": "geographic-inequality-outcomes",
@@ -567,13 +610,56 @@
     },
     {
       "slug": "medical-debt-credit-reporting",
-      "category": "Health",
-      "stage": "queued",
-      "sources": [],
+      "category": "Opinion",
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/",
+          "date": "2025-07-11",
+          "claim": "CFPB January 2025 rule vacated July 11 2025; court concluded rule exceeded FCRA authority."
+        },
+        {
+          "url": "https://www.urban.org/urban-wire/medical-debt-was-erased-credit-records-most-consumers-potentially-improving-many",
+          "date": "2023-11-02",
+          "claim": "Major bureaus removed paid medical collections, extended waiting period to one year, and removed medical collections under $500 in 2023."
+        },
+        {
+          "url": "https://www.urban.org/research/publication/public-comment-cfpbs-proposed-rule-prohibition-creditors-and-consumer",
+          "date": "2024-08-14",
+          "claim": "Credit-report changes do not cancel debt; separate treatment of loans and credit-card obligations."
+        }
+      ],
       "draft_path": "drafts/medical-debt-credit-reporting.html",
       "completed_commits": [],
       "angle": "Medical debt reporting and collections, distinguish law and implementation dates; verify CFPB/courts/current policy.",
-      "added": "2026-12-18"
+      "added": "2026-12-18",
+      "title": "Getting Sick Is Not a Character Flaw",
+      "dek": "America should stop confusing a hospital bill with evidence of personal irresponsibility.",
+      "author": "Michael Sullivan",
+      "role": "Opinion Columnist",
+      "series": "The Cost of Being American",
+      "word_count": 982,
+      "verified": "2026-12-22",
+      "manuscript_verified": "2026-12-22",
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-22",
+        "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
+      },
+      "next": "Await automatic publication by GitHub Actions.",
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/medical-debt-credit-reporting.webp",
+        "blob_sha": "25ba0aeeeebe2219fd6474f5922eb56aa8ed1782",
+        "width": 640,
+        "height": 360,
+        "bytes": 28508,
+        "mime": "image/webp",
+        "alt": "Conceptual illustration of medical invoices and a credit report on a kitchen desk",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
+      },
+      "last_image_check": "2026-12-22"
     },
     {
       "slug": "supreme-court-ethics-enforcement",
@@ -757,13 +843,56 @@
     },
     {
       "slug": "congressional-earmark-accountability",
-      "category": "Politics",
-      "stage": "queued",
-      "sources": [],
+      "category": "Opinion",
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://www.gao.gov/products/gao-25-107549",
+          "date": "2024-11-21",
+          "claim": "FY2024 appropriations designated approximately $14.6 billion for 8,098 CPF/CDS provisions."
+        },
+        {
+          "url": "https://www.gao.gov/tracking-funds",
+          "date": "accessed 2026-12-22",
+          "claim": "GAO tracks earmark stages from appropriation through projects."
+        },
+        {
+          "url": "https://espaillat.house.gov/sites/evo-subsites/espaillat.house.gov/files/evo-media-document/faq-fy24-community-project-funding-guidance.pdf",
+          "date": "FY2024 guidance",
+          "claim": "House requests publicly disclose recipient, amount, purpose and justification and members certify no financial interest."
+        }
+      ],
       "draft_path": "drafts/congressional-earmark-accountability.html",
       "completed_commits": [],
       "angle": "Congressional directed spending from named allocations to confirmed expenditure and project outcomes; verify official disclosures, appropriations and independent oversight; not general procurement or trading.",
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "title": "The Ribbon Is Not the Result",
+      "dek": "Congress is remarkably adept at celebrating local funding. It should be just as diligent about showing what was actually delivered.",
+      "author": "Catherine Bennett",
+      "role": "Investigative Journalism Editor",
+      "series": "The Accountability Project",
+      "word_count": 982,
+      "verified": "2026-12-22",
+      "manuscript_verified": "2026-12-22",
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-22",
+        "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
+      },
+      "next": "Await automatic publication by GitHub Actions.",
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/congressional-earmark-accountability.webp",
+        "blob_sha": "86ed3eded59e23b183c4b3117ac99e2ef9eaf2cc",
+        "width": 640,
+        "height": 360,
+        "bytes": 57682,
+        "mime": "image/webp",
+        "alt": "Conceptual illustration of a ceremonial ribbon and clipboard in front of a bridge under construction",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
+      },
+      "last_image_check": "2026-12-22"
     },
     {
       "slug": "bank-branch-deserts",
@@ -797,13 +926,56 @@
     },
     {
       "slug": "defense-contract-audit-closures",
-      "category": "Politics",
-      "stage": "queued",
-      "sources": [],
+      "category": "Opinion",
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://www.gao.gov/products/gao-25-108052",
+          "date": "2025-09-18",
+          "claim": "FY2024 agency-wide disclaimer seventh consecutive since full-scope audits began."
+        },
+        {
+          "url": "https://comptroller.war.gov/Portals/45/Documents/afr/fy2025/DoD_FY25_Agency_Financial_Report.pdf",
+          "date": "2025-12-18",
+          "claim": "Inspector General FY2025 disclaimer, insufficient appropriate audit evidence to support opinion."
+        },
+        {
+          "url": "https://www.gao.gov/assets/gao-25-107427.pdf",
+          "date": "2025",
+          "claim": "Auditability supports financial reporting, asset accountability and day-to-day readiness."
+        }
+      ],
       "draft_path": "drafts/defense-contract-audit-closures.html",
       "completed_commits": [],
       "angle": "Defense financial statement audit results and specific asset or inventory reporting weaknesses, compare DOD OIG and independent sources; distinct from cross-agency recommendation follow-through editorial.",
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "title": "The Pentagon's Books Are a National Security Issue",
+      "dek": "A country that demands accountability from everyone else has every right to demand credible financial records from its largest defense institution.",
+      "author": "Thomas Reed",
+      "role": "Data and Research Editor",
+      "series": "The Accountability Project",
+      "word_count": 980,
+      "verified": "2026-12-22",
+      "manuscript_verified": "2026-12-22",
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-22",
+        "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
+      },
+      "next": "Await automatic publication by GitHub Actions.",
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/defense-contract-audit-closures.webp",
+        "blob_sha": "2a0b46757acd6f76a5d584ef162c1f058ce070d0",
+        "width": 640,
+        "height": 360,
+        "bytes": 32286,
+        "mime": "image/webp",
+        "alt": "Illustrative government inventory storeroom with audit paperwork and a checklist",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
+      },
+      "last_image_check": "2026-12-22"
     },
     {
       "slug": "electric-grid-queue-economics",
@@ -1368,25 +1540,29 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 3,
+    "reserve_ready_count": 7,
     "reserve_verified_as_of": "2026-12-22",
     "queued_subjects": 13
   },
   "last_preparation_check": {
-    "date": "2026-12-20",
-    "stage": "manuscript_ready",
+    "date": "2026-12-22",
+    "stage": "thumbnail_ready",
     "items": [
       {
-        "slug": "tariffs-dont-know-who-you-voted-for",
-        "word_count": 1079
+        "slug": "medical-debt-credit-reporting",
+        "word_count": 982
       },
       {
-        "slug": "politicians-should-not-pick-their-voters",
-        "word_count": 1022
+        "slug": "congressional-earmark-accountability",
+        "word_count": 982
       },
       {
-        "slug": "child-poverty-is-not-a-natural-disaster",
-        "word_count": 1094
+        "slug": "defense-contract-audit-closures",
+        "word_count": 980
+      },
+      {
+        "slug": "presidential-promises-actions",
+        "word_count": 1007
       }
     ]
   },
@@ -1411,9 +1587,10 @@
     "date": "2026-12-22",
     "stage": "thumbnail_ready",
     "slugs": [
-      "nfl-fourth-down-decision",
-      "college-sports-new-payroll",
-      "stadium-taxpayer-scorecard"
+      "medical-debt-credit-reporting",
+      "congressional-earmark-accountability",
+      "defense-contract-audit-closures",
+      "presidential-promises-actions"
     ],
     "notes": "Visual, binary hash, draft and publisher validation passed."
   }
