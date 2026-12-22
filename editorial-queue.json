@@ -552,7 +552,7 @@
     {
       "slug": "presidential-promises-actions",
       "category": "Opinion",
-      "stage": "published",
+      "stage": "deployment_unverified",
       "sources": [
         {
           "url": "https://www.cbo.gov/publication/61986",
@@ -600,15 +600,16 @@
       },
       "last_image_check": "2026-12-22",
       "publication": {
-        "state": "published",
+        "state": "deployment_unverified",
         "path": "original/presidential-promises-actions.html",
         "commit_sha": "a299b54998b0694788ec72039e3694131b717011",
         "published_local_date": "2026-12-22",
         "local_hour": 9,
         "article_url": "https://the-reporters.pages.dev/original/presidential-promises-actions.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/presidential-promises-actions.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261222-presidential-promises-actions-d877d681"
+        "verification": "Direct article not deployed (possible homepage fallback)",
+        "backup_branch": "backup/main-originals-20261222-presidential-promises-actions-d877d681",
+        "last_attempt": "2026-12-22T15:57:37.307200+00:00"
       }
     },
     {
@@ -2028,7 +2029,7 @@
     ]
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_unverified",
     "hour": 9,
     "published_today": 1,
     "hours": [
@@ -2043,7 +2044,7 @@
     "reserve_ready": 15,
     "slug": "presidential-promises-actions",
     "commit": "a299b54998b0694788ec72039e3694131b717011",
-    "checked_at": "2026-12-22T15:56:44.689657+00:00",
+    "checked_at": "2026-12-22T15:57:37.561226+00:00",
     "local_date": "2026-12-22"
   },
   "last_image_check": {
