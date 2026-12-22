@@ -603,10 +603,48 @@
     {
       "slug": "geographic-inequality-outcomes",
       "category": "U.S. News",
-      "stage": "queued",
-      "sources": [],
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area",
+          "date": "2024 observation accessed 2026-12-22",
+          "claim": "2024 regional price parities California 110.7, Hawaii 110.0, Arkansas 86.9, Mississippi 87.0; housing rents California 154.3 and West Virginia 54.2, national index 100."
+        },
+        {
+          "url": "https://planning.maryland.gov/MSDC/Documents/American_Community_Survey/2024/Maryland-Ranks_2024.pdf",
+          "date": "2025",
+          "claim": "2024 ACS median household income US $81,604, California $100,149, Mississippi $59,127; survey estimates and margins of error."
+        }
+      ],
       "draft_path": "drafts/geographic-inequality-outcomes.html",
-      "completed_commits": []
+      "completed_commits": [],
+      "title": "A Dollar Has a Different Zip Code",
+      "dek": "Comparing the incomes of America's states is useful, but without a measure of local prices it tells an incomplete story about the standard of living.",
+      "author": "Thomas Reed",
+      "role": "Data and Research Editor",
+      "series": "America by the Numbers",
+      "word_count": 1262,
+      "verified": "2026-12-22",
+      "manuscript_verified": "2026-12-22",
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-22",
+        "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
+      },
+      "next": "Await automatic publication by GitHub Actions.",
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/geographic-inequality-outcomes.webp",
+        "blob_sha": "1a1e21523817c8efffc875e5655049c96e10fc33",
+        "width": 640,
+        "height": 360,
+        "bytes": 30958,
+        "mime": "image/webp",
+        "alt": "Conceptual illustration of grocery costs, papers and different American neighborhoods",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
+      },
+      "last_image_check": "2026-12-22"
     },
     {
       "slug": "medical-debt-credit-reporting",
@@ -945,12 +983,55 @@
     {
       "slug": "school-attendance-recovery",
       "category": "U.S. News",
-      "stage": "queued",
-      "sources": [],
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://www.ed.gov/teaching-and-administration/supporting-students/chronic-absenteeism",
+          "date": "accessed 2026-12-22",
+          "claim": "Federal 2021–22 chronic absenteeism about 31%, 2022–23 about 28%; definition >=10% for any reason."
+        },
+        {
+          "url": "https://www.attendanceworks.org/reducing-elevated-school-levels-of-chronic-absence-urgent-and-still-within-our-reach/",
+          "date": "2026-06-02",
+          "claim": "2024–25 analysis of 31 states indicates improvements while above pre-pandemic; concentration of absence has classroom spillovers."
+        },
+        {
+          "url": "https://eric.ed.gov/?id=ED673951",
+          "date": "2025",
+          "claim": "AEI tracker report using district-level data from 44 states, 25.4% 2023 and 23.5% 2024; distinct from federal file."
+        }
+      ],
       "draft_path": "drafts/school-attendance-recovery.html",
       "completed_commits": [],
       "angle": "Chronic absenteeism recovery since pandemic, cohort and measurement, state education data and independent evidence; distinguish enrollment and academic outcomes.",
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "title": "America's Empty Classroom Desks",
+      "dek": "Attendance is recovering from the pandemic, but millions of students still miss enough school to threaten their educational progress.",
+      "author": "Emily Morgan",
+      "role": "National Affairs Editor",
+      "series": "America by the Numbers",
+      "word_count": 1263,
+      "verified": "2026-12-22",
+      "manuscript_verified": "2026-12-22",
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-22",
+        "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
+      },
+      "next": "Await automatic publication by GitHub Actions.",
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/school-attendance-recovery.webp",
+        "blob_sha": "23225dd4e07a9e0cb85db6738adaab8adda9b909",
+        "width": 640,
+        "height": 360,
+        "bytes": 37364,
+        "mime": "image/webp",
+        "alt": "Conceptual photograph of empty desks in a school classroom",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
+      },
+      "last_image_check": "2026-12-22"
     },
     {
       "slug": "dialysis-treatment-market",
@@ -1654,7 +1735,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 10,
+    "reserve_ready_count": 12,
     "reserve_verified_as_of": "2026-12-22",
     "queued_subjects": 13
   },
@@ -1663,16 +1744,12 @@
     "stage": "thumbnail_ready",
     "items": [
       {
-        "slug": "rural-broadband-adoption-gap",
-        "word_count": 757
+        "slug": "geographic-inequality-outcomes",
+        "word_count": 1262
       },
       {
-        "slug": "bank-branch-deserts",
-        "word_count": 1224
-      },
-      {
-        "slug": "electric-grid-queue-economics",
-        "word_count": 1285
+        "slug": "school-attendance-recovery",
+        "word_count": 1263
       }
     ]
   },
@@ -1697,9 +1774,8 @@
     "date": "2026-12-22",
     "stage": "thumbnail_ready",
     "slugs": [
-      "rural-broadband-adoption-gap",
-      "bank-branch-deserts",
-      "electric-grid-queue-economics"
+      "geographic-inequality-outcomes",
+      "school-attendance-recovery"
     ],
     "notes": "Visual, binary hash, draft and publisher validation passed."
   }
