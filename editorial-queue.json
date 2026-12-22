@@ -782,12 +782,50 @@
     {
       "slug": "generic-drug-shortage-economics",
       "category": "Health",
-      "stage": "queued",
-      "sources": [],
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://files.gao.gov/reports/GAO-25-107110/index.html",
+          "date": "2025",
+          "claim": "Of 102 active drug shortages on July 31 2024 identified in GAO analysis, 71 sterile injectables; low margins/infrastructure investment and manufacturer exit are identified economic issues."
+        },
+        {
+          "url": "https://www.fda.gov/media/193637/download",
+          "date": "2026",
+          "claim": "FDA CY2025 report identifies 330 prevented shortages and four new shortages; new, existing, prevented counts differ."
+        }
+      ],
       "draft_path": "drafts/generic-drug-shortage-economics.html",
       "completed_commits": [],
       "angle": "FDA drug shortages and incentives to manufacture generic drugs, current data and policy.",
-      "added": "2026-12-18"
+      "added": "2026-12-18",
+      "title": "Why Cheap Drugs Can Be So Expensive to Run Out Of",
+      "dek": "Generic medicines can save hospitals and patients money, but the economic incentives behind their production can leave the healthcare system exposed to interruptions.",
+      "author": "Sarah Mitchell",
+      "role": "Health Policy Editor",
+      "series": "The Cost of Being American",
+      "word_count": 1556,
+      "verified": "2026-12-22",
+      "manuscript_verified": "2026-12-22",
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-22",
+        "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
+      },
+      "next": "Await automatic publication by GitHub Actions.",
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/generic-drug-shortage-economics.webp",
+        "blob_sha": "1f41c131be35e17fb8b32e77255fdbc69d40b357",
+        "width": 640,
+        "height": 360,
+        "bytes": 37158,
+        "mime": "image/webp",
+        "alt": "An original conceptual illustration of sterile pharmaceutical vials on a manufacturing line",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
+      },
+      "last_image_check": "2026-12-22"
     },
     {
       "slug": "child-care-cost-workforce",
@@ -872,12 +910,55 @@
     {
       "slug": "ambulance-billing-ground-transport",
       "category": "Health",
-      "stage": "queued",
-      "sources": [],
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://www.cms.gov/medicare/regulations-guidance/advisory-committees/advisory-committee-ground-ambulance-patient-billing-gapb",
+          "date": "accessed 2026-12-22",
+          "claim": "Congress authorized separate ground ambulance advisory committee; federal law includes air transport protections; recommendations for billing and coverage."
+        },
+        {
+          "url": "https://www.irs.gov/irb/2026-45_irb",
+          "date": "2026-11",
+          "claim": "Departments confirm protection does not apply to emergency or non-emergency ground ambulance; committee final report August 28 2024."
+        },
+        {
+          "url": "https://www.kff.org/health-costs/analysis-half-of-emergency-ambulance-rides-lead-to-out-of-network-bills-for-privately-insured-patients/",
+          "date": "2021-06-24",
+          "claim": "Historical 2018 claims sample large employer plans: 51% emergency and 39% non-emergency rides included out-of-network charge; not current universal rate or observed balance bills."
+        }
+      ],
       "draft_path": "drafts/ambulance-billing-ground-transport.html",
       "completed_commits": [],
       "angle": "Ground ambulance surprise billing and state protections; distinguish air ambulances, emergency transport, network rules and scope of federal law; verify CMS, state law and independent research; separate from medical bill/prior authorization.",
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "title": "The Surprise Bill That Arrives on Four Wheels",
+      "dek": "Federal protections from many unexpected medical bills leave an important gap for ground ambulance services. The economics of emergency transportation explain why closing it requires more than another billing rule.",
+      "author": "Sarah Mitchell",
+      "role": "Health Policy Editor",
+      "series": "The Cost of Being American",
+      "word_count": 1513,
+      "verified": "2026-12-22",
+      "manuscript_verified": "2026-12-22",
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-22",
+        "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
+      },
+      "next": "Await automatic publication by GitHub Actions.",
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/ambulance-billing-ground-transport.webp",
+        "blob_sha": "05f29569f9f222c4d2ed0ff284c6d75085d45f75",
+        "width": 640,
+        "height": 360,
+        "bytes": 36126,
+        "mime": "image/webp",
+        "alt": "Conceptual illustration of a generic ambulance parked outside an emergency department",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
+      },
+      "last_image_check": "2026-12-22"
     },
     {
       "slug": "congressional-earmark-accountability",
@@ -1036,12 +1117,50 @@
     {
       "slug": "dialysis-treatment-market",
       "category": "Health",
-      "stage": "queued",
-      "sources": [],
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://www.medpac.gov/wp-content/uploads/2026/03/Mar26_Ch5_MedPAC_Report_To_Congress_SEC.pdf",
+          "date": "2026-03",
+          "claim": "2024 FFS dialysis services: ~7,600 facilities, 240,500 beneficiaries, $7.6bn outpatient services Medicare and beneficiaries; two major organizations ~three quarters of facilities and FFS treatments; five largest ~86% facilities, 88% treatments."
+        },
+        {
+          "url": "https://www.cms.gov/medicare/payment/prospective-payment-systems/end-stage-renal-disease-esrd",
+          "date": "accessed 2026-12-22",
+          "claim": "ESRD prospective payment system per-treatment bundle adjusted for patient/facility, includes services furnished at home or facility and training add-on."
+        }
+      ],
       "draft_path": "drafts/dialysis-treatment-market.html",
       "completed_commits": [],
       "angle": "Dialysis payment incentives, provider concentration and home vs facility options; use CMS, MedPAC and peer-reviewed research; distinguish treatment modalities without medical advice.",
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "title": "The Business of Keeping Kidneys Working",
+      "dek": "Dialysis depends on a highly concentrated provider market and a complex Medicare payment system. The central question is whether those arrangements support meaningful choices for patients.",
+      "author": "Sarah Mitchell",
+      "role": "Health Policy Editor",
+      "series": "Behind the Billions",
+      "word_count": 1542,
+      "verified": "2026-12-22",
+      "manuscript_verified": "2026-12-22",
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-22",
+        "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
+      },
+      "next": "Await automatic publication by GitHub Actions.",
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/dialysis-treatment-market.webp",
+        "blob_sha": "5e21bcf3758182d27265fa8c2053b9cfaaa327ef",
+        "width": 640,
+        "height": 360,
+        "bytes": 25788,
+        "mime": "image/webp",
+        "alt": "An original conceptual illustration of an empty dialysis treatment room with equipment and chair",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
+      },
+      "last_image_check": "2026-12-22"
     },
     {
       "slug": "defense-contract-audit-closures",
@@ -1735,7 +1854,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 12,
+    "reserve_ready_count": 15,
     "reserve_verified_as_of": "2026-12-22",
     "queued_subjects": 13
   },
@@ -1744,12 +1863,16 @@
     "stage": "thumbnail_ready",
     "items": [
       {
-        "slug": "geographic-inequality-outcomes",
-        "word_count": 1262
+        "slug": "ambulance-billing-ground-transport",
+        "word_count": 1513
       },
       {
-        "slug": "school-attendance-recovery",
-        "word_count": 1263
+        "slug": "generic-drug-shortage-economics",
+        "word_count": 1556
+      },
+      {
+        "slug": "dialysis-treatment-market",
+        "word_count": 1542
       }
     ]
   },
@@ -1774,8 +1897,9 @@
     "date": "2026-12-22",
     "stage": "thumbnail_ready",
     "slugs": [
-      "geographic-inequality-outcomes",
-      "school-attendance-recovery"
+      "ambulance-billing-ground-transport",
+      "generic-drug-shortage-economics",
+      "dialysis-treatment-market"
     ],
     "notes": "Visual, binary hash, draft and publisher validation passed."
   }
