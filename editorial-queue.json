@@ -616,7 +616,7 @@
     {
       "slug": "geographic-inequality-outcomes",
       "category": "U.S. News",
-      "stage": "published",
+      "stage": "deployment_verified",
       "sources": [
         {
           "url": "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area",
@@ -659,15 +659,16 @@
       },
       "last_image_check": "2026-12-22",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/geographic-inequality-outcomes.html",
         "commit_sha": "62486aea4bc7df0c6f43689cbcaa66f51fc7a72c",
         "published_local_date": "2026-12-22",
         "local_hour": 15,
         "article_url": "https://the-reporters.pages.dev/original/geographic-inequality-outcomes.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/geographic-inequality-outcomes.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261222-geographic-inequality-outcomes-e6bb9ee2"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261222-geographic-inequality-outcomes-e6bb9ee2",
+        "verified_at": "2026-12-22T21:47:45.477493+00:00"
       }
     },
     {
@@ -2041,7 +2042,7 @@
     ]
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 15,
     "published_today": 2,
     "hours": [
@@ -2056,7 +2057,7 @@
     "reserve_ready": 14,
     "slug": "geographic-inequality-outcomes",
     "commit": "62486aea4bc7df0c6f43689cbcaa66f51fc7a72c",
-    "checked_at": "2026-12-22T21:47:11.963342+00:00",
+    "checked_at": "2026-12-22T21:47:45.741565+00:00",
     "local_date": "2026-12-22"
   },
   "last_image_check": {
