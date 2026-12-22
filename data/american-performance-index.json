@@ -1,0 +1,736 @@
+{
+  "version": 1,
+  "checked": "2026-12-22",
+  "metrics": [
+    {
+      "category": "Economy & jobs",
+      "id": "A939RX0Q048SBEA",
+      "label": "Real GDP per person",
+      "freq": "q",
+      "method": "growth",
+      "dir": 1,
+      "unit": "%",
+      "note": "Inflation-adjusted economic output per person.",
+      "source": "https://fred.stlouisfed.org/series/A939RX0Q048SBEA",
+      "deflate": false
+    },
+    {
+      "category": "Economy & jobs",
+      "id": "PAYEMS",
+      "label": "Nonfarm payroll employment",
+      "freq": "m",
+      "method": "growth",
+      "dir": 1,
+      "unit": "%",
+      "note": "Annualized net employment growth, not gross job creation.",
+      "source": "https://fred.stlouisfed.org/series/PAYEMS",
+      "deflate": false
+    },
+    {
+      "category": "Economy & jobs",
+      "id": "UNRATE",
+      "label": "Unemployment rate",
+      "freq": "m",
+      "method": "diff",
+      "dir": -1,
+      "unit": "pp",
+      "note": "",
+      "source": "https://fred.stlouisfed.org/series/UNRATE",
+      "deflate": false
+    },
+    {
+      "category": "Economy & jobs",
+      "id": "MANEMP",
+      "label": "Manufacturing employment",
+      "freq": "m",
+      "method": "growth",
+      "dir": 1,
+      "unit": "%",
+      "note": "",
+      "source": "https://fred.stlouisfed.org/series/MANEMP",
+      "deflate": false
+    },
+    {
+      "category": "Economy & jobs",
+      "id": "OPHNFB",
+      "label": "Labor productivity",
+      "freq": "q",
+      "method": "growth",
+      "dir": 1,
+      "unit": "%",
+      "note": "",
+      "source": "https://fred.stlouisfed.org/series/OPHNFB",
+      "deflate": false
+    },
+    {
+      "category": "Living standards",
+      "id": "AHETPI",
+      "label": "Real hourly earnings",
+      "freq": "m",
+      "method": "growth",
+      "dir": 1,
+      "unit": "%",
+      "note": "Production and nonsupervisory employees; adjusted by CPI.",
+      "source": "https://fred.stlouisfed.org/series/AHETPI",
+      "deflate": true
+    },
+    {
+      "category": "Living standards",
+      "id": "MEHOINUSA672N",
+      "label": "Real median household income",
+      "freq": "a",
+      "method": "growth",
+      "dir": 1,
+      "unit": "%",
+      "note": "",
+      "source": "https://fred.stlouisfed.org/series/MEHOINUSA672N",
+      "deflate": false
+    },
+    {
+      "category": "Living standards",
+      "id": "HSTPOVARAPBPP",
+      "label": "Official poverty rate",
+      "freq": "a",
+      "method": "diff",
+      "dir": -1,
+      "unit": "pp",
+      "note": "",
+      "source": "https://fred.stlouisfed.org/series/HSTPOVARAPBPP",
+      "deflate": false
+    },
+    {
+      "category": "Living standards",
+      "id": "FOOD",
+      "label": "Household food insecurity",
+      "freq": "a",
+      "method": "diff",
+      "dir": -1,
+      "unit": "pp",
+      "note": "Comparable USDA survey available 2001–2024; newer Census food insufficiency is a different measure.",
+      "source": "https://ers.usda.gov/sites/default/files/_laserfiche/publications/113623/ERR-358.pdf",
+      "deflate": false
+    },
+    {
+      "category": "Affordability",
+      "id": "CPIAUCSL",
+      "label": "Consumer price inflation",
+      "freq": "m",
+      "method": "target",
+      "dir": -1,
+      "unit": "%",
+      "note": "Closer to a 2% annual CPI reference is better; not the Fed's PCE target.",
+      "source": "https://fred.stlouisfed.org/series/CPIAUCSL",
+      "deflate": false
+    },
+    {
+      "category": "Affordability",
+      "id": "CUSR0000SAF11",
+      "label": "Grocery prices relative to general prices",
+      "freq": "m",
+      "method": "growth",
+      "dir": -1,
+      "unit": "%",
+      "note": "CPI-deflated; relative affordability proxy, not household budget.",
+      "source": "https://fred.stlouisfed.org/series/CUSR0000SAF11",
+      "deflate": true
+    },
+    {
+      "category": "Affordability",
+      "id": "CUSR0000SEHF01",
+      "label": "Electricity prices relative to general prices",
+      "freq": "m",
+      "method": "growth",
+      "dir": -1,
+      "unit": "%",
+      "note": "",
+      "source": "https://fred.stlouisfed.org/series/CUSR0000SEHF01",
+      "deflate": true
+    },
+    {
+      "category": "Affordability",
+      "id": "CUSR0000SETE",
+      "label": "Motor vehicle insurance relative to general prices",
+      "freq": "m",
+      "method": "growth",
+      "dir": -1,
+      "unit": "%",
+      "note": "",
+      "source": "https://fred.stlouisfed.org/series/CUSR0000SETE",
+      "deflate": true
+    },
+    {
+      "category": "Affordability",
+      "id": "TDSP",
+      "label": "Household debt service / disposable income",
+      "freq": "q",
+      "method": "diff",
+      "dir": -1,
+      "unit": "pp",
+      "note": "Revised series starts in 2005; no earlier comparison.",
+      "source": "https://fred.stlouisfed.org/series/TDSP",
+      "deflate": false
+    },
+    {
+      "category": "Health",
+      "id": "SPDYNLE00INUSA",
+      "label": "Life expectancy at birth",
+      "freq": "a",
+      "method": "diff",
+      "dir": 1,
+      "unit": "years",
+      "note": "",
+      "source": "https://fred.stlouisfed.org/series/SPDYNLE00INUSA",
+      "deflate": false
+    },
+    {
+      "category": "Health",
+      "id": "SPDYNIMRTINUSA",
+      "label": "Infant mortality per 1,000 live births",
+      "freq": "a",
+      "method": "diff",
+      "dir": -1,
+      "unit": "deaths/1k",
+      "note": "",
+      "source": "https://fred.stlouisfed.org/series/SPDYNIMRTINUSA",
+      "deflate": false
+    },
+    {
+      "category": "Fiscal responsibility",
+      "id": "GFDEGDQ188S",
+      "label": "Gross federal debt / GDP",
+      "freq": "q",
+      "method": "diff",
+      "dir": -1,
+      "unit": "pp",
+      "note": "Debt to GDP, not dollar amounts.",
+      "source": "https://fred.stlouisfed.org/series/GFDEGDQ188S",
+      "deflate": false
+    },
+    {
+      "category": "Wealth & equality",
+      "id": "WFRBSB50215",
+      "label": "Bottom 50% share of household wealth",
+      "freq": "q",
+      "method": "diff",
+      "dir": 1,
+      "unit": "pp",
+      "note": "",
+      "source": "https://fred.stlouisfed.org/series/WFRBSB50215",
+      "deflate": false
+    },
+    {
+      "category": "Wealth & equality",
+      "id": "GINIALLRH",
+      "label": "Household income inequality (Gini)",
+      "freq": "a",
+      "method": "diff",
+      "dir": -1,
+      "unit": "index",
+      "note": "",
+      "source": "https://fred.stlouisfed.org/series/GINIALLRH",
+      "deflate": false
+    },
+    {
+      "category": "Public safety",
+      "id": "MURDER",
+      "label": "Murder rate per 100,000",
+      "freq": "a",
+      "method": "diff",
+      "dir": -1,
+      "unit": "deaths/100k",
+      "note": "FBI UCR estimates; reporting and revisions affect comparisons. Historical and latest estimates.",
+      "source": "https://www.fbi.gov/news/press-releases/fbi-releases-2025-reported-crimes-in-the-nation-statistics",
+      "deflate": false
+    },
+    {
+      "category": "Democracy & freedoms",
+      "id": "VDEM",
+      "label": "Liberal democracy index (V-Dem)",
+      "freq": "a",
+      "method": "diff",
+      "dir": 1,
+      "unit": "index",
+      "note": "2005–2025 rounded V-Dem v16 values via Pew. CC BY-SA 4.0; expert-coded estimates have uncertainty.",
+      "source": "https://www.pewresearch.org/chart/sr_26-04-02_democracyratings_fsldi/",
+      "deflate": false
+    },
+    {
+      "category": "Environment",
+      "id": "CO2",
+      "label": "Energy-related carbon dioxide emissions",
+      "freq": "a",
+      "method": "growth",
+      "dir": -1,
+      "unit": "%",
+      "note": "Total territorial energy-related CO₂; EIA SEDS, through 2024.",
+      "source": "https://www.eia.gov/state/seds/data.php?incfile=/state/seds/sep_co2/total/co2_tot_US.html&sid=US",
+      "deflate": false
+    },
+    {
+      "category": "Technology access",
+      "id": "ITNETUSERP2USA",
+      "label": "Population using the internet",
+      "freq": "a",
+      "method": "diff",
+      "dir": 1,
+      "unit": "pp",
+      "note": "World Bank; saturation and technological trends constrain comparisons.",
+      "source": "https://fred.stlouisfed.org/series/ITNETUSERP2USA",
+      "deflate": false
+    }
+  ],
+  "extra": {
+    "A939RX0Q048SBEA": [
+      [
+        "1993-10-01",
+        41423
+      ],
+      [
+        "2000-10-01",
+        50190
+      ],
+      [
+        "2008-10-01",
+        53941
+      ],
+      [
+        "2016-10-01",
+        59296
+      ],
+      [
+        "2020-10-01",
+        62605
+      ],
+      [
+        "2024-10-01",
+        69330
+      ],
+      [
+        "2026-07-01",
+        71909
+      ]
+    ],
+    "OPHNFB": [
+      [
+        "1993-10-01",
+        62.068
+      ],
+      [
+        "2000-10-01",
+        73.353
+      ],
+      [
+        "2008-10-01",
+        87.901
+      ],
+      [
+        "2016-10-01",
+        99.271
+      ],
+      [
+        "2020-10-01",
+        110.599
+      ],
+      [
+        "2024-10-01",
+        116.978
+      ],
+      [
+        "2026-07-01",
+        122.317
+      ]
+    ],
+    "HSTPOVARAPBPP": [
+      [
+        "1993-01-01",
+        15.1
+      ],
+      [
+        "2000-01-01",
+        11.3
+      ],
+      [
+        "2008-01-01",
+        13.2
+      ],
+      [
+        "2016-01-01",
+        12.7
+      ],
+      [
+        "2020-01-01",
+        11.5
+      ],
+      [
+        "2024-01-01",
+        10.7
+      ],
+      [
+        "2025-01-01",
+        10.2
+      ]
+    ],
+    "MEHOINUSA672N": [
+      [
+        "1993-01-01",
+        64240
+      ],
+      [
+        "2000-01-01",
+        73560
+      ],
+      [
+        "2008-01-01",
+        72260
+      ],
+      [
+        "2016-01-01",
+        77230
+      ],
+      [
+        "2020-01-01",
+        83590
+      ],
+      [
+        "2024-01-01",
+        85210
+      ],
+      [
+        "2025-01-01",
+        87460
+      ]
+    ],
+    "GINIALLRH": [
+      [
+        "1993-01-01",
+        0.454
+      ],
+      [
+        "2000-01-01",
+        0.462
+      ],
+      [
+        "2008-01-01",
+        0.466
+      ],
+      [
+        "2016-01-01",
+        0.481
+      ],
+      [
+        "2020-01-01",
+        0.488
+      ],
+      [
+        "2024-01-01",
+        0.489
+      ],
+      [
+        "2025-01-01",
+        0.49
+      ]
+    ],
+    "TDSP": [
+      [
+        "2005-01-01",
+        14.799802
+      ],
+      [
+        "2008-10-01",
+        15.72136
+      ],
+      [
+        "2016-10-01",
+        11.865818
+      ],
+      [
+        "2020-10-01",
+        10.389381
+      ],
+      [
+        "2024-10-01",
+        11.058973
+      ],
+      [
+        "2026-07-01",
+        11.06767
+      ]
+    ],
+    "MURDER": [
+      [
+        "1993-01-01",
+        9.5
+      ],
+      [
+        "2000-01-01",
+        5.5
+      ],
+      [
+        "2008-01-01",
+        5.4
+      ],
+      [
+        "2016-01-01",
+        5.3
+      ],
+      [
+        "2020-01-01",
+        6.6
+      ],
+      [
+        "2024-01-01",
+        5
+      ],
+      [
+        "2025-01-01",
+        4.1
+      ]
+    ],
+    "CO2": [
+      [
+        "1993-01-01",
+        5175521
+      ],
+      [
+        "2000-01-01",
+        5876353
+      ],
+      [
+        "2008-01-01",
+        5808692
+      ],
+      [
+        "2016-01-01",
+        5148744
+      ],
+      [
+        "2020-01-01",
+        4576457
+      ],
+      [
+        "2024-01-01",
+        4780661
+      ]
+    ],
+    "VDEM": [
+      [
+        "2005-01-01",
+        0.79
+      ],
+      [
+        "2006-01-01",
+        0.8
+      ],
+      [
+        "2007-01-01",
+        0.84
+      ],
+      [
+        "2008-01-01",
+        0.85
+      ],
+      [
+        "2009-01-01",
+        0.85
+      ],
+      [
+        "2010-01-01",
+        0.85
+      ],
+      [
+        "2011-01-01",
+        0.85
+      ],
+      [
+        "2012-01-01",
+        0.84
+      ],
+      [
+        "2013-01-01",
+        0.85
+      ],
+      [
+        "2014-01-01",
+        0.85
+      ],
+      [
+        "2015-01-01",
+        0.85
+      ],
+      [
+        "2016-01-01",
+        0.83
+      ],
+      [
+        "2017-01-01",
+        0.75
+      ],
+      [
+        "2018-01-01",
+        0.74
+      ],
+      [
+        "2019-01-01",
+        0.74
+      ],
+      [
+        "2020-01-01",
+        0.73
+      ],
+      [
+        "2021-01-01",
+        0.76
+      ],
+      [
+        "2022-01-01",
+        0.77
+      ],
+      [
+        "2023-01-01",
+        0.79
+      ],
+      [
+        "2024-01-01",
+        0.75
+      ],
+      [
+        "2025-01-01",
+        0.57
+      ]
+    ],
+    "FOOD": [
+      [
+        "2001-01-01",
+        10.7
+      ],
+      [
+        "2002-01-01",
+        11.1
+      ],
+      [
+        "2003-01-01",
+        11.2
+      ],
+      [
+        "2004-01-01",
+        11.9
+      ],
+      [
+        "2005-01-01",
+        11
+      ],
+      [
+        "2006-01-01",
+        10.9
+      ],
+      [
+        "2007-01-01",
+        11.1
+      ],
+      [
+        "2008-01-01",
+        14.6
+      ],
+      [
+        "2009-01-01",
+        14.7
+      ],
+      [
+        "2010-01-01",
+        14.5
+      ],
+      [
+        "2011-01-01",
+        14.9
+      ],
+      [
+        "2012-01-01",
+        14.5
+      ],
+      [
+        "2013-01-01",
+        14.3
+      ],
+      [
+        "2014-01-01",
+        14
+      ],
+      [
+        "2015-01-01",
+        12.7
+      ],
+      [
+        "2016-01-01",
+        12.3
+      ],
+      [
+        "2017-01-01",
+        11.8
+      ],
+      [
+        "2018-01-01",
+        11.1
+      ],
+      [
+        "2019-01-01",
+        10.5
+      ],
+      [
+        "2020-01-01",
+        10.5
+      ],
+      [
+        "2021-01-01",
+        10.2
+      ],
+      [
+        "2022-01-01",
+        12.8
+      ],
+      [
+        "2023-01-01",
+        13.5
+      ],
+      [
+        "2024-01-01",
+        13.7
+      ]
+    ],
+    "ITNETUSERP2USA": [
+      [
+        "1993-01-01",
+        2.27
+      ],
+      [
+        "2000-01-01",
+        43.0791626375201
+      ],
+      [
+        "2008-01-01",
+        74
+      ],
+      [
+        "2016-01-01",
+        85.5444212887222
+      ],
+      [
+        "2020-01-01",
+        90.34470367
+      ],
+      [
+        "2024-01-01",
+        94.69380188
+      ]
+    ]
+  },
+  "additionalSources": {
+    "MURDER": [
+      "https://www.everycrsreport.com/reports/R45236.html",
+      "https://cde.ucr.cjis.gov/LATEST/resources/reports/Reported%20Crimes%20in%20the%20Nation%20Quick%20Stats.pdf"
+    ],
+    "VDEM": [
+      "https://v-dem.net/data/the-v-dem-dataset/",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  }
+}
