@@ -17,11 +17,8 @@
   margin: 20px auto;
 }
 .reporters-ad-slot--banner { max-width: 970px; }
-.reporters-ad-slot--rail { max-width: 300px; min-height: 250px; margin: 0 auto; }
+.reporters-ad-slot--rail { display: none !important; }
 .reporters-ad-slot--article { width: calc(100% - 32px); max-width: 728px; margin: 24px auto 40px; }
-/* Keep the existing rail/grid ordering and avoid stacking extra ad space on mobile. */
-#news-layout:not(.with-sidebar) .reporters-ad-slot--rail { display: none; }
-@media (max-width: 1050px) { .reporters-ad-slot--rail { display: none; } }
 @media (max-width: 600px) {
   .reporters-ad-slot--banner, .reporters-ad-slot--article { max-width: 320px; min-height: 100px; }
 }
