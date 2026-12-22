@@ -2042,8 +2042,8 @@
     ]
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 15,
+    "status": "nonselected_hour",
+    "hour": 16,
     "published_today": 2,
     "hours": [
       7,
@@ -2054,10 +2054,8 @@
       21,
       23
     ],
-    "reserve_ready": 14,
-    "slug": "geographic-inequality-outcomes",
-    "commit": "62486aea4bc7df0c6f43689cbcaa66f51fc7a72c",
-    "checked_at": "2026-12-22T21:47:45.741565+00:00",
+    "reserve_ready": 13,
+    "checked_at": "2026-12-22T22:48:10.920965+00:00",
     "local_date": "2026-12-22"
   },
   "last_image_check": {
