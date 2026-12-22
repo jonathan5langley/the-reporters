@@ -897,12 +897,50 @@
     {
       "slug": "bank-branch-deserts",
       "category": "Business",
-      "stage": "queued",
-      "sources": [],
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/econres/feds/out-of-sight-out-of-mind-nearby-branch-closures-and-small-business-growth.htm",
+          "date": "2024-08",
+          "claim": "Research authors estimate roughly 20% U.S. commercial branch decline since 2010 and find merger-related nearby closures reduce small-business employment growth and entry; staff research, not official Board position."
+        },
+        {
+          "url": "https://www.fdic.gov/household-survey/2023-fdic-national-survey-unbanked-and-underbanked-households-executive-summary",
+          "date": "2024-11",
+          "claim": "2023 banked household access: 48.3% primary mobile, 70.5% primary off-site, 28.9% in-person."
+        }
+      ],
       "draft_path": "drafts/bank-branch-deserts.html",
       "completed_commits": [],
       "angle": "Changes in physical bank branch availability in rural and low-income communities, FDIC deposits and branch locations, geographic access and limits of online substitutes.",
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "title": "When the Last Bank Leaves Town",
+      "dek": "Mobile banking has transformed everyday payments. But a shrinking physical branch network can have consequences that an app cannot easily replace.",
+      "author": "James Callahan",
+      "role": "Business and Economics Editor",
+      "series": "Behind the Billions",
+      "word_count": 1224,
+      "verified": "2026-12-22",
+      "manuscript_verified": "2026-12-22",
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-22",
+        "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
+      },
+      "next": "Await automatic publication by GitHub Actions.",
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/bank-branch-deserts.webp",
+        "blob_sha": "578b340a46d8e568cb5139515fb4ee17a3a16259",
+        "width": 640,
+        "height": 360,
+        "bytes": 39820,
+        "mime": "image/webp",
+        "alt": "Illustration of a bank storefront on a quiet small-town Main Street",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
+      },
+      "last_image_check": "2026-12-22"
     },
     {
       "slug": "school-attendance-recovery",
@@ -980,22 +1018,98 @@
     {
       "slug": "electric-grid-queue-economics",
       "category": "Business",
-      "stage": "queued",
-      "sources": [],
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://emp.lbl.gov/queues",
+          "date": "2026-06",
+          "claim": "End-2025 active interconnection queue ~8,200 projects, 1,312 GW generation, 749 GW storage; many withdrawn, not forecast; report coverage ~98% current US capacity."
+        },
+        {
+          "url": "https://ferc.gov/explainer-interconnection-final-rule",
+          "date": "2023",
+          "claim": "Order 2023 cluster approach, commercial readiness deposits, withdrawal penalties where material impacts, transition provisions."
+        }
+      ],
       "draft_path": "drafts/electric-grid-queue-economics.html",
       "completed_commits": [],
       "angle": "Interconnection queues and cost of bringing new generating capacity online; FERC, national laboratory and independent research, distinguish applications from completed capacity; no repetition of data center bill.",
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "title": "America's Power Plants Are Waiting in Line",
+      "dek": "Thousands of proposed power projects are seeking a route into the electrical grid. What stands between an application and usable electricity is a complicated economic problem.",
+      "author": "Thomas Reed",
+      "role": "Data and Research Editor",
+      "series": "Behind the Billions",
+      "word_count": 1285,
+      "verified": "2026-12-22",
+      "manuscript_verified": "2026-12-22",
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-22",
+        "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
+      },
+      "next": "Await automatic publication by GitHub Actions.",
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/electric-grid-queue-economics.webp",
+        "blob_sha": "b6ebcd2e2f1a1f5996447f49389cca474fae0840",
+        "width": 640,
+        "height": 360,
+        "bytes": 45426,
+        "mime": "image/webp",
+        "alt": "Conceptual scene of high-voltage transmission lines and a solar array",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
+      },
+      "last_image_check": "2026-12-22"
     },
     {
       "slug": "rural-broadband-adoption-gap",
       "category": "Technology",
-      "stage": "queued",
-      "sources": [],
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://docs.fcc.gov/public/attachments/FCC-24-92A1.pdf",
+          "date": "2024",
+          "claim": "FCC discusses affordability as separate from deployment and income-based subscription disparities."
+        },
+        {
+          "url": "https://broadbandbreakfast.com/broadband-adoption-has-slowed-in-recent-years-researcher-says/",
+          "date": "2026-12",
+          "claim": "Reports NTIA 2025 survey: 1.6% of households with no broadband cited unavailability, 26.4% unaffordability, 42.1% no need/interest; 2023 comparisons."
+        }
+      ],
       "draft_path": "drafts/rural-broadband-adoption-gap.html",
       "completed_commits": [],
       "angle": "Separate broadband availability, adoption, affordability and speed using FCC and Census household data and independent measurement; avoid equating deployment announcements with subscriptions.",
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "title": "The Internet Doesn't Stop at the End of the Cable",
+      "dek": "A connection that a household cannot afford is a different problem from a connection that has never been built. America needs to measure both.",
+      "author": "Thomas Reed",
+      "role": "Data and Research Editor",
+      "series": "America by the Numbers",
+      "word_count": 757,
+      "verified": "2026-12-22",
+      "manuscript_verified": "2026-12-22",
+      "fact_check": {
+        "status": "verified",
+        "date": "2026-12-22",
+        "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
+      },
+      "next": "Await automatic publication by GitHub Actions.",
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/rural-broadband-adoption-gap.webp",
+        "blob_sha": "41a33aa69161a08b868f1fc8a08912007fdfed74",
+        "width": 640,
+        "height": 360,
+        "bytes": 23468,
+        "mime": "image/webp",
+        "alt": "Conceptual illustration of fiber-optic cable and a router at a rural home",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
+      },
+      "last_image_check": "2026-12-22"
     },
     {
       "slug": "tariffs-dont-know-who-you-voted-for",
@@ -1540,7 +1654,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 7,
+    "reserve_ready_count": 10,
     "reserve_verified_as_of": "2026-12-22",
     "queued_subjects": 13
   },
@@ -1549,20 +1663,16 @@
     "stage": "thumbnail_ready",
     "items": [
       {
-        "slug": "medical-debt-credit-reporting",
-        "word_count": 982
+        "slug": "rural-broadband-adoption-gap",
+        "word_count": 757
       },
       {
-        "slug": "congressional-earmark-accountability",
-        "word_count": 982
+        "slug": "bank-branch-deserts",
+        "word_count": 1224
       },
       {
-        "slug": "defense-contract-audit-closures",
-        "word_count": 980
-      },
-      {
-        "slug": "presidential-promises-actions",
-        "word_count": 1007
+        "slug": "electric-grid-queue-economics",
+        "word_count": 1285
       }
     ]
   },
@@ -1587,10 +1697,9 @@
     "date": "2026-12-22",
     "stage": "thumbnail_ready",
     "slugs": [
-      "medical-debt-credit-reporting",
-      "congressional-earmark-accountability",
-      "defense-contract-audit-closures",
-      "presidential-promises-actions"
+      "rural-broadband-adoption-gap",
+      "bank-branch-deserts",
+      "electric-grid-queue-economics"
     ],
     "notes": "Visual, binary hash, draft and publisher validation passed."
   }
