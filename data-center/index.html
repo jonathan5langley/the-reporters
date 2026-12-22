@@ -454,16 +454,28 @@ function foodSecurityCard(cat){
  const pulseSource=mortNode(a,"small");mortLink(pulseSource,"U.S. Census Household Pulse",foodSecurityReview.pulse);
  const related=mortNode(a,"small","Related: ");const al=mortNode(related,"a","Annual Food Insecurity (USDA)");al.href="#us-annual-food-insecurity";
 }
+// New national estimates are distinct surveys; do not splice them into the historical USDA series.
+const independentFoodSecurity={"checked":"2026-12-22","annual":{"year":2025,"period":"December 2025 · previous 12 months","release":"2026-03-18","adultPct":24.2,"adultResidentPop":269763509,"populationDate":"2025-07-01","source":"https://www.urban.org/research/publication/food-insecurity-remained-high-2025-safety-net-cuts-loom","populationSource":"https://files.hawaii.gov/dbedt/census/popestimate/2025/state-pop/SCPRC-EST2025-18%2BPOP.pdf"},"recent":{"period":"August–November 2026 · previous 30 days","release":"2026-12-16","adultPct":20.3,"childPct":29.2,"adultMillions":55,"childMillions":21,"source":"https://www.csis.org/analysis/household-food-security-united-states-late-2026","countsSource":"https://www.csis.org/analysis/food-security-united-states-findings-and-implications-2026-csis-gallup-us-food-security"}};
 function foodAnnualCard(cat){
  if(cat!=="All"&&cat!=="Household costs"&&cat!=="Health")return;
- const a=newCard("us-annual-food-insecurity","Household costs","Annual Food Insecurity · USDA");
+ const a=newCard("us-annual-food-insecurity","Household costs","Annual Food Insecurity");
  const rows=foodSecurityHistory.slice(-10),last=rows.at(-1),first=rows[0],fmt=n=>(n/1000).toFixed(1)+" million";
+ const independent=independentFoodSecurity,annual=independent.annual,recent=independent.recent;
+ const adultApprox=Math.round(annual.adultResidentPop*annual.adultPct/100/1e6);
+ const recentTotal=recent.adultMillions+recent.childMillions;
+ mortNode(a,"small","LATEST 12-MONTH SURVEY · "+annual.year);
+ mortNode(a,"div","≈"+adultApprox+" million adults","value");
+ mortNode(a,"small",annual.adultPct.toFixed(1)+"% of adults reported household food insecurity over the preceding 12 months. Approximate count calculated from the adult resident population; not an official USDA estimate.");
+ const annualSrc=mortNode(a,"small");mortLink(annualSrc,"Urban Institute WBNS · March 18, 2026",annual.source);
+ const box=mortNode(a,"div");box.style.cssText="border-left:3px solid #a51025;background:#f8fafc;padding:8px 10px;margin:10px 0";
+ mortNode(box,"small","LATEST 2026 SNAPSHOT · 30-DAY FOOD INSECURITY");
+ mortNode(box,"div","≈"+recentTotal+" million people","value");
+ mortNode(box,"small",recent.adultMillions+" million adults ("+recent.adultPct+"%) and "+recent.childMillions+" million children ("+recent.childPct+"%) lived in food-insecure households in the previous 30 days, on average during August–November 2026.");
+ const recentSrc=mortNode(box,"small");mortLink(recentSrc,"CSIS–Gallup · Dec. 16, 2026",recent.source);recentSrc.append(" · ");mortLink(recentSrc,"Population estimates",recent.countsSource);
+ mortNode(a,"small","Different surveys, populations and recall periods. The 2025 and 2026 estimates are not directly comparable to each other or to the USDA chart.");
  const hist=a;
- mortNode(hist,"div",fmt(last[1]),"value");
- mortNode(hist,"small","People in food-insecure households · "+last[0]+" · "+last[3].toFixed(1)+"% of the U.S. civilian noninstitutionalized population");
- const p=mortNode(hist,"p");p.style.margin="7px 0";
- mortNode(p,"b",fmt(last[2]));p.append(" lived in households with very low food security.");
- mortNode(hist,"small","14.1 million children lived in food-insecure households in 2024.");
+ mortNode(hist,"b","USDA annual history · all ages");
+ const old=mortNode(hist,"small");mortNode(old,"b",fmt(last[1]));old.append(" people · "+last[0]+" · "+last[3].toFixed(1)+"% of the civilian noninstitutionalized population");
  const x=i=>35+24.7*i,y=v=>135-v/50000*115;
  let chart='<svg viewBox="0 0 340 162" role="img" aria-label="Annual numbers of people living in food-insecure households and the very-low-food-security subset, 2015 to 2026, in millions. No USDA annual estimates for 2025 or 2026.">';
  for(const v of [0,10000,20000,30000,40000,50000])chart+='<line x1="34" x2="333" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#d6dce3" stroke-dasharray="2 3"/><text x="30" y="'+(y(v)+3)+'" text-anchor="end" font-size="9" fill="#526477">'+v/1000+'M</text>';
@@ -479,11 +491,17 @@ function foodAnnualCard(cat){
    const item=mortNode(legend,"span");const swatch=mortNode(item,"span");swatch.style.cssText="display:inline-block;width:10px;height:10px;margin-right:4px;background:"+color;item.append(label);
  }
  const delta=(last[1]-first[1])/1000;
- mortNode(a,"small",first[0]+"–"+last[0]+": "+(delta>=0?"+":"−")+Math.abs(delta).toFixed(1)+" million people. Bars include both severity levels; 2025–2026 annual estimates are not available.");
- const short=mortNode(a,"p");short.style.margin="10px 0";
- mortNode(short,"b","10.3 million households");short.append(" faced food insecurity in the 30 days ending mid-December 2024 (7.7% of households).");
- mortNode(a,"small","Annual figures count household members exposed to uncertainty or inadequate access to food at some point during the year. The severe subset means at least one member had reduced food intake or disrupted meals because resources were insufficient. Neither series counts individuals going hungry on a particular day.");
- const d=mortNode(a,"details");d.style.margin="8px 0";mortNode(d,"summary","Annual figures & methodology");
+ mortNode(a,"small",first[0]+"–"+last[0]+": "+(delta>=0?"+":"−")+Math.abs(delta).toFixed(1)+" million people. Bars include both severity levels; no USDA annual estimates were published for 2025–2026.");
+ const d=mortNode(a,"details");d.style.margin="8px 0";mortNode(d,"summary","USDA history, newer surveys & methodology");
+ mortNode(d,"small",fmt(last[2])+" lived in households with very low food security in 2024; 14.1 million children lived in food-insecure households. 10.3 million households faced food insecurity in the 30 days ending mid-December 2024 (7.7% of households).");
+ mortNode(d,"small","Annual figures count household members exposed to uncertainty or inadequate access to food at some point during the year. The severe subset means at least one member had reduced intake or disrupted meals because resources were insufficient. Neither series measures individual hunger on a particular day.");
+ mortNode(d,"small","Urban Institute WBNS: nationally representative adult survey (six-item, 12-month module). Approximate adult count = 24.2% × 269,763,509 July 2025 adult residents, rounded to the nearest million; this extrapolation uses a broader resident population than the household survey and was not published by Urban. Children are not estimated.");
+ const popLink=mortNode(d,"small");mortLink(popLink,"U.S. Census 2025 adult population table",annual.populationSource);
+ mortNode(d,"small","CSIS–Gallup used a ten-item telephone survey with 30-day recall; child estimates are indirect. Its researchers rounded the counts to nearly 55 million adults and about 21 million children. The combined figure is their sum, not a full-year count.");
+ const cb=mortNode(d,"button","Download newer estimates CSV");cb.type="button";cb.onclick=()=>{
+   const csv=["source,period,recall,population,rate_pct,approximate_people,release,source_url",["Urban Institute WBNS","December 2025","12 months","adults",annual.adultPct,adultApprox*1e6,annual.release,annual.source].join(","),["CSIS-Gallup","August-November 2026","30 days","adults",recent.adultPct,recent.adultMillions*1e6,recent.release,recent.source].join(","),["CSIS-Gallup","August-November 2026","30 days","children",recent.childPct,recent.childMillions*1e6,recent.release,recent.source].join(",")].join("\n");
+   const u=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));const l=document.createElement("a");l.href=u;l.download="us-food-insecurity-newer-estimates.csv";l.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
+ };
  const table=mortNode(d,"table");table.style.cssText="border-collapse:collapse;width:100%;font-size:12px;margin:8px 0";
  const head=mortNode(table,"thead"),hr=mortNode(head,"tr");
  for(const label of ["Year","Food insecure","Very low"]) {const th=mortNode(hr,"th",label);th.scope="col";th.style.cssText="text-align:right;padding:4px;border-bottom:1px solid #d6dce3";}
@@ -491,13 +509,13 @@ function foodAnnualCard(cat){
  for(const r of rows){const tr=mortNode(tbody,"tr");for(const val of [r[0],(r[1]*1000).toLocaleString("en-US"),(r[2]*1000).toLocaleString("en-US")]){const td=mortNode(tr,"td",String(val));td.style.cssText="text-align:right;padding:4px;border-bottom:1px solid #edf0f4";}}
  mortNode(d,"small","Survey estimates, rounded to the nearest thousand in USDA Table 1A. Severe food insecurity is a subset of the total. The survey covers the civilian noninstitutionalized population. The full 2024 report was published December 30, 2025.");
 
- const b=mortNode(d,"button","Download CSV");b.type="button";b.onclick=()=>{
+ const b=mortNode(d,"button","Download USDA CSV");b.type="button";b.onclick=()=>{
    const csv=["year,people_in_food_insecure_households,people_in_very_low_food_security_households,food_insecure_population_pct,very_low_food_security_population_pct",...rows.map(r=>[r[0],r[1]*1000,r[2]*1000,r[3],r[4]].join(","))].join("\n");
    const url=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));const l=document.createElement("a");l.href=url;l.download="us-food-insecurity.csv";l.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
  };
  const source=mortNode(a,"small");mortLink(source,"USDA ERS · 2024 report, Table 1A",foodSecurityReview.table);
  source.append(" · ");mortLink(source,"Report & release date",foodSecurityReview.report);
- const status=mortNode(a,"small","Last comparable annual observation: 2024. Source checked Dec. 21, 2026. "+foodSecurityReview.seriesStatus,"source-check");status.style.marginTop="6px";
+ const status=mortNode(a,"small","Last comparable USDA annual observation: 2024. Newer sources checked Dec. 22, 2026. "+foodSecurityReview.seriesStatus,"source-check");status.style.marginTop="6px";
  const more=mortNode(a,"small","More recent survey windows: ");const cl=mortNode(more,"a","Hunger & Food Insecurity in America");cl.href="#us-food-insecurity";more.append(" (separate seven-day measure; not combined with the USDA chart).");
 }
 
