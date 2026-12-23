@@ -1090,7 +1090,7 @@
     {
       "slug": "bank-branch-deserts",
       "category": "Business",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "sources": [
         {
           "url": "https://www.federalreserve.gov/econres/feds/out-of-sight-out-of-mind-nearby-branch-closures-and-small-business-growth.htm",
@@ -1120,7 +1120,7 @@
         "date": "2026-12-22",
         "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
       },
-      "next": "Await automatic publication by GitHub Actions.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "thumbnail": {
         "stage": "verified",
         "path": "assets/originals/bank-branch-deserts.webp",
@@ -1133,7 +1133,18 @@
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
       },
-      "last_image_check": "2026-12-22"
+      "last_image_check": "2026-12-22",
+      "publication": {
+        "state": "published",
+        "path": "original/bank-branch-deserts.html",
+        "commit_sha": "04fa9bf47bfbaff24ef37a3845f82e9854def090",
+        "published_local_date": "2026-12-23",
+        "local_hour": 16,
+        "article_url": "https://the-reporters.pages.dev/original/bank-branch-deserts.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/bank-branch-deserts.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261223-bank-branch-deserts-48ec0125"
+      }
     },
     {
       "slug": "school-attendance-recovery",
@@ -1985,7 +1996,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 1
+      "published_count_observed": 2
     }
   },
   "last_check": {
@@ -2079,7 +2090,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 9,
+    "reserve_ready_count": 8,
     "reserve_verified_as_of": "2026-12-23",
     "queued_subjects": 15
   },
@@ -2102,9 +2113,9 @@
     ]
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 15,
-    "published_today": 1,
+    "status": "published",
+    "hour": 16,
+    "published_today": 2,
     "hours": [
       9,
       12,
@@ -2113,7 +2124,9 @@
       23
     ],
     "reserve_ready": 9,
-    "checked_at": "2026-12-23T21:49:21.548362+00:00",
+    "slug": "bank-branch-deserts",
+    "commit": "04fa9bf47bfbaff24ef37a3845f82e9854def090",
+    "checked_at": "2026-12-23T22:49:09.545761+00:00",
     "local_date": "2026-12-23"
   },
   "last_image_check": {
