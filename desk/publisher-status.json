@@ -241,12 +241,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261222-ambulance-billing-ground-transport-3df7c203",
       "verified_at": "2026-12-23T05:56:57.475492+00:00"
+    },
+    "congressional-earmark-accountability": {
+      "state": "published",
+      "path": "original/congressional-earmark-accountability.html",
+      "commit_sha": "bebd308f7faa84fd117585fa638741979eba1811",
+      "published_local_date": "2026-12-23",
+      "local_hour": 9,
+      "article_url": "https://the-reporters.pages.dev/original/congressional-earmark-accountability.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/congressional-earmark-accountability.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261223-congressional-earmark-accountability-20acb3bd"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 8,
-    "published_today": 0,
+    "status": "published",
+    "hour": 9,
+    "published_today": 1,
     "hours": [
       9,
       12,
@@ -255,7 +266,9 @@
       23
     ],
     "reserve_ready": 10,
-    "checked_at": "2026-12-23T14:09:25.817273+00:00",
+    "slug": "congressional-earmark-accountability",
+    "commit": "bebd308f7faa84fd117585fa638741979eba1811",
+    "checked_at": "2026-12-23T15:00:55.359422+00:00",
     "local_date": "2026-12-23"
   }
 }
