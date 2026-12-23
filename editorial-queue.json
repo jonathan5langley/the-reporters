@@ -959,7 +959,7 @@
     {
       "slug": "ambulance-billing-ground-transport",
       "category": "Health",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "sources": [
         {
           "url": "https://www.cms.gov/medicare/regulations-guidance/advisory-committees/advisory-committee-ground-ambulance-patient-billing-gapb",
@@ -994,7 +994,7 @@
         "date": "2026-12-22",
         "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
       },
-      "next": "Await automatic publication by GitHub Actions.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "thumbnail": {
         "stage": "verified",
         "path": "assets/originals/ambulance-billing-ground-transport.webp",
@@ -1007,7 +1007,18 @@
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
       },
-      "last_image_check": "2026-12-22"
+      "last_image_check": "2026-12-22",
+      "publication": {
+        "state": "published",
+        "path": "original/ambulance-billing-ground-transport.html",
+        "commit_sha": "e3b8db2588fa91759d6452bba053b2296169cdcc",
+        "published_local_date": "2026-12-22",
+        "local_hour": 23,
+        "article_url": "https://the-reporters.pages.dev/original/ambulance-billing-ground-transport.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/ambulance-billing-ground-transport.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261222-ambulance-billing-ground-transport-3df7c203"
+      }
     },
     {
       "slug": "congressional-earmark-accountability",
@@ -1949,7 +1960,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 4
+      "published_count_observed": 5
     }
   },
   "last_check": {
@@ -2043,7 +2054,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 11,
+    "reserve_ready_count": 10,
     "reserve_verified_as_of": "2026-12-22",
     "queued_subjects": 15
   },
@@ -2066,9 +2077,9 @@
     ]
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 22,
-    "published_today": 4,
+    "status": "published",
+    "hour": 23,
+    "published_today": 5,
     "hours": [
       7,
       9,
@@ -2079,7 +2090,9 @@
       23
     ],
     "reserve_ready": 11,
-    "checked_at": "2026-12-23T04:59:44.580015+00:00",
+    "slug": "ambulance-billing-ground-transport",
+    "commit": "e3b8db2588fa91759d6452bba053b2296169cdcc",
+    "checked_at": "2026-12-23T05:56:34.577632+00:00",
     "local_date": "2026-12-22"
   },
   "last_image_check": {

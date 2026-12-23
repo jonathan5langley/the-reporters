@@ -219,12 +219,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261222-generic-drug-shortage-economics-17337371",
       "verified_at": "2026-12-23T03:59:31.038399+00:00"
+    },
+    "ambulance-billing-ground-transport": {
+      "state": "published",
+      "path": "original/ambulance-billing-ground-transport.html",
+      "commit_sha": "e3b8db2588fa91759d6452bba053b2296169cdcc",
+      "published_local_date": "2026-12-22",
+      "local_hour": 23,
+      "article_url": "https://the-reporters.pages.dev/original/ambulance-billing-ground-transport.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/ambulance-billing-ground-transport.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261222-ambulance-billing-ground-transport-3df7c203"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 22,
-    "published_today": 4,
+    "status": "published",
+    "hour": 23,
+    "published_today": 5,
     "hours": [
       7,
       9,
@@ -235,7 +246,9 @@
       23
     ],
     "reserve_ready": 11,
-    "checked_at": "2026-12-23T04:59:44.580015+00:00",
+    "slug": "ambulance-billing-ground-transport",
+    "commit": "e3b8db2588fa91759d6452bba053b2296169cdcc",
+    "checked_at": "2026-12-23T05:56:34.577632+00:00",
     "local_date": "2026-12-22"
   }
 }
