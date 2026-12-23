@@ -256,19 +256,20 @@
       "verified_at": "2026-12-23T15:56:36.077680+00:00"
     },
     "bank-branch-deserts": {
-      "state": "published",
+      "state": "deployment_verified",
       "path": "original/bank-branch-deserts.html",
       "commit_sha": "04fa9bf47bfbaff24ef37a3845f82e9854def090",
       "published_local_date": "2026-12-23",
       "local_hour": 16,
       "article_url": "https://the-reporters.pages.dev/original/bank-branch-deserts.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/bank-branch-deserts.webp",
-      "verification": "Live deployment pending",
-      "backup_branch": "backup/main-originals-20261223-bank-branch-deserts-48ec0125"
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+      "backup_branch": "backup/main-originals-20261223-bank-branch-deserts-48ec0125",
+      "verified_at": "2026-12-23T22:49:52.921866+00:00"
     }
   },
   "last_run": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 16,
     "published_today": 2,
     "hours": [
@@ -281,7 +282,7 @@
     "reserve_ready": 9,
     "slug": "bank-branch-deserts",
     "commit": "04fa9bf47bfbaff24ef37a3845f82e9854def090",
-    "checked_at": "2026-12-23T22:49:09.545761+00:00",
+    "checked_at": "2026-12-23T22:49:53.311087+00:00",
     "local_date": "2026-12-23"
   }
 }
