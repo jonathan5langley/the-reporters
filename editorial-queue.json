@@ -2054,8 +2054,8 @@
     ]
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 17,
+    "status": "nonselected_hour",
+    "hour": 19,
     "published_today": 3,
     "hours": [
       7,
@@ -2066,10 +2066,8 @@
       21,
       23
     ],
-    "reserve_ready": 13,
-    "slug": "medical-debt-credit-reporting",
-    "commit": "eedd00774c61a9e80c976dd21317eb44e359133f",
-    "checked_at": "2026-12-22T23:46:09.966073+00:00",
+    "reserve_ready": 12,
+    "checked_at": "2026-12-23T01:15:38.049380+00:00",
     "local_date": "2026-12-22"
   },
   "last_image_check": {
