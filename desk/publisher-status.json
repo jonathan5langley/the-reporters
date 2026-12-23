@@ -269,8 +269,8 @@
     }
   },
   "last_run": {
-    "status": "deployment_verified",
-    "hour": 16,
+    "status": "nonselected_hour",
+    "hour": 17,
     "published_today": 2,
     "hours": [
       9,
@@ -279,10 +279,8 @@
       20,
       23
     ],
-    "reserve_ready": 9,
-    "slug": "bank-branch-deserts",
-    "commit": "04fa9bf47bfbaff24ef37a3845f82e9854def090",
-    "checked_at": "2026-12-23T22:49:53.311087+00:00",
+    "reserve_ready": 8,
+    "checked_at": "2026-12-23T23:46:59.287752+00:00",
     "local_date": "2026-12-23"
   }
 }
