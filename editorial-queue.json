@@ -819,7 +819,7 @@
     {
       "slug": "generic-drug-shortage-economics",
       "category": "Health",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "sources": [
         {
           "url": "https://files.gao.gov/reports/GAO-25-107110/index.html",
@@ -849,7 +849,7 @@
         "date": "2026-12-22",
         "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
       },
-      "next": "Await automatic publication by GitHub Actions.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "thumbnail": {
         "stage": "verified",
         "path": "assets/originals/generic-drug-shortage-economics.webp",
@@ -862,7 +862,18 @@
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
       },
-      "last_image_check": "2026-12-22"
+      "last_image_check": "2026-12-22",
+      "publication": {
+        "state": "published",
+        "path": "original/generic-drug-shortage-economics.html",
+        "commit_sha": "461fd4370f2c1a45e2e95aef78e392d9d5033ea5",
+        "published_local_date": "2026-12-22",
+        "local_hour": 21,
+        "article_url": "https://the-reporters.pages.dev/original/generic-drug-shortage-economics.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/generic-drug-shortage-economics.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261222-generic-drug-shortage-economics-17337371"
+      }
     },
     {
       "slug": "child-care-cost-workforce",
@@ -1937,7 +1948,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 3
+      "published_count_observed": 4
     }
   },
   "last_check": {
@@ -2031,7 +2042,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 12,
+    "reserve_ready_count": 11,
     "reserve_verified_as_of": "2026-12-22",
     "queued_subjects": 15
   },
@@ -2054,9 +2065,9 @@
     ]
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 20,
-    "published_today": 3,
+    "status": "published",
+    "hour": 21,
+    "published_today": 4,
     "hours": [
       7,
       9,
@@ -2067,7 +2078,9 @@
       23
     ],
     "reserve_ready": 12,
-    "checked_at": "2026-12-23T02:57:56.218876+00:00",
+    "slug": "generic-drug-shortage-economics",
+    "commit": "461fd4370f2c1a45e2e95aef78e392d9d5033ea5",
+    "checked_at": "2026-12-23T03:58:48.199364+00:00",
     "local_date": "2026-12-22"
   },
   "last_image_check": {

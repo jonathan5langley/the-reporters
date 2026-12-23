@@ -207,12 +207,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261222-medical-debt-credit-reporting-d48880f5",
       "verified_at": "2026-12-22T23:46:09.735248+00:00"
+    },
+    "generic-drug-shortage-economics": {
+      "state": "published",
+      "path": "original/generic-drug-shortage-economics.html",
+      "commit_sha": "461fd4370f2c1a45e2e95aef78e392d9d5033ea5",
+      "published_local_date": "2026-12-22",
+      "local_hour": 21,
+      "article_url": "https://the-reporters.pages.dev/original/generic-drug-shortage-economics.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/generic-drug-shortage-economics.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261222-generic-drug-shortage-economics-17337371"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 20,
-    "published_today": 3,
+    "status": "published",
+    "hour": 21,
+    "published_today": 4,
     "hours": [
       7,
       9,
@@ -223,7 +234,9 @@
       23
     ],
     "reserve_ready": 12,
-    "checked_at": "2026-12-23T02:57:56.218876+00:00",
+    "slug": "generic-drug-shortage-economics",
+    "commit": "461fd4370f2c1a45e2e95aef78e392d9d5033ea5",
+    "checked_at": "2026-12-23T03:58:48.199364+00:00",
     "local_date": "2026-12-22"
   }
 }
