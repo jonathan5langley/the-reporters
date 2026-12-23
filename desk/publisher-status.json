@@ -221,19 +221,20 @@
       "verified_at": "2026-12-23T03:59:31.038399+00:00"
     },
     "ambulance-billing-ground-transport": {
-      "state": "published",
+      "state": "deployment_verified",
       "path": "original/ambulance-billing-ground-transport.html",
       "commit_sha": "e3b8db2588fa91759d6452bba053b2296169cdcc",
       "published_local_date": "2026-12-22",
       "local_hour": 23,
       "article_url": "https://the-reporters.pages.dev/original/ambulance-billing-ground-transport.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/ambulance-billing-ground-transport.webp",
-      "verification": "Live deployment pending",
-      "backup_branch": "backup/main-originals-20261222-ambulance-billing-ground-transport-3df7c203"
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+      "backup_branch": "backup/main-originals-20261222-ambulance-billing-ground-transport-3df7c203",
+      "verified_at": "2026-12-23T05:56:57.475492+00:00"
     }
   },
   "last_run": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 23,
     "published_today": 5,
     "hours": [
@@ -248,7 +249,7 @@
     "reserve_ready": 11,
     "slug": "ambulance-billing-ground-transport",
     "commit": "e3b8db2588fa91759d6452bba053b2296169cdcc",
-    "checked_at": "2026-12-23T05:56:34.577632+00:00",
+    "checked_at": "2026-12-23T05:56:57.751794+00:00",
     "local_date": "2026-12-22"
   }
 }
