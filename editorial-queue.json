@@ -1962,6 +1962,17 @@
       ],
       "timezone": "America/Chicago",
       "published_count_observed": 5
+    },
+    "2026-12-23": {
+      "hours": [
+        9,
+        12,
+        16,
+        20,
+        23
+      ],
+      "timezone": "America/Chicago",
+      "published_count_observed": 0
     }
   },
   "last_check": {
@@ -2056,7 +2067,7 @@
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
     "reserve_ready_count": 10,
-    "reserve_verified_as_of": "2026-12-22",
+    "reserve_verified_as_of": "2026-12-23",
     "queued_subjects": 15
   },
   "last_preparation_check": {
@@ -2078,23 +2089,19 @@
     ]
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 23,
-    "published_today": 5,
+    "status": "nonselected_hour",
+    "hour": 1,
+    "published_today": 0,
     "hours": [
-      7,
       9,
       12,
-      15,
-      17,
-      21,
+      16,
+      20,
       23
     ],
-    "reserve_ready": 11,
-    "slug": "ambulance-billing-ground-transport",
-    "commit": "e3b8db2588fa91759d6452bba053b2296169cdcc",
-    "checked_at": "2026-12-23T05:56:57.751794+00:00",
-    "local_date": "2026-12-22"
+    "reserve_ready": 10,
+    "checked_at": "2026-12-23T07:17:45.239119+00:00",
+    "local_date": "2026-12-23"
   },
   "last_image_check": {
     "date": "2026-12-22",
