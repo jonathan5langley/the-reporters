@@ -243,20 +243,21 @@
       "verified_at": "2026-12-23T05:56:57.475492+00:00"
     },
     "congressional-earmark-accountability": {
-      "state": "deployment_unverified",
+      "state": "deployment_verified",
       "path": "original/congressional-earmark-accountability.html",
       "commit_sha": "bebd308f7faa84fd117585fa638741979eba1811",
       "published_local_date": "2026-12-23",
       "local_hour": 9,
       "article_url": "https://the-reporters.pages.dev/original/congressional-earmark-accountability.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/congressional-earmark-accountability.webp",
-      "verification": "Direct article not deployed (possible homepage fallback)",
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261223-congressional-earmark-accountability-20acb3bd",
-      "last_attempt": "2026-12-23T15:01:47.288737+00:00"
+      "last_attempt": "2026-12-23T15:01:47.288737+00:00",
+      "verified_at": "2026-12-23T15:56:36.077680+00:00"
     }
   },
   "last_run": {
-    "status": "deployment_unverified",
+    "status": "already_published_this_hour",
     "hour": 9,
     "published_today": 1,
     "hours": [
@@ -266,10 +267,8 @@
       20,
       23
     ],
-    "reserve_ready": 10,
-    "slug": "congressional-earmark-accountability",
-    "commit": "bebd308f7faa84fd117585fa638741979eba1811",
-    "checked_at": "2026-12-23T15:01:47.599299+00:00",
+    "reserve_ready": 9,
+    "checked_at": "2026-12-23T15:56:36.299997+00:00",
     "local_date": "2026-12-23"
   }
 }
