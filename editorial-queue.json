@@ -1150,7 +1150,7 @@
     {
       "slug": "school-attendance-recovery",
       "category": "U.S. News",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "sources": [
         {
           "url": "https://www.ed.gov/teaching-and-administration/supporting-students/chronic-absenteeism",
@@ -1185,7 +1185,7 @@
         "date": "2026-12-22",
         "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
       },
-      "next": "Await automatic publication by GitHub Actions.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "thumbnail": {
         "stage": "verified",
         "path": "assets/originals/school-attendance-recovery.webp",
@@ -1198,7 +1198,18 @@
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
       },
-      "last_image_check": "2026-12-22"
+      "last_image_check": "2026-12-22",
+      "publication": {
+        "state": "published",
+        "path": "original/school-attendance-recovery.html",
+        "commit_sha": "65eafb93a37c7196a4442c0d04b2d58893a37646",
+        "published_local_date": "2026-12-23",
+        "local_hour": 20,
+        "article_url": "https://the-reporters.pages.dev/original/school-attendance-recovery.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/school-attendance-recovery.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261223-school-attendance-recovery-76ccf854"
+      }
     },
     {
       "slug": "dialysis-treatment-market",
@@ -1997,7 +2008,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 2
+      "published_count_observed": 3
     }
   },
   "last_check": {
@@ -2091,7 +2102,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 8,
+    "reserve_ready_count": 7,
     "reserve_verified_as_of": "2026-12-23",
     "queued_subjects": 15
   },
@@ -2114,9 +2125,9 @@
     ]
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 19,
-    "published_today": 2,
+    "status": "published",
+    "hour": 20,
+    "published_today": 3,
     "hours": [
       9,
       12,
@@ -2125,7 +2136,9 @@
       23
     ],
     "reserve_ready": 8,
-    "checked_at": "2026-12-24T01:12:51.616732+00:00",
+    "slug": "school-attendance-recovery",
+    "commit": "65eafb93a37c7196a4442c0d04b2d58893a37646",
+    "checked_at": "2026-12-24T02:13:04.057969+00:00",
     "local_date": "2026-12-23"
   },
   "last_image_check": {
