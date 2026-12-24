@@ -301,12 +301,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261223-dialysis-treatment-market-19109dd6",
       "verified_at": "2026-12-24T05:01:26.694875+00:00"
+    },
+    "defense-contract-audit-closures": {
+      "state": "published",
+      "path": "original/defense-contract-audit-closures.html",
+      "commit_sha": "702967a87b48b6ea4cb230bf89eb36e87b141336",
+      "published_local_date": "2026-12-24",
+      "local_hour": 8,
+      "article_url": "https://the-reporters.pages.dev/original/defense-contract-audit-closures.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/defense-contract-audit-closures.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261224-defense-contract-audit-closures-d61c34be"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 7,
-    "published_today": 0,
+    "status": "published",
+    "hour": 8,
+    "published_today": 1,
     "hours": [
       6,
       8,
@@ -316,7 +327,9 @@
       22
     ],
     "reserve_ready": 6,
-    "checked_at": "2026-12-24T13:08:11.293202+00:00",
+    "slug": "defense-contract-audit-closures",
+    "commit": "702967a87b48b6ea4cb230bf89eb36e87b141336",
+    "checked_at": "2026-12-24T14:08:56.460431+00:00",
     "local_date": "2026-12-24"
   }
 }
