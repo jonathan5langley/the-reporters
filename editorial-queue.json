@@ -1275,7 +1275,7 @@
     {
       "slug": "defense-contract-audit-closures",
       "category": "Opinion",
-      "stage": "published",
+      "stage": "deployment_verified",
       "sources": [
         {
           "url": "https://www.gao.gov/products/gao-25-108052",
@@ -1325,15 +1325,16 @@
       },
       "last_image_check": "2026-12-22",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/defense-contract-audit-closures.html",
         "commit_sha": "702967a87b48b6ea4cb230bf89eb36e87b141336",
         "published_local_date": "2026-12-24",
         "local_hour": 8,
         "article_url": "https://the-reporters.pages.dev/original/defense-contract-audit-closures.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/defense-contract-audit-closures.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261224-defense-contract-audit-closures-d61c34be"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261224-defense-contract-audit-closures-d61c34be",
+        "verified_at": "2026-12-24T14:09:40.207327+00:00"
       }
     },
     {
@@ -2161,7 +2162,7 @@
     ]
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 8,
     "published_today": 1,
     "hours": [
@@ -2175,7 +2176,7 @@
     "reserve_ready": 6,
     "slug": "defense-contract-audit-closures",
     "commit": "702967a87b48b6ea4cb230bf89eb36e87b141336",
-    "checked_at": "2026-12-24T14:08:56.460431+00:00",
+    "checked_at": "2026-12-24T14:09:40.606824+00:00",
     "local_date": "2026-12-24"
   },
   "last_image_check": {
