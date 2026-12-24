@@ -2203,8 +2203,8 @@
     "notes": "Primary CMS staffing and enforcement sources and independent corroboration checked; manuscript still required. No manuscript_ready items in current queue; image phase has no eligible draft. Three Sports items remain thumbnail_ready."
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 14,
+    "status": "nonselected_hour",
+    "hour": 15,
     "published_today": 3,
     "hours": [
       6,
@@ -2214,10 +2214,8 @@
       20,
       22
     ],
-    "reserve_ready": 4,
-    "slug": "rural-broadband-adoption-gap",
-    "commit": "450f3e40eda961ad062a46f9e10124dddd02460d",
-    "checked_at": "2026-12-24T20:51:31.465337+00:00",
+    "reserve_ready": 3,
+    "checked_at": "2026-12-24T21:47:54.541828+00:00",
     "local_date": "2026-12-24"
   },
   "last_image_check": {
