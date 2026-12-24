@@ -313,12 +313,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261224-defense-contract-audit-closures-d61c34be",
       "verified_at": "2026-12-24T14:09:40.207327+00:00"
+    },
+    "electric-grid-queue-economics": {
+      "state": "published",
+      "path": "original/electric-grid-queue-economics.html",
+      "commit_sha": "7a37809cbb38563a39f8072ef0b9aec450925b54",
+      "published_local_date": "2026-12-24",
+      "local_hour": 12,
+      "article_url": "https://the-reporters.pages.dev/original/electric-grid-queue-economics.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/electric-grid-queue-economics.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261224-electric-grid-queue-economics-c3c9c1b1"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 11,
-    "published_today": 1,
+    "status": "published",
+    "hour": 12,
+    "published_today": 2,
     "hours": [
       6,
       8,
@@ -328,7 +339,9 @@
       22
     ],
     "reserve_ready": 5,
-    "checked_at": "2026-12-24T17:50:36.984667+00:00",
+    "slug": "electric-grid-queue-economics",
+    "commit": "7a37809cbb38563a39f8072ef0b9aec450925b54",
+    "checked_at": "2026-12-24T18:57:11.976488+00:00",
     "local_date": "2026-12-24"
   }
 }
