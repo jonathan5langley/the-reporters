@@ -2174,8 +2174,8 @@
     ]
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 12,
+    "status": "nonselected_hour",
+    "hour": 13,
     "published_today": 2,
     "hours": [
       6,
@@ -2185,10 +2185,8 @@
       20,
       22
     ],
-    "reserve_ready": 5,
-    "slug": "electric-grid-queue-economics",
-    "commit": "7a37809cbb38563a39f8072ef0b9aec450925b54",
-    "checked_at": "2026-12-24T18:57:56.009318+00:00",
+    "reserve_ready": 4,
+    "checked_at": "2026-12-24T19:51:49.655685+00:00",
     "local_date": "2026-12-24"
   },
   "last_image_check": {
