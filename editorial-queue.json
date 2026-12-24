@@ -2138,7 +2138,7 @@
     ]
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
+    "status": "already_published_this_hour",
     "hour": 23,
     "published_today": 4,
     "hours": [
@@ -2148,10 +2148,8 @@
       20,
       23
     ],
-    "reserve_ready": 7,
-    "slug": "dialysis-treatment-market",
-    "commit": "98f65b9247d37daf43718ec93d5aff59a5e9e4a1",
-    "checked_at": "2026-12-24T05:01:26.984837+00:00",
+    "reserve_ready": 6,
+    "checked_at": "2026-12-24T05:57:56.648776+00:00",
     "local_date": "2026-12-23"
   },
   "last_image_check": {
