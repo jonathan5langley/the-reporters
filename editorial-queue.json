@@ -1400,7 +1400,7 @@
     {
       "slug": "rural-broadband-adoption-gap",
       "category": "Technology",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "sources": [
         {
           "url": "https://docs.fcc.gov/public/attachments/FCC-24-92A1.pdf",
@@ -1430,7 +1430,7 @@
         "date": "2026-12-22",
         "notes": "Compared dated primary documents and corroborating source; distinguished historical data, estimates and argument; no fabricated reporting."
       },
-      "next": "Await automatic publication by GitHub Actions.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "thumbnail": {
         "stage": "verified",
         "path": "assets/originals/rural-broadband-adoption-gap.webp",
@@ -1443,7 +1443,18 @@
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Generated 2026-12-22 as a distinct editorial contact-sheet panel; crop reviewed, optimized to WebP, decoded and repository blob SHA verified."
       },
-      "last_image_check": "2026-12-22"
+      "last_image_check": "2026-12-22",
+      "publication": {
+        "state": "published",
+        "path": "original/rural-broadband-adoption-gap.html",
+        "commit_sha": "450f3e40eda961ad062a46f9e10124dddd02460d",
+        "published_local_date": "2026-12-24",
+        "local_hour": 14,
+        "article_url": "https://the-reporters.pages.dev/original/rural-broadband-adoption-gap.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/rural-broadband-adoption-gap.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261224-rural-broadband-adoption-gap-0fec1f37"
+      }
     },
     {
       "slug": "tariffs-dont-know-who-you-voted-for",
@@ -2057,7 +2068,7 @@
         22
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 2
+      "published_count_observed": 3
     }
   },
   "last_check": {
@@ -2151,7 +2162,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 4,
+    "reserve_ready_count": 3,
     "reserve_verified_as_of": "2026-12-24",
     "queued_subjects": 15
   },
@@ -2174,9 +2185,9 @@
     ]
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 13,
-    "published_today": 2,
+    "status": "published",
+    "hour": 14,
+    "published_today": 3,
     "hours": [
       6,
       8,
@@ -2186,7 +2197,9 @@
       22
     ],
     "reserve_ready": 4,
-    "checked_at": "2026-12-24T19:51:49.655685+00:00",
+    "slug": "rural-broadband-adoption-gap",
+    "commit": "450f3e40eda961ad062a46f9e10124dddd02460d",
+    "checked_at": "2026-12-24T20:51:08.262267+00:00",
     "local_date": "2026-12-24"
   },
   "last_image_check": {
