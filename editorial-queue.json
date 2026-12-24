@@ -1400,7 +1400,7 @@
     {
       "slug": "rural-broadband-adoption-gap",
       "category": "Technology",
-      "stage": "published",
+      "stage": "deployment_verified",
       "sources": [
         {
           "url": "https://docs.fcc.gov/public/attachments/FCC-24-92A1.pdf",
@@ -1445,15 +1445,16 @@
       },
       "last_image_check": "2026-12-22",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/rural-broadband-adoption-gap.html",
         "commit_sha": "450f3e40eda961ad062a46f9e10124dddd02460d",
         "published_local_date": "2026-12-24",
         "local_hour": 14,
         "article_url": "https://the-reporters.pages.dev/original/rural-broadband-adoption-gap.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/rural-broadband-adoption-gap.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261224-rural-broadband-adoption-gap-0fec1f37"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261224-rural-broadband-adoption-gap-0fec1f37",
+        "verified_at": "2026-12-24T20:51:31.189707+00:00"
       }
     },
     {
@@ -2185,7 +2186,7 @@
     ]
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 14,
     "published_today": 3,
     "hours": [
@@ -2199,7 +2200,7 @@
     "reserve_ready": 4,
     "slug": "rural-broadband-adoption-gap",
     "commit": "450f3e40eda961ad062a46f9e10124dddd02460d",
-    "checked_at": "2026-12-24T20:51:08.262267+00:00",
+    "checked_at": "2026-12-24T20:51:31.465337+00:00",
     "local_date": "2026-12-24"
   },
   "last_image_check": {
