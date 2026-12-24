@@ -1845,12 +1845,39 @@
     {
       "slug": "nursing-home-staffing-enforcement",
       "category": "Health",
-      "stage": "queued",
-      "sources": [],
+      "stage": "sources_verified",
+      "sources": [
+        {
+          "url": "https://www.cms.gov/medicare/health-safety-standards/enforcement/nursing-home-enforcement",
+          "date": "2026-03-10",
+          "claim": "CMS describes survey cycle of 9–15 months, scope and severity, mandatory new-admission payment denial after three months without substantial compliance and termination after six months."
+        },
+        {
+          "url": "https://www.medicare.gov/care-compare/resources/nursing-home/staffing/",
+          "date": "accessed 2026-12-24",
+          "claim": "Six staffing rating measures include RN and total hours, weekend hours and turnover; adjusted for resident needs; averages do not describe individual shifts."
+        },
+        {
+          "url": "https://www.cms.gov/files/document/pbj-policy-manual-v2-8-august-2026.pdf",
+          "date": "2026-08",
+          "claim": "Payroll-based journal submissions require accurate staffing and census records; CMS audits."
+        },
+        {
+          "url": "https://www.axios.com/2026/02/12/senate-dems-revive-nursing-home-minimums",
+          "date": "2026-02-12",
+          "claim": "Independent reporting on rescission of Biden-era minimum staffing policy, proposed replacement and industry funding objection."
+        },
+        {
+          "url": "https://www.sfchronicle.com/health/article/nursing-home-care-california-22080424.php",
+          "date": "2026",
+          "claim": "Independent reporting on California inspection records and limits of inspection data for detecting staffing shortages."
+        }
+      ],
       "draft_path": "drafts/nursing-home-staffing-enforcement.html",
       "completed_commits": [],
       "angle": "Nursing home staffing and oversight: compare payroll-based staffing measures, inspection deficiencies, and actual enforcement; check CMS rules and current litigation.",
-      "added": "2026-12-22"
+      "added": "2026-12-22",
+      "verified": "2026-12-24"
     },
     {
       "slug": "maternity-leave-policy-gap",
@@ -2168,22 +2195,12 @@
     "queued_subjects": 15
   },
   "last_preparation_check": {
-    "date": "2026-12-22",
-    "stage": "thumbnail_ready",
-    "items": [
-      {
-        "slug": "ambulance-billing-ground-transport",
-        "word_count": 1513
-      },
-      {
-        "slug": "generic-drug-shortage-economics",
-        "word_count": 1556
-      },
-      {
-        "slug": "dialysis-treatment-market",
-        "word_count": 1542
-      }
-    ]
+    "date": "2026-12-24",
+    "stage": "sources_verified",
+    "slug": "nursing-home-staffing-enforcement",
+    "ready_count": 3,
+    "ready_added": [],
+    "notes": "Primary CMS staffing and enforcement sources and independent corroboration checked; manuscript still required. No manuscript_ready items in current queue; image phase has no eligible draft. Three Sports items remain thumbnail_ready."
   },
   "last_publisher_check": {
     "status": "deployment_verified",
@@ -2204,14 +2221,10 @@
     "local_date": "2026-12-24"
   },
   "last_image_check": {
-    "date": "2026-12-22",
-    "stage": "thumbnail_ready",
-    "slugs": [
-      "ambulance-billing-ground-transport",
-      "generic-drug-shortage-economics",
-      "dialysis-treatment-market"
-    ],
-    "notes": "Visual, binary hash, draft and publisher validation passed."
+    "date": "2026-12-24",
+    "stage": "no_eligible_manuscript",
+    "ready_count": 3,
+    "ready_added": []
   },
   "last_reserve_recovery": {
     "date": "2026-12-22",
