@@ -2126,7 +2126,7 @@
     ]
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
+    "status": "already_published_this_hour",
     "hour": 20,
     "published_today": 3,
     "hours": [
@@ -2136,10 +2136,8 @@
       20,
       23
     ],
-    "reserve_ready": 8,
-    "slug": "school-attendance-recovery",
-    "commit": "65eafb93a37c7196a4442c0d04b2d58893a37646",
-    "checked_at": "2026-12-24T02:13:37.433586+00:00",
+    "reserve_ready": 7,
+    "checked_at": "2026-12-24T02:58:58.751442+00:00",
     "local_date": "2026-12-23"
   },
   "last_image_check": {
