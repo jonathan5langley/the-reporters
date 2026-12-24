@@ -268,19 +268,20 @@
       "verified_at": "2026-12-23T22:49:52.921866+00:00"
     },
     "school-attendance-recovery": {
-      "state": "published",
+      "state": "deployment_verified",
       "path": "original/school-attendance-recovery.html",
       "commit_sha": "65eafb93a37c7196a4442c0d04b2d58893a37646",
       "published_local_date": "2026-12-23",
       "local_hour": 20,
       "article_url": "https://the-reporters.pages.dev/original/school-attendance-recovery.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/school-attendance-recovery.webp",
-      "verification": "Live deployment pending",
-      "backup_branch": "backup/main-originals-20261223-school-attendance-recovery-76ccf854"
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+      "backup_branch": "backup/main-originals-20261223-school-attendance-recovery-76ccf854",
+      "verified_at": "2026-12-24T02:13:37.141290+00:00"
     }
   },
   "last_run": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 20,
     "published_today": 3,
     "hours": [
@@ -293,7 +294,7 @@
     "reserve_ready": 8,
     "slug": "school-attendance-recovery",
     "commit": "65eafb93a37c7196a4442c0d04b2d58893a37646",
-    "checked_at": "2026-12-24T02:13:04.057969+00:00",
+    "checked_at": "2026-12-24T02:13:37.433586+00:00",
     "local_date": "2026-12-23"
   }
 }
