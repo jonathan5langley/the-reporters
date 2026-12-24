@@ -278,12 +278,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261223-school-attendance-recovery-76ccf854",
       "verified_at": "2026-12-24T02:13:37.141290+00:00"
+    },
+    "dialysis-treatment-market": {
+      "state": "published",
+      "path": "original/dialysis-treatment-market.html",
+      "commit_sha": "98f65b9247d37daf43718ec93d5aff59a5e9e4a1",
+      "published_local_date": "2026-12-23",
+      "local_hour": 23,
+      "article_url": "https://the-reporters.pages.dev/original/dialysis-treatment-market.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/dialysis-treatment-market.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261223-dialysis-treatment-market-19109dd6"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 21,
-    "published_today": 3,
+    "status": "published",
+    "hour": 23,
+    "published_today": 4,
     "hours": [
       9,
       12,
@@ -292,7 +303,9 @@
       23
     ],
     "reserve_ready": 7,
-    "checked_at": "2026-12-24T03:58:38.883071+00:00",
+    "slug": "dialysis-treatment-market",
+    "commit": "98f65b9247d37daf43718ec93d5aff59a5e9e4a1",
+    "checked_at": "2026-12-24T05:00:43.684271+00:00",
     "local_date": "2026-12-23"
   }
 }
