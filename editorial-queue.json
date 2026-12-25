@@ -1839,13 +1839,13 @@
         }
       ],
       "category": "Sports",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "verified": "2026-12-20",
       "manuscript_verified": "2026-12-20",
       "draft_path": "drafts/stadium-taxpayer-scorecard.html",
       "completed_commits": [],
       "added": "2026-12-20",
-      "next": "Await automatic publication by GitHub Actions.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "word_count": 778,
       "fact_check": {
         "status": "verified",
@@ -1864,7 +1864,18 @@
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Original concept image generated 2026-12-22; cropped from a multi-panel editorial contact sheet, visually reviewed, decoded, optimized to WebP, SHA verified against repository blob."
       },
-      "last_image_check": "2026-12-22"
+      "last_image_check": "2026-12-22",
+      "publication": {
+        "state": "published",
+        "path": "original/stadium-taxpayer-scorecard.html",
+        "commit_sha": "e411298858940f0c8bb6c704fa1d4afedef9b87d",
+        "published_local_date": "2026-12-25",
+        "local_hour": 12,
+        "article_url": "https://the-reporters.pages.dev/original/stadium-taxpayer-scorecard.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/stadium-taxpayer-scorecard.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261225-stadium-taxpayer-scorecard-d5e7172b"
+      }
     },
     {
       "slug": "nursing-home-staffing-enforcement",
@@ -2132,7 +2143,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 1
+      "published_count_observed": 2
     }
   },
   "last_check": {
@@ -2226,7 +2237,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 1,
+    "reserve_ready_count": 0,
     "reserve_verified_as_of": "2026-12-25",
     "queued_subjects": 15
   },
@@ -2239,9 +2250,9 @@
     "notes": "Primary CMS staffing and enforcement sources and independent corroboration checked; manuscript still required. No manuscript_ready items in current queue; image phase has no eligible draft. Three Sports items remain thumbnail_ready."
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 11,
-    "published_today": 1,
+    "status": "published",
+    "hour": 12,
+    "published_today": 2,
     "hours": [
       8,
       12,
@@ -2251,7 +2262,9 @@
       23
     ],
     "reserve_ready": 1,
-    "checked_at": "2026-12-25T17:46:18.278777+00:00",
+    "slug": "stadium-taxpayer-scorecard",
+    "commit": "e411298858940f0c8bb6c704fa1d4afedef9b87d",
+    "checked_at": "2026-12-25T18:56:10.282344+00:00",
     "local_date": "2026-12-25"
   },
   "last_image_check": {

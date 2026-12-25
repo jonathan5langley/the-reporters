@@ -372,12 +372,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261225-college-sports-new-payroll-4f4a94fb",
       "verified_at": "2026-12-25T14:53:57.056865+00:00"
+    },
+    "stadium-taxpayer-scorecard": {
+      "state": "published",
+      "path": "original/stadium-taxpayer-scorecard.html",
+      "commit_sha": "e411298858940f0c8bb6c704fa1d4afedef9b87d",
+      "published_local_date": "2026-12-25",
+      "local_hour": 12,
+      "article_url": "https://the-reporters.pages.dev/original/stadium-taxpayer-scorecard.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/stadium-taxpayer-scorecard.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261225-stadium-taxpayer-scorecard-d5e7172b"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 11,
-    "published_today": 1,
+    "status": "published",
+    "hour": 12,
+    "published_today": 2,
     "hours": [
       8,
       12,
@@ -387,7 +398,9 @@
       23
     ],
     "reserve_ready": 1,
-    "checked_at": "2026-12-25T17:46:18.278777+00:00",
+    "slug": "stadium-taxpayer-scorecard",
+    "commit": "e411298858940f0c8bb6c704fa1d4afedef9b87d",
+    "checked_at": "2026-12-25T18:56:10.282344+00:00",
     "local_date": "2026-12-25"
   }
 }
