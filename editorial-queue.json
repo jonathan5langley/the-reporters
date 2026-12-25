@@ -2109,6 +2109,18 @@
       ],
       "timezone": "America/Chicago",
       "published_count_observed": 4
+    },
+    "2026-12-25": {
+      "hours": [
+        8,
+        12,
+        14,
+        17,
+        21,
+        23
+      ],
+      "timezone": "America/Chicago",
+      "published_count_observed": 0
     }
   },
   "last_check": {
@@ -2203,7 +2215,7 @@
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
     "reserve_ready_count": 2,
-    "reserve_verified_as_of": "2026-12-24",
+    "reserve_verified_as_of": "2026-12-25",
     "queued_subjects": 15
   },
   "last_preparation_check": {
@@ -2216,19 +2228,19 @@
   },
   "last_publisher_check": {
     "status": "nonselected_hour",
-    "hour": 23,
-    "published_today": 4,
+    "hour": 1,
+    "published_today": 0,
     "hours": [
-      6,
       8,
       12,
       14,
-      20,
-      22
+      17,
+      21,
+      23
     ],
     "reserve_ready": 2,
-    "checked_at": "2026-12-25T05:59:38.114983+00:00",
-    "local_date": "2026-12-24"
+    "checked_at": "2026-12-25T07:18:11.328685+00:00",
+    "local_date": "2026-12-25"
   },
   "last_image_check": {
     "date": "2026-12-24",
