@@ -1709,13 +1709,13 @@
         }
       ],
       "category": "Sports",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "verified": "2026-12-20",
       "manuscript_verified": "2026-12-20",
       "draft_path": "drafts/nfl-fourth-down-decision.html",
       "completed_commits": [],
       "added": "2026-12-20",
-      "next": "Await automatic publication by GitHub Actions.",
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "word_count": 780,
       "fact_check": {
         "status": "verified",
@@ -1734,7 +1734,18 @@
         "credit": "Original AI-generated editorial illustration, not documentary photography.",
         "provenance": "Original concept image generated 2026-12-22; cropped from a multi-panel editorial contact sheet, visually reviewed, decoded, optimized to WebP, SHA verified against repository blob."
       },
-      "last_image_check": "2026-12-22"
+      "last_image_check": "2026-12-22",
+      "publication": {
+        "state": "published",
+        "path": "original/nfl-fourth-down-decision.html",
+        "commit_sha": "7c1a741e0f8ce93c4b7235e1eb2ef3d89a289c8d",
+        "published_local_date": "2026-12-24",
+        "local_hour": 20,
+        "article_url": "https://the-reporters.pages.dev/original/nfl-fourth-down-decision.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/nfl-fourth-down-decision.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261224-nfl-fourth-down-decision-5e23448e"
+      }
     },
     {
       "slug": "college-sports-new-payroll",
@@ -2096,7 +2107,7 @@
         22
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 3
+      "published_count_observed": 4
     }
   },
   "last_check": {
@@ -2190,7 +2201,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 3,
+    "reserve_ready_count": 2,
     "reserve_verified_as_of": "2026-12-24",
     "queued_subjects": 15
   },
@@ -2203,9 +2214,9 @@
     "notes": "Primary CMS staffing and enforcement sources and independent corroboration checked; manuscript still required. No manuscript_ready items in current queue; image phase has no eligible draft. Three Sports items remain thumbnail_ready."
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 19,
-    "published_today": 3,
+    "status": "published",
+    "hour": 20,
+    "published_today": 4,
     "hours": [
       6,
       8,
@@ -2215,7 +2226,9 @@
       22
     ],
     "reserve_ready": 3,
-    "checked_at": "2026-12-25T01:14:29.833828+00:00",
+    "slug": "nfl-fourth-down-decision",
+    "commit": "7c1a741e0f8ce93c4b7235e1eb2ef3d89a289c8d",
+    "checked_at": "2026-12-25T02:13:31.812946+00:00",
     "local_date": "2026-12-24"
   },
   "last_image_check": {
