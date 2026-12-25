@@ -339,19 +339,20 @@
       "verified_at": "2026-12-24T20:51:31.189707+00:00"
     },
     "nfl-fourth-down-decision": {
-      "state": "published",
+      "state": "deployment_verified",
       "path": "original/nfl-fourth-down-decision.html",
       "commit_sha": "7c1a741e0f8ce93c4b7235e1eb2ef3d89a289c8d",
       "published_local_date": "2026-12-24",
       "local_hour": 20,
       "article_url": "https://the-reporters.pages.dev/original/nfl-fourth-down-decision.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/nfl-fourth-down-decision.webp",
-      "verification": "Live deployment pending",
-      "backup_branch": "backup/main-originals-20261224-nfl-fourth-down-decision-5e23448e"
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+      "backup_branch": "backup/main-originals-20261224-nfl-fourth-down-decision-5e23448e",
+      "verified_at": "2026-12-25T02:13:55.268480+00:00"
     }
   },
   "last_run": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 20,
     "published_today": 4,
     "hours": [
@@ -365,7 +366,7 @@
     "reserve_ready": 3,
     "slug": "nfl-fourth-down-decision",
     "commit": "7c1a741e0f8ce93c4b7235e1eb2ef3d89a289c8d",
-    "checked_at": "2026-12-25T02:13:31.812946+00:00",
+    "checked_at": "2026-12-25T02:13:55.554383+00:00",
     "local_date": "2026-12-24"
   }
 }
