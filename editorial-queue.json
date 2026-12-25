@@ -2215,8 +2215,8 @@
     "notes": "Primary CMS staffing and enforcement sources and independent corroboration checked; manuscript still required. No manuscript_ready items in current queue; image phase has no eligible draft. Three Sports items remain thumbnail_ready."
   },
   "last_publisher_check": {
-    "status": "already_published_this_hour",
-    "hour": 20,
+    "status": "nonselected_hour",
+    "hour": 21,
     "published_today": 4,
     "hours": [
       6,
@@ -2227,7 +2227,7 @@
       22
     ],
     "reserve_ready": 2,
-    "checked_at": "2026-12-25T02:59:16.278715+00:00",
+    "checked_at": "2026-12-25T03:59:51.243038+00:00",
     "local_date": "2026-12-24"
   },
   "last_image_check": {
