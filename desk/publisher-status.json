@@ -360,12 +360,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261224-nfl-fourth-down-decision-5e23448e",
       "verified_at": "2026-12-25T02:13:55.268480+00:00"
+    },
+    "college-sports-new-payroll": {
+      "state": "published",
+      "path": "original/college-sports-new-payroll.html",
+      "commit_sha": "b5a1256191f2aa3c4072fa6787c6943c7f88812a",
+      "published_local_date": "2026-12-25",
+      "local_hour": 8,
+      "article_url": "https://the-reporters.pages.dev/original/college-sports-new-payroll.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/college-sports-new-payroll.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261225-college-sports-new-payroll-4f4a94fb"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 7,
-    "published_today": 0,
+    "status": "published",
+    "hour": 8,
+    "published_today": 1,
     "hours": [
       8,
       12,
@@ -375,7 +386,9 @@
       23
     ],
     "reserve_ready": 2,
-    "checked_at": "2026-12-25T13:58:41.976848+00:00",
+    "slug": "college-sports-new-payroll",
+    "commit": "b5a1256191f2aa3c4072fa6787c6943c7f88812a",
+    "checked_at": "2026-12-25T14:53:33.971726+00:00",
     "local_date": "2026-12-25"
   }
 }
