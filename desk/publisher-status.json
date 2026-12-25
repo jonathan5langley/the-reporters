@@ -374,19 +374,20 @@
       "verified_at": "2026-12-25T14:53:57.056865+00:00"
     },
     "stadium-taxpayer-scorecard": {
-      "state": "published",
+      "state": "deployment_verified",
       "path": "original/stadium-taxpayer-scorecard.html",
       "commit_sha": "e411298858940f0c8bb6c704fa1d4afedef9b87d",
       "published_local_date": "2026-12-25",
       "local_hour": 12,
       "article_url": "https://the-reporters.pages.dev/original/stadium-taxpayer-scorecard.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/stadium-taxpayer-scorecard.webp",
-      "verification": "Live deployment pending",
-      "backup_branch": "backup/main-originals-20261225-stadium-taxpayer-scorecard-d5e7172b"
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+      "backup_branch": "backup/main-originals-20261225-stadium-taxpayer-scorecard-d5e7172b",
+      "verified_at": "2026-12-25T18:56:33.087005+00:00"
     }
   },
   "last_run": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 12,
     "published_today": 2,
     "hours": [
@@ -400,7 +401,7 @@
     "reserve_ready": 1,
     "slug": "stadium-taxpayer-scorecard",
     "commit": "e411298858940f0c8bb6c704fa1d4afedef9b87d",
-    "checked_at": "2026-12-25T18:56:10.282344+00:00",
+    "checked_at": "2026-12-25T18:56:33.375422+00:00",
     "local_date": "2026-12-25"
   }
 }
