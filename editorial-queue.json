@@ -2215,7 +2215,7 @@
     "notes": "Primary CMS staffing and enforcement sources and independent corroboration checked; manuscript still required. No manuscript_ready items in current queue; image phase has no eligible draft. Three Sports items remain thumbnail_ready."
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
+    "status": "already_published_this_hour",
     "hour": 20,
     "published_today": 4,
     "hours": [
@@ -2226,10 +2226,8 @@
       20,
       22
     ],
-    "reserve_ready": 3,
-    "slug": "nfl-fourth-down-decision",
-    "commit": "7c1a741e0f8ce93c4b7235e1eb2ef3d89a289c8d",
-    "checked_at": "2026-12-25T02:13:55.554383+00:00",
+    "reserve_ready": 2,
+    "checked_at": "2026-12-25T02:59:16.278715+00:00",
     "local_date": "2026-12-24"
   },
   "last_image_check": {
