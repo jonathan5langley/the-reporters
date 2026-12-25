@@ -387,8 +387,8 @@
     }
   },
   "last_run": {
-    "status": "deployment_verified",
-    "hour": 12,
+    "status": "nonselected_hour",
+    "hour": 13,
     "published_today": 2,
     "hours": [
       8,
@@ -398,10 +398,8 @@
       21,
       23
     ],
-    "reserve_ready": 1,
-    "slug": "stadium-taxpayer-scorecard",
-    "commit": "e411298858940f0c8bb6c704fa1d4afedef9b87d",
-    "checked_at": "2026-12-25T18:56:33.375422+00:00",
+    "reserve_ready": 0,
+    "checked_at": "2026-12-25T19:49:21.438970+00:00",
     "local_date": "2026-12-25"
   }
 }
