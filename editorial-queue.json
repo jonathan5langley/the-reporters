@@ -2239,8 +2239,8 @@
     "notes": "Primary CMS staffing and enforcement sources and independent corroboration checked; manuscript still required. No manuscript_ready items in current queue; image phase has no eligible draft. Three Sports items remain thumbnail_ready."
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 8,
+    "status": "nonselected_hour",
+    "hour": 9,
     "published_today": 1,
     "hours": [
       8,
@@ -2250,10 +2250,8 @@
       21,
       23
     ],
-    "reserve_ready": 2,
-    "slug": "college-sports-new-payroll",
-    "commit": "b5a1256191f2aa3c4072fa6787c6943c7f88812a",
-    "checked_at": "2026-12-25T14:53:57.329884+00:00",
+    "reserve_ready": 1,
+    "checked_at": "2026-12-25T15:51:52.680610+00:00",
     "local_date": "2026-12-25"
   },
   "last_image_check": {
