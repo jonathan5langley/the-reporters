@@ -2145,6 +2145,18 @@
       ],
       "timezone": "America/Chicago",
       "published_count_observed": 2
+    },
+    "2026-12-26": {
+      "hours": [
+        10,
+        12,
+        17,
+        19,
+        21,
+        23
+      ],
+      "timezone": "America/Chicago",
+      "published_count_observed": 0
     }
   },
   "last_check": {
@@ -2239,7 +2251,7 @@
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
     "reserve_ready_count": 0,
-    "reserve_verified_as_of": "2026-12-25",
+    "reserve_verified_as_of": "2026-12-26",
     "queued_subjects": 15
   },
   "last_preparation_check": {
@@ -2251,21 +2263,20 @@
     "notes": "Primary CMS staffing and enforcement sources and independent corroboration checked; manuscript still required. No manuscript_ready items in current queue; image phase has no eligible draft. Three Sports items remain thumbnail_ready."
   },
   "last_publisher_check": {
-    "status": "no_valid_ready_article",
-    "hour": 23,
-    "published_today": 2,
+    "status": "nonselected_hour",
+    "hour": 1,
+    "published_today": 0,
     "hours": [
-      8,
+      10,
       12,
-      14,
       17,
+      19,
       21,
       23
     ],
     "reserve_ready": 0,
-    "invalid": [],
-    "checked_at": "2026-12-26T05:50:15.548312+00:00",
-    "local_date": "2026-12-25"
+    "checked_at": "2026-12-26T07:07:01.213495+00:00",
+    "local_date": "2026-12-26"
   },
   "last_image_check": {
     "date": "2026-12-24",

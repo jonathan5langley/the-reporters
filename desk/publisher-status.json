@@ -79,6 +79,17 @@
         23
       ],
       "timezone": "America/Chicago"
+    },
+    "2026-12-26": {
+      "hours": [
+        10,
+        12,
+        17,
+        19,
+        21,
+        23
+      ],
+      "timezone": "America/Chicago"
     }
   },
   "publications": {
@@ -387,20 +398,19 @@
     }
   },
   "last_run": {
-    "status": "no_valid_ready_article",
-    "hour": 23,
-    "published_today": 2,
+    "status": "nonselected_hour",
+    "hour": 1,
+    "published_today": 0,
     "hours": [
-      8,
+      10,
       12,
-      14,
       17,
+      19,
       21,
       23
     ],
     "reserve_ready": 0,
-    "invalid": [],
-    "checked_at": "2026-12-26T05:50:15.548312+00:00",
-    "local_date": "2026-12-25"
+    "checked_at": "2026-12-26T07:07:01.213495+00:00",
+    "local_date": "2026-12-26"
   }
 }
