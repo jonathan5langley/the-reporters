@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "publisher": "The Reporters",
+  "research": "The Reporters Data Center",
+  "updatedOn": "2026-12-26",
+  "coverage": "Initial selected evidence from 2017–2026; not a census of statements or representative accuracy sample. Hourly research checks do not guarantee complete or live transcription.",
+  "monitoring": {
+    "lastChecked": "2026-12-26",
+    "scope": "Public statements, interviews, speeches, press exchanges, social posts, policy announcements and contemporaneous coverage. Collection is subject to source access; no continuous audio monitoring is claimed.",
+    "lastCheckedAt": "2026-12-26T20:24:29.271Z",
+    "lastRunStatus": "Initial source research complete; selected evidence only"
+  },
+  "claims": [
+    {
+      "id": "2026-11-26-gdp-fake",
+      "date": "2026-11-26",
+      "channel": "Public statement / social media",
+      "topic": "Economy",
+      "claim": "The initial third-quarter 2026 GDP estimate was fabricated before the midterm elections.",
+      "verdict": "unverified",
+      "analysis": "BEA's 3.4% advance estimate was revised to 4.3% on November 25 as investment and consumer-spending estimates changed. The December third estimate remained 4.3%. Routine revision alone does not establish fabrication or intent; no substantiating evidence identified.",
+      "sources": [
+        {
+          "label": "National Archives presidential digest, November 26",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-2026DIGEST/html/DCPD-2026DIGEST.htm"
+        },
+        {
+          "label": "BEA third-quarter second estimate",
+          "url": "https://bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+        },
+        {
+          "label": "BEA third estimate, December 23 2026",
+          "url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+        },
+        {
+          "label": "FactCheck.org interview and GDP review",
+          "url": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/"
+        }
+      ],
+      "claimKey": "gdp-fabrication-2026",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-11-26-gdp-revised",
+      "date": "2026-11-26",
+      "channel": "Public statement / social media",
+      "topic": "Economy",
+      "claim": "The revised third-quarter 2026 GDP growth estimate was 4.3%.",
+      "verdict": "true",
+      "analysis": "BEA reported 4.3% annualized real GDP growth in its November 25 second estimate and retained the figure in its December 23 third estimate. The numerical statement is accurate; its separate accusation of fabrication is not established.",
+      "sources": [
+        {
+          "label": "National Archives presidential digest, November 26",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-2026DIGEST/html/DCPD-2026DIGEST.htm"
+        },
+        {
+          "label": "BEA third-quarter second estimate",
+          "url": "https://bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+        },
+        {
+          "label": "BEA third estimate, December 23 2026",
+          "url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+        }
+      ],
+      "claimKey": "gdp-revised-2026",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-12-17-inflation-stopped",
+      "date": "2025-12-17",
+      "channel": "Televised address",
+      "topic": "Economy",
+      "claim": "Inflation had stopped by December 2025.",
+      "verdict": "false",
+      "analysis": "The most recent release available before the speech reported 3.0% year-on-year CPI inflation in September. The subsequent November and December readings were 2.7%. Inflation slowed but did not stop.",
+      "sources": [
+        {
+          "label": "White House summary of address",
+          "url": "https://www.whitehouse.gov/releases/2025/12/president-trump-highlights-americas-historic-comeback-in-year-end-address/"
+        },
+        {
+          "label": "BLS September CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10242025.htm"
+        },
+        {
+          "label": "BLS November CPI release, December 18",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12182025.htm"
+        }
+      ],
+      "claimKey": "inflation-stopped-2025",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-ukraine-spending",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Foreign policy",
+      "claim": "The United States had spent perhaps $350 billion on the Ukraine war.",
+      "verdict": "false",
+      "analysis": "The official inspector general's December 31, 2024 accounting identifies $182.8 billion in cumulative appropriations, including funds not yet disbursed. Even that broader funding measure is far below $350 billion; spending is not the same as appropriations.",
+      "sources": [
+        {
+          "label": "Official congressional address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD-202500325.htm"
+        },
+        {
+          "label": "Inspector General appropriations and undisbursed balances",
+          "url": "https://www.ukraineoversight.gov/Portals/142/Documents/Funding/Six%20Largest%20Accounts.pdf"
+        }
+      ],
+      "claimKey": "ukraine-350b",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-ss-age",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Social Security",
+      "claim": "Social Security database records showing extreme ages indicate large numbers of ongoing improper benefit payments.",
+      "verdict": "misleading",
+      "analysis": "The SSA inspector general identified 18.9 million older numberholder records lacking death information in 2023, but enumeration records are not payment records; the report identifies 15.8 million remaining non-current-payment-status numberholders. Missing death entries create genuine fraud risks, not evidence that millions receive benefits.",
+      "sources": [
+        {
+          "label": "Official congressional address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD-202500325.htm"
+        },
+        {
+          "label": "SSA Inspector General July 2023 audit summary",
+          "url": "https://oig.ssa.gov/assets/uploads/a-06-21-51022summary.pdf"
+        }
+      ],
+      "claimKey": "ss-extreme-ages",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-fraud",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Government spending",
+      "claim": "GAO estimated annual national fraud at more than $500 billion.",
+      "verdict": "misleading",
+      "analysis": "GAO estimated federal direct annual fraud losses of $233 billion to $521 billion using fiscal years 2018–2022 data. Describing the upper end alone as the estimate obscures the range and uncertainty.",
+      "sources": [
+        {
+          "label": "Official congressional address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD-202500325.htm"
+        },
+        {
+          "label": "GAO 2024 fraud risk report",
+          "url": "https://www.gao.gov/products/gao-24-105833"
+        }
+      ],
+      "claimKey": "gao-fraud-range",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-01-20-record-inflation",
+      "date": "2025-01-20",
+      "channel": "Inaugural address",
+      "topic": "Economy",
+      "claim": "The preceding administration experienced record inflation.",
+      "verdict": "false",
+      "analysis": "For the national all-items CPI, annual inflation peaked at 9.1% in June 2022. BLS documents 14.8% in March 1980 and 12.3% in December 1974, contradicting the historical record characterization.",
+      "sources": [
+        {
+          "label": "White House inaugural address",
+          "url": "https://www.whitehouse.gov/remarks/2025/01/the-inaugural-address/"
+        },
+        {
+          "label": "BLS historical CPI peaks",
+          "url": "https://www.bls.gov/opub/btn/volume-11/exploring-price-increases-in-2021-and-previous-periods-of-inflation.htm"
+        }
+      ],
+      "claimKey": "record-inflation",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2017-02-16-electoral-margin",
+      "date": "2017-02-16",
+      "channel": "Press conference",
+      "topic": "Elections",
+      "claim": "The 2016 Electoral College victory was the biggest since Ronald Reagan.",
+      "verdict": "false",
+      "analysis": "The certified result was 304 electoral votes, or 306 pledged electors before faithless votes. George H. W. Bush received 426 in 1988, and Bill Clinton received 370 in 1992 and 379 in 1996. A journalist challenged the claim during the press conference.",
+      "sources": [
+        {
+          "label": "Archived White House press conference transcript",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-press-conference/"
+        },
+        {
+          "label": "National Archives 2016 results",
+          "url": "https://www.archives.gov/electoral-college/2016"
+        },
+        {
+          "label": "National Archives 1988 results",
+          "url": "https://www.archives.gov/electoral-college/1988"
+        }
+      ],
+      "claimKey": "largest-electoral-margin",
+      "reviewedOn": "2026-12-26"
+    }
+  ],
+  "statements": [
+    {
+      "id": "2026-12-24-cuba-press",
+      "date": "2026-12-24",
+      "channel": "Press exchange",
+      "topic": "Cuba",
+      "summary": "Trump said Secretary of State Rubio was speaking with Cuba and warned against weapons that might threaten the United States.",
+      "status": "Captured; diplomatic claim awaits independent corroboration. Policy position not rated.",
+      "sources": [
+        {
+          "label": "Reuters: December 24 exchange with reporters",
+          "url": "https://www.reuters.com/world/americas/trump-says-rubio-speaking-cuba-describes-country-a-very-weakened-state-2026-12-25/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-chips",
+      "date": "2026-12-24",
+      "channel": "Interview and press exchange",
+      "topic": "Trade / technology",
+      "summary": "Trump said he intended to sign congressional legislation restricting certain advanced chip exports to China.",
+      "status": "Commitment, not a fact verdict; track subsequent action.",
+      "sources": [
+        {
+          "label": "Reuters: December 22 and 24 statements",
+          "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-farm",
+      "date": "2026-12-23",
+      "channel": "Public signing event",
+      "topic": "Agriculture",
+      "summary": "Trump signed a five-year farm bill and described it as supporting farmers over the next five years.",
+      "status": "Policy statement; act of signing corroborated, future effect not rated.",
+      "sources": [
+        {
+          "label": "Reuters: signing and legislation",
+          "url": "https://www.reuters.com/legal/government/trump-sign-first-farm-bill-since-2018-mar-a-lago-2026-12-23/"
+        },
+        {
+          "label": "AP: bill becomes law",
+          "url": "https://apnews.com/article/1334fb1bff422873274ccdbed3045bc5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-chips",
+      "date": "2026-12-22",
+      "channel": "Press exchange",
+      "topic": "Trade / technology",
+      "summary": "Trump expressed hesitation about the chip-export bill and described potential stock-market effects.",
+      "status": "Conditional view and prediction; excluded from verdict denominator.",
+      "sources": [
+        {
+          "label": "Reuters: December 22 and 24 statements",
+          "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/"
+        }
+      ]
+    },
+    {
+      "id": "2026-02-27-cuba",
+      "date": "2026-02-27",
+      "channel": "Press exchange",
+      "topic": "Cuba",
+      "summary": "In a press exchange that also covered the Epstein investigation, Trump discussed possible US involvement in Cuba's political future.",
+      "status": "Policy suggestion, not a verified factual verdict.",
+      "sources": [
+        {
+          "label": "NARA: February 27 exchange with reporters",
+          "url": "https://www.govinfo.gov/app/details/DCPD-202600137"
+        },
+        {
+          "label": "Reuters: Cuba comments",
+          "url": "https://www.investing.com/news/world-news/trump-raises-prospect-of-friendly-takeover-of-cuba-4532430"
+        }
+      ]
+    }
+  ],
+  "diversions": [
+    {
+      "id": "2026-02-27-cuba-clinton",
+      "date": "2026-02-27",
+      "topic": "Epstein files",
+      "country": "Cuba",
+      "headline": "Cuba remarks during Clinton deposition",
+      "pressure": {
+        "date": "2026-02-27",
+        "text": "Bill Clinton appeared for a House Oversight deposition tied to the Epstein investigation.",
+        "source": {
+          "label": "House Oversight deposition dates and videos",
+          "url": "https://oversight.house.gov/release/oversight-committee-releases-bill-and-hillary-clinton-deposition-videos/"
+        }
+      },
+      "events": [
+        {
+          "date": "2026-02-27",
+          "channel": "Press exchange",
+          "text": "Trump suggested a possible friendly takeover of Cuba in an exchange that also covered Epstein-related questions.",
+          "source": {
+            "label": "NARA: February 27 exchange with reporters",
+            "url": "https://www.govinfo.gov/app/details/DCPD-202600137"
+          }
+        }
+      ],
+      "context": "Cuba policy was already under active consideration, and questions from reporters may explain the topic change. The deposition is not proof of wrongdoing by anyone mentioned.",
+      "media": null,
+      "score": null
+    },
+    {
+      "id": "2026-01-30-epstein-iran-cuba",
+      "date": "2026-01-30",
+      "topic": "Epstein files",
+      "country": "Iran / Cuba",
+      "headline": "Iran warning and Cuba order near records release",
+      "pressure": {
+        "date": "2026-01-30",
+        "text": "DOJ announced additional releases bringing its reported total to nearly 3.5 million pages.",
+        "source": {
+          "label": "DOJ January 30 release notice",
+          "url": "https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files?wpmobileexternal=true"
+        }
+      },
+      "events": [
+        {
+          "date": "2026-01-28",
+          "channel": "Social media",
+          "text": "Trump issued a public warning to Iran over nuclear negotiations.",
+          "source": {
+            "label": "Reuters: January 28 Iran remarks",
+            "url": "https://www.reuters.com/world/middle-east/trump-tells-iran-make-nuclear-deal-or-next-attack-will-be-far-worse-2026-01-28/"
+          }
+        },
+        {
+          "date": "2026-01-29",
+          "channel": "Executive order",
+          "text": "An executive order declared a national emergency concerning Cuba and authorized a mechanism for additional duties.",
+          "source": {
+            "label": "NARA: Executive Order 14380",
+            "url": "https://www.govinfo.gov/content/pkg/DCPD-202600069/html/DCPD-202600069.htm"
+          }
+        }
+      ],
+      "context": "Both developments preceded the release; this rules out assuming a reaction to the actual release. Nuclear negotiations and ongoing Cuba policy offer independent explanations. The order was substantive government action.",
+      "media": null,
+      "score": null
+    },
+    {
+      "id": "2025-12-19-epstein-greenland",
+      "date": "2025-12-19",
+      "topic": "Epstein files",
+      "country": "Greenland",
+      "headline": "Greenland announcement following document release",
+      "pressure": {
+        "date": "2025-12-19",
+        "text": "DOJ notified Congress that it was releasing a large tranche of Epstein-related records; criticism of the rollout continued.",
+        "source": {
+          "label": "DOJ December 19 production letter",
+          "url": "https://www.justice.gov/opa/media/1434851/dl?inline="
+        }
+      },
+      "events": [
+        {
+          "date": "2025-12-21",
+          "channel": "Truth Social (reported by Reuters)",
+          "text": "Trump announced a special envoy to Greenland.",
+          "source": {
+            "label": "Reuters: Greenland envoy announcement",
+            "url": "https://www.reuters.com/world/us/trump-announces-louisiana-governor-greenland-special-envoy-2025-12-22/"
+          }
+        },
+        {
+          "date": "2025-12-22",
+          "channel": "Press conference",
+          "text": "Trump made a naval announcement; reporters also asked about the Epstein file rollout.",
+          "source": {
+            "label": "White House video: December 22 naval announcement",
+            "url": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-with-the-secretary-of-war-and-the-secretary-of-the-navy/"
+          }
+        }
+      ],
+      "context": "Greenland had been a stated policy interest before the document release. The naval announcement included substantive policy and reporters continued asking about the records. No shift in media share has been measured.",
+      "additionalSources": [
+        {
+          "label": "Reuters: ongoing Epstein release scrutiny",
+          "url": "https://www.reuters.com/world/us/us-justice-department-handling-epstein-file-release-sparks-backlash-2025-12-22/"
+        }
+      ],
+      "media": null,
+      "score": null
+    }
+  ],
+  "methodology": {
+    "claimRatings": [
+      "true",
+      "mostly_true",
+      "misleading",
+      "false",
+      "repeated_false",
+      "unverified"
+    ],
+    "assessment": "Rate factual claims against primary records and contemporaneous context; unverified, predictions, commitments, opinions and nonfactual rhetoric are excluded from accuracy denominator. Repeated falsehood requires distinct documented utterances and documented earlier correction; no inference of knowledge or intent. Counts are of reviewed claim occurrences, not all statements; selected research cannot produce population-wide accuracy.",
+    "diversion": "Document date-ordered political-pressure events and distinct new announcements, including events before the pressure event; consider existing policy and reporter prompts. Never infer motive from timing. Score only when evidence supports all five components and quantified coverage change with a defined outlet panel and comparison baseline.",
+    "weights": {
+      "proximity": 25,
+      "pressure": 15,
+      "unexpectedness": 20,
+      "attentionShift": 25,
+      "repeatedPattern": 15
+    }
+  }
+}
