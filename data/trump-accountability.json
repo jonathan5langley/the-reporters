@@ -3,12 +3,12 @@
   "publisher": "The Reporters",
   "research": "The Reporters Data Center",
   "updatedOn": "2026-12-26",
-  "coverage": "Selected source-linked evidence from 2017–2026, including historical backfill and recent public statements. This is not a census of Trump’s statements or a representative estimate of accuracy. Reporters research counts reviewed occurrences, not unique claims. Timing overlaps include comparison cases, including preplanned events and announcements before scrutiny; timing alone does not show motive or media diversion. Hourly checks do not guarantee complete or live transcription.",
+  "coverage": "Selected source-linked evidence from 2017–2026, including historical backfill and recent public statements. The Lie-O-Meter defaults to January 1, 2025 through the current date, covers reviewed occurrences in every calendar month of 2025, and states the first and latest reviewed claim dates separately from the selected window. Every month having records is not continuous coverage or a census; many statements remain unreviewed. This is not a representative estimate of accuracy. Reporters research counts reviewed occurrences, not unique claims. Timing overlaps include comparison cases, including preplanned events and announcements before scrutiny; timing alone does not establish motive or media diversion. Hourly checks do not guarantee complete or live transcription.",
   "monitoring": {
     "lastChecked": "2026-12-26",
     "scope": "Public statements, interviews, speeches, press exchanges, social posts, policy announcements and contemporaneous coverage. Collection is subject to source access; no continuous audio monitoring is claimed.",
-    "lastCheckedAt": "2026-12-26T20:57:58.856Z",
-    "lastRunStatus": "Expanded source-linked historical and contemporary research archive"
+    "lastCheckedAt": "2026-12-26T21:10:43.033Z",
+    "lastRunStatus": "Historical 2025 evidence backfill, including January and all previously missing calendar months; not complete or representative"
   },
   "claims": [
     {
@@ -2120,6 +2120,1012 @@
       "reviewedOn": "2026-12-26"
     },
     {
+      "id": "2025-11-02-egg-prices-down",
+      "date": "2025-11-02",
+      "channel": "Television interview (broadcast date)",
+      "topic": "Economy",
+      "claim": "Egg prices had declined sharply since the beginning of the administration.",
+      "verdict": "true",
+      "analysis": "September prices were substantially below the January level. The attribution of the earlier surge to a president alone is not established.",
+      "sources": [
+        {
+          "label": "CBS News full interview transcript, aired November 2",
+          "url": "https://www.cbsnews.com/news/read-full-transcript-norah-odonnell-60-minutes-interview-with-president-trump/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/11/factchecking-trumps-60-minutes-interview-2/"
+        },
+        {
+          "label": "BLS September 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10242025.htm"
+        }
+      ],
+      "claimKey": "egg-prices-down",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-11-02-eight-wars",
+      "date": "2025-11-02",
+      "channel": "Television interview (broadcast date)",
+      "topic": "Foreign policy",
+      "claim": "He had resolved eight wars.",
+      "verdict": "misleading",
+      "analysis": "Some diplomatic agreements involved genuine progress, but several were not wars or had not ended conclusively. The count overstates settled conflicts.",
+      "sources": [
+        {
+          "label": "CBS News full interview transcript, aired November 2",
+          "url": "https://www.cbsnews.com/news/read-full-transcript-norah-odonnell-60-minutes-interview-with-president-trump/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/11/factchecking-trumps-60-minutes-interview-2/"
+        }
+      ],
+      "claimKey": "eight-wars",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-11-02-grocery-prices-falling",
+      "date": "2025-11-02",
+      "channel": "Television interview (broadcast date)",
+      "topic": "Economy",
+      "claim": "Grocery prices were falling overall.",
+      "verdict": "repeated_false",
+      "analysis": "September food-at-home CPI was approximately 1.4% above January and 2.7% above one year earlier.",
+      "sources": [
+        {
+          "label": "CBS News full interview transcript, aired November 2",
+          "url": "https://www.cbsnews.com/news/read-full-transcript-norah-odonnell-60-minutes-interview-with-president-trump/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/11/factchecking-trumps-60-minutes-interview-2/"
+        },
+        {
+          "label": "BLS September 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10242025.htm"
+        }
+      ],
+      "claimKey": "grocery-prices-falling",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-10-24",
+      "priorCorrectionSources": [
+        {
+          "label": "CNN analysis with dated statements and CPI evidence",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/10/24/fact-check-grocery-prices-are-up-not-way-down-as-trump-claimed/"
+        },
+        {
+          "label": "BLS September 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10242025.htm"
+        }
+      ]
+    },
+    {
+      "id": "2025-11-02-immigration-prisons",
+      "date": "2025-11-02",
+      "channel": "Television interview (broadcast date)",
+      "topic": "Immigration",
+      "claim": "Venezuela systematically emptied prisons and psychiatric institutions into the U.S.",
+      "verdict": "unverified",
+      "analysis": "Experts studying migration and Venezuelan crime said evidence did not establish coordinated deportation of those populations to the United States.",
+      "sources": [
+        {
+          "label": "CBS News full interview transcript, aired November 2",
+          "url": "https://www.cbsnews.com/news/read-full-transcript-norah-odonnell-60-minutes-interview-with-president-trump/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/11/factchecking-trumps-60-minutes-interview-2/"
+        }
+      ],
+      "claimKey": "immigration-prisons",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-11-02-inflation-stopped-2025",
+      "date": "2025-11-02",
+      "channel": "Television interview (broadcast date)",
+      "topic": "Economy",
+      "claim": "Inflation was absent or running at 2%.",
+      "verdict": "repeated_false",
+      "analysis": "September headline CPI inflation was 3.0%, above the stated figure and not zero.",
+      "sources": [
+        {
+          "label": "CBS News full interview transcript, aired November 2",
+          "url": "https://www.cbsnews.com/news/read-full-transcript-norah-odonnell-60-minutes-interview-with-president-trump/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/11/factchecking-trumps-60-minutes-interview-2/"
+        },
+        {
+          "label": "BLS September 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10242025.htm"
+        }
+      ],
+      "claimKey": "inflation-stopped-2025",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-07-31",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/07/are-prices-up-or-down-parsing-misleading-claims-by-trump-and-democrats/"
+        },
+        {
+          "label": "BLS June 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07152025.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "2025-11-02-record-inflation",
+      "date": "2025-11-02",
+      "channel": "Television interview (broadcast date)",
+      "topic": "Economy",
+      "claim": "The previous administration left the worst inflation in the country's history.",
+      "verdict": "repeated_false",
+      "analysis": "Historical CPI data include much higher inflation peaks, and the January 2025 annual rate was close to 3%.",
+      "sources": [
+        {
+          "label": "CBS News full interview transcript, aired November 2",
+          "url": "https://www.cbsnews.com/news/read-full-transcript-norah-odonnell-60-minutes-interview-with-president-trump/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/11/factchecking-trumps-60-minutes-interview-2/"
+        },
+        {
+          "label": "BLS historical inflation comparison",
+          "url": "https://www.bls.gov/opub/btn/volume-11/exploring-price-increases-in-2021-and-previous-periods-of-inflation.htm"
+        }
+      ],
+      "claimKey": "record-inflation",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-01-20",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/01/factchecking-trumps-inaugural-address/"
+        },
+        {
+          "label": "BLS historical inflation comparison",
+          "url": "https://www.bls.gov/opub/btn/volume-11/exploring-price-increases-in-2021-and-previous-periods-of-inflation.htm"
+        }
+      ]
+    },
+    {
+      "id": "2025-10-21-grocery-prices-falling",
+      "date": "2025-10-21",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "claim": "Average grocery prices were down under his presidency.",
+      "verdict": "repeated_false",
+      "analysis": "BLS food-at-home index rose from January to September. The available August report already showed increases, and September data later confirmed the rise.",
+      "sources": [
+        {
+          "label": "October 21 remarks transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-diwali-celebration-white-house-october-21-2025"
+        },
+        {
+          "label": "CNN analysis with dated statements and CPI evidence",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/10/24/fact-check-grocery-prices-are-up-not-way-down-as-trump-claimed/"
+        },
+        {
+          "label": "BLS September 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10242025.htm"
+        }
+      ],
+      "claimKey": "grocery-prices-falling",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-07-31",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/07/are-prices-up-or-down-parsing-misleading-claims-by-trump-and-democrats/"
+        },
+        {
+          "label": "BLS June 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07152025.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "2025-10-16-grocery-prices-falling",
+      "date": "2025-10-16",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "claim": "Average grocery prices were down under his presidency.",
+      "verdict": "repeated_false",
+      "analysis": "BLS food-at-home index rose from January to September. The available August report already showed increases, and September data later confirmed the rise.",
+      "sources": [
+        {
+          "label": "CNN analysis with dated statements and CPI evidence",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/10/24/fact-check-grocery-prices-are-up-not-way-down-as-trump-claimed/"
+        },
+        {
+          "label": "BLS September 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10242025.htm"
+        }
+      ],
+      "claimKey": "grocery-prices-falling",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-07-31",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/07/are-prices-up-or-down-parsing-misleading-claims-by-trump-and-democrats/"
+        },
+        {
+          "label": "BLS June 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07152025.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "2025-10-14-grocery-prices-falling",
+      "date": "2025-10-14",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "claim": "Average grocery prices were down under his presidency.",
+      "verdict": "repeated_false",
+      "analysis": "BLS food-at-home index rose from January to September. The available August report already showed increases, and September data later confirmed the rise.",
+      "sources": [
+        {
+          "label": "CNN analysis with dated statements and CPI evidence",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/10/24/fact-check-grocery-prices-are-up-not-way-down-as-trump-claimed/"
+        },
+        {
+          "label": "BLS September 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10242025.htm"
+        }
+      ],
+      "claimKey": "grocery-prices-falling",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-07-31",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/07/are-prices-up-or-down-parsing-misleading-claims-by-trump-and-democrats/"
+        },
+        {
+          "label": "BLS June 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07152025.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "2025-10-10-grocery-prices-falling",
+      "date": "2025-10-10",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "claim": "Average grocery prices were down under his presidency.",
+      "verdict": "repeated_false",
+      "analysis": "BLS food-at-home index rose from January to September. The available August report already showed increases, and September data later confirmed the rise.",
+      "sources": [
+        {
+          "label": "CNN analysis with dated statements and CPI evidence",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/10/24/fact-check-grocery-prices-are-up-not-way-down-as-trump-claimed/"
+        },
+        {
+          "label": "BLS September 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10242025.htm"
+        }
+      ],
+      "claimKey": "grocery-prices-falling",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-07-31",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/07/are-prices-up-or-down-parsing-misleading-claims-by-trump-and-democrats/"
+        },
+        {
+          "label": "BLS June 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07152025.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "2025-09-23-china-few-wind-farms",
+      "date": "2025-09-23",
+      "channel": "U.N. General Assembly",
+      "topic": "Energy",
+      "claim": "China had very few operating wind farms of its own.",
+      "verdict": "false",
+      "analysis": "Global Energy Monitor's February 2025 data showed China led the world both in wind-farm numbers and operating generating capacity.",
+      "sources": [
+        {
+          "label": "Official U.N. address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500944/html/DCPD-202500944.htm"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/09/trump-misleads-on-climate-change-and-renewables-at-u-n/"
+        }
+      ],
+      "claimKey": "china-few-wind-farms",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-09-23-china-wind-manufacture",
+      "date": "2025-09-23",
+      "channel": "U.N. General Assembly",
+      "topic": "Energy",
+      "claim": "China was the leading manufacturer of wind turbines.",
+      "verdict": "true",
+      "analysis": "Industry market-share research identified China as the leading producer by a substantial margin.",
+      "sources": [
+        {
+          "label": "Official U.N. address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500944/html/DCPD-202500944.htm"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/09/trump-misleads-on-climate-change-and-renewables-at-u-n/"
+        }
+      ],
+      "claimKey": "china-wind-manufacture",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-09-23-global-warming-hoax",
+      "date": "2025-09-23",
+      "channel": "U.N. General Assembly",
+      "topic": "Climate",
+      "claim": "Human-driven global warming was a hoax.",
+      "verdict": "false",
+      "analysis": "The U.S. National Climate Assessment and observational temperature records identify human greenhouse gas emissions as the principal driver of observed long-run warming.",
+      "sources": [
+        {
+          "label": "Official U.N. address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500944/html/DCPD-202500944.htm"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/09/trump-misleads-on-climate-change-and-renewables-at-u-n/"
+        }
+      ],
+      "claimKey": "global-warming-hoax",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-09-23-grocery-prices-falling",
+      "date": "2025-09-23",
+      "channel": "U.N. General Assembly",
+      "topic": "Economy",
+      "claim": "Overall grocery prices had fallen under the current administration.",
+      "verdict": "repeated_false",
+      "analysis": "The June food-at-home index was already above January, and subsequent September data confirmed the increase; the October report is retrospective corroboration.",
+      "sources": [
+        {
+          "label": "Official U.N. address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500944/html/DCPD-202500944.htm"
+        },
+        {
+          "label": "CNN analysis with dated statements and CPI evidence",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/10/24/fact-check-grocery-prices-are-up-not-way-down-as-trump-claimed/"
+        },
+        {
+          "label": "BLS June 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07152025.pdf#page=1"
+        }
+      ],
+      "claimKey": "grocery-prices-falling",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-07-31",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/07/are-prices-up-or-down-parsing-misleading-claims-by-trump-and-democrats/"
+        },
+        {
+          "label": "BLS June 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07152025.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "2025-09-23-paris-one-trillion",
+      "date": "2025-09-23",
+      "channel": "U.N. General Assembly",
+      "topic": "Climate",
+      "claim": "The Paris Agreement required the U.S. to pay roughly $1 trillion.",
+      "verdict": "misleading",
+      "analysis": "The treaty does not prescribe a specific individual U.S. dollar obligation; collective climate-finance targets are distinct from unilateral domestic spending.",
+      "sources": [
+        {
+          "label": "Official U.N. address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500944/html/DCPD-202500944.htm"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/09/trump-misleads-on-climate-change-and-renewables-at-u-n/"
+        }
+      ],
+      "claimKey": "paris-one-trillion",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-09-23-warming-term-abandoned",
+      "date": "2025-09-23",
+      "channel": "U.N. General Assembly",
+      "topic": "Climate",
+      "claim": "Scientists abandoned the term global warming because the planet started cooling.",
+      "verdict": "false",
+      "analysis": "Both scientific terms remain in use, with climate change encompassing a wider range of impacts than temperature alone. The long-run observed temperature trend remains upward.",
+      "sources": [
+        {
+          "label": "Official U.N. address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500944/html/DCPD-202500944.htm"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/09/trump-misleads-on-climate-change-and-renewables-at-u-n/"
+        }
+      ],
+      "claimKey": "warming-term-abandoned",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-09-23-wind-most-expensive",
+      "date": "2025-09-23",
+      "channel": "U.N. General Assembly",
+      "topic": "Energy",
+      "claim": "Wind power was the most costly form of energy and could not compete without subsidies.",
+      "verdict": "false",
+      "analysis": "Onshore wind is generally competitive with fossil-fuel alternatives on standard levelized cost measures. Offshore wind is more expensive, so the claim also obscures important differences.",
+      "sources": [
+        {
+          "label": "Official U.N. address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500944/html/DCPD-202500944.htm"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/09/trump-misleads-on-climate-change-and-renewables-at-u-n/"
+        }
+      ],
+      "claimKey": "wind-most-expensive",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-08-18-mail-vote-mass-fraud",
+      "date": "2025-08-18",
+      "channel": "Truth Social",
+      "topic": "Elections",
+      "claim": "Other countries abolished mailed ballots because of widespread voter fraud.",
+      "verdict": "false",
+      "analysis": "Many countries retain postal voting. Available research does not substantiate widespread fraud in American postal voting.",
+      "sources": [
+        {
+          "label": "Archived August 18 social post",
+          "url": "https://www.trumpstruth.org/statuses/32604"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/08/factchecking-trumps-claims-about-mail-in-ballots-voting-machines-and-states-role/"
+        }
+      ],
+      "claimKey": "mail-vote-mass-fraud",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-08-18-mail-vote-only-us",
+      "date": "2025-08-18",
+      "channel": "Truth Social",
+      "topic": "Elections",
+      "claim": "The U.S. was the world's only country using postal voting.",
+      "verdict": "false",
+      "analysis": "International IDEA identified multiple countries that allow every voter to vote by mail and still more that permit it for eligible groups.",
+      "sources": [
+        {
+          "label": "Archived August 18 social post",
+          "url": "https://www.trumpstruth.org/statuses/32604"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/08/factchecking-trumps-claims-about-mail-in-ballots-voting-machines-and-states-role/"
+        }
+      ],
+      "claimKey": "mail-vote-only-us",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-08-18-states-election-authority",
+      "date": "2025-08-18",
+      "channel": "Truth Social",
+      "topic": "Elections",
+      "claim": "States were merely agents of the president for election administration.",
+      "verdict": "false",
+      "analysis": "The Elections Clause assigns election administration to states with specified congressional oversight; it does not grant the president general control of state voting procedures.",
+      "sources": [
+        {
+          "label": "Archived August 18 social post",
+          "url": "https://www.trumpstruth.org/statuses/32604"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/08/factchecking-trumps-claims-about-mail-in-ballots-voting-machines-and-states-role/"
+        }
+      ],
+      "claimKey": "states-election-authority",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-08-18-voting-machines-inaccurate",
+      "date": "2025-08-18",
+      "channel": "Truth Social",
+      "topic": "Elections",
+      "claim": "Electronic voting machines were highly inaccurate.",
+      "verdict": "unverified",
+      "analysis": "No substantiating evidence of systematic inaccuracy was offered. Nearly all U.S. voters use systems with a paper record and audits can test tabulations.",
+      "sources": [
+        {
+          "label": "Archived August 18 social post",
+          "url": "https://www.trumpstruth.org/statuses/32604"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/08/factchecking-trumps-claims-about-mail-in-ballots-voting-machines-and-states-role/"
+        }
+      ],
+      "claimKey": "voting-machines-inaccurate",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-07-14-gas-50-year-low",
+      "date": "2025-07-14",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "claim": "Gasoline prices were at their lowest in five decades.",
+      "verdict": "false",
+      "analysis": "National average gasoline prices remained around $3 per gallon. Numerous earlier periods, including Trump's first term, had substantially lower nominal prices.",
+      "sources": [
+        {
+          "label": "July 14 Faith Office address transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-faith-office-luncheon-july-14-2025"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/07/are-prices-up-or-down-parsing-misleading-claims-by-trump-and-democrats/"
+        }
+      ],
+      "claimKey": "gas-50-year-low",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-07-14-inflation-stopped-2025",
+      "date": "2025-07-14",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "claim": "Inflation had ended.",
+      "verdict": "repeated_false",
+      "analysis": "June CPI was 2.7% higher than a year earlier; the aggregate price index also rose from January to June.",
+      "sources": [
+        {
+          "label": "July 14 Faith Office address transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-faith-office-luncheon-july-14-2025"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/07/are-prices-up-or-down-parsing-misleading-claims-by-trump-and-democrats/"
+        },
+        {
+          "label": "BLS June 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07152025.pdf#page=1"
+        }
+      ],
+      "claimKey": "inflation-stopped-2025",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-06-23",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/06/trump-exaggerates-tariff-revenue-2/"
+        },
+        {
+          "label": "BLS May 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_06112025.htm"
+        }
+      ]
+    },
+    {
+      "id": "2025-07-09-egg-prices-down",
+      "date": "2025-07-09",
+      "channel": "Press exchange",
+      "topic": "Economy",
+      "claim": "Egg prices had fallen after the early-2025 surge.",
+      "verdict": "true",
+      "analysis": "Federal price data show egg prices declined from the early-2025 peak. The separate contention that presidential policies caused the surge or decline is not established.",
+      "sources": [
+        {
+          "label": "July 9 diplomatic lunch transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-mulilateral-meeting-african-leaders-july-9-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/07/are-prices-up-or-down-parsing-misleading-claims-by-trump-and-democrats/"
+        },
+        {
+          "label": "BLS June 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07152025.pdf#page=1"
+        }
+      ],
+      "claimKey": "egg-prices-down",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-07-09-energy-prices-down",
+      "date": "2025-07-09",
+      "channel": "Press exchange",
+      "topic": "Economy",
+      "claim": "Energy costs had fallen substantially across the economy.",
+      "verdict": "misleading",
+      "analysis": "Overall energy CPI was down only modestly between January and June, while household energy and electricity prices increased.",
+      "sources": [
+        {
+          "label": "July 9 diplomatic lunch transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-mulilateral-meeting-african-leaders-july-9-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/07/are-prices-up-or-down-parsing-misleading-claims-by-trump-and-democrats/"
+        },
+        {
+          "label": "BLS June 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07152025.pdf#page=1"
+        }
+      ],
+      "claimKey": "energy-prices-down",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-07-09-grocery-prices-falling",
+      "date": "2025-07-09",
+      "channel": "Press exchange",
+      "topic": "Economy",
+      "claim": "Grocery prices had been brought down since the start of the administration.",
+      "verdict": "false",
+      "analysis": "The food-at-home index was higher in June than in January, and was above its year-earlier level. Decreases in particular products do not establish an overall fall.",
+      "sources": [
+        {
+          "label": "July 9 diplomatic lunch transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-mulilateral-meeting-african-leaders-july-9-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/07/are-prices-up-or-down-parsing-misleading-claims-by-trump-and-democrats/"
+        },
+        {
+          "label": "BLS June 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07152025.pdf#page=1"
+        }
+      ],
+      "claimKey": "grocery-prices-falling",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-06-18-record-inflation",
+      "date": "2025-06-18",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "claim": "Biden presided over four years of the highest inflation in U.S. history.",
+      "verdict": "repeated_false",
+      "analysis": "Annual inflation peaked at 9.1% in 2022, well below prior peaks. It was substantially lower by January 2025.",
+      "sources": [
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/06/trump-exaggerates-tariff-revenue-2/"
+        },
+        {
+          "label": "BLS historical inflation comparison",
+          "url": "https://www.bls.gov/opub/btn/volume-11/exploring-price-increases-in-2021-and-previous-periods-of-inflation.htm"
+        }
+      ],
+      "claimKey": "record-inflation",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-01-20",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/01/factchecking-trumps-inaugural-address/"
+        },
+        {
+          "label": "BLS historical inflation comparison",
+          "url": "https://www.bls.gov/opub/btn/volume-11/exploring-price-increases-in-2021-and-previous-periods-of-inflation.htm"
+        }
+      ]
+    },
+    {
+      "id": "2025-06-12-tariff-no-inflation",
+      "date": "2025-06-12",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "claim": "Tariff revenues had come with no inflation.",
+      "verdict": "false",
+      "analysis": "The national CPI was 2.4% higher year over year in May. Inflation had slowed but had not reached zero; the immediate tariff contribution was uncertain.",
+      "sources": [
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/06/trump-exaggerates-tariff-revenue-2/"
+        },
+        {
+          "label": "BLS May 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_06112025.htm"
+        }
+      ],
+      "claimKey": "tariff-no-inflation",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-06-11-tariff-revenue-88b",
+      "date": "2025-06-11",
+      "channel": "Press exchange",
+      "topic": "Trade",
+      "claim": "Tariffs generated $88 billion in just two months.",
+      "verdict": "false",
+      "analysis": "Treasury figures place April and May customs-duty receipts at about $37.8 billion altogether; an amount approaching $88 billion included much earlier months.",
+      "sources": [
+        {
+          "label": "June 11 Kennedy Center press exchange",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-gaggle-kennedy-center-june-11-2025"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/06/trump-exaggerates-tariff-revenue-2/"
+        },
+        {
+          "label": "Treasury June monthly statement",
+          "url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202506.pdf#page=9"
+        }
+      ],
+      "claimKey": "tariff-revenue-88b",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-05-08-investment-10t",
+      "date": "2025-05-08",
+      "channel": "Trade announcement",
+      "topic": "Economy",
+      "claim": "US investments had reached about $10 trillion.",
+      "verdict": "unverified",
+      "analysis": "No documented investment-by-investment accounting supported the total. The White House's May 19 compilation was about $6 trillion in pledges and announcements, some predating Trump.",
+      "sources": [
+        {
+          "label": "May 8 trade announcement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-trade-agreement-keir-starmer-united-kingdom-may-8-2025"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-growing-exaggeration-of-u-s-investments/"
+        }
+      ],
+      "claimKey": "investment-10t",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-29-biden-no-investment",
+      "date": "2025-04-29",
+      "channel": "Television interview",
+      "topic": "Economy",
+      "claim": "Private business was not meaningfully investing in the U.S. under Biden.",
+      "verdict": "false",
+      "analysis": "Large investment announcements during the prior administration included Apple's $430 billion plan in 2021; federal and private investment records contradict the blanket characterization.",
+      "sources": [
+        {
+          "label": "ABC News April 29 full interview transcript",
+          "url": "https://abcnews.com/US/full-transcript-trumps-exclusive-100-days-broadcast-interview/story?id=121291672"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-100th-day-spin/"
+        },
+        {
+          "label": "Apple April 2021 investment announcement",
+          "url": "https://www.apple.com/newsroom/2021/04/apple-commits-430-billion-in-us-investments-over-five-years/"
+        }
+      ],
+      "claimKey": "biden-no-investment",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-29-deportation-due-process",
+      "date": "2025-04-29",
+      "channel": "Campaign rally",
+      "topic": "Immigration",
+      "claim": "Democratic critics argued that unauthorized immigrants could not be deported at all.",
+      "verdict": "misleading",
+      "analysis": "The cited criticism principally concerned the legal process required before removal; it did not amount to a prohibition on lawful deportations.",
+      "sources": [
+        {
+          "label": "April 29 Michigan rally transcript",
+          "url": "https://www.rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-warren-michigan-april-29-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-100th-day-spin/"
+        }
+      ],
+      "claimKey": "deportation-due-process",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-29-food-dyes-ban",
+      "date": "2025-04-29",
+      "channel": "Campaign rally",
+      "topic": "Health",
+      "claim": "HHS announced a ban on eight synthetic food dyes.",
+      "verdict": "misleading",
+      "analysis": "FDA outlined a proposed phaseout, including plans to revoke two authorizations and to seek voluntary cooperation for six others; a broad binding ban had not been imposed.",
+      "sources": [
+        {
+          "label": "April 29 Michigan rally transcript",
+          "url": "https://www.rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-warren-michigan-april-29-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-100th-day-spin/"
+        },
+        {
+          "label": "FDA April 22 announcement",
+          "url": "https://www.fda.gov/news-events/press-announcements/hhs-fda-phase-out-petroleum-based-synthetic-dyes-nations-food-supply"
+        }
+      ],
+      "claimKey": "food-dyes-ban",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-29-garcia-photo-lettering",
+      "date": "2025-04-29",
+      "channel": "Television interview",
+      "topic": "Crime",
+      "claim": "A photograph showed actual MS-13 letter-and-number tattoos across a deported man's knuckles.",
+      "verdict": "false",
+      "analysis": "The lettering was digitally added above the visible tattoos as an interpretation of the images. The photograph did not demonstrate that those literal characters were inked on his hand.",
+      "sources": [
+        {
+          "label": "ABC News April 29 full interview transcript",
+          "url": "https://abcnews.com/US/full-transcript-trumps-exclusive-100-days-broadcast-interview/story?id=121291672"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-100th-day-spin/"
+        }
+      ],
+      "claimKey": "garcia-photo-lettering",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-29-immigration-murderers",
+      "date": "2025-04-29",
+      "channel": "Television interview",
+      "topic": "Immigration",
+      "claim": "The Biden administration allowed 11,888 convicted murderers into the country.",
+      "verdict": "false",
+      "analysis": "The available ICE figures included noncitizens convicted over many years, most of whom entered well before the Biden presidency. The figure did not measure admissions under one president.",
+      "sources": [
+        {
+          "label": "ABC News April 29 full interview transcript",
+          "url": "https://abcnews.com/US/full-transcript-trumps-exclusive-100-days-broadcast-interview/story?id=121291672"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-100th-day-spin/"
+        }
+      ],
+      "claimKey": "immigration-murderers",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-29-investment-8t",
+      "date": "2025-04-29",
+      "channel": "Television interview",
+      "topic": "Economy",
+      "claim": "Seven to eight trillion dollars was being invested in the U.S. in two months.",
+      "verdict": "unverified",
+      "analysis": "White House reporting at the time described more than $5 trillion in announcements, not completed spending. No substantiating accounting supported the larger figure.",
+      "sources": [
+        {
+          "label": "ABC News April 29 full interview transcript",
+          "url": "https://abcnews.com/US/full-transcript-trumps-exclusive-100-days-broadcast-interview/story?id=121291672"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-100th-day-spin/"
+        }
+      ],
+      "claimKey": "investment-8t",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-29-military-recruitment-turnaround",
+      "date": "2025-04-29",
+      "channel": "Campaign rally",
+      "topic": "Defense",
+      "claim": "The administration was responsible for a sudden military recruiting turnaround after years of failed targets.",
+      "verdict": "misleading",
+      "analysis": "Military recruiting improved before the November 2024 election. Most branches met their fiscal 2024 targets, so the recovery did not begin with this presidency.",
+      "sources": [
+        {
+          "label": "April 29 Michigan rally transcript",
+          "url": "https://www.rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-warren-michigan-april-29-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-100th-day-spin/"
+        }
+      ],
+      "claimKey": "military-recruitment-turnaround",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-29-native-born-jobs-gains",
+      "date": "2025-04-29",
+      "channel": "Campaign rally",
+      "topic": "Economy",
+      "claim": "Native-born employment gains had exceeded those of foreign-born residents from January to March.",
+      "verdict": "true",
+      "analysis": "BLS household data showed a larger January-to-March increase for native-born workers. The foreign-born category also includes naturalized U.S. citizens.",
+      "sources": [
+        {
+          "label": "April 29 Michigan rally transcript",
+          "url": "https://www.rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-warren-michigan-april-29-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-100th-day-spin/"
+        }
+      ],
+      "claimKey": "native-born-jobs-gains",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-29-native-born-jobs-unprecedented",
+      "date": "2025-04-29",
+      "channel": "Campaign rally",
+      "topic": "Economy",
+      "claim": "This was the first such employment shift in many years.",
+      "verdict": "false",
+      "analysis": "The same comparison occurred during several two-month intervals in 2024. A January-to-March comparison also occurred in 2022.",
+      "sources": [
+        {
+          "label": "April 29 Michigan rally transcript",
+          "url": "https://www.rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-warren-michigan-april-29-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-100th-day-spin/"
+        }
+      ],
+      "claimKey": "native-born-jobs-unprecedented",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-29-tourism-up",
+      "date": "2025-04-29",
+      "channel": "Television interview",
+      "topic": "Economy",
+      "claim": "International tourism into the U.S. was already rising strongly.",
+      "verdict": "false",
+      "analysis": "Commerce Department data showed March 2025 overseas arrivals below March 2024 levels. A forecast of improvement later is distinct from this contemporaneous assertion.",
+      "sources": [
+        {
+          "label": "ABC News April 29 full interview transcript",
+          "url": "https://abcnews.com/US/full-transcript-trumps-exclusive-100-days-broadcast-interview/story?id=121291672"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-100th-day-spin/"
+        },
+        {
+          "label": "Commerce Department March 2025 visitor data",
+          "url": "https://www.trade.gov/feature-article/march-2025-total-international-travel-volume"
+        }
+      ],
+      "claimKey": "tourism-up",
+      "reviewedOn": "2026-12-26"
+    },
+    {
       "id": "2025-03-04-21m-immigrants",
       "date": "2025-03-04",
       "channel": "Congressional address",
@@ -2430,6 +3436,291 @@
       "reviewedOn": "2026-12-26"
     },
     {
+      "id": "2025-02-19-ukraine-aid-missing",
+      "date": "2025-02-19",
+      "channel": "Truth Social",
+      "topic": "Foreign policy",
+      "claim": "Ukraine's president admitted that half of the U.S. assistance was missing.",
+      "verdict": "misleading",
+      "analysis": "Zelenskyy distinguished aid Ukraine actually received from overall U.S. appropriations; some appropriations paid for activities outside Ukraine. That distinction does not show missing funds.",
+      "sources": [
+        {
+          "label": "Archived February 19 public statement",
+          "url": "https://archive.is/pt9Oi"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/02/trumps-false-and-misleading-ukraine-claims/"
+        }
+      ],
+      "claimKey": "ukraine-aid-missing",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-02-19-ukraine-no-elections",
+      "date": "2025-02-19",
+      "channel": "Truth Social",
+      "topic": "Foreign policy",
+      "claim": "Zelenskyy simply refused to hold elections.",
+      "verdict": "misleading",
+      "analysis": "He was elected in 2019; Ukrainian law precludes national elections during martial law, which preceded the scheduled 2024 vote.",
+      "sources": [
+        {
+          "label": "Archived February 19 public statement",
+          "url": "https://archive.is/pt9Oi"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/02/trumps-false-and-misleading-ukraine-claims/"
+        }
+      ],
+      "claimKey": "ukraine-no-elections",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-02-18-ukraine-350b",
+      "date": "2025-02-18",
+      "channel": "Press exchange",
+      "topic": "Foreign policy",
+      "claim": "The United States had provided approximately $350 billion in assistance to Ukraine.",
+      "verdict": "false",
+      "analysis": "Congressional appropriations for the broader Ukraine response were roughly $174 billion at the time; even that broader total is substantially less than the asserted figure.",
+      "sources": [
+        {
+          "label": "February 18 press exchange transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-orders-mar-a-lago-february-18-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/02/trumps-false-and-misleading-ukraine-claims/"
+        }
+      ],
+      "claimKey": "ukraine-350b",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-02-18-ukraine-europe-aid",
+      "date": "2025-02-18",
+      "channel": "Press exchange",
+      "topic": "Foreign policy",
+      "claim": "U.S. assistance exceeded Europe’s by $200 billion.",
+      "verdict": "false",
+      "analysis": "Kiel's like-for-like bilateral aid totals showed Europe providing more combined assistance than the United States by the end of 2024.",
+      "sources": [
+        {
+          "label": "February 18 press exchange transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-orders-mar-a-lago-february-18-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/02/trumps-false-and-misleading-ukraine-claims/"
+        },
+        {
+          "label": "Kiel Ukraine Support Tracker",
+          "url": "https://www.kielinstitut.de/research/topics/war-against-ukraine/ukraine-support-tracker/"
+        }
+      ],
+      "claimKey": "ukraine-europe-aid",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-02-18-ukraine-started-war",
+      "date": "2025-02-18",
+      "channel": "Press exchange",
+      "topic": "Foreign policy",
+      "claim": "Ukraine started the war with Russia.",
+      "verdict": "false",
+      "analysis": "Russia initiated the full-scale invasion of Ukraine in February 2022. Ukrainian decisions about negotiations do not change which country invaded.",
+      "sources": [
+        {
+          "label": "February 18 press exchange transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-orders-mar-a-lago-february-18-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/02/trumps-false-and-misleading-ukraine-claims/"
+        }
+      ],
+      "claimKey": "ukraine-started-war",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-01-21-investment-3t",
+      "date": "2025-01-21",
+      "channel": "Press conference",
+      "topic": "Economy",
+      "claim": "Nearly $3 trillion of new investments had been secured on the first full business day.",
+      "verdict": "unverified",
+      "analysis": "No detailed accounting substantiated that amount. The White House's own subsequent release described a smaller total, and announcements are not the same as investments already made.",
+      "sources": [
+        {
+          "label": "January 21 investment announcement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-infrastructure-investment-ai-january-21-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-growing-exaggeration-of-u-s-investments/"
+        }
+      ],
+      "claimKey": "investment-3t",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-01-20-ev-mandate",
+      "date": "2025-01-20",
+      "channel": "Inaugural address",
+      "topic": "Energy",
+      "claim": "Federal rules required Americans to purchase electric vehicles.",
+      "verdict": "false",
+      "analysis": "The regulations set fleet emissions and efficiency requirements for manufacturers; they did not compel individual buyers to select an electric car.",
+      "sources": [
+        {
+          "label": "Official inaugural address",
+          "url": "https://www.whitehouse.gov/remarks/2025/01/the-inaugural-address/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/01/factchecking-trumps-inaugural-address/"
+        }
+      ],
+      "claimKey": "ev-mandate",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-01-20-fema-basic-services",
+      "date": "2025-01-20",
+      "channel": "Inaugural address",
+      "topic": "Disaster response",
+      "claim": "Federal emergency responders were no longer providing basic services after Hurricane Helene.",
+      "verdict": "misleading",
+      "analysis": "FEMA delivered supplies and approved hundreds of millions in aid following the hurricane. That does not mean recovery was complete or that no shortcomings existed.",
+      "sources": [
+        {
+          "label": "Official inaugural address",
+          "url": "https://www.whitehouse.gov/remarks/2025/01/the-inaugural-address/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/01/factchecking-trumps-inaugural-address/"
+        },
+        {
+          "label": "FEMA October 12 assistance announcement",
+          "url": "https://www.fema.gov/press-release/20241012/biden-harris-administration-approves-441-million-helene-survivors-and-349"
+        }
+      ],
+      "claimKey": "fema-basic-services",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-01-20-immigration-prisons",
+      "date": "2025-01-20",
+      "channel": "Inaugural address",
+      "topic": "Immigration",
+      "claim": "Large numbers of migrants had been sent to the U.S. from foreign prisons and psychiatric institutions.",
+      "verdict": "unverified",
+      "analysis": "Immigration specialists found no substantiation for a coordinated practice of emptying those institutions into the United States. Individual criminal convictions do not establish the larger assertion.",
+      "sources": [
+        {
+          "label": "Official inaugural address",
+          "url": "https://www.whitehouse.gov/remarks/2025/01/the-inaugural-address/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/01/factchecking-trumps-inaugural-address/"
+        }
+      ],
+      "claimKey": "immigration-prisons",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-01-20-inflation-causes",
+      "date": "2025-01-20",
+      "channel": "Inaugural address",
+      "topic": "Economy",
+      "claim": "Government overspending and rising energy prices explain the recent inflation crisis.",
+      "verdict": "misleading",
+      "analysis": "Fiscal stimulus and energy disruptions contributed, but pandemic-related shortages, changes in consumer demand and other supply and labor-market factors were also influential.",
+      "sources": [
+        {
+          "label": "Official inaugural address",
+          "url": "https://www.whitehouse.gov/remarks/2025/01/the-inaugural-address/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/01/factchecking-trumps-inaugural-address/"
+        }
+      ],
+      "claimKey": "inflation-causes",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-01-20-oil-reserves",
+      "date": "2025-01-20",
+      "channel": "Inaugural address",
+      "topic": "Energy",
+      "claim": "The United States possessed the world's largest oil and natural gas reserves.",
+      "verdict": "false",
+      "analysis": "Multiple nations ranked above the United States in estimated oil and gas reserves. High U.S. production is a different measure from reserves.",
+      "sources": [
+        {
+          "label": "Official inaugural address",
+          "url": "https://www.whitehouse.gov/remarks/2025/01/the-inaugural-address/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/01/factchecking-trumps-inaugural-address/"
+        },
+        {
+          "label": "Brookings energy-policy analysis",
+          "url": "https://www.brookings.edu/articles/trump-has-big-plans-for-climate-and-energy-policy-but-can-he-implement-them/"
+        }
+      ],
+      "claimKey": "oil-reserves",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-01-20-panama-canal-control",
+      "date": "2025-01-20",
+      "channel": "Inaugural address",
+      "topic": "Foreign policy",
+      "claim": "China was operating the Panama Canal.",
+      "verdict": "false",
+      "analysis": "The canal is operated by the Panama Canal Authority, not by China. Commercial port management near the canal does not confer control of the waterway.",
+      "sources": [
+        {
+          "label": "Official inaugural address",
+          "url": "https://www.whitehouse.gov/remarks/2025/01/the-inaugural-address/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/01/factchecking-trumps-inaugural-address/"
+        }
+      ],
+      "claimKey": "panama-canal-control",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-01-20-panama-canal-deaths",
+      "date": "2025-01-20",
+      "channel": "Inaugural address",
+      "topic": "Foreign policy",
+      "claim": "The United States lost 38,000 lives during construction of the Panama Canal.",
+      "verdict": "false",
+      "analysis": "The total for the U.S.-led construction period was much lower, and most workers who died were not American citizens. The estimate conflates different eras and nationalities.",
+      "sources": [
+        {
+          "label": "Official inaugural address",
+          "url": "https://www.whitehouse.gov/remarks/2025/01/the-inaugural-address/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/01/factchecking-trumps-inaugural-address/"
+        }
+      ],
+      "claimKey": "panama-canal-deaths",
+      "reviewedOn": "2026-12-26"
+    },
+    {
       "id": "2025-01-20-record-inflation",
       "date": "2025-01-20",
       "channel": "Inaugural address",
@@ -2448,6 +3739,52 @@
         }
       ],
       "claimKey": "record-inflation",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-01-20-tariff-payers",
+      "date": "2025-01-20",
+      "channel": "Inaugural address",
+      "topic": "Trade",
+      "claim": "Foreign countries would pay U.S. tariffs to enrich American citizens.",
+      "verdict": "false",
+      "analysis": "Customs duties are remitted by U.S. importers; their economic cost can be distributed among importers, consumers and foreign suppliers. They are not a direct tax collected from foreign governments.",
+      "sources": [
+        {
+          "label": "Official inaugural address",
+          "url": "https://www.whitehouse.gov/remarks/2025/01/the-inaugural-address/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/01/factchecking-trumps-inaugural-address/"
+        },
+        {
+          "label": "CBP customs duties",
+          "url": "https://www.cbp.gov/travel/international-visitors/know-before-you-visit/customs-duty-information"
+        }
+      ],
+      "claimKey": "tariff-payers",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-01-07-panama-canal-control",
+      "date": "2025-01-07",
+      "channel": "Press conference (president-elect)",
+      "topic": "Foreign policy",
+      "claim": "China was operating the Panama Canal.",
+      "verdict": "false",
+      "analysis": "Panama's own canal authority administers the waterway. A Hong Kong-based operator managed nearby ports, which is distinct from operating or possessing the canal.",
+      "sources": [
+        {
+          "label": "Roll Call January 7 press conference",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-mar-a-lago-january-7-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/01/factchecking-trumps-inaugural-address/"
+        }
+      ],
+      "claimKey": "panama-canal-control",
       "reviewedOn": "2026-12-26"
     },
     {
@@ -3517,6 +4854,118 @@
       ]
     },
     {
+      "id": "2025-11-02-2025-backfill-20",
+      "date": "2025-11-02",
+      "channel": "Television interview (broadcast date)",
+      "topic": "Economy / Foreign policy / Immigration",
+      "summary": "Television interview (broadcast date): Economy, Foreign policy, Immigration.",
+      "status": "6 additional source-linked factual claim occurrences catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "CBS News full interview transcript, aired November 2",
+          "url": "https://www.cbsnews.com/news/read-full-transcript-norah-odonnell-60-minutes-interview-with-president-trump/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/11/factchecking-trumps-60-minutes-interview-2/"
+        }
+      ]
+    },
+    {
+      "id": "2025-10-21-2025-backfill-19",
+      "date": "2025-10-21",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "summary": "Public remarks: Economy.",
+      "status": "1 additional source-linked factual claim occurrence catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "October 21 remarks transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-diwali-celebration-white-house-october-21-2025"
+        },
+        {
+          "label": "CNN analysis with dated statements and CPI evidence",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/10/24/fact-check-grocery-prices-are-up-not-way-down-as-trump-claimed/"
+        }
+      ]
+    },
+    {
+      "id": "2025-10-16-2025-backfill-18",
+      "date": "2025-10-16",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "summary": "Public remarks: Economy.",
+      "status": "1 additional source-linked factual claim occurrence catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "CNN analysis with dated statements and CPI evidence",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/10/24/fact-check-grocery-prices-are-up-not-way-down-as-trump-claimed/"
+        },
+        {
+          "label": "BLS September 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10242025.htm"
+        }
+      ]
+    },
+    {
+      "id": "2025-10-14-2025-backfill-17",
+      "date": "2025-10-14",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "summary": "Public remarks: Economy.",
+      "status": "1 additional source-linked factual claim occurrence catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "CNN analysis with dated statements and CPI evidence",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/10/24/fact-check-grocery-prices-are-up-not-way-down-as-trump-claimed/"
+        },
+        {
+          "label": "BLS September 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10242025.htm"
+        }
+      ]
+    },
+    {
+      "id": "2025-10-10-2025-backfill-16",
+      "date": "2025-10-10",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "summary": "Public remarks: Economy.",
+      "status": "1 additional source-linked factual claim occurrence catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "CNN analysis with dated statements and CPI evidence",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/10/24/fact-check-grocery-prices-are-up-not-way-down-as-trump-claimed/"
+        },
+        {
+          "label": "BLS September 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10242025.htm"
+        }
+      ]
+    },
+    {
+      "id": "2025-09-23-2025-backfill-15",
+      "date": "2025-09-23",
+      "channel": "U.N. General Assembly",
+      "topic": "Energy / Climate / Economy",
+      "summary": "U.N. General Assembly: Energy, Climate, Economy.",
+      "status": "7 additional source-linked factual claim occurrences catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "Official U.N. address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500944/html/DCPD-202500944.htm"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/09/trump-misleads-on-climate-change-and-renewables-at-u-n/"
+        },
+        {
+          "label": "CNN analysis with dated statements and CPI evidence",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/10/24/fact-check-grocery-prices-are-up-not-way-down-as-trump-claimed/"
+        }
+      ]
+    },
+    {
       "id": "2025-09-08-epstein-tariffs-statement-1",
       "date": "2025-09-09",
       "channel": "Diplomatic proposal (reported)",
@@ -3527,6 +4976,24 @@
         {
           "label": "Reuters: reported EU discussions",
           "url": "https://www.reuters.com/world/china/trump-urges-eu-impose-100-tariffs-china-india-pressure-putin-sources-say-2025-09-09/"
+        }
+      ]
+    },
+    {
+      "id": "2025-08-18-2025-backfill-14",
+      "date": "2025-08-18",
+      "channel": "Truth Social",
+      "topic": "Elections",
+      "summary": "Truth Social: Elections.",
+      "status": "4 additional source-linked factual claim occurrences catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "Archived August 18 social post",
+          "url": "https://www.trumpstruth.org/statuses/32604"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/08/factchecking-trumps-claims-about-mail-in-ballots-voting-machines-and-states-role/"
         }
       ]
     },
@@ -3559,6 +5026,24 @@
       ]
     },
     {
+      "id": "2025-07-14-2025-backfill-13",
+      "date": "2025-07-14",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "summary": "Public remarks: Economy.",
+      "status": "2 additional source-linked factual claim occurrences catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "July 14 Faith Office address transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-faith-office-luncheon-july-14-2025"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/07/are-prices-up-or-down-parsing-misleading-claims-by-trump-and-democrats/"
+        }
+      ]
+    },
+    {
       "id": "2025-07-07-epstein-tariffs-russia-statement-2",
       "date": "2025-07-10",
       "channel": "Tariff letter",
@@ -3587,6 +5072,132 @@
       ]
     },
     {
+      "id": "2025-07-09-2025-backfill-12",
+      "date": "2025-07-09",
+      "channel": "Press exchange",
+      "topic": "Economy",
+      "summary": "Press exchange: Economy.",
+      "status": "3 additional source-linked factual claim occurrences catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "July 9 diplomatic lunch transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-mulilateral-meeting-african-leaders-july-9-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/07/are-prices-up-or-down-parsing-misleading-claims-by-trump-and-democrats/"
+        }
+      ]
+    },
+    {
+      "id": "2025-06-18-2025-backfill-11",
+      "date": "2025-06-18",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "summary": "Public remarks: Economy.",
+      "status": "1 additional source-linked factual claim occurrence catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/06/trump-exaggerates-tariff-revenue-2/"
+        },
+        {
+          "label": "BLS historical inflation comparison",
+          "url": "https://www.bls.gov/opub/btn/volume-11/exploring-price-increases-in-2021-and-previous-periods-of-inflation.htm"
+        }
+      ]
+    },
+    {
+      "id": "2025-06-12-2025-backfill-10",
+      "date": "2025-06-12",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "summary": "Public remarks: Economy.",
+      "status": "1 additional source-linked factual claim occurrence catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/06/trump-exaggerates-tariff-revenue-2/"
+        },
+        {
+          "label": "BLS May 2025 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_06112025.htm"
+        }
+      ]
+    },
+    {
+      "id": "2025-06-11-2025-backfill-9",
+      "date": "2025-06-11",
+      "channel": "Press exchange",
+      "topic": "Trade",
+      "summary": "Press exchange: Trade.",
+      "status": "1 additional source-linked factual claim occurrence catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "June 11 Kennedy Center press exchange",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-gaggle-kennedy-center-june-11-2025"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/06/trump-exaggerates-tariff-revenue-2/"
+        }
+      ]
+    },
+    {
+      "id": "2025-05-08-2025-backfill-8",
+      "date": "2025-05-08",
+      "channel": "Trade announcement",
+      "topic": "Economy",
+      "summary": "Trade announcement: Economy.",
+      "status": "1 additional source-linked factual claim occurrence catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "May 8 trade announcement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-trade-agreement-keir-starmer-united-kingdom-may-8-2025"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-growing-exaggeration-of-u-s-investments/"
+        }
+      ]
+    },
+    {
+      "id": "2025-04-29-2025-backfill-6",
+      "date": "2025-04-29",
+      "channel": "Campaign rally",
+      "topic": "Economy / Defense / Health / Immigration",
+      "summary": "Campaign rally: Economy, Defense, Health, Immigration.",
+      "status": "5 additional source-linked factual claim occurrences catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "April 29 Michigan rally transcript",
+          "url": "https://www.rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-warren-michigan-april-29-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-100th-day-spin/"
+        }
+      ]
+    },
+    {
+      "id": "2025-04-29-2025-backfill-7",
+      "date": "2025-04-29",
+      "channel": "Television interview",
+      "topic": "Crime / Economy / Immigration",
+      "summary": "Television interview: Crime, Economy, Immigration.",
+      "status": "5 additional source-linked factual claim occurrences catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "ABC News April 29 full interview transcript",
+          "url": "https://abcnews.com/US/full-transcript-trumps-exclusive-100-days-broadcast-interview/story?id=121291672"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-100th-day-spin/"
+        }
+      ]
+    },
+    {
       "id": "2025-03-04-captured-event-15",
       "date": "2025-03-04",
       "channel": "Congressional address",
@@ -3601,6 +5212,96 @@
         {
           "label": "Independent evidence review (FactCheck.org)",
           "url": "https://www.factcheck.org/2025/03/factchecking-trumps-address-to-congress-2/"
+        }
+      ]
+    },
+    {
+      "id": "2025-02-19-2025-backfill-5",
+      "date": "2025-02-19",
+      "channel": "Truth Social",
+      "topic": "Foreign policy",
+      "summary": "Truth Social: Foreign policy.",
+      "status": "2 additional source-linked factual claim occurrences catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "Archived February 19 public statement",
+          "url": "https://archive.is/pt9Oi"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/02/trumps-false-and-misleading-ukraine-claims/"
+        }
+      ]
+    },
+    {
+      "id": "2025-02-18-2025-backfill-4",
+      "date": "2025-02-18",
+      "channel": "Press exchange",
+      "topic": "Foreign policy",
+      "summary": "Press exchange: Foreign policy.",
+      "status": "3 additional source-linked factual claim occurrences catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "February 18 press exchange transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-orders-mar-a-lago-february-18-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/02/trumps-false-and-misleading-ukraine-claims/"
+        }
+      ]
+    },
+    {
+      "id": "2025-01-21-2025-backfill-3",
+      "date": "2025-01-21",
+      "channel": "Press conference",
+      "topic": "Economy",
+      "summary": "Press conference: Economy.",
+      "status": "1 additional source-linked factual claim occurrence catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "January 21 investment announcement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-infrastructure-investment-ai-january-21-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/05/trumps-growing-exaggeration-of-u-s-investments/"
+        }
+      ]
+    },
+    {
+      "id": "2025-01-20-2025-backfill-2",
+      "date": "2025-01-20",
+      "channel": "Inaugural address",
+      "topic": "Trade / Foreign policy / Disaster response / Energy / Economy / Immigration",
+      "summary": "Inaugural address: Trade, Foreign policy, Disaster response, Energy, Economy, Immigration.",
+      "status": "8 additional source-linked factual claim occurrences catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "Official inaugural address",
+          "url": "https://www.whitehouse.gov/remarks/2025/01/the-inaugural-address/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/01/factchecking-trumps-inaugural-address/"
+        }
+      ]
+    },
+    {
+      "id": "2025-01-07-2025-backfill-1",
+      "date": "2025-01-07",
+      "channel": "Press conference (president-elect)",
+      "topic": "Foreign policy",
+      "summary": "Press conference (president-elect): Foreign policy.",
+      "status": "1 additional source-linked factual claim occurrence catalogued. This is a selected review, not a complete transcript.",
+      "sources": [
+        {
+          "label": "Roll Call January 7 press conference",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-mar-a-lago-january-7-2025/"
+        },
+        {
+          "label": "Independent source review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/01/factchecking-trumps-inaugural-address/"
         }
       ]
     },

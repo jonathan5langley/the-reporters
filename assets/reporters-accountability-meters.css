@@ -128,3 +128,11 @@
 .rt-data .rt-pager{justify-content:space-between}
 }
 @media(max-width:330px){.rt-data .rt-lie-viz{grid-template-columns:minmax(0,1fr);justify-items:center}.rt-data .rt-lie-viz .rt-ring{width:115px}.rt-data .rt-lie-viz .rt-legend{width:100%}.rt-data .rt-statset{grid-template-columns:minmax(0,1fr)}}
+
+/* Explicit, independently selected evidence windows. */
+.rt-data .rt-meter-period{margin:12px 0 8px;background:#f7f8fa;border:1px solid var(--rt-line);border-radius:5px;padding:10px;min-width:0}
+.rt-data .rt-meter-period label{font:700 12px/1.35 Arial,sans-serif;color:var(--rt-muted);display:flex;flex-direction:column;gap:5px;min-width:0}
+.rt-data .rt-meter-period select{width:100%;min-width:0;max-width:100%}
+.rt-data .rt-date-range{font:700 13px/1.45 Arial,sans-serif;color:var(--rt-red);overflow-wrap:anywhere;margin:7px 0 0}
+.rt-data.rt-compact .rt-date-range{font-size:11px;line-height:1.4;margin:4px 0 3px}
+@media(max-width:700px){.rt-data .rt-meter-period{padding:9px}.rt-data .rt-date-range{font-size:12px}}
