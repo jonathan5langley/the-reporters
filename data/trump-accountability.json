@@ -3,14 +3,263 @@
   "publisher": "The Reporters",
   "research": "The Reporters Data Center",
   "updatedOn": "2026-12-26",
-  "coverage": "Initial selected evidence from 2017–2026; not a census of statements or representative accuracy sample. Hourly research checks do not guarantee complete or live transcription.",
+  "coverage": "Selected source-linked evidence from 2017–2026, including historical backfill and recent public statements. This is not a census of Trump’s statements or a representative estimate of accuracy. Reporters research counts reviewed occurrences, not unique claims. Timing overlaps include comparison cases, including preplanned events and announcements before scrutiny; timing alone does not show motive or media diversion. Hourly checks do not guarantee complete or live transcription.",
   "monitoring": {
     "lastChecked": "2026-12-26",
     "scope": "Public statements, interviews, speeches, press exchanges, social posts, policy announcements and contemporaneous coverage. Collection is subject to source access; no continuous audio monitoring is claimed.",
-    "lastCheckedAt": "2026-12-26T20:24:29.271Z",
-    "lastRunStatus": "Initial source research complete; selected evidence only"
+    "lastCheckedAt": "2026-12-26T20:57:58.856Z",
+    "lastRunStatus": "Expanded source-linked historical and contemporary research archive"
   },
   "claims": [
+    {
+      "id": "2026-12-25-crime-best-ever",
+      "date": "2026-12-25",
+      "channel": "Truth Social",
+      "topic": "Crime",
+      "claim": "Current U.S. crime statistics were better than at any earlier time.",
+      "verdict": "unverified",
+      "analysis": "Crime rates vary by offense and place. The latest complete FBI annual data show major declines but cannot establish an all-time record across every offense for 2026.",
+      "sources": [
+        {
+          "label": "UPI: reporting on December 25 social post",
+          "url": "https://www.upi.com/amp/Top_News/US/2026/12/25/trump-christmas-message/2471798228003/"
+        },
+        {
+          "label": "FBI 2025 national crime statistics",
+          "url": "https://www.fbi.gov/news/press-releases/fbi-releases-2025-reported-crimes-in-the-nation-statistics"
+        }
+      ],
+      "claimKey": "crime-best-ever",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-12-25-murder-lowest-1900",
+      "date": "2026-12-25",
+      "channel": "Truth Social",
+      "topic": "Crime",
+      "claim": "The U.S. murder rate was at its lowest level since 1900.",
+      "verdict": "misleading",
+      "analysis": "The FBI's reported 2025 rate tied historic lows in its national series beginning in 1936; that series does not establish a comparison back to 1900. Complete 2026 national data were not yet published.",
+      "sources": [
+        {
+          "label": "UPI: reporting on December 25 social post",
+          "url": "https://www.upi.com/amp/Top_News/US/2026/12/25/trump-christmas-message/2471798228003/"
+        },
+        {
+          "label": "FBI 2025 national crime statistics",
+          "url": "https://www.fbi.gov/news/press-releases/fbi-releases-2025-reported-crimes-in-the-nation-statistics"
+        }
+      ],
+      "claimKey": "murder-lowest-1900",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-12-15-crimea-geography",
+      "date": "2026-12-15",
+      "channel": "G20 press conference",
+      "topic": "Foreign policy",
+      "claim": "Crimea borders several oceans.",
+      "verdict": "false",
+      "analysis": "The peninsula lies between the Black Sea and the Sea of Azov, rather than multiple oceans.",
+      "sources": [
+        {
+          "label": "Roll Call: December 15 press conference transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-g20-summit-miami-december-15-2026/"
+        },
+        {
+          "label": "AP: independent evidence review",
+          "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043"
+        }
+      ],
+      "claimKey": "crimea-geography",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-12-15-crimea-obama",
+      "date": "2026-12-15",
+      "channel": "G20 press conference",
+      "topic": "Foreign policy",
+      "claim": "Obama instructed Ukraine to surrender Crimea.",
+      "verdict": "false",
+      "analysis": "Russia annexed Crimea in 2014 despite U.S. objections. The Obama administration rejected the referendum and imposed sanctions in response.",
+      "sources": [
+        {
+          "label": "Roll Call: December 15 press conference transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-g20-summit-miami-december-15-2026/"
+        },
+        {
+          "label": "AP: independent evidence review",
+          "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043"
+        },
+        {
+          "label": "Archived White House: March 17, 2014 sanctions",
+          "url": "https://obamawhitehouse.archives.gov/realitycheck/blog/2014/03/17/president-obama-announces-new-ukraine-related-sanctions"
+        }
+      ],
+      "claimKey": "crimea-obama",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-12-15-germany-wind",
+      "date": "2026-12-15",
+      "channel": "G20 press conference",
+      "topic": "Energy",
+      "claim": "Germany had abandoned its earlier wind-power policy.",
+      "verdict": "false",
+      "analysis": "Onshore wind generating capacity in Germany continued expanding in 2026; a November market report documented net additions during the first nine months.",
+      "sources": [
+        {
+          "label": "Roll Call: December 15 press conference transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-g20-summit-miami-december-15-2026/"
+        },
+        {
+          "label": "AP: independent evidence review",
+          "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043"
+        },
+        {
+          "label": "Energiekontor: Q3 2026 German market data",
+          "url": "https://www.energiekontor.de/fileadmin/user_upload/IR/berichte/finanzberichte/2026/2026-Q3_9M_Energiekontor_Quarterly_Statement.pdf#page=13"
+        }
+      ],
+      "claimKey": "germany-wind",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-12-15-ukraine-nato",
+      "date": "2026-12-15",
+      "channel": "G20 press conference",
+      "topic": "Foreign policy",
+      "claim": "Ukrainian NATO membership had long been ruled out.",
+      "verdict": "false",
+      "analysis": "NATO allies agreed in 2008 that Ukraine and Georgia would eventually become members, though there was no immediate accession timetable.",
+      "sources": [
+        {
+          "label": "Roll Call: December 15 press conference transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-g20-summit-miami-december-15-2026/"
+        },
+        {
+          "label": "AP: independent evidence review",
+          "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043"
+        },
+        {
+          "label": "NATO historical summit guide",
+          "url": "https://www.nato.int/nato_static_fl2014/assets/pdf/pdf_publications/20120412_lisbon-summit-guide-eng.pdf#page=157"
+        }
+      ],
+      "claimKey": "ukraine-nato",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-12-08-fed-rates-budget",
+      "date": "2026-12-08",
+      "channel": "Truth Social",
+      "topic": "Government spending",
+      "claim": "Interest-rate reductions alone would turn the budget deficit into a major surplus.",
+      "verdict": "false",
+      "analysis": "Treasury recorded a deficit near $2 trillion and net interest near $1.1 trillion in FY2026. Even hypothetical elimination of interest would leave a large deficit; existing long-term debt would not reprice immediately.",
+      "sources": [
+        {
+          "label": "Original December 8 post",
+          "url": "https://truthsocial.com/@realDonaldTrump/posts/117753510317091760"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/"
+        },
+        {
+          "label": "Treasury final September 2026 statement",
+          "url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf"
+        }
+      ],
+      "claimKey": "fed-rates-budget",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-12-08-gdp-revised-2026",
+      "date": "2026-12-08",
+      "channel": "Truth Social",
+      "topic": "Economy",
+      "claim": "The revised third-quarter GDP reading was 4.3%.",
+      "verdict": "true",
+      "analysis": "The figure matches the annualized growth rate in BEA's November revision and the December estimate.",
+      "sources": [
+        {
+          "label": "Original December 8 post",
+          "url": "https://truthsocial.com/@realDonaldTrump/posts/117753510317091760"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/"
+        },
+        {
+          "label": "BEA third estimate",
+          "url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+        }
+      ],
+      "claimKey": "gdp-revised-2026",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-12-08-inflation-stopped-2025",
+      "date": "2026-12-08",
+      "channel": "Truth Social",
+      "topic": "Economy",
+      "claim": "There was no inflation in December 2026.",
+      "verdict": "repeated_false",
+      "analysis": "October's published CPI still showed positive annual inflation; the December 10 release put November inflation at 3.7%. A one-month change is not the annual rate.",
+      "sources": [
+        {
+          "label": "Original December 8 post",
+          "url": "https://truthsocial.com/@realDonaldTrump/posts/117753510317091760"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/"
+        },
+        {
+          "label": "BLS October 2026 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm"
+        },
+        {
+          "label": "BLS November 2026 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.pdf"
+        }
+      ],
+      "claimKey": "inflation-stopped-2025",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-12-18",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-gdp-current-estimate",
+      "date": "2026-12-04",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "claim": "Economic growth was almost 4.4%.",
+      "verdict": "mostly_true",
+      "analysis": "The latest BEA quarterly annualized estimate was 4.3%. This is close to the stated figure, but is a quarterly annualized rate rather than a full-year rate.",
+      "sources": [
+        {
+          "label": "December 4 TSMC remarks",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-tsmc-groundbreaking-chip-expansion-arizona-december-4-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/"
+        },
+        {
+          "label": "BEA second estimate",
+          "url": "https://bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+        }
+      ],
+      "claimKey": "gdp-current-estimate",
+      "reviewedOn": "2026-12-26"
+    },
     {
       "id": "2026-11-26-gdp-fake",
       "date": "2026-11-26",
@@ -66,6 +315,1677 @@
       "reviewedOn": "2026-12-26"
     },
     {
+      "id": "2026-11-23-ipcc-science-withdrawal",
+      "date": "2026-11-23",
+      "channel": "Truth Social",
+      "topic": "Climate",
+      "claim": "The UN climate panel had withdrawn its earlier climate science as unreliable.",
+      "verdict": "false",
+      "analysis": "A separate scientific project updated illustrative future emission scenarios. The IPCC clarified that this work was not its own assessment; the update did not overturn the physical evidence of human-caused warming.",
+      "sources": [
+        {
+          "label": "Archived November 23 social statement",
+          "url": "https://www.trumpstruth.org/statuses/43718"
+        },
+        {
+          "label": "FactCheck.org: December evidence review",
+          "url": "https://www.factcheck.org/2026/12/trump-incorrectly-claims-extreme-climate-science-was-debunked/"
+        },
+        {
+          "label": "IPCC clarification",
+          "url": "https://www.ipcc.ch/2026/05/20/ipcc-news-comment-scenarios/"
+        }
+      ],
+      "claimKey": "ipcc-science-withdrawal",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-11-06-dc-no-homicides",
+      "date": "2026-11-06",
+      "channel": "Television interview",
+      "topic": "Crime",
+      "claim": "Washington, D.C. had gone a long time without a homicide.",
+      "verdict": "false",
+      "analysis": "Contemporaneous Metropolitan Police data reviewed on November 10 documented multiple recent homicides and lower but nonzero homicide totals in 2026.",
+      "sources": [
+        {
+          "label": "CBS 60 Minutes interview transcript (recorded Nov 6)",
+          "url": "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        }
+      ],
+      "claimKey": "dc-no-homicides",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-11-06-gas-lower-than-predecessors",
+      "date": "2026-11-06",
+      "channel": "Television interview",
+      "topic": "Economy",
+      "claim": "Current gasoline prices were below prices under Biden and Obama.",
+      "verdict": "false",
+      "analysis": "The national average near $4 in early November 2026 exceeded Biden's final annual average of $3.30 and Obama's final annual average of $2.14.",
+      "sources": [
+        {
+          "label": "CBS 60 Minutes interview transcript (recorded Nov 6)",
+          "url": "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        },
+        {
+          "label": "EIA weekly national retail gasoline prices",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=EMM_EPMR_PTE_NUS_DPG"
+        },
+        {
+          "label": "EIA annual national retail gasoline prices",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=A&n=PET&s=EMM_EPMR_PTE_NUS_DPG"
+        }
+      ],
+      "claimKey": "gas-lower-than-predecessors",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-11-06-iowa-gas",
+      "date": "2026-11-06",
+      "channel": "Television interview",
+      "topic": "Economy",
+      "claim": "Gas in Iowa was $1.85 before the Iran war.",
+      "verdict": "misleading",
+      "analysis": "AAA's lowest statewide average in the term was $2.32 on January 5; EIA Midwest data similarly remained above $2.50. A specific station could have charged $1.85, but that is not representative.",
+      "sources": [
+        {
+          "label": "CBS 60 Minutes interview transcript (recorded Nov 6)",
+          "url": "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        },
+        {
+          "label": "EIA Midwest retail gasoline series",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=EMM_EPMR_PTE_R20_DPG"
+        }
+      ],
+      "claimKey": "iowa-gas",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-11-06-obama-netflix",
+      "date": "2026-11-06",
+      "channel": "Television interview",
+      "topic": "Ethics",
+      "claim": "Obama obtained a Netflix deal during his presidency.",
+      "verdict": "false",
+      "analysis": "Netflix announced the Obamas' production partnership in May 2018, after Barack Obama left office in January 2017. The claimed sum was not publicly confirmed.",
+      "sources": [
+        {
+          "label": "CBS 60 Minutes interview transcript (recorded Nov 6)",
+          "url": "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        },
+        {
+          "label": "Netflix partnership announcement",
+          "url": "https://about.netflix.com/en/news/netflix-to-partner-with-barack-and-michelle-obama?ex_cid=SigDig"
+        }
+      ],
+      "claimKey": "obama-netflix",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-11-06-ohio-election-margin",
+      "date": "2026-11-06",
+      "channel": "Television interview",
+      "topic": "Elections",
+      "claim": "Ohio Republican Senate candidate Jon Husted lost by around one point or less.",
+      "verdict": "false",
+      "analysis": "AP reported Brown ahead by 4.8 percentage points with 98% counted on November 10. That is not a one-point margin.",
+      "sources": [
+        {
+          "label": "CBS 60 Minutes interview transcript (recorded Nov 6)",
+          "url": "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        },
+        {
+          "label": "AP Ohio Senate election results",
+          "url": "https://apnews.com/projects/elections-2026/ohio-us-senate-results/"
+        }
+      ],
+      "claimKey": "ohio-election-margin",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-11-06-presidential-salary",
+      "date": "2026-11-06",
+      "channel": "Television interview",
+      "topic": "Ethics",
+      "claim": "No president other than Trump donated or declined the presidential salary.",
+      "verdict": "false",
+      "analysis": "Herbert Hoover and John F. Kennedy both donated their compensation; Hoover's presidential library documents this precedent.",
+      "sources": [
+        {
+          "label": "CBS 60 Minutes interview transcript (recorded Nov 6)",
+          "url": "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        },
+        {
+          "label": "Hoover Presidential Library historical account",
+          "url": "https://hoover.blogs.archives.gov/2016/11/15/ive-never-accepted-compensationfor-federal-service/"
+        }
+      ],
+      "claimKey": "presidential-salary",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-11-06-russia-diesel-sanctions",
+      "date": "2026-11-06",
+      "channel": "Television interview",
+      "topic": "Foreign policy",
+      "claim": "His administration did not remove Russian diesel sanctions.",
+      "verdict": "false",
+      "analysis": "OFAC's October 9 general license authorized previously prohibited transactions concerning Russian-origin diesel through April 7, 2027, subject to conditions.",
+      "sources": [
+        {
+          "label": "CBS 60 Minutes interview transcript (recorded Nov 6)",
+          "url": "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        },
+        {
+          "label": "Treasury OFAC General License 135",
+          "url": "https://ofac.treasury.gov/system/files/2026-10/russia_gl135.pdf"
+        }
+      ],
+      "claimKey": "russia-diesel-sanctions",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-11-06-stock-drop-election",
+      "date": "2026-11-06",
+      "channel": "Television interview",
+      "topic": "Economy",
+      "claim": "Democrats' election wins caused an almost 2,000-point market loss.",
+      "verdict": "misleading",
+      "analysis": "A large one-day decline followed an initial post-election rally; the Dow was above election-day closing levels on November 9. The claim attributes causation without establishing it.",
+      "sources": [
+        {
+          "label": "CBS 60 Minutes interview transcript (recorded Nov 6)",
+          "url": "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        }
+      ],
+      "claimKey": "stock-drop-election",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-10-25-eight-wars",
+      "date": "2026-10-25",
+      "channel": "Campaign rally",
+      "topic": "Foreign policy",
+      "claim": "Trump had settled eight wars.",
+      "verdict": "misleading",
+      "analysis": "International-relations assessments distinguish real ceasefires and mediation from disputes that did not constitute active wars or were not durably concluded; eight is not an established count.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-port-huron-michigan-october-25-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        }
+      ],
+      "claimKey": "eight-wars",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-10-25-no-president-ended-war",
+      "date": "2026-10-25",
+      "channel": "Campaign rally",
+      "topic": "Foreign policy",
+      "claim": "No other American president has settled a war.",
+      "verdict": "false",
+      "analysis": "Earlier presidential peace-brokering includes Theodore Roosevelt's mediation of the Russo-Japanese War and Carter's Camp David process.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-port-huron-michigan-october-25-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        }
+      ],
+      "claimKey": "no-president-ended-war",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-10-25-record-employment",
+      "date": "2026-10-25",
+      "channel": "Campaign rally",
+      "topic": "Economy",
+      "claim": "The number of employed Americans had reached a record high.",
+      "verdict": "true",
+      "analysis": "The September household survey recorded roughly 159 million employed. The employment-to-population ratio was lower than in January 2025, so the count alone is not a measure of labor-market strength.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-port-huron-michigan-october-25-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        },
+        {
+          "label": "BLS civilian employment (household survey)",
+          "url": "https://data.bls.gov/timeseries/LNS12000000"
+        }
+      ],
+      "claimKey": "record-employment",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-10-24-zero-admissions",
+      "date": "2026-10-24",
+      "channel": "Campaign rally",
+      "topic": "Immigration",
+      "claim": "No unauthorized immigrants were admitted to the United States for 17 months.",
+      "verdict": "misleading",
+      "analysis": "The administration's border-release count does not establish zero unlawful entries, undetected crossings or admissions through other mechanisms.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-perry-georgia-october-24-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        }
+      ],
+      "claimKey": "zero-admissions",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-10-22-2020-election-stolen",
+      "date": "2026-10-22",
+      "channel": "Campaign rally",
+      "topic": "Elections",
+      "claim": "Trump won the 2020 election and cheating changed the result.",
+      "verdict": "repeated_false",
+      "analysis": "Certified electoral votes were 306 for Biden and 232 for Trump. Reviews and court proceedings did not establish outcome-changing fraud.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-sioux-city-iowa-october-22-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        },
+        {
+          "label": "National Archives certified 2020 results",
+          "url": "https://www.archives.gov/electoral-college/2020"
+        }
+      ],
+      "claimKey": "2020-election-stolen",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2024-09-11",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2024/09/factchecking-the-harris-trump-debate/"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-22-ocean-drugs",
+      "date": "2026-10-22",
+      "channel": "Campaign rally",
+      "topic": "Immigration",
+      "claim": "The volume of drugs brought into the country by sea had decreased 97%.",
+      "verdict": "unverified",
+      "analysis": "Seizure figures measure intercepted substances rather than the universe of shipments. There is no complete measurement of undetected traffic.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-sioux-city-iowa-october-22-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        }
+      ],
+      "claimKey": "ocean-drugs",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-10-20-drug-lowest-world",
+      "date": "2026-10-20",
+      "channel": "Campaign rally",
+      "topic": "Health",
+      "claim": "Americans now pay the world's lowest prescription drug prices.",
+      "verdict": "unverified",
+      "analysis": "Selected drugs and payment arrangements receive discounts; a comprehensive comparable international dataset confirming the claim was not supplied.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-greenville-north-carolina-october-20-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        },
+        {
+          "label": "RAND international drug price comparisons",
+          "url": "https://www.rand.org/pubs/research_reports/RRA788-3.html"
+        }
+      ],
+      "claimKey": "drug-lowest-world",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-10-20-tax-no-overtime",
+      "date": "2026-10-20",
+      "channel": "Campaign rally",
+      "topic": "Taxes",
+      "claim": "The tax law eliminated taxes on overtime pay.",
+      "verdict": "misleading",
+      "analysis": "It provides a capped deduction for qualifying overtime premium pay; the deduction phases out and expires after 2028. Not every dollar of overtime is tax-free.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-greenville-north-carolina-october-20-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        },
+        {
+          "label": "IRS details of 2025–2028 deductions",
+          "url": "https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers"
+        }
+      ],
+      "claimKey": "tax-no-overtime",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-10-20-tax-no-social-security",
+      "date": "2026-10-20",
+      "channel": "Campaign rally",
+      "topic": "Taxes",
+      "claim": "The tax law eliminated federal taxes on Social Security for seniors.",
+      "verdict": "misleading",
+      "analysis": "An extra deduction for eligible taxpayers 65 and older is not repeal of Social Security taxation. Some recipients remain liable.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-greenville-north-carolina-october-20-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        },
+        {
+          "label": "IRS details of 2025–2028 deductions",
+          "url": "https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers"
+        }
+      ],
+      "claimKey": "tax-no-social-security",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-10-20-tax-no-tips",
+      "date": "2026-10-20",
+      "channel": "Campaign rally",
+      "topic": "Taxes",
+      "claim": "The tax law eliminated taxes on tips.",
+      "verdict": "misleading",
+      "analysis": "The statute provides a temporary federal income-tax deduction for qualifying tips, capped at $25,000 and phased out at higher incomes; payroll taxes are not eliminated.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-greenville-north-carolina-october-20-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        },
+        {
+          "label": "IRS details of 2025–2028 deductions",
+          "url": "https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers"
+        }
+      ],
+      "claimKey": "tax-no-tips",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-10-12-25m-immigrants",
+      "date": "2026-10-12",
+      "channel": "Campaign rally",
+      "topic": "Immigration",
+      "claim": "Twenty-five million people crossed into the country under Biden.",
+      "verdict": "false",
+      "analysis": "The cited number exceeds combined recorded encounters and estimates of evasion even before removing repeat encounters and returns. It is not supported by population estimates.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-youngstown-ohio-october-12-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        },
+        {
+          "label": "Pew unauthorized immigrant population estimates",
+          "url": "https://www.pewresearch.org/race-and-ethnicity/2025/08/21/u-s-unauthorized-immigrant-population-reached-a-record-14-million-in-2023/"
+        }
+      ],
+      "claimKey": "25m-immigrants",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-10-12-greatest-economy",
+      "date": "2026-10-12",
+      "channel": "Campaign rally",
+      "topic": "Economy",
+      "claim": "Trump's first term produced the greatest economy in American history and current growth exceeded it.",
+      "verdict": "false",
+      "analysis": "Annual growth reached about 3% in the first term; US historical national accounts include many stronger years. 2025 growth was lower.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-youngstown-ohio-october-12-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        },
+        {
+          "label": "BEA February 2026 GDP release",
+          "url": "https://www.bea.gov/sites/default/files/2026-02/gdp4q25-adv.pdf"
+        }
+      ],
+      "claimKey": "greatest-economy",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-10-12-immigration-murderers",
+      "date": "2026-10-12",
+      "channel": "Campaign rally",
+      "topic": "Immigration",
+      "claim": "Biden admitted 11,888 murderers into the country.",
+      "verdict": "false",
+      "analysis": "The statistic describes a non-detained ICE docket spanning multiple administrations, including lawful entrants and people held by other authorities; it is not a count of Biden-era entries.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-youngstown-ohio-october-12-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        }
+      ],
+      "claimKey": "immigration-murderers",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-10-12-immigration-prisons",
+      "date": "2026-10-12",
+      "channel": "Campaign rally",
+      "topic": "Immigration",
+      "claim": "Large numbers of immigrants were sent from foreign prisons and asylums.",
+      "verdict": "unverified",
+      "analysis": "No systematic evidence supports organized release and transfer of such populations. Individual criminal histories do not establish the broader claim.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-youngstown-ohio-october-12-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        }
+      ],
+      "claimKey": "immigration-prisons",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-10-10-investment-21t",
+      "date": "2026-10-10",
+      "channel": "Campaign rally",
+      "topic": "Economy",
+      "claim": "The country was receiving $21 trillion in investments.",
+      "verdict": "unverified",
+      "analysis": "The White House's own then-reported list totaled approximately $11.2 trillion; commitments are not equivalent to completed investment. No auditable tally supports $21 trillion.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-clarksville-tennessee-october-10-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        }
+      ],
+      "claimKey": "investment-21t",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-09-09-2020-election-stolen",
+      "date": "2026-09-09",
+      "channel": "Convention speech",
+      "topic": "Elections",
+      "claim": "Trump had won the presidency three times.",
+      "verdict": "repeated_false",
+      "analysis": "Official returns show that he lost in 2020. The electoral result was certified and no evidence established outcome-changing fraud.",
+      "sources": [
+        {
+          "label": "Official September 9 convention remarks",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600590/html/DCPD202600590.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/09/factchecking-trumps-midterm-convention-speech/"
+        },
+        {
+          "label": "National Archives certified 2020 results",
+          "url": "https://www.archives.gov/electoral-college/2020"
+        }
+      ],
+      "claimKey": "2020-election-stolen",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2024-09-11",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2024/09/factchecking-the-harris-trump-debate/"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-09-25m-immigrants",
+      "date": "2026-09-09",
+      "channel": "Convention speech",
+      "topic": "Immigration",
+      "claim": "Twenty-five million people entered illegally during the Biden years.",
+      "verdict": "repeated_false",
+      "analysis": "Estimates of the undocumented population and recorded encounters are far below this claim, and encounters can count repeated attempts.",
+      "sources": [
+        {
+          "label": "Official September 9 convention remarks",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600590/html/DCPD202600590.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/09/factchecking-trumps-midterm-convention-speech/"
+        },
+        {
+          "label": "Pew unauthorized immigrant population estimates",
+          "url": "https://www.pewresearch.org/race-and-ethnicity/2025/08/21/u-s-unauthorized-immigrant-population-reached-a-record-14-million-in-2023/"
+        }
+      ],
+      "claimKey": "25m-immigrants",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-12-18",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-09-food-falling",
+      "date": "2026-09-09",
+      "channel": "Convention speech",
+      "topic": "Economy",
+      "claim": "Food and nearly all other prices were rapidly falling.",
+      "verdict": "false",
+      "analysis": "The general consumer price level was continuing to rise; some individual products were less expensive, but that did not establish broad deflation.",
+      "sources": [
+        {
+          "label": "Official September 9 convention remarks",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600590/html/DCPD202600590.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/09/factchecking-trumps-midterm-convention-speech/"
+        },
+        {
+          "label": "Independent evidence review by PolitiFact",
+          "url": "https://politifact.com/article/2026/sep/10/trump-rnc-midterm-fact-check-speech/"
+        }
+      ],
+      "claimKey": "food-falling",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-09-09-immigration-murderers",
+      "date": "2026-09-09",
+      "channel": "Convention speech",
+      "topic": "Immigration",
+      "claim": "The Biden administration allowed in 11,888 convicted murderers.",
+      "verdict": "repeated_false",
+      "analysis": "The number is drawn from a docket that includes people who arrived over decades, not a count of people admitted during Biden's term.",
+      "sources": [
+        {
+          "label": "Official September 9 convention remarks",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600590/html/DCPD202600590.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/09/factchecking-trumps-midterm-convention-speech/"
+        }
+      ],
+      "claimKey": "immigration-murderers",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-12-18",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-09-immigration-zero-entry",
+      "date": "2026-09-09",
+      "channel": "Convention speech",
+      "topic": "Immigration",
+      "claim": "No unauthorized migrants entered through the southern border during 15 months.",
+      "verdict": "false",
+      "analysis": "Border Patrol continued apprehending people trying to cross in July 2026. Zero releases does not mean zero entries.",
+      "sources": [
+        {
+          "label": "Official September 9 convention remarks",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600590/html/DCPD202600590.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/09/factchecking-trumps-midterm-convention-speech/"
+        },
+        {
+          "label": "Independent evidence review by PolitiFact",
+          "url": "https://politifact.com/article/2026/sep/10/trump-rnc-midterm-fact-check-speech/"
+        }
+      ],
+      "claimKey": "immigration-zero-entry",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-09-09-investment-20t",
+      "date": "2026-09-09",
+      "channel": "Convention speech",
+      "topic": "Economy",
+      "claim": "The administration attracted $20 trillion from foreign countries and companies.",
+      "verdict": "unverified",
+      "analysis": "Publicly announced commitments are not realized capital spending and the administration's own list was far lower.",
+      "sources": [
+        {
+          "label": "Official September 9 convention remarks",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600590/html/DCPD202600590.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/09/factchecking-trumps-midterm-convention-speech/"
+        }
+      ],
+      "claimKey": "investment-20t",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-09-09-oil-gas-leadership",
+      "date": "2026-09-09",
+      "channel": "Convention speech",
+      "topic": "Energy",
+      "claim": "The U.S. became the global leader in oil and gas production under the current administration.",
+      "verdict": "false",
+      "analysis": "EIA places U.S. natural gas leadership in 2011 and petroleum leadership in 2018, before the second term.",
+      "sources": [
+        {
+          "label": "Official September 9 convention remarks",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600590/html/DCPD202600590.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/09/factchecking-trumps-midterm-convention-speech/"
+        },
+        {
+          "label": "EIA historical global petroleum and gas production",
+          "url": "https://www.eia.gov/TodayinEnergy/detail.php?id=40973"
+        }
+      ],
+      "claimKey": "oil-gas-leadership",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-09-09-record-employment",
+      "date": "2026-09-09",
+      "channel": "Convention speech",
+      "topic": "Economy",
+      "claim": "More Americans were employed than ever before.",
+      "verdict": "true",
+      "analysis": "The employed population was above 159 million in August. Population growth means a higher absolute total need not reflect a stronger employment rate.",
+      "sources": [
+        {
+          "label": "Official September 9 convention remarks",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600590/html/DCPD202600590.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/09/factchecking-trumps-midterm-convention-speech/"
+        },
+        {
+          "label": "BLS civilian employment (household survey)",
+          "url": "https://data.bls.gov/timeseries/LNS12000000"
+        },
+        {
+          "label": "Independent evidence review by PolitiFact",
+          "url": "https://politifact.com/article/2026/sep/10/trump-rnc-midterm-fact-check-speech/"
+        }
+      ],
+      "claimKey": "record-employment",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-08-14-crime-biden-trend",
+      "date": "2026-08-14",
+      "channel": "Public remarks",
+      "topic": "Crime",
+      "claim": "Violent crime was uniformly worsening during Biden's four years.",
+      "verdict": "false",
+      "analysis": "The FBI estimated a lower violent-crime rate in 2024 than in 2020; the post-pandemic decline was already underway.",
+      "sources": [
+        {
+          "label": "Official August 14 law-enforcement speech",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600540/html/DCPD202600540.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/08/trumps-misleading-crime-drop-claims/"
+        },
+        {
+          "label": "FBI 2025 annual crime release",
+          "url": "https://www.fbi.gov/news/press-releases/fbi-releases-2025-reported-crimes-in-the-nation-statistics"
+        }
+      ],
+      "claimKey": "crime-biden-trend",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-08-14-crime-dc-81",
+      "date": "2026-08-14",
+      "channel": "Public remarks",
+      "topic": "Crime",
+      "claim": "Washington, D.C. crime had fallen 81% following the deployment.",
+      "verdict": "false",
+      "analysis": "City data showed much smaller declines in aggregate offenses; some violent offenses were increasing. The asserted 81% figure has no supported all-crime denominator.",
+      "sources": [
+        {
+          "label": "Official August 14 law-enforcement speech",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600540/html/DCPD202600540.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/08/trumps-misleading-crime-drop-claims/"
+        }
+      ],
+      "claimKey": "crime-dc-81",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-08-14-crime-federal-causality",
+      "date": "2026-08-14",
+      "channel": "Public remarks",
+      "topic": "Crime",
+      "claim": "Federal administration actions drove the nationwide crime decline.",
+      "verdict": "misleading",
+      "analysis": "FBI records show the fall began before the second term. Local, demographic and other factors are plausible; the report measures change rather than causal effects.",
+      "sources": [
+        {
+          "label": "Official August 14 law-enforcement speech",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600540/html/DCPD202600540.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/08/trumps-misleading-crime-drop-claims/"
+        },
+        {
+          "label": "FBI 2025 annual crime release",
+          "url": "https://www.fbi.gov/news/press-releases/fbi-releases-2025-reported-crimes-in-the-nation-statistics"
+        }
+      ],
+      "claimKey": "crime-federal-causality",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-08-14-crime-new-orleans",
+      "date": "2026-08-14",
+      "channel": "Public remarks",
+      "topic": "Crime",
+      "claim": "Crime in New Orleans had dropped by 75% following the federal deployment.",
+      "verdict": "false",
+      "analysis": "Local totals were broadly unchanged in the comparable year-long windows and total incidents were higher year-to-date. Specific categories did decrease.",
+      "sources": [
+        {
+          "label": "Official August 14 law-enforcement speech",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600540/html/DCPD202600540.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/08/trumps-misleading-crime-drop-claims/"
+        }
+      ],
+      "claimKey": "crime-new-orleans",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-08-14-crime-record-decline",
+      "date": "2026-08-14",
+      "channel": "Public remarks",
+      "topic": "Crime",
+      "claim": "The FBI reported a record one-year reduction in violent crime.",
+      "verdict": "true",
+      "analysis": "The FBI's August 14 release confirms that the 2024–25 violent-crime-rate decline was the largest in its series beginning in 1936.",
+      "sources": [
+        {
+          "label": "Official August 14 law-enforcement speech",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600540/html/DCPD202600540.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/08/trumps-misleading-crime-drop-claims/"
+        },
+        {
+          "label": "FBI 2025 annual crime release",
+          "url": "https://www.fbi.gov/news/press-releases/fbi-releases-2025-reported-crimes-in-the-nation-statistics"
+        }
+      ],
+      "claimKey": "crime-record-decline",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-08-14-police-deaths-low",
+      "date": "2026-08-14",
+      "channel": "Public remarks",
+      "topic": "Crime",
+      "claim": "Line-of-duty officer fatalities reached their lowest level in about 80 years in 2025.",
+      "verdict": "true",
+      "analysis": "The National Law Enforcement Officers Memorial Fund reported 109 fatalities, compared with 148 in 2024, the lowest count since 1943. This verifies the count, not the policy attribution.",
+      "sources": [
+        {
+          "label": "Official August 14 law-enforcement speech",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600540/html/DCPD202600540.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/08/trumps-misleading-crime-drop-claims/"
+        }
+      ],
+      "claimKey": "police-deaths-low",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-07-16-china-voter-files",
+      "date": "2026-07-16",
+      "channel": "Televised address",
+      "topic": "Elections",
+      "claim": "China had illicitly acquired 220 million voter files and the information had been kept secret.",
+      "verdict": "misleading",
+      "analysis": "Registration lists are often accessible under state law; intelligence reporting before the address had described foreign analysis of voter information. Acquisition does not establish vote changes.",
+      "sources": [
+        {
+          "label": "Official July 16 address to the nation",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600469/html/DCPD202600469.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/07/factchecking-trumps-election-security-speech/"
+        }
+      ],
+      "claimKey": "china-voter-files",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-07-16-election-vulnerability",
+      "date": "2026-07-16",
+      "channel": "Televised address",
+      "topic": "Elections",
+      "claim": "Declassified documents showed U.S. elections could be easily compromised.",
+      "verdict": "misleading",
+      "analysis": "The cited assessments warned of vulnerabilities while judging that altering enough votes to affect outcomes would be difficult and likely detected through audits.",
+      "sources": [
+        {
+          "label": "Official July 16 address to the nation",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600469/html/DCPD202600469.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/07/factchecking-trumps-election-security-speech/"
+        }
+      ],
+      "claimKey": "election-vulnerability",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-07-16-foreign-interference",
+      "date": "2026-07-16",
+      "channel": "Televised address",
+      "topic": "Elections",
+      "claim": "China and other countries had tried to interfere with U.S. elections.",
+      "verdict": "true",
+      "analysis": "Intelligence community assessments have documented foreign influence efforts. Attempts to influence voters are distinct from changing recorded votes.",
+      "sources": [
+        {
+          "label": "Official July 16 address to the nation",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600469/html/DCPD202600469.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/07/factchecking-trumps-election-security-speech/"
+        }
+      ],
+      "claimKey": "foreign-interference",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-07-16-michigan-fraud",
+      "date": "2026-07-16",
+      "channel": "Televised address",
+      "topic": "Elections",
+      "claim": "The 2020 Michigan fake-registration case demonstrated election fraud affecting voting.",
+      "verdict": "misleading",
+      "analysis": "The investigation concerned fabricated registrations, and authorities reported no improper votes resulting from the alleged scheme.",
+      "sources": [
+        {
+          "label": "Official July 16 address to the nation",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600469/html/DCPD202600469.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/07/factchecking-trumps-election-security-speech/"
+        }
+      ],
+      "claimKey": "michigan-fraud",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-07-16-noncitizens-278k",
+      "date": "2026-07-16",
+      "channel": "Televised address",
+      "topic": "Elections",
+      "claim": "A DHS investigation identified approximately 278,000 noncitizens registered to vote federally.",
+      "verdict": "unverified",
+      "analysis": "The matching methodology and individual confirmations were not published; database flags are not proof of citizenship status or voting.",
+      "sources": [
+        {
+          "label": "Official July 16 address to the nation",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600469/html/DCPD202600469.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/07/factchecking-trumps-election-security-speech/"
+        }
+      ],
+      "claimKey": "noncitizens-278k",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-budget-fraud",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Government spending",
+      "claim": "Identifying enough government fraud could balance the federal budget.",
+      "verdict": "false",
+      "analysis": "The FY2025 deficit was about $1.8 trillion, over three times GAO's high fraud-loss estimate of $521 billion.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        },
+        {
+          "label": "GAO federal fraud estimates",
+          "url": "https://www.gao.gov/products/gao-24-105833"
+        }
+      ],
+      "claimKey": "budget-fraud",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-crime-murder-decline",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Crime",
+      "claim": "The latest murder-rate drop was the largest in the recorded national series.",
+      "verdict": "true",
+      "analysis": "Subsequently published FBI 2025 estimates confirm record annual declines. They continued a trend that began before Trump's second term.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        },
+        {
+          "label": "FBI 2025 annual crime release",
+          "url": "https://www.fbi.gov/news/press-releases/fbi-releases-2025-reported-crimes-in-the-nation-statistics"
+        }
+      ],
+      "claimKey": "crime-murder-decline",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-drug-lowest-world",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Health",
+      "claim": "American drug prices were now the lowest worldwide.",
+      "verdict": "unverified",
+      "analysis": "Discount agreements on selected medicines do not supply comparable net prices across countries or the full US market.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        },
+        {
+          "label": "Independent fact-check by PolitiFact",
+          "url": "https://politifact.com/article/2026/feb/25/Donald-trump-state-union-green/"
+        },
+        {
+          "label": "RAND international drug price comparisons",
+          "url": "https://www.rand.org/pubs/research_reports/RRA788-3.html"
+        }
+      ],
+      "claimKey": "drug-lowest-world",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-eight-wars",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Foreign policy",
+      "claim": "Trump ended eight wars.",
+      "verdict": "misleading",
+      "analysis": "The settlement count includes disputes and conflicts not shown to have definitively ended; several genuine mediation efforts should be acknowledged separately.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        }
+      ],
+      "claimKey": "eight-wars",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-fentanyl-flow",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Immigration",
+      "claim": "Total fentanyl entering the country fell 56% in a year.",
+      "verdict": "unverified",
+      "analysis": "CBP seizures can quantify detected substances but total flow, including non-detected shipments, is not measured directly.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        }
+      ],
+      "claimKey": "fentanyl-flow",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-gas-most-states",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "claim": "Average gasoline prices were below $2.30 in most states.",
+      "verdict": "false",
+      "analysis": "Contemporaneous AAA statewide averages were all above that level; the US average was approximately $2.94.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        },
+        {
+          "label": "EIA weekly national retail gasoline prices",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=EMM_EPMR_PTE_NUS_DPG"
+        }
+      ],
+      "claimKey": "gas-most-states",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-gas-record",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Energy",
+      "claim": "Natural-gas production set records because his administration opened up drilling.",
+      "verdict": "misleading",
+      "analysis": "Output reached record levels before the second term; the long-running trend cannot be assigned exclusively to the new policy.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        },
+        {
+          "label": "EIA historical global petroleum and gas production",
+          "url": "https://www.eia.gov/TodayinEnergy/detail.php?id=40973"
+        }
+      ],
+      "claimKey": "gas-record",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-immigration-murderers",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Immigration",
+      "claim": "Biden let 11,888 convicted murderers enter the country.",
+      "verdict": "repeated_false",
+      "analysis": "The statistic reflects the ICE docket accumulated over many years, not a cohort entering during Biden's term.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        }
+      ],
+      "claimKey": "immigration-murderers",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-12-18",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        }
+      ]
+    },
+    {
+      "id": "2026-02-24-investment-18t",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "claim": "More than $18 trillion in foreign investment commitments had been secured.",
+      "verdict": "unverified",
+      "analysis": "No complete accounting with signed commitments and realizations supports the figure. Announcements differ from completed investment.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        },
+        {
+          "label": "Independent fact-check by PolitiFact",
+          "url": "https://politifact.com/article/2026/feb/25/Donald-trump-state-union-green/"
+        }
+      ],
+      "claimKey": "investment-18t",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-iran-nuclear-obliterated",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Foreign policy",
+      "claim": "The 2025 U.S. action completely destroyed Iran's nuclear weapons program.",
+      "verdict": "misleading",
+      "analysis": "Evidence review found severe damage but did not establish elimination of all capability or enriched material. The extent and duration of damage remained uncertain.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        },
+        {
+          "label": "2025 assessment of damage",
+          "url": "https://www.factcheck.org/2025/06/iranian-nuclear-program-damaged-not-obliterated-by-u-s-attack/"
+        }
+      ],
+      "claimKey": "iran-nuclear-obliterated",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-oil-increase",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Energy",
+      "claim": "U.S. oil output had risen by more than 600,000 barrels daily in his first year.",
+      "verdict": "false",
+      "analysis": "The estimate available at the speech for the first ten full months was approximately 335,000 barrels per day; the claim substantially overstates that increase.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        }
+      ],
+      "claimKey": "oil-increase",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-prices-plummeting",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "claim": "Consumer prices in general were falling rapidly.",
+      "verdict": "misleading",
+      "analysis": "The rate of price increases had slowed, not reversed. January CPI remained positive and food-at-home prices increased over the preceding year.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        },
+        {
+          "label": "BLS January 2026 CPI release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02132026.htm"
+        }
+      ],
+      "claimKey": "prices-plummeting",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-record-economic-growth",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "claim": "Real economic growth was stronger than ever before.",
+      "verdict": "false",
+      "analysis": "BEA's then-available estimate of 2025 annual real growth was 2.2%; 2024 growth was 2.8%, with multiple stronger historical years.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        },
+        {
+          "label": "BEA February 2026 GDP release",
+          "url": "https://www.bea.gov/sites/default/files/2026-02/gdp4q25-adv.pdf"
+        }
+      ],
+      "claimKey": "record-economic-growth",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-record-employment",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "claim": "The country had more employed people than at any earlier date.",
+      "verdict": "true",
+      "analysis": "The January 2026 household survey shows 158.627 million people employed, a record count; it reflects a larger population.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        },
+        {
+          "label": "BLS January 2026 employment release",
+          "url": "https://www.bls.gov/news.release/archives/empsit_02112026.htm"
+        }
+      ],
+      "claimKey": "record-employment",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-record-inflation",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "claim": "Trump inherited record-level inflation.",
+      "verdict": "repeated_false",
+      "analysis": "BLS put inflation at about 3% when he took office; the 2022 peak was 9.1%, below prior historical peaks.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        },
+        {
+          "label": "BLS historical inflation comparison",
+          "url": "https://www.bls.gov/opub/btn/volume-11/exploring-price-increases-in-2021-and-previous-periods-of-inflation.htm"
+        }
+      ],
+      "claimKey": "record-inflation",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-12-18",
+      "priorCorrectionSources": [
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        }
+      ]
+    },
+    {
+      "id": "2026-02-24-stagnant-economy",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "claim": "The economy he inherited was stagnant.",
+      "verdict": "false",
+      "analysis": "The national accounts reported growth rather than stagnation throughout Biden's term, including 2.8% in 2024.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        },
+        {
+          "label": "BEA February 2026 GDP release",
+          "url": "https://www.bea.gov/sites/default/files/2026-02/gdp4q25-adv.pdf"
+        }
+      ],
+      "claimKey": "stagnant-economy",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-tax-no-social-security",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Taxes",
+      "claim": "The new tax law abolished taxes on Social Security benefits for seniors.",
+      "verdict": "misleading",
+      "analysis": "The 2025 law instead adds an income-limited deduction for taxpayers aged 65 and above; it does not repeal the underlying tax.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        },
+        {
+          "label": "IRS details of 2025–2028 deductions",
+          "url": "https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers"
+        }
+      ],
+      "claimKey": "tax-no-social-security",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-tax-no-tips",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Taxes",
+      "claim": "The 2025 law abolished tax on tips.",
+      "verdict": "misleading",
+      "analysis": "Federal income-tax deductions apply to eligible tipped workers within statutory caps and phase-outs until the end of 2028; other taxes remain.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        },
+        {
+          "label": "IRS details of 2025–2028 deductions",
+          "url": "https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers"
+        }
+      ],
+      "claimKey": "tax-no-tips",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-02-24-warrior-dividends",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Government spending",
+      "claim": "Tariff revenues paid the military's $1,776 bonus.",
+      "verdict": "false",
+      "analysis": "The funds came from a congressional military housing allowance appropriation, repurposed for a lump-sum payment.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        }
+      ],
+      "claimKey": "warrior-dividends",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-12-17-25m-immigrants",
+      "date": "2025-12-17",
+      "channel": "Televised address",
+      "topic": "Immigration",
+      "verdict": "false",
+      "claim": "Twenty-five million people entered under the Biden administration.",
+      "analysis": "The total is not supported by border records or migrant population estimates and fails to distinguish repeat encounters from unique entries.",
+      "claimKey": "25m-immigrants",
+      "sources": [
+        {
+          "label": "Official December 17 economic address",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202501204/html/DCPD202501204.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        },
+        {
+          "label": "Pew unauthorized immigrant population estimates",
+          "url": "https://www.pewresearch.org/race-and-ethnicity/2025/08/21/u-s-unauthorized-immigrant-population-reached-a-record-14-million-in-2023/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-12-17-airfares-biden",
+      "date": "2025-12-17",
+      "channel": "Televised address",
+      "topic": "Economy",
+      "verdict": "true",
+      "claim": "Airline fares increased roughly 31% during the Biden presidency.",
+      "analysis": "BLS airline-fare CPI increased approximately 32% from January 2021 to January 2025; the rounded claim is consistent with that series.",
+      "claimKey": "airfares-biden",
+      "sources": [
+        {
+          "label": "Official December 17 economic address",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202501204/html/DCPD202501204.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-12-17-drug-cut-percent",
+      "date": "2025-12-17",
+      "channel": "Televised address",
+      "topic": "Health",
+      "verdict": "false",
+      "claim": "Some prescription prices had been reduced 400% to 600%.",
+      "analysis": "A reduction from a positive original price to zero is 100%. Reductions greater than 100% would imply a negative final price; a ratio comparing prices is different from a percentage cut.",
+      "claimKey": "drug-cut-percent",
+      "sources": [
+        {
+          "label": "Official December 17 economic address",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202501204/html/DCPD202501204.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-12-17-egg-prices",
+      "date": "2025-12-17",
+      "channel": "Televised address",
+      "topic": "Economy",
+      "verdict": "misleading",
+      "claim": "Egg prices were down 82% from March.",
+      "analysis": "Wholesale prices had fallen by roughly that amount from their peak; households pay retail prices, which dropped far less. Wholesale and retail figures are not interchangeable.",
+      "claimKey": "egg-prices",
+      "sources": [
+        {
+          "label": "Official December 17 economic address",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202501204/html/DCPD202501204.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        },
+        {
+          "label": "BLS retail egg price series via FRED",
+          "url": "https://fred.stlouisfed.org/series/apu0000708111"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-12-17-gas-average",
+      "date": "2025-12-17",
+      "channel": "Televised address",
+      "topic": "Economy",
+      "verdict": "false",
+      "claim": "Gasoline was nationally below $2.50 per gallon.",
+      "analysis": "The EIA weekly U.S. retail average for the week of December 15 was $2.90; individual stations may have lower prices.",
+      "claimKey": "gas-average",
+      "sources": [
+        {
+          "label": "Official December 17 economic address",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202501204/html/DCPD202501204.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        },
+        {
+          "label": "EIA weekly national retail gasoline prices",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=EMM_EPMR_PTE_NUS_DPG"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-12-17-gasoline-biden",
+      "date": "2025-12-17",
+      "channel": "Televised address",
+      "topic": "Economy",
+      "verdict": "mostly_true",
+      "claim": "Gasoline prices increased 30% to 50% under Biden.",
+      "analysis": "The EIA national retail series increased around 31% between the start and end of the term; the CPI gasoline series rose about 35%.",
+      "claimKey": "gasoline-biden",
+      "sources": [
+        {
+          "label": "Official December 17 economic address",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202501204/html/DCPD202501204.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        },
+        {
+          "label": "EIA weekly national retail gasoline prices",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=EMM_EPMR_PTE_NUS_DPG"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-12-17-immigration-murderers",
+      "date": "2025-12-17",
+      "channel": "Televised address",
+      "topic": "Immigration",
+      "verdict": "false",
+      "claim": "Biden admitted 11,888 murderers.",
+      "analysis": "DHS described the relevant docket as including people with convictions who entered under many administrations, not exclusively Biden-era admissions.",
+      "claimKey": "immigration-murderers",
+      "sources": [
+        {
+          "label": "Official December 17 economic address",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202501204/html/DCPD202501204.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
       "id": "2025-12-17-inflation-stopped",
       "date": "2025-12-17",
       "channel": "Televised address",
@@ -91,45 +2011,250 @@
       "reviewedOn": "2026-12-26"
     },
     {
-      "id": "2025-03-04-ukraine-spending",
-      "date": "2025-03-04",
-      "channel": "Congressional address",
-      "topic": "Foreign policy",
-      "claim": "The United States had spent perhaps $350 billion on the Ukraine war.",
-      "verdict": "false",
-      "analysis": "The official inspector general's December 31, 2024 accounting identifies $182.8 billion in cumulative appropriations, including funds not yet disbursed. Even that broader funding measure is far below $350 billion; spending is not the same as appropriations.",
+      "id": "2025-12-17-real-wages",
+      "date": "2025-12-17",
+      "channel": "Televised address",
+      "topic": "Economy",
+      "verdict": "misleading",
+      "claim": "For the first time in years, wages were growing faster than inflation.",
+      "analysis": "Year-on-year real earnings had been positive since 2023, before the second term. Real wage gains did continue in 2025.",
+      "claimKey": "real-wages",
       "sources": [
         {
-          "label": "Official congressional address transcript",
-          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD-202500325.htm"
+          "label": "Official December 17 economic address",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202501204/html/DCPD202501204.htm"
         },
         {
-          "label": "Inspector General appropriations and undisbursed balances",
-          "url": "https://www.ukraineoversight.gov/Portals/142/Documents/Funding/Six%20Largest%20Accounts.pdf"
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
         }
       ],
-      "claimKey": "ukraine-350b",
       "reviewedOn": "2026-12-26"
     },
     {
-      "id": "2025-03-04-ss-age",
-      "date": "2025-03-04",
-      "channel": "Congressional address",
-      "topic": "Social Security",
-      "claim": "Social Security database records showing extreme ages indicate large numbers of ongoing improper benefit payments.",
-      "verdict": "misleading",
-      "analysis": "The SSA inspector general identified 18.9 million older numberholder records lacking death information in 2023, but enumeration records are not payment records; the report identifies 15.8 million remaining non-current-payment-status numberholders. Missing death entries create genuine fraud risks, not evidence that millions receive benefits.",
+      "id": "2025-12-17-record-inflation",
+      "date": "2025-12-17",
+      "channel": "Televised address",
+      "topic": "Economy",
+      "verdict": "false",
+      "claim": "Inflation inherited in January 2025 was the highest in U.S. history.",
+      "analysis": "Annual CPI growth was approximately 3% at the time; historical peaks were much higher.",
+      "claimKey": "record-inflation",
       "sources": [
         {
-          "label": "Official congressional address transcript",
-          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD-202500325.htm"
+          "label": "Official December 17 economic address",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202501204/html/DCPD202501204.htm"
         },
         {
-          "label": "SSA Inspector General July 2023 audit summary",
-          "url": "https://oig.ssa.gov/assets/uploads/a-06-21-51022summary.pdf"
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        },
+        {
+          "label": "BLS historical inflation comparison",
+          "url": "https://www.bls.gov/opub/btn/volume-11/exploring-price-increases-in-2021-and-previous-periods-of-inflation.htm"
         }
       ],
-      "claimKey": "ss-extreme-ages",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-12-17-tax-annual-savings",
+      "date": "2025-12-17",
+      "channel": "Televised address",
+      "topic": "Taxes",
+      "verdict": "misleading",
+      "claim": "Many families would save $11,000 to $20,000 annually from the new tax law.",
+      "analysis": "Tax Policy Center modeling estimated an average 2025 reduction of about $800; the stated amount is not a typical household effect.",
+      "claimKey": "tax-annual-savings",
+      "sources": [
+        {
+          "label": "Official December 17 economic address",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202501204/html/DCPD202501204.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-12-17-turkey-prices",
+      "date": "2025-12-17",
+      "channel": "Televised address",
+      "topic": "Economy",
+      "verdict": "unverified",
+      "claim": "The Thanksgiving turkey price fell 33% compared with 2024.",
+      "analysis": "The Farm Bureau's comparison of a 16-pound frozen bird showed a 16% drop; no equivalent national retail measure establishing the stated one-third reduction was supplied.",
+      "claimKey": "turkey-prices",
+      "sources": [
+        {
+          "label": "Official December 17 economic address",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202501204/html/DCPD202501204.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-12-17-vehicles-biden",
+      "date": "2025-12-17",
+      "channel": "Televised address",
+      "topic": "Economy",
+      "verdict": "misleading",
+      "claim": "Car prices rose 22% under Biden and were falling quickly under Trump.",
+      "analysis": "The BLS new-vehicle index rose about 19% under Biden and was slightly higher from January to November 2025, rather than falling.",
+      "claimKey": "vehicles-biden",
+      "sources": [
+        {
+          "label": "Official December 17 economic address",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202501204/html/DCPD202501204.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-21m-immigrants",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Immigration",
+      "verdict": "false",
+      "claim": "Twenty-one million people entered the United States during Biden's presidency.",
+      "analysis": "Recorded encounters, repeat crossings and estimated evasions do not support that many distinct entries; the population estimates are much lower.",
+      "claimKey": "21m-immigrants",
+      "sources": [
+        {
+          "label": "Official March 4 address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD202500325.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/03/factchecking-trumps-address-to-congress-2/"
+        },
+        {
+          "label": "Pew unauthorized immigrant population estimates",
+          "url": "https://www.pewresearch.org/race-and-ethnicity/2025/08/21/u-s-unauthorized-immigrant-population-reached-a-record-14-million-in-2023/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-autism-frequency",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Health",
+      "verdict": "misleading",
+      "claim": "Until recently autism affected only one in 10,000 children.",
+      "analysis": "Diagnostic definitions, screening and awareness changed substantially over several decades. Historic estimates do not directly compare with modern prevalence surveillance.",
+      "claimKey": "autism-frequency",
+      "sources": [
+        {
+          "label": "Official March 4 address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD202500325.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/03/factchecking-trumps-address-to-congress-2/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-border-lowest-ever",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Immigration",
+      "verdict": "false",
+      "claim": "February 2025 unlawful border crossings were the lowest ever recorded.",
+      "analysis": "AP compared government data and found average monthly apprehensions in several years of the 1960s were lower; a decades-low figure is not an all-time low.",
+      "claimKey": "border-lowest-ever",
+      "sources": [
+        {
+          "label": "Official March 4 address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD202500325.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/03/factchecking-trumps-address-to-congress-2/"
+        },
+        {
+          "label": "AP evidence review",
+          "url": "https://apnews.com/article/3bea1df50167ac0a91f8c419b58c4b97"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-canada-fentanyl",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Immigration",
+      "verdict": "misleading",
+      "claim": "Canada and Mexico contributed comparably to record fentanyl inflows into the United States.",
+      "analysis": "Available border seizure data showed Canada accounted for less than 1% of the seized fentanyl. Seizures are not a measure of the entire undetected flow.",
+      "claimKey": "canada-fentanyl",
+      "sources": [
+        {
+          "label": "Official March 4 address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD202500325.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/03/factchecking-trumps-address-to-congress-2/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-doge-fraud",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Government spending",
+      "verdict": "unverified",
+      "claim": "DOGE had found hundreds of billions of dollars in fraud.",
+      "analysis": "Its disclosed claimed savings were $105 billion at the time, a much smaller sum; identified contract cancellations were not findings of fraud.",
+      "claimKey": "doge-fraud",
+      "sources": [
+        {
+          "label": "Official March 4 address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD202500325.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/03/factchecking-trumps-address-to-congress-2/"
+        },
+        {
+          "label": "GAO federal fraud estimates",
+          "url": "https://www.gao.gov/products/gao-24-105833"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-economic-catastrophe",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Economy",
+      "verdict": "misleading",
+      "claim": "The incoming administration faced an economic catastrophe.",
+      "analysis": "Real GDP was growing in 2024 and inflation had already declined substantially from 2022. Economic challenges existed but the macroeconomic data did not describe a collapsing economy.",
+      "claimKey": "economic-catastrophe",
+      "sources": [
+        {
+          "label": "Official March 4 address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD202500325.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/03/factchecking-trumps-address-to-congress-2/"
+        }
+      ],
       "reviewedOn": "2026-12-26"
     },
     {
@@ -154,6 +2279,157 @@
       "reviewedOn": "2026-12-26"
     },
     {
+      "id": "2025-03-04-immigration-prisons",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Immigration",
+      "verdict": "unverified",
+      "claim": "Foreign mental institutions released patients who entered the U.S. in large numbers.",
+      "analysis": "The administration did not identify reliable data establishing the claimed systematic practice.",
+      "claimKey": "immigration-prisons",
+      "sources": [
+        {
+          "label": "Official March 4 address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD202500325.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/03/factchecking-trumps-address-to-congress-2/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-oil-reserves",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Energy",
+      "verdict": "false",
+      "claim": "The United States held more oil and gas resources underground than any other country.",
+      "analysis": "International proved-reserve measures put several countries ahead of the US; resource estimates and production figures are distinct concepts.",
+      "claimKey": "oil-reserves",
+      "sources": [
+        {
+          "label": "Official March 4 address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD202500325.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/03/factchecking-trumps-address-to-congress-2/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-panama-canal-control",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Foreign policy",
+      "verdict": "false",
+      "claim": "Panama had handed control of the Panama Canal to China.",
+      "analysis": "The Panama Canal Authority administers and operates the canal. Private port concessions at its approaches do not transfer sovereignty or operating authority.",
+      "claimKey": "panama-canal-control",
+      "sources": [
+        {
+          "label": "Official March 4 address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD202500325.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/03/factchecking-trumps-address-to-congress-2/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-power-plants",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Energy",
+      "verdict": "misleading",
+      "claim": "Biden closed more than 100 American power plants.",
+      "analysis": "EIA data showed an increase of more than two thousand electricity plants from 2020 to 2023, while some coal and oil plants retired.",
+      "claimKey": "power-plants",
+      "sources": [
+        {
+          "label": "Official March 4 address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD202500325.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/03/factchecking-trumps-address-to-congress-2/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-record-inflation",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Economy",
+      "verdict": "false",
+      "claim": "Inflation under Biden was perhaps the worst in U.S. history.",
+      "analysis": "Annual CPI peaked at 9.1% in June 2022, less than prior peaks in the 1970s and 1980.",
+      "claimKey": "record-inflation",
+      "sources": [
+        {
+          "label": "Official March 4 address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD202500325.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/03/factchecking-trumps-address-to-congress-2/"
+        },
+        {
+          "label": "BLS historical inflation comparison",
+          "url": "https://www.bls.gov/opub/btn/volume-11/exploring-price-increases-in-2021-and-previous-periods-of-inflation.htm"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-ss-age",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Social Security",
+      "claim": "Social Security database records showing extreme ages indicate large numbers of ongoing improper benefit payments.",
+      "verdict": "misleading",
+      "analysis": "The SSA inspector general identified 18.9 million older numberholder records lacking death information in 2023, but enumeration records are not payment records; the report identifies 15.8 million remaining non-current-payment-status numberholders. Missing death entries create genuine fraud risks, not evidence that millions receive benefits.",
+      "sources": [
+        {
+          "label": "Official congressional address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD-202500325.htm"
+        },
+        {
+          "label": "SSA Inspector General July 2023 audit summary",
+          "url": "https://oig.ssa.gov/assets/uploads/a-06-21-51022summary.pdf"
+        }
+      ],
+      "claimKey": "ss-extreme-ages",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-03-04-ukraine-spending",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Foreign policy",
+      "claim": "The United States had spent perhaps $350 billion on the Ukraine war.",
+      "verdict": "false",
+      "analysis": "The official inspector general's December 31, 2024 accounting identifies $182.8 billion in cumulative appropriations, including funds not yet disbursed. Even that broader funding measure is far below $350 billion; spending is not the same as appropriations.",
+      "sources": [
+        {
+          "label": "Official congressional address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD-202500325.htm"
+        },
+        {
+          "label": "Inspector General appropriations and undisbursed balances",
+          "url": "https://www.ukraineoversight.gov/Portals/142/Documents/Funding/Six%20Largest%20Accounts.pdf"
+        }
+      ],
+      "claimKey": "ukraine-350b",
+      "reviewedOn": "2026-12-26"
+    },
+    {
       "id": "2025-01-20-record-inflation",
       "date": "2025-01-20",
       "channel": "Inaugural address",
@@ -172,6 +2448,591 @@
         }
       ],
       "claimKey": "record-inflation",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2024-09-10-2020-election-stolen",
+      "date": "2024-09-10",
+      "channel": "Presidential debate",
+      "topic": "Elections",
+      "verdict": "false",
+      "claim": "Trump's 2020 loss was caused by election fraud.",
+      "analysis": "The certified Electoral College outcome was 306–232 for Biden and legal challenges did not establish fraud sufficient to change the result.",
+      "claimKey": "2020-election-stolen",
+      "sources": [
+        {
+          "label": "ABC News debate recording",
+          "url": "https://abcnews.com/Politics/watch-full-abc-news-presidential-debate/story?id=113470583"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2024/09/factchecking-the-harris-trump-debate/"
+        },
+        {
+          "label": "National Archives certified 2020 results",
+          "url": "https://www.archives.gov/electoral-college/2020"
+        },
+        {
+          "label": "PolitiFact debate evidence review",
+          "url": "https://politifact.com/article/2024/sep/11/2024-presidential-debate-fact-check-harris-trump/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2024-09-10-abortion-after-birth",
+      "date": "2024-09-10",
+      "channel": "Presidential debate",
+      "topic": "Health",
+      "verdict": "false",
+      "claim": "Democratic policy permits abortion after birth.",
+      "analysis": "Killing a newborn is illegal homicide, not abortion. The claim mischaracterizes abortion law.",
+      "claimKey": "abortion-after-birth",
+      "sources": [
+        {
+          "label": "ABC News debate recording",
+          "url": "https://abcnews.com/Politics/watch-full-abc-news-presidential-debate/story?id=113470583"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2024/09/factchecking-the-harris-trump-debate/"
+        },
+        {
+          "label": "PolitiFact debate evidence review",
+          "url": "https://politifact.com/article/2024/sep/11/2024-presidential-debate-fact-check-harris-trump/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2024-09-10-aca-saved",
+      "date": "2024-09-10",
+      "channel": "Presidential debate",
+      "topic": "Health",
+      "verdict": "misleading",
+      "claim": "Trump saved the Affordable Care Act during his first presidency.",
+      "analysis": "His administration supported repeal legislation and a legal challenge seeking to invalidate the law; the ACA survived those efforts.",
+      "claimKey": "aca-saved",
+      "sources": [
+        {
+          "label": "ABC News debate recording",
+          "url": "https://abcnews.com/Politics/watch-full-abc-news-presidential-debate/story?id=113470583"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2024/09/factchecking-the-harris-trump-debate/"
+        },
+        {
+          "label": "PolitiFact debate evidence review",
+          "url": "https://politifact.com/article/2024/sep/11/2024-presidential-debate-fact-check-harris-trump/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2024-09-10-harris-putin",
+      "date": "2024-09-10",
+      "channel": "Presidential debate",
+      "topic": "Foreign policy",
+      "verdict": "false",
+      "claim": "Harris was sent to negotiate between Ukraine and Russia and met Putin before the invasion.",
+      "analysis": "Harris met Ukraine's president at the Munich Security Conference in February 2022; the claimed Putin meeting did not occur.",
+      "claimKey": "harris-putin",
+      "sources": [
+        {
+          "label": "ABC News debate recording",
+          "url": "https://abcnews.com/Politics/watch-full-abc-news-presidential-debate/story?id=113470583"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2024/09/factchecking-the-harris-trump-debate/"
+        },
+        {
+          "label": "PolitiFact debate evidence review",
+          "url": "https://politifact.com/article/2024/sep/11/2024-presidential-debate-fact-check-harris-trump/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2024-09-10-inflation-trump-zero",
+      "date": "2024-09-10",
+      "channel": "Presidential debate",
+      "topic": "Economy",
+      "verdict": "false",
+      "claim": "There was no inflation during Trump's first presidency.",
+      "analysis": "The CPI increased during the term, as the positive annual inflation data illustrate. Some months of lower inflation do not make the term zero-inflation.",
+      "claimKey": "inflation-trump-zero",
+      "sources": [
+        {
+          "label": "ABC News debate recording",
+          "url": "https://abcnews.com/Politics/watch-full-abc-news-presidential-debate/story?id=113470583"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2024/09/factchecking-the-harris-trump-debate/"
+        },
+        {
+          "label": "BLS historical inflation comparison",
+          "url": "https://www.bls.gov/opub/btn/volume-11/exploring-price-increases-in-2021-and-previous-periods-of-inflation.htm"
+        },
+        {
+          "label": "PolitiFact debate evidence review",
+          "url": "https://politifact.com/article/2024/sep/11/2024-presidential-debate-fact-check-harris-trump/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2024-09-10-jobs-revisions-fraud",
+      "date": "2024-09-10",
+      "channel": "Presidential debate",
+      "topic": "Economy",
+      "verdict": "false",
+      "claim": "The Biden-era job creation count was shown to be fraudulent.",
+      "analysis": "BLS regularly revises payroll estimates against more complete administrative data; a standard benchmark revision is not evidence of intentional fabrication.",
+      "claimKey": "jobs-revisions-fraud",
+      "sources": [
+        {
+          "label": "ABC News debate recording",
+          "url": "https://abcnews.com/Politics/watch-full-abc-news-presidential-debate/story?id=113470583"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2024/09/factchecking-the-harris-trump-debate/"
+        },
+        {
+          "label": "PolitiFact debate evidence review",
+          "url": "https://politifact.com/article/2024/sep/11/2024-presidential-debate-fact-check-harris-trump/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2024-09-10-record-inflation",
+      "date": "2024-09-10",
+      "channel": "Presidential debate",
+      "topic": "Economy",
+      "verdict": "false",
+      "claim": "Inflation under Biden was probably the highest ever.",
+      "analysis": "Annual CPI growth of 9.1% in 2022 was below earlier historical highs.",
+      "claimKey": "record-inflation",
+      "sources": [
+        {
+          "label": "ABC News debate recording",
+          "url": "https://abcnews.com/Politics/watch-full-abc-news-presidential-debate/story?id=113470583"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2024/09/factchecking-the-harris-trump-debate/"
+        },
+        {
+          "label": "BLS historical inflation comparison",
+          "url": "https://www.bls.gov/opub/btn/volume-11/exploring-price-increases-in-2021-and-previous-periods-of-inflation.htm"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2024-09-10-roe-unanimous",
+      "date": "2024-09-10",
+      "channel": "Presidential debate",
+      "topic": "Health",
+      "verdict": "false",
+      "claim": "Liberals and conservatives all wanted Roe v. Wade overturned.",
+      "analysis": "Survey data showed broad differences by party and belief, including substantial public opposition to overturning Roe.",
+      "claimKey": "roe-unanimous",
+      "sources": [
+        {
+          "label": "ABC News debate recording",
+          "url": "https://abcnews.com/Politics/watch-full-abc-news-presidential-debate/story?id=113470583"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2024/09/factchecking-the-harris-trump-debate/"
+        },
+        {
+          "label": "PolitiFact debate evidence review",
+          "url": "https://politifact.com/article/2024/sep/11/2024-presidential-debate-fact-check-harris-trump/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2024-09-10-springfield-pets",
+      "date": "2024-09-10",
+      "channel": "Presidential debate",
+      "topic": "Immigration",
+      "verdict": "unverified",
+      "claim": "People in Springfield, Ohio were stealing and eating residents' pets.",
+      "analysis": "The city and local police reported no credible evidence corroborating the rumor. An unsupported allegation is not proof.",
+      "claimKey": "springfield-pets",
+      "sources": [
+        {
+          "label": "ABC News debate recording",
+          "url": "https://abcnews.com/Politics/watch-full-abc-news-presidential-debate/story?id=113470583"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2024/09/factchecking-the-harris-trump-debate/"
+        },
+        {
+          "label": "PolitiFact debate evidence review",
+          "url": "https://politifact.com/article/2024/sep/11/2024-presidential-debate-fact-check-harris-trump/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2024-09-10-tariff-payers",
+      "date": "2024-09-10",
+      "channel": "Presidential debate",
+      "topic": "Taxes",
+      "verdict": "false",
+      "claim": "Foreign countries pay American tariffs without costs to American consumers.",
+      "analysis": "U.S. importers remit customs duties, and economic evidence shows domestic purchasers bear much of the burden.",
+      "claimKey": "tariff-payers",
+      "sources": [
+        {
+          "label": "ABC News debate recording",
+          "url": "https://abcnews.com/Politics/watch-full-abc-news-presidential-debate/story?id=113470583"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2024/09/factchecking-the-harris-trump-debate/"
+        },
+        {
+          "label": "Kiel Institute tariff research",
+          "url": "https://www.kielinstitut.de/media/news/americas-own-goal-americans-pay-almost-entirely-for-trumps-tariffs/"
+        },
+        {
+          "label": "PolitiFact debate evidence review",
+          "url": "https://politifact.com/article/2024/sep/11/2024-presidential-debate-fact-check-harris-trump/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2020-02-04-border-crossings-may",
+      "date": "2020-02-04",
+      "channel": "State of the Union",
+      "topic": "Immigration",
+      "verdict": "mostly_true",
+      "claim": "Illegal crossings had fallen about 75% from the May 2019 peak.",
+      "analysis": "Apprehensions declined sharply from the selected monthly peak; annual 2019 totals remained much higher than 2016, making the time window important.",
+      "claimKey": "border-crossings-may",
+      "sources": [
+        {
+          "label": "Archived White House 2020 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-3/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2020/02/factchecking-the-state-of-the-union-3/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2020-02-04-greatest-economy",
+      "date": "2020-02-04",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "verdict": "false",
+      "claim": "The economy was the best it had ever been.",
+      "analysis": "The then-current 2019 real GDP estimate was 2.3%, below numerous earlier years including 2015 and 2004.",
+      "claimKey": "greatest-economy",
+      "sources": [
+        {
+          "label": "Archived White House 2020 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-3/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2020/02/factchecking-the-state-of-the-union-3/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2020-02-04-job-growth-turnaround",
+      "date": "2020-02-04",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "verdict": "misleading",
+      "claim": "The administration reversed years of economic decay to create jobs.",
+      "analysis": "Payroll growth was already positive before inauguration; the preceding 35 months generated more jobs than the following 35-month span.",
+      "claimKey": "job-growth-turnaround",
+      "sources": [
+        {
+          "label": "Archived White House 2020 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-3/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2020/02/factchecking-the-state-of-the-union-3/"
+        },
+        {
+          "label": "BLS payroll employment series",
+          "url": "https://data.bls.gov/timeseries/CES0000000001"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2020-02-04-labor-force-obama",
+      "date": "2020-02-04",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "verdict": "false",
+      "claim": "Some 300,000 working-age people left the workforce under Obama.",
+      "analysis": "The workforce expanded by approximately 5.4 million over Obama's two terms; participation-rate changes are not an absolute decline in workforce size.",
+      "claimKey": "labor-force-obama",
+      "sources": [
+        {
+          "label": "Archived White House 2020 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-3/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2020/02/factchecking-the-state-of-the-union-3/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2020-02-04-manufacturing-establishments",
+      "date": "2020-02-04",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "verdict": "misleading",
+      "claim": "The U.S. added 12,000 factories.",
+      "analysis": "Establishment counts are broader than large factories and include small businesses; most of the added sites had fewer than five workers.",
+      "claimKey": "manufacturing-establishments",
+      "sources": [
+        {
+          "label": "Archived White House 2020 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-3/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2020/02/factchecking-the-state-of-the-union-3/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2020-02-04-new-border-wall",
+      "date": "2020-02-04",
+      "channel": "State of the Union",
+      "topic": "Immigration",
+      "verdict": "misleading",
+      "claim": "More than 100 miles of new southern border wall had been completed.",
+      "analysis": "Most construction replaced existing barriers; about one mile was where no barrier had previously existed at the time of the speech.",
+      "claimKey": "new-border-wall",
+      "sources": [
+        {
+          "label": "Archived White House 2020 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-3/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2020/02/factchecking-the-state-of-the-union-3/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2020-02-04-oil-gas-leadership",
+      "date": "2020-02-04",
+      "channel": "State of the Union",
+      "topic": "Energy",
+      "verdict": "misleading",
+      "claim": "The first-term administration made the U.S. the world's leading oil and gas producer.",
+      "analysis": "Natural-gas production surpassed Russia in 2011; EIA reports petroleum production leadership in 2018. The two milestones occurred in different administrations.",
+      "claimKey": "oil-gas-leadership",
+      "sources": [
+        {
+          "label": "Archived White House 2020 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-3/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2020/02/factchecking-the-state-of-the-union-3/"
+        },
+        {
+          "label": "EIA historical global petroleum and gas production",
+          "url": "https://www.eia.gov/TodayinEnergy/detail.php?id=40973"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2020-02-04-wages-flat",
+      "date": "2020-02-04",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "verdict": "false",
+      "claim": "Wages had been flat or falling for decades before the first Trump term.",
+      "analysis": "Inflation-adjusted wages increased under earlier presidents as well; the assertion erases those periods of growth.",
+      "claimKey": "wages-flat",
+      "sources": [
+        {
+          "label": "Archived White House 2020 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-3/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2020/02/factchecking-the-state-of-the-union-3/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2020-02-04-women-unemployment",
+      "date": "2020-02-04",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "verdict": "true",
+      "claim": "Women's unemployment reached the lowest figure in nearly 70 years.",
+      "analysis": "The BLS rate was 3.5% in December 2019, in line with the stated milestone; the decline began many years earlier.",
+      "claimKey": "women-unemployment",
+      "sources": [
+        {
+          "label": "Archived White House 2020 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-3/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2020/02/factchecking-the-state-of-the-union-3/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2019-02-05-el-paso-wall",
+      "date": "2019-02-05",
+      "channel": "State of the Union",
+      "topic": "Crime",
+      "verdict": "false",
+      "claim": "El Paso became one of the safest cities immediately because of the border fence.",
+      "analysis": "The city had relatively low violent crime rates before construction in 2008; available rates did not show the claimed immediate transformation.",
+      "claimKey": "el-paso-wall",
+      "sources": [
+        {
+          "label": "Archived White House 2019 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-2/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2019/02/factchecking-the-state-of-the-union-2/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2019-02-05-net-energy-exporter",
+      "date": "2019-02-05",
+      "channel": "State of the Union",
+      "topic": "Energy",
+      "verdict": "false",
+      "claim": "The United States was already a net energy exporter.",
+      "analysis": "EIA projections anticipated a shift to net energy export status in 2020; at the time of the address, the country was still a net importer on the annual measure.",
+      "claimKey": "net-energy-exporter",
+      "sources": [
+        {
+          "label": "Archived White House 2019 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-2/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2019/02/factchecking-the-state-of-the-union-2/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2019-02-05-record-employment",
+      "date": "2019-02-05",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "verdict": "true",
+      "claim": "About 157 million Americans were employed, a record number.",
+      "analysis": "The household survey supports the rounded count. Employment counts typically reach new highs as population grows.",
+      "claimKey": "record-employment",
+      "sources": [
+        {
+          "label": "Archived White House 2019 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-2/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2019/02/factchecking-the-state-of-the-union-2/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2019-02-05-record-minority-unemployment",
+      "date": "2019-02-05",
+      "channel": "State of the Union",
+      "topic": "Economy",
+      "verdict": "true",
+      "claim": "Black, Hispanic and Asian unemployment rates had reached record lows.",
+      "analysis": "Those groups had recorded their respective lowest rates in the available series during the previous year. The claim does not establish comparable employment outcomes across groups.",
+      "claimKey": "record-minority-unemployment",
+      "sources": [
+        {
+          "label": "Archived White House 2019 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-2/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2019/02/factchecking-the-state-of-the-union-2/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2019-02-05-san-diego-wall",
+      "date": "2019-02-05",
+      "channel": "State of the Union",
+      "topic": "Immigration",
+      "verdict": "false",
+      "claim": "San Diego's border fence almost completely stopped illegal crossings.",
+      "analysis": "Government analysis did not establish an independent effect of the barrier alone, and border enforcement continued to record crossings.",
+      "claimKey": "san-diego-wall",
+      "sources": [
+        {
+          "label": "Archived White House 2019 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-2/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2019/02/factchecking-the-state-of-the-union-2/"
+        }
+      ],
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2019-02-05-va-termination",
+      "date": "2019-02-05",
+      "channel": "State of the Union",
+      "topic": "Government spending",
+      "verdict": "misleading",
+      "claim": "New legislation made it possible for the first time to fire VA employees who mistreated veterans.",
+      "analysis": "The 2017 law changed disciplinary processes and protections, but VA employees were already subject to termination.",
+      "claimKey": "va-termination",
+      "sources": [
+        {
+          "label": "Archived White House 2019 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-2/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2019/02/factchecking-the-state-of-the-union-2/"
+        }
+      ],
       "reviewedOn": "2026-12-26"
     },
     {
@@ -202,16 +3063,20 @@
   ],
   "statements": [
     {
-      "id": "2026-12-24-cuba-press",
-      "date": "2026-12-24",
-      "channel": "Press exchange",
-      "topic": "Cuba",
-      "summary": "Trump said Secretary of State Rubio was speaking with Cuba and warned against weapons that might threaten the United States.",
-      "status": "Captured; diplomatic claim awaits independent corroboration. Policy position not rated.",
+      "id": "2026-12-25-captured-event-21",
+      "date": "2026-12-25",
+      "channel": "Truth Social",
+      "topic": "Crime",
+      "summary": "Truth Social: Crime.",
+      "status": "2 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
       "sources": [
         {
-          "label": "Reuters: December 24 exchange with reporters",
-          "url": "https://www.reuters.com/world/americas/trump-says-rubio-speaking-cuba-describes-country-a-very-weakened-state-2026-12-25/"
+          "label": "UPI: reporting on December 25 social post",
+          "url": "https://www.upi.com/amp/Top_News/US/2026/12/25/trump-christmas-message/2471798228003/"
+        },
+        {
+          "label": "FBI 2025 national crime statistics",
+          "url": "https://www.fbi.gov/news/press-releases/fbi-releases-2025-reported-crimes-in-the-nation-statistics"
         }
       ]
     },
@@ -226,6 +3091,34 @@
         {
           "label": "Reuters: December 22 and 24 statements",
           "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-cuba-press",
+      "date": "2026-12-24",
+      "channel": "Press exchange",
+      "topic": "Cuba",
+      "summary": "Trump said Secretary of State Rubio was speaking with Cuba and warned against weapons that might threaten the United States.",
+      "status": "Captured; diplomatic claim awaits independent corroboration. Policy position not rated.",
+      "sources": [
+        {
+          "label": "Reuters: December 24 exchange with reporters",
+          "url": "https://www.reuters.com/world/americas/trump-says-rubio-speaking-cuba-describes-country-a-very-weakened-state-2026-12-25/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-doj-iran-cuba-statement-1",
+      "date": "2026-12-24",
+      "channel": "Press exchange",
+      "topic": "Iran / Cuba",
+      "summary": "Trump discussed possible change in Cuba and warned Iran about its conduct.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Fox News: Christmas Eve press remarks",
+          "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
         }
       ]
     },
@@ -262,6 +3155,286 @@
       ]
     },
     {
+      "id": "2026-12-15-captured-event-19",
+      "date": "2026-12-15",
+      "channel": "G20 press conference",
+      "topic": "Foreign policy / Energy",
+      "summary": "G20 press conference: Foreign policy, Energy.",
+      "status": "4 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Roll Call: December 15 press conference transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-g20-summit-miami-december-15-2026/"
+        },
+        {
+          "label": "AP: independent evidence review",
+          "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-veto-g20-statement-1",
+      "date": "2026-12-15",
+      "channel": "G20 public remarks",
+      "topic": "China / G20",
+      "summary": "Trump rejected international AI oversight but left open talks on safeguards with China.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Reuters: G20 AI policy",
+          "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-captured-event-1",
+      "date": "2026-12-08",
+      "channel": "Truth Social",
+      "topic": "Economy / Government spending",
+      "summary": "Truth Social: Economy, Government spending.",
+      "status": "3 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Original December 8 post",
+          "url": "https://truthsocial.com/@realDonaldTrump/posts/117753510317091760"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-captured-event-2",
+      "date": "2026-12-04",
+      "channel": "Public remarks",
+      "topic": "Economy",
+      "summary": "Public remarks: Economy.",
+      "status": "1 selected factual claim occurrence linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "December 4 TSMC remarks",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-tsmc-groundbreaking-chip-expansion-arizona-december-4-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-23-captured-event-20",
+      "date": "2026-11-23",
+      "channel": "Truth Social",
+      "topic": "Climate",
+      "summary": "Truth Social: Climate.",
+      "status": "1 selected factual claim occurrence linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Archived November 23 social statement",
+          "url": "https://www.trumpstruth.org/statuses/43718"
+        },
+        {
+          "label": "FactCheck.org: December evidence review",
+          "url": "https://www.factcheck.org/2026/12/trump-incorrectly-claims-extreme-climate-science-was-debunked/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-06-captured-event-3",
+      "date": "2026-11-06",
+      "channel": "Television interview",
+      "topic": "Ethics / Foreign policy / Economy / Elections / Crime",
+      "summary": "Television interview: Ethics, Foreign policy, Economy, Elections, Crime.",
+      "status": "8 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "CBS 60 Minutes interview transcript (recorded Nov 6)",
+          "url": "https://www.cbsnews.com/news/donald-trump-2026-post-midterm-elections-interview-60-minutes-transcript/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-03-midterm-iran-statement-1",
+      "date": "2026-11-02",
+      "channel": "Public remarks",
+      "topic": "Iran",
+      "summary": "Trump questioned whether further military action against Iran would occur, saying a negotiated agreement was possible.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Reuters: November 2 remarks",
+          "url": "https://www.reuters.com/world/middle-east/trump-raises-doubts-about-renewed-attacks-iran-2026-11-02/"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-25-captured-event-4",
+      "date": "2026-10-25",
+      "channel": "Campaign rally",
+      "topic": "Economy / Foreign policy",
+      "summary": "Campaign rally: Economy, Foreign policy.",
+      "status": "3 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-port-huron-michigan-october-25-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-24-captured-event-5",
+      "date": "2026-10-24",
+      "channel": "Campaign rally",
+      "topic": "Immigration",
+      "summary": "Campaign rally: Immigration.",
+      "status": "1 selected factual claim occurrence linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-perry-georgia-october-24-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-22-captured-event-6",
+      "date": "2026-10-22",
+      "channel": "Campaign rally",
+      "topic": "Immigration / Elections",
+      "summary": "Campaign rally: Immigration, Elections.",
+      "status": "2 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-sioux-city-iowa-october-22-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-20-captured-event-7",
+      "date": "2026-10-20",
+      "channel": "Campaign rally",
+      "topic": "Taxes / Health",
+      "summary": "Campaign rally: Taxes, Health.",
+      "status": "4 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-greenville-north-carolina-october-20-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-12-captured-event-8",
+      "date": "2026-10-12",
+      "channel": "Campaign rally",
+      "topic": "Economy / Immigration",
+      "summary": "Campaign rally: Economy, Immigration.",
+      "status": "4 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-youngstown-ohio-october-12-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-10-captured-event-9",
+      "date": "2026-10-10",
+      "channel": "Campaign rally",
+      "topic": "Economy",
+      "summary": "Campaign rally: Economy.",
+      "status": "1 selected factual claim occurrence linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Roll Call dated rally transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-midterm-political-rally-clarksville-tennessee-october-10-2026/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/10/factchecking-claims-from-trumps-midterm-rallies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-09-captured-event-10",
+      "date": "2026-09-09",
+      "channel": "Convention speech",
+      "topic": "Elections / Economy / Immigration / Energy",
+      "summary": "Convention speech: Elections, Economy, Immigration, Energy.",
+      "status": "8 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Official September 9 convention remarks",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600590/html/DCPD202600590.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/09/factchecking-trumps-midterm-convention-speech/"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-14-captured-event-11",
+      "date": "2026-08-14",
+      "channel": "Public remarks",
+      "topic": "Crime",
+      "summary": "Public remarks: Crime.",
+      "status": "6 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Official August 14 law-enforcement speech",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600540/html/DCPD202600540.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/08/trumps-misleading-crime-drop-claims/"
+        }
+      ]
+    },
+    {
+      "id": "2026-07-16-captured-event-12",
+      "date": "2026-07-16",
+      "channel": "Televised address",
+      "topic": "Elections",
+      "summary": "Televised address: Elections.",
+      "status": "5 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Official July 16 address to the nation",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600469/html/DCPD202600469.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/07/factchecking-trumps-election-security-speech/"
+        }
+      ]
+    },
+    {
       "id": "2026-02-27-cuba",
       "date": "2026-02-27",
       "channel": "Press exchange",
@@ -278,9 +3451,409 @@
           "url": "https://www.investing.com/news/world-news/trump-raises-prospect-of-friendly-takeover-of-cuba-4532430"
         }
       ]
+    },
+    {
+      "id": "2026-02-24-captured-event-13",
+      "date": "2026-02-24",
+      "channel": "State of the Union",
+      "topic": "Economy / Health / Immigration / Foreign policy / Government spending / Taxes / Crime / Energy",
+      "summary": "State of the Union: Economy, Health, Immigration, Foreign policy, Government spending, Taxes, Crime, Energy.",
+      "status": "19 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Official 2026 State of the Union transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/html/DCPD202600136.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2026/02/factchecking-trumps-state-of-the-union-address/"
+        }
+      ]
+    },
+    {
+      "id": "2025-12-17-captured-event-14",
+      "date": "2025-12-17",
+      "channel": "Televised address",
+      "topic": "Economy / Taxes / Immigration / Health",
+      "summary": "Televised address: Economy, Taxes, Immigration, Health.",
+      "status": "12 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Official December 17 economic address",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202501204/html/DCPD202501204.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/12/factchecking-trumps-rapid-fire-prime-time-address/"
+        }
+      ]
+    },
+    {
+      "id": "2025-11-18-epstein-saudi-statement-1",
+      "date": "2025-11-18",
+      "channel": "Diplomatic meeting",
+      "topic": "Saudi Arabia",
+      "summary": "Trump received the Saudi crown prince and promoted defense and commercial arrangements.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Reuters: diplomatic meeting",
+          "url": "https://www.reuters.com/world/us/trump-welcome-saudi-crown-prince-with-offer-fighter-jets-business-deals-2025-11-18/"
+        }
+      ]
+    },
+    {
+      "id": "2025-11-12-epstein-venezuela-statement-1",
+      "date": "2025-11-14",
+      "channel": "Press exchange",
+      "topic": "Venezuela",
+      "summary": "Trump suggested a decision on possible action concerning Venezuela could come soon.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Official presidential exchange with reporters",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202501124/html/DCPD-202501124.htm"
+        }
+      ]
+    },
+    {
+      "id": "2025-09-08-epstein-tariffs-statement-1",
+      "date": "2025-09-09",
+      "channel": "Diplomatic proposal (reported)",
+      "topic": "China / India / Russia",
+      "summary": "Trump reportedly urged European officials to impose very high tariffs on China and India as leverage over Russia.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Reuters: reported EU discussions",
+          "url": "https://www.reuters.com/world/china/trump-urges-eu-impose-100-tariffs-china-india-pressure-putin-sources-say-2025-09-09/"
+        }
+      ]
+    },
+    {
+      "id": "2025-07-22-epstein-obama-statement-1",
+      "date": "2025-07-22",
+      "channel": "Press exchange",
+      "topic": "United States",
+      "summary": "Trump redirected his answer toward allegations about Obama and the 2016 Russia investigation.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Reuters: same exchange",
+          "url": "https://www.reuters.com/world/us/trump-blames-obama-what-he-calls-2016-attempt-tie-him-russia-2025-07-22/"
+        }
+      ]
+    },
+    {
+      "id": "2025-07-07-epstein-tariffs-russia-statement-3",
+      "date": "2025-07-14",
+      "channel": "Public policy announcement",
+      "topic": "Brazil / Canada / Russia",
+      "summary": "Trump warned of economic pressure on Russia if the Ukraine conflict did not end.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Reuters: Russia warning",
+          "url": "https://www.reuters.com/business/aerospace-defense/trump-announces-weapons-ukraine-warns-russia-2025-07-14/"
+        }
+      ]
+    },
+    {
+      "id": "2025-07-07-epstein-tariffs-russia-statement-2",
+      "date": "2025-07-10",
+      "channel": "Tariff letter",
+      "topic": "Brazil / Canada / Russia",
+      "summary": "Trump announced higher duties on Canada.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Reuters: Canada and other tariff announcements",
+          "url": "https://www.reuters.com/business/finance/trumps-tariff-barrage-knocks-wall-st-futures-lower-2025-07-11/"
+        }
+      ]
+    },
+    {
+      "id": "2025-07-07-epstein-tariffs-russia-statement-1",
+      "date": "2025-07-09",
+      "channel": "Public tariff announcement",
+      "topic": "Brazil / Canada / Russia",
+      "summary": "Trump announced a high tariff on Brazil, citing trade and political concerns.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "AP: Brazil tariff announcement",
+          "url": "https://apnews.com/article/958bafd5f28d600eb0dd55fa8e942f64"
+        }
+      ]
+    },
+    {
+      "id": "2025-03-04-captured-event-15",
+      "date": "2025-03-04",
+      "channel": "Congressional address",
+      "topic": "Government spending / Economy / Health / Energy / Immigration / Foreign policy",
+      "summary": "Congressional address: Government spending, Economy, Health, Energy, Immigration, Foreign policy.",
+      "status": "11 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Official March 4 address transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202500325/html/DCPD202500325.htm"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2025/03/factchecking-trumps-address-to-congress-2/"
+        }
+      ]
+    },
+    {
+      "id": "2024-09-10-captured-event-16",
+      "date": "2024-09-10",
+      "channel": "Presidential debate",
+      "topic": "Immigration / Taxes / Foreign policy / Health / Elections / Economy",
+      "summary": "Presidential debate: Immigration, Taxes, Foreign policy, Health, Elections, Economy.",
+      "status": "10 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "ABC News debate recording",
+          "url": "https://abcnews.com/Politics/watch-full-abc-news-presidential-debate/story?id=113470583"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2024/09/factchecking-the-harris-trump-debate/"
+        }
+      ]
+    },
+    {
+      "id": "2020-02-04-captured-event-17",
+      "date": "2020-02-04",
+      "channel": "State of the Union",
+      "topic": "Economy / Immigration / Energy",
+      "summary": "State of the Union: Economy, Immigration, Energy.",
+      "status": "9 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Archived White House 2020 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-3/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2020/02/factchecking-the-state-of-the-union-3/"
+        }
+      ]
+    },
+    {
+      "id": "2020-01-15-impeachment-iran-statement-1",
+      "date": "2020-01-10",
+      "channel": "Executive order",
+      "topic": "Iran",
+      "summary": "Trump imposed sanctions targeting additional Iranian economic sectors.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Archived White House executive order",
+          "url": "https://trumpwhitehouse.archives.gov/presidential-actions/executive-order-imposing-sanctions-respect-additional-sectors-iran/"
+        }
+      ]
+    },
+    {
+      "id": "2019-04-18-mueller-iran-statement-1",
+      "date": "2019-04-22",
+      "channel": "Administration statement",
+      "topic": "Iran",
+      "summary": "Trump's administration announced it would not renew exceptions permitting purchases of Iranian oil.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Archived White House policy statement",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/president-donald-j-trump-working-bring-irans-oil-exports-zero/"
+        }
+      ]
+    },
+    {
+      "id": "2019-02-27-cohen-korea-statement-1",
+      "date": "2019-02-27",
+      "channel": "Diplomatic meeting / press exchange",
+      "topic": "North Korea",
+      "summary": "Trump spoke to reporters before meeting North Korea's leader in Hanoi.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Official presidential remarks",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-201900102/pdf/DCPD-201900102.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "2019-02-05-captured-event-18",
+      "date": "2019-02-05",
+      "channel": "State of the Union",
+      "topic": "Crime / Immigration / Economy / Energy / Government spending",
+      "summary": "State of the Union: Crime, Immigration, Economy, Energy, Government spending.",
+      "status": "6 selected factual claim occurrences linked in the verification archive; not a full transcript or complete count.",
+      "sources": [
+        {
+          "label": "Archived White House 2019 address",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/remarks-president-trump-state-union-address-2/"
+        },
+        {
+          "label": "Independent evidence review (FactCheck.org)",
+          "url": "https://www.factcheck.org/2019/02/factchecking-the-state-of-the-union-2/"
+        }
+      ]
+    },
+    {
+      "id": "2018-08-21-cohen-south-africa-statement-1",
+      "date": "2018-08-22",
+      "channel": "Twitter",
+      "topic": "South Africa",
+      "summary": "Trump directed the State Department to look at land seizures and attacks on farmers in South Africa.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Euronews: reported August 22 post",
+          "url": "https://www.euronews.com/2018/08/23/trump-wants-pompeo-to-study-killing-of-farmers-in-south-africa"
+        }
+      ]
+    },
+    {
+      "id": "2018-03-25-daniels-russia-statement-1",
+      "date": "2018-03-26",
+      "channel": "Administration announcement",
+      "topic": "Russia",
+      "summary": "The White House announced Trump's decision to expel Russian officials and close the Russian consulate in Seattle.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Official press briefing transcript",
+          "url": "https://www.presidency.ucsb.edu/documents/press-briefing-principal-deputy-press-secretary-raj-shah-0"
+        }
+      ]
+    },
+    {
+      "id": "2018-02-16-mueller-korea-statement-1",
+      "date": "2018-02-23",
+      "channel": "Public announcement / press conference",
+      "topic": "North Korea",
+      "summary": "Trump announced expanded pressure on North Korea and indicated further steps might follow if sanctions failed.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Contemporaneous report of Trump's remarks",
+          "url": "https://dailycaller.com/2018/02/23/trump-north-korea-threat-sanctions/"
+        }
+      ]
+    },
+    {
+      "id": "2017-12-01-flynn-jerusalem-statement-1",
+      "date": "2017-12-06",
+      "channel": "Presidential proclamation",
+      "topic": "Israel",
+      "summary": "Trump recognized Jerusalem as Israel's capital and directed embassy relocation preparations.",
+      "status": "Captured policy statement or documented public action; no factual verdict assigned here.",
+      "sources": [
+        {
+          "label": "Archived presidential proclamation",
+          "url": "https://trumpwhitehouse.archives.gov/presidential-actions/presidential-proclamation-recognizing-jerusalem-capital-state-israel-relocating-united-states-embassy-israel-jerusalem/"
+        }
+      ]
     }
   ],
   "diversions": [
+    {
+      "id": "2026-12-24-doj-iran-cuba",
+      "date": "2026-12-24",
+      "topic": "Epstein files",
+      "country": "Iran / Cuba",
+      "headline": "Iran and Cuba warnings as DOJ disputes records demand",
+      "pressure": {
+        "date": "2026-12-24",
+        "text": "DOJ responded to a December 17 congressional demand for Epstein records under the new transparency law.",
+        "source": {
+          "label": "DOJ letter to House Oversight",
+          "url": "https://oversightdemocrats.house.gov/imo/media/doc/20261224asgwoodwardresponse.pdf#page=1"
+        }
+      },
+      "events": [
+        {
+          "date": "2026-12-24",
+          "channel": "Press exchange",
+          "text": "Trump discussed possible change in Cuba and warned Iran about its conduct.",
+          "source": {
+            "label": "Fox News: Christmas Eve press remarks",
+            "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave"
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "channel": "Press exchange",
+          "text": "Trump said Rubio was in discussions with Cuba, describing the country as weakened.",
+          "source": {
+            "label": "Reuters: Cuba remarks",
+            "url": "https://www.reuters.com/world/americas/trump-says-rubio-speaking-cuba-describes-country-a-very-weakened-state-2026-12-25/"
+          }
+        }
+      ],
+      "context": "The date overlap is documented; the remarks followed reporters' questions and addressed existing disputes. Same-day dates do not establish sequence or intent. The letter is evidence of a records dispute, not personal criminal wrongdoing.",
+      "media": null,
+      "score": null
+    },
+    {
+      "id": "2026-12-17-veto-g20",
+      "date": "2026-12-17",
+      "topic": "Epstein files",
+      "country": "China / G20",
+      "headline": "G20 technology policy before transparency veto override",
+      "pressure": {
+        "date": "2026-12-17",
+        "text": "Both chambers overrode Trump's veto of a further Epstein records disclosure measure.",
+        "source": {
+          "label": "Reuters: December 17 override",
+          "url": "https://www.investing.com/news/politics-news/us-house-votes-to-overturn-trump-epstein-veto-in-extraordinary-act-of-defiance-5093194"
+        }
+      },
+      "events": [
+        {
+          "date": "2026-12-15",
+          "channel": "G20 public remarks",
+          "text": "Trump rejected international AI oversight but left open talks on safeguards with China.",
+          "source": {
+            "label": "Reuters: G20 AI policy",
+            "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
+          }
+        }
+      ],
+      "context": "Comparison case: the summit was scheduled, and the remarks preceded the veto override by two days. It cannot be described as a response to the vote.",
+      "media": null,
+      "score": null
+    },
+    {
+      "id": "2026-11-03-midterm-iran",
+      "date": "2026-11-03",
+      "topic": "Midterm election losses",
+      "country": "Iran",
+      "headline": "Iran negotiation comments before Republican defeat",
+      "pressure": {
+        "date": "2026-11-03",
+        "text": "Republicans lost their congressional majorities in the midterm election; Trump subsequently acknowledged Iran policy was one factor.",
+        "source": {
+          "label": "Reuters: November 4 account of the election and response",
+          "url": "https://www.reuters.com/world/us/trump-acknowledges-iran-played-role-republican-midterm-losses-2026-11-04/"
+        }
+      },
+      "events": [
+        {
+          "date": "2026-11-02",
+          "channel": "Public remarks",
+          "text": "Trump questioned whether further military action against Iran would occur, saying a negotiated agreement was possible.",
+          "source": {
+            "label": "Reuters: November 2 remarks",
+            "url": "https://www.reuters.com/world/middle-east/trump-raises-doubts-about-renewed-attacks-iran-2026-11-02/"
+          }
+        }
+      ],
+      "context": "Comparison case: the remarks predated election results; talks involving Qatari mediators were already underway. This is a de-escalatory example, not evidence of a threat intended to suppress news.",
+      "media": null,
+      "score": null
+    },
     {
       "id": "2026-02-27-cuba-clinton",
       "date": "2026-02-27",
@@ -389,6 +3962,394 @@
           "url": "https://www.reuters.com/world/us/us-justice-department-handling-epstein-file-release-sparks-backlash-2025-12-22/"
         }
       ],
+      "media": null,
+      "score": null
+    },
+    {
+      "id": "2025-11-18-epstein-saudi",
+      "date": "2025-11-18",
+      "topic": "Epstein files",
+      "country": "Saudi Arabia",
+      "headline": "Saudi diplomatic meeting on Epstein disclosure vote day",
+      "pressure": {
+        "date": "2025-11-18",
+        "text": "Congress approved legislation to release Justice Department records after Trump withdrew his opposition.",
+        "source": {
+          "label": "Reuters: congressional vote",
+          "url": "https://www.reuters.com/world/us/us-house-vote-epstein-files-release-trump-drops-opposition-2025-11-18/"
+        }
+      },
+      "events": [
+        {
+          "date": "2025-11-18",
+          "channel": "Diplomatic meeting",
+          "text": "Trump received the Saudi crown prince and promoted defense and commercial arrangements.",
+          "source": {
+            "label": "Reuters: diplomatic meeting",
+            "url": "https://www.reuters.com/world/us/trump-welcome-saudi-crown-prince-with-offer-fighter-jets-business-deals-2025-11-18/"
+          }
+        }
+      ],
+      "context": "Comparison case: the diplomatic visit was planned separately. Both subjects were reported openly. Same-day concurrence does not show one displaced the other.",
+      "media": null,
+      "score": null
+    },
+    {
+      "id": "2025-11-12-epstein-venezuela",
+      "date": "2025-11-12",
+      "topic": "Epstein files",
+      "country": "Venezuela",
+      "headline": "Venezuela policy statements after congressional email release",
+      "pressure": {
+        "date": "2025-11-12",
+        "text": "House Oversight members released Epstein correspondence, some referring to Trump; Trump disputed the implications.",
+        "source": {
+          "label": "AP: released correspondence",
+          "url": "https://apnews.com/article/db7df1042a73e610fb5deddf2f90bd3a"
+        }
+      },
+      "events": [
+        {
+          "date": "2025-11-14",
+          "channel": "Press exchange",
+          "text": "Trump suggested a decision on possible action concerning Venezuela could come soon.",
+          "source": {
+            "label": "Official presidential exchange with reporters",
+            "url": "https://www.govinfo.gov/content/pkg/DCPD-202501124/html/DCPD-202501124.htm"
+          }
+        }
+      ],
+      "context": "Administration deliberations on Venezuela had been underway for months. The press exchange also included questions about Epstein. The correspondence does not establish criminal wrongdoing by Trump.",
+      "media": null,
+      "score": null,
+      "additionalSources": [
+        {
+          "label": "Reuters: ongoing policy deliberations",
+          "url": "https://www.investing.com/news/world-news/trump-officials-hold-meetings-on-venezuela-as-military-tensions-rise-4360949"
+        }
+      ]
+    },
+    {
+      "id": "2025-09-08-epstein-tariffs",
+      "date": "2025-09-08",
+      "topic": "Epstein files",
+      "country": "China / India / Russia",
+      "headline": "Tariff pressure on China and India after birthday-book release",
+      "pressure": {
+        "date": "2025-09-08",
+        "text": "House Oversight released Epstein's birthday book including a letter attributed to Trump, whose authenticity he denied.",
+        "source": {
+          "label": "Reuters: birthday-book release",
+          "url": "https://www.reuters.com/world/us/congress-releases-epsteins-birthday-book-including-alleged-trump-letter-2025-09-08/"
+        }
+      },
+      "events": [
+        {
+          "date": "2025-09-09",
+          "channel": "Diplomatic proposal (reported)",
+          "text": "Trump reportedly urged European officials to impose very high tariffs on China and India as leverage over Russia.",
+          "source": {
+            "label": "Reuters: reported EU discussions",
+            "url": "https://www.reuters.com/world/china/trump-urges-eu-impose-100-tariffs-china-india-pressure-putin-sources-say-2025-09-09/"
+          }
+        }
+      ],
+      "context": "Reuters attributed the proposal to officials; it was not a direct transcript. Russian oil revenue was an independent rationale. Trump denied the letter; it is not proof of criminal wrongdoing.",
+      "media": null,
+      "score": null
+    },
+    {
+      "id": "2025-07-22-epstein-obama",
+      "date": "2025-07-22",
+      "topic": "Epstein files",
+      "country": "United States",
+      "headline": "Direct change of subject during Epstein question",
+      "pressure": {
+        "date": "2025-07-22",
+        "text": "Reporters asked Trump in the Oval Office about the Epstein case amid continuing controversy over documents.",
+        "source": {
+          "label": "Reuters: account of press exchange",
+          "url": "https://www.reuters.com/world/us/trump-blames-obama-what-he-calls-2016-attempt-tie-him-russia-2025-07-22/"
+        }
+      },
+      "events": [
+        {
+          "date": "2025-07-22",
+          "channel": "Press exchange",
+          "text": "Trump redirected his answer toward allegations about Obama and the 2016 Russia investigation.",
+          "source": {
+            "label": "Reuters: same exchange",
+            "url": "https://www.reuters.com/world/us/trump-blames-obama-what-he-calls-2016-attempt-tie-him-russia-2025-07-22/"
+          }
+        }
+      ],
+      "context": "This documents a conversational subject change, not the effect on wider news coverage. Allegations against Obama were made by Trump and his intelligence chief, not established judicial findings.",
+      "media": null,
+      "score": null
+    },
+    {
+      "id": "2025-07-07-epstein-tariffs-russia",
+      "date": "2025-07-07",
+      "topic": "Epstein files",
+      "country": "Brazil / Canada / Russia",
+      "headline": "Tariff and Russia warnings amid Epstein memo backlash",
+      "pressure": {
+        "date": "2025-07-07",
+        "text": "A DOJ/FBI memo rejecting the existence of a verified incriminating client list prompted controversy about the investigation and promised disclosures.",
+        "source": {
+          "label": "DOJ/FBI memorandum",
+          "url": "https://www.justice.gov/opa/media/1407001/dl?lv=true"
+        }
+      },
+      "events": [
+        {
+          "date": "2025-07-09",
+          "channel": "Public tariff announcement",
+          "text": "Trump announced a high tariff on Brazil, citing trade and political concerns.",
+          "source": {
+            "label": "AP: Brazil tariff announcement",
+            "url": "https://apnews.com/article/958bafd5f28d600eb0dd55fa8e942f64"
+          }
+        },
+        {
+          "date": "2025-07-10",
+          "channel": "Tariff letter",
+          "text": "Trump announced higher duties on Canada.",
+          "source": {
+            "label": "Reuters: Canada and other tariff announcements",
+            "url": "https://www.reuters.com/business/finance/trumps-tariff-barrage-knocks-wall-st-futures-lower-2025-07-11/"
+          }
+        },
+        {
+          "date": "2025-07-14",
+          "channel": "Public policy announcement",
+          "text": "Trump warned of economic pressure on Russia if the Ukraine conflict did not end.",
+          "source": {
+            "label": "Reuters: Russia warning",
+            "url": "https://www.reuters.com/business/aerospace-defense/trump-announces-weapons-ukraine-warns-russia-2025-07-14/"
+          }
+        }
+      ],
+      "context": "Tariff letters had been announced as forthcoming before the memo controversy; Russia policy negotiations were ongoing. Grouping these remarks in one scrutiny window prevents double counting.",
+      "media": null,
+      "score": null,
+      "additionalSources": [
+        {
+          "label": "AP: July memo controversy",
+          "url": "https://apnews.com/article/03fbcd024f631440f7ed62b3c6927db3"
+        },
+        {
+          "label": "Reuters: deadlines announced July 6",
+          "url": "https://www.reuters.com/world/china/us-close-several-trade-deals-announcements-be-made-next-days-bessent-says-2025-07-06/"
+        }
+      ]
+    },
+    {
+      "id": "2020-01-15-impeachment-iran",
+      "date": "2020-01-15",
+      "topic": "Impeachment",
+      "country": "Iran",
+      "headline": "Iran sanctions before impeachment articles sent to Senate",
+      "pressure": {
+        "date": "2020-01-15",
+        "text": "House appointed impeachment managers and formally transmitted articles for the Senate trial.",
+        "source": {
+          "label": "Official congressional proceedings",
+          "url": "https://www.govinfo.gov/content/pkg/CDOC-116sdoc18/pdf/CDOC-116sdoc18-vol1.pdf#page=41"
+        }
+      },
+      "events": [
+        {
+          "date": "2020-01-10",
+          "channel": "Executive order",
+          "text": "Trump imposed sanctions targeting additional Iranian economic sectors.",
+          "source": {
+            "label": "Archived White House executive order",
+            "url": "https://trumpwhitehouse.archives.gov/presidential-actions/executive-order-imposing-sanctions-respect-additional-sectors-iran/"
+          }
+        }
+      ],
+      "context": "The sanctions preceded transmission by five days and arose in an ongoing foreign-policy confrontation. The impeachment had already been approved in December. No intent or measured press displacement is established.",
+      "media": null,
+      "score": null
+    },
+    {
+      "id": "2019-04-18-mueller-iran",
+      "date": "2019-04-18",
+      "topic": "Russia investigation",
+      "country": "Iran",
+      "headline": "Iran oil-policy announcement after Mueller report",
+      "pressure": {
+        "date": "2019-04-18",
+        "text": "The redacted special counsel report became public, detailing the Russia investigation and obstruction issues. It did not establish an election conspiracy between the campaign and Russia.",
+        "source": {
+          "label": "DOJ: Mueller report",
+          "url": "https://www.justice.gov/archives/ag/page/file/1167086/dl"
+        }
+      },
+      "events": [
+        {
+          "date": "2019-04-22",
+          "channel": "Administration statement",
+          "text": "Trump's administration announced it would not renew exceptions permitting purchases of Iranian oil.",
+          "source": {
+            "label": "Archived White House policy statement",
+            "url": "https://trumpwhitehouse.archives.gov/briefings-statements/president-donald-j-trump-working-bring-irans-oil-exports-zero/"
+          }
+        }
+      ],
+      "context": "The exceptions were due to expire in early May; the decision fit the existing sanctions policy. Four-day proximity is not proof of diversion.",
+      "media": null,
+      "score": null
+    },
+    {
+      "id": "2019-02-27-cohen-korea",
+      "date": "2019-02-27",
+      "topic": "Congressional testimony",
+      "country": "North Korea",
+      "headline": "Hanoi summit during Cohen testimony",
+      "pressure": {
+        "date": "2019-02-27",
+        "text": "Michael Cohen testified before House Oversight concerning Trump and his business and campaign conduct.",
+        "source": {
+          "label": "Congressional testimony",
+          "url": "https://oversight.house.gov/wp-content/uploads/2019/02/2019-02-28-JDJ-MM-to-Barr-re-Cohen-DOJ-Referral.pdf#page=11"
+        }
+      },
+      "events": [
+        {
+          "date": "2019-02-27",
+          "channel": "Diplomatic meeting / press exchange",
+          "text": "Trump spoke to reporters before meeting North Korea's leader in Hanoi.",
+          "source": {
+            "label": "Official presidential remarks",
+            "url": "https://www.govinfo.gov/content/pkg/DCPD-201900102/pdf/DCPD-201900102.pdf#page=1"
+          }
+        }
+      ],
+      "context": "Preplanned summit comparison: the official foreign trip was not newly scheduled in response to the testimony. The two news events merit independent coverage.",
+      "media": null,
+      "score": null
+    },
+    {
+      "id": "2018-08-21-cohen-south-africa",
+      "date": "2018-08-21",
+      "topic": "Campaign finance / legal scrutiny",
+      "country": "South Africa",
+      "headline": "South African land-policy tweet after Cohen plea",
+      "pressure": {
+        "date": "2018-08-21",
+        "text": "Trump's former attorney pleaded guilty to federal crimes, including campaign finance violations.",
+        "source": {
+          "label": "DOJ: guilty plea announcement",
+          "url": "https://www.justice.gov/usao-sdny/pr/michael-cohen-pleads-guilty-manhattan-federal-court-eight-counts-including-criminal-tax"
+        }
+      },
+      "events": [
+        {
+          "date": "2018-08-22",
+          "channel": "Twitter",
+          "text": "Trump directed the State Department to look at land seizures and attacks on farmers in South Africa.",
+          "source": {
+            "label": "Euronews: reported August 22 post",
+            "url": "https://www.euronews.com/2018/08/23/trump-wants-pompeo-to-study-killing-of-farmers-in-south-africa"
+          }
+        }
+      ],
+      "context": "Contemporaneous television coverage offered a separate immediate explanation for the tweet. The dates alone cannot establish a motive.",
+      "media": null,
+      "score": null
+    },
+    {
+      "id": "2018-03-25-daniels-russia",
+      "date": "2018-03-25",
+      "topic": "Legal / personal scrutiny",
+      "country": "Russia",
+      "headline": "Diplomatic expulsions after Daniels interview",
+      "pressure": {
+        "date": "2018-03-25",
+        "text": "CBS aired its interview with Stormy Daniels about an alleged encounter with Trump and the subsequent dispute; Trump denied the encounter.",
+        "source": {
+          "label": "CBS: interview announcement",
+          "url": "https://www.cbsnews.com/boston/news/stormy-daniels-interview-60-minutes-how-to-watch-time-live-stream-cbs-all-access/"
+        }
+      },
+      "events": [
+        {
+          "date": "2018-03-26",
+          "channel": "Administration announcement",
+          "text": "The White House announced Trump's decision to expel Russian officials and close the Russian consulate in Seattle.",
+          "source": {
+            "label": "Official press briefing transcript",
+            "url": "https://www.presidency.ucsb.edu/documents/press-briefing-principal-deputy-press-secretary-raj-shah-0"
+          }
+        }
+      ],
+      "context": "An international coordinated response to the poisoning of Sergei Skripal supplied a specific independent explanation. Treat as an overlap, not a proven diversion.",
+      "media": null,
+      "score": null
+    },
+    {
+      "id": "2018-02-16-mueller-korea",
+      "date": "2018-02-16",
+      "topic": "Russia investigation",
+      "country": "North Korea",
+      "headline": "North Korea sanctions following election-interference indictments",
+      "pressure": {
+        "date": "2018-02-16",
+        "text": "DOJ announced indictments of Russian nationals and companies for alleged election interference; those indictments did not charge Trump.",
+        "source": {
+          "label": "DOJ: indictment announcement",
+          "url": "https://www.justice.gov/archives/opa/pr/grand-jury-indicts-thirteen-russian-individuals-and-three-russian-companies-scheme-interfere"
+        }
+      },
+      "events": [
+        {
+          "date": "2018-02-23",
+          "channel": "Public announcement / press conference",
+          "text": "Trump announced expanded pressure on North Korea and indicated further steps might follow if sanctions failed.",
+          "source": {
+            "label": "Contemporaneous report of Trump's remarks",
+            "url": "https://dailycaller.com/2018/02/23/trump-north-korea-threat-sanctions/"
+          }
+        }
+      ],
+      "context": "The seven-day gap is at the edge of the review window. Sanctions were part of an existing international policy; no attention change or motive established.",
+      "media": null,
+      "score": null,
+      "additionalSources": [
+        {
+          "label": "Archived White House Treasury briefing",
+          "url": "https://trumpwhitehouse.archives.gov/briefings-statements/press-briefing-treasury-secretary-steven-mnuchin-north-korea-sanctions/"
+        }
+      ]
+    },
+    {
+      "id": "2017-12-01-flynn-jerusalem",
+      "date": "2017-12-01",
+      "topic": "Russia investigation",
+      "country": "Israel",
+      "headline": "Jerusalem decision after Flynn guilty plea",
+      "pressure": {
+        "date": "2017-12-01",
+        "text": "Former national security adviser Michael Flynn pleaded guilty to making false statements to the FBI.",
+        "source": {
+          "label": "DOJ: filed plea document",
+          "url": "https://www.justice.gov/archives/sco/file/1015121/dl#page=1"
+        }
+      },
+      "events": [
+        {
+          "date": "2017-12-06",
+          "channel": "Presidential proclamation",
+          "text": "Trump recognized Jerusalem as Israel's capital and directed embassy relocation preparations.",
+          "source": {
+            "label": "Archived presidential proclamation",
+            "url": "https://trumpwhitehouse.archives.gov/presidential-actions/presidential-proclamation-recognizing-jerusalem-capital-state-israel-relocating-united-states-embassy-israel-jerusalem/"
+          }
+        }
+      ],
+      "context": "This was an established policy commitment and the embassy-waiver deadline created an independent reason for the timing. Flynn later received a presidential pardon. No change in coverage is measured.",
       "media": null,
       "score": null
     }
