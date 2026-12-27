@@ -327,3 +327,8 @@ nav.nav #nav>.mobile-sections-toggle{display:none}
 .lead-card .story-summary,
 #news-layout.with-sidebar #lead .lead-card .story-body .story-summary {display:none!important}
 .story-card {min-height:0}
+
+/* Center thumbnails in the two secondary lead rows, keeping the 16:9 crop. */
+#news-layout.with-sidebar #lead .lead-card:not(:first-child) .story-image {
+  align-self:center;
+}
