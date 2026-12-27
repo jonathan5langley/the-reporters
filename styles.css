@@ -205,8 +205,9 @@ body{color:#09294c}
 .category{background:#075da9;color:white;font-size:clamp(11px,1vw,16px);letter-spacing:0;padding:3px 8px}
 .category-u-s-news{background:#d60026;color:white}.category-politics,.category-world{background:#0068bd;color:white}.category-business,.category-health{background:#388b09;color:white}.category-technology{background:#8615bc;color:white}.category-entertainment{background:#df6900;color:white}.category-sports{background:#008649;color:white}.category-opinion{background:#ffcf00;color:#513800}
 .read-more{display:inline-block;font-weight:800;font-size:14px;color:#00539c!important;margin:4px 0}
-.lead-card .read-more{background:#005fae;color:white!important;padding:5px 12px;border-radius:2px}
-.lead-card:first-child .read-more{background:#c90024}
+.lead-card .read-more{background:transparent;color:#102f50!important;padding:0;border:0;border-radius:0;box-shadow:none}
+.lead-card:first-child .read-more{color:white!important}
+#news-layout.with-sidebar #lead .lead-card .read-more{color:#102f50!important}
 .meta{font-size:10px;margin-top:4px!important}
 .story-section{margin:14px 0 30px}
 .section-rule{margin:0 0 8px;padding:0;border-bottom:1px solid #d8e0e7}
