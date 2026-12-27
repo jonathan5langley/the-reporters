@@ -7,8 +7,8 @@
   "monitoring": {
     "lastChecked": "2026-12-26",
     "scope": "Public statements, interviews, speeches, press exchanges, social posts, policy announcements and contemporaneous coverage. Collection is subject to source access; no continuous audio monitoring is claimed.",
-    "lastCheckedAt": "2026-12-26T22:07:30.540Z",
-    "lastRunStatus": "Added 111 source-linked claim occurrences from 2025 and 2026, including December 25, 2026 social media claims. Hourly current-statement monitoring and historical backfill continue; coverage is selected, not exhaustive."
+    "lastCheckedAt": "2026-12-27T01:16:36.783Z",
+    "lastRunStatus": "Added 28 source-linked claim occurrences in under-reviewed 2025 and 2026 dates. Historical backfill and current-statement monitoring continue."
   },
   "claims": [
     {
@@ -1524,6 +1524,244 @@
       "reviewedOn": "2026-12-26"
     },
     {
+      "id": "2026-08-10-hepb-birth-vaccine",
+      "date": "2026-08-10",
+      "channel": "Oval Office remarks",
+      "topic": "Health",
+      "claim": "Children did not need hepatitis B vaccination until their teenage years.",
+      "verdict": "repeated_false",
+      "analysis": "Transmission can occur at birth or through close household contacts; infant infections carry a particularly high risk of chronic disease. Vaccination at birth greatly reduced pediatric cases.",
+      "sources": [
+        {
+          "label": "Dated Oval Office remarks",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-order-vaccination-schedules-august-10-2026/"
+        },
+        {
+          "label": "FactCheck.org SciCheck",
+          "url": "https://www.factcheck.org/2026/08/trump-and-rfk-jr-repeat-false-and-misleading-vaccine-claims/"
+        }
+      ],
+      "claimKey": "hepb-birth-vaccine",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-09-22",
+      "priorCorrectionSources": [
+        {
+          "label": "Dated public statement / transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-health-autism-white-house-september-22-2025/"
+        },
+        {
+          "label": "FactCheck.org reporting and evidence",
+          "url": "https://www.factcheck.org/2025/09/repeated-falsehoods-at-autism-press-conference/"
+        },
+        {
+          "label": "Primary record / supporting dataset",
+          "url": "https://www.aap.org/en/news-room/news-releases/aap/2025/aap-statement-on-white-house-autism-announcement/"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-10-measles-separate-vaccine",
+      "date": "2026-08-10",
+      "channel": "Oval Office remarks",
+      "topic": "Health",
+      "claim": "Separating the MMR vaccine into individual shots would reduce autism.",
+      "verdict": "repeated_false",
+      "analysis": "Large population studies show no causal connection between MMR vaccination and autism. Splitting the doses has no established benefit for preventing autism.",
+      "sources": [
+        {
+          "label": "Dated Oval Office remarks",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-order-vaccination-schedules-august-10-2026/"
+        },
+        {
+          "label": "FactCheck.org SciCheck",
+          "url": "https://www.factcheck.org/2026/08/trumps-false-mmr-vaccine-claims/"
+        }
+      ],
+      "claimKey": "measles-separate-vaccine",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-10-09",
+      "priorCorrectionSources": [
+        {
+          "label": "Dated public statement / transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-cabinet-meeting-october-9-2025/"
+        },
+        {
+          "label": "CNN contemporaneous evidence review",
+          "url": "https://www.wral.com/archive/22192487/"
+        },
+        {
+          "label": "CDC recommended childhood vaccine schedule",
+          "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/downloads/child/0-18yrs-child-combined-schedule.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-10-mmr-lethal",
+      "date": "2026-08-10",
+      "channel": "Oval Office remarks",
+      "topic": "Health",
+      "claim": "The combined measles, mumps and rubella vaccine posed a substantial risk of death.",
+      "verdict": "false",
+      "analysis": "Extensive safety monitoring and clinical research find the vaccine safe and effective for eligible recipients. Severe adverse events are rare, and a substantial mortality risk is not supported.",
+      "sources": [
+        {
+          "label": "Dated Oval Office remarks",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-order-vaccination-schedules-august-10-2026/"
+        },
+        {
+          "label": "FactCheck.org SciCheck",
+          "url": "https://www.factcheck.org/2026/08/trumps-false-mmr-vaccine-claims/"
+        }
+      ],
+      "claimKey": "mmr-lethal",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-08-10-vaccine-72-required",
+      "date": "2026-08-10",
+      "channel": "Oval Office remarks",
+      "topic": "Health",
+      "claim": "Children in the United States were required to receive 72 vaccine injections.",
+      "verdict": "false",
+      "analysis": "Federal guidelines recommend immunizations but are not requirements. State school-entry mandates do not approach that number.",
+      "sources": [
+        {
+          "label": "Dated Oval Office remarks",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-order-vaccination-schedules-august-10-2026/"
+        },
+        {
+          "label": "FactCheck.org SciCheck",
+          "url": "https://www.factcheck.org/2026/08/trump-and-rfk-jr-repeat-false-and-misleading-vaccine-claims/"
+        }
+      ],
+      "claimKey": "vaccine-72-required",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-08-10-vaccine-autism-link",
+      "date": "2026-08-10",
+      "channel": "Oval Office remarks",
+      "topic": "Health",
+      "claim": "Increasing the number of childhood vaccines has caused autism to become more common.",
+      "verdict": "false",
+      "analysis": "Studies of vaccine ingredients, schedules and MMR have found no causal connection with autism; changes in diagnostic criteria and recognition substantially affect measured prevalence.",
+      "sources": [
+        {
+          "label": "Dated Oval Office remarks",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-order-vaccination-schedules-august-10-2026/"
+        },
+        {
+          "label": "FactCheck.org SciCheck",
+          "url": "https://www.factcheck.org/2026/08/trump-and-rfk-jr-repeat-false-and-misleading-vaccine-claims/"
+        }
+      ],
+      "claimKey": "vaccine-autism-link",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-08-10-vaccine-dose-size",
+      "date": "2026-08-10",
+      "channel": "Oval Office remarks",
+      "topic": "Health",
+      "claim": "Routine childhood immunizations inject volumes comparable with a bottle of soda.",
+      "verdict": "repeated_false",
+      "analysis": "Individual vaccine doses are typically about half a milliliter; even multiple injections at a visit are far smaller than a beverage container.",
+      "sources": [
+        {
+          "label": "Dated Oval Office remarks",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-order-vaccination-schedules-august-10-2026/"
+        },
+        {
+          "label": "FactCheck.org SciCheck",
+          "url": "https://www.factcheck.org/2026/08/trump-and-rfk-jr-repeat-false-and-misleading-vaccine-claims/"
+        },
+        {
+          "label": "Independent PolitiFact analysis",
+          "url": "https://politifact.com/factchecks/2026/aug/11/donald-trump/vaccine-soda-bottle-injection-children/"
+        }
+      ],
+      "claimKey": "vaccine-dose-size",
+      "reviewedOn": "2026-12-26",
+      "priorCorrectionDate": "2025-10-09",
+      "priorCorrectionSources": [
+        {
+          "label": "Dated public statement / transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-cabinet-meeting-october-9-2025/"
+        },
+        {
+          "label": "CNN contemporaneous evidence review",
+          "url": "https://www.wral.com/archive/22192487/"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-10-vaccine-schedule-peer-nations",
+      "date": "2026-08-10",
+      "channel": "Oval Office remarks",
+      "topic": "Health",
+      "claim": "Reducing routine vaccinations to 11 diseases would align the U.S. with other advanced nations.",
+      "verdict": "misleading",
+      "analysis": "Comparison with the 20 countries assessed by HHS shows that the proposal would move the United States to the low end of those schedules; only Denmark recommended fewer.",
+      "sources": [
+        {
+          "label": "Dated Oval Office remarks",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-order-vaccination-schedules-august-10-2026/"
+        },
+        {
+          "label": "FactCheck.org SciCheck",
+          "url": "https://www.factcheck.org/2026/08/trump-and-rfk-jr-repeat-false-and-misleading-vaccine-claims/"
+        }
+      ],
+      "claimKey": "vaccine-schedule-peer-nations",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-08-04-grocery-prices-falling",
+      "date": "2026-08-04",
+      "channel": "Fox News interview",
+      "topic": "Prices",
+      "claim": "Prices, food and groceries were broadly declining.",
+      "verdict": "misleading",
+      "analysis": "Some items had become cheaper, but overall CPI was approximately 4.3% higher than at inauguration, and food-at-home prices approximately 3.4% higher.",
+      "sources": [
+        {
+          "label": "Dated interview",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-trace-gallagher-fox-news-los-angeles-august-4-2026/"
+        },
+        {
+          "label": "PolitiFact analysis",
+          "url": "https://politifact.com/factchecks/2026/aug/10/donald-trump/inflation-consumer-prices-groceries-gasoline-iran-war/"
+        },
+        {
+          "label": "BLS CPI data",
+          "url": "https://www.bls.gov/cpi/data.htm"
+        }
+      ],
+      "claimKey": "grocery-prices-falling",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-08-04-venezuela-hundreds-billions",
+      "date": "2026-08-04",
+      "channel": "Fox News interview",
+      "topic": "Energy",
+      "claim": "The U.S. and Venezuela were each making hundreds of billions of dollars in Venezuelan oil revenues.",
+      "verdict": "false",
+      "analysis": "Available estimates placed total Venezuelan oil revenue since January at about $13 billion, with division of the proceeds uncertain.",
+      "sources": [
+        {
+          "label": "Dated interview",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-trace-gallagher-fox-news-los-angeles-august-4-2026/"
+        },
+        {
+          "label": "PolitiFact analysis via Houston Chronicle",
+          "url": "https://www.houstonchronicle.com/politics/texas/politifact/article/donald-trump-venezuela-oil-revenue-22378784.php"
+        }
+      ],
+      "claimKey": "venezuela-hundreds-billions",
+      "reviewedOn": "2026-12-26"
+    },
+    {
       "id": "2026-07-16-china-voter-files",
       "date": "2026-07-16",
       "channel": "Televised address",
@@ -1981,6 +2219,31 @@
       "reviewedOn": "2026-12-26"
     },
     {
+      "id": "2026-06-05-fbi-ushered-rioters",
+      "date": "2026-06-05",
+      "channel": "NBC Meet the Press interview",
+      "topic": "Elections",
+      "claim": "FBI agents ushered rioters into the Capitol on January 6, 2021.",
+      "verdict": "unverified",
+      "analysis": "The DOJ inspector general found no undercover FBI employees present and no authorization for informants to enter restricted areas or encourage illegal activity. Evidence of agents ushering rioters inside was not established.",
+      "sources": [
+        {
+          "label": "Dated interview",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-kristen-welker-nbc-meet-the-press-june-5-2026/"
+        },
+        {
+          "label": "Contemporaneous analysis",
+          "url": "https://www.factcheck.org/2026/06/factchecking-trumps-contentious-meet-the-press-interview/"
+        },
+        {
+          "label": "DOJ inspector general report",
+          "url": "https://oig.justice.gov/sites/default/files/reports/25-011.pdf"
+        }
+      ],
+      "claimKey": "fbi-ushered-rioters",
+      "reviewedOn": "2026-12-26"
+    },
+    {
       "id": "2026-06-05-greatest-economy-research-jun",
       "date": "2026-06-05",
       "channel": "NBC Meet the Press interview (aired June 7)",
@@ -2098,6 +2361,31 @@
         }
       ],
       "claimKey": "obama-iran-bank-cash",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-06-04-california-primary-rigged",
+      "date": "2026-06-04",
+      "channel": "Truth Social",
+      "topic": "Elections",
+      "claim": "California election results were delayed because Democrats were cheating.",
+      "verdict": "unverified",
+      "analysis": "Slow counting is explained by mail ballot receipt and verification rules; Trump presented no substantiation for the allegation.",
+      "sources": [
+        {
+          "label": "Dated social post",
+          "url": "https://truthsocial.com/@realDonaldTrump/posts/116690093479247202"
+        },
+        {
+          "label": "FactCheck.org analysis",
+          "url": "https://www.factcheck.org/2026/06/factchecking-trumps-contentious-meet-the-press-interview/"
+        },
+        {
+          "label": "California Secretary of State vote counting process",
+          "url": "https://www.sos.ca.gov/elections/upcoming-elections/vote-counting-process"
+        }
+      ],
+      "claimKey": "california-primary-rigged",
       "reviewedOn": "2026-12-26"
     },
     {
@@ -2876,6 +3164,115 @@
       ]
     },
     {
+      "id": "2026-04-01-iran-imminent-nuclear-weapon",
+      "date": "2026-04-01",
+      "channel": "Prime-time address",
+      "topic": "Foreign policy",
+      "claim": "Iran was on the verge of having a nuclear weapon before the 2026 military operation.",
+      "verdict": "misleading",
+      "analysis": "Experts distinguished nuclear enrichment capability from a completed weapon. The imminence claim was not established by the available evidence.",
+      "sources": [
+        {
+          "label": "Dated national address",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-address-prime-time-iran-april-1-2026/"
+        },
+        {
+          "label": "FactCheck.org analysis",
+          "url": "https://www.factcheck.org/2026/04/factchecking-trumps-prime-time-address-on-iran/"
+        },
+        {
+          "label": "Arms-control evidence review",
+          "url": "https://www.factcheck.org/2026/03/assessing-trumps-claims-on-irans-nuclear-and-missile-capabilities/"
+        }
+      ],
+      "claimKey": "iran-imminent-nuclear-weapon",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-04-01-iran-nuclear-obliterated",
+      "date": "2026-04-01",
+      "channel": "Prime-time address",
+      "topic": "Foreign policy",
+      "claim": "Three Iranian nuclear sites were completely obliterated in June 2025.",
+      "verdict": "misleading",
+      "analysis": "Severe damage was reported, but available intelligence and independent experts did not establish total destruction or elimination of Iran's capabilities.",
+      "sources": [
+        {
+          "label": "Dated national address",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-address-prime-time-iran-april-1-2026/"
+        },
+        {
+          "label": "FactCheck.org analysis",
+          "url": "https://www.factcheck.org/2026/04/factchecking-trumps-prime-time-address-on-iran/"
+        }
+      ],
+      "claimKey": "iran-nuclear-obliterated",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-04-01-iran-rebuild-enrichment",
+      "date": "2026-04-01",
+      "channel": "Prime-time address",
+      "topic": "Foreign policy",
+      "claim": "Iran had attempted to rebuild its nuclear program at a new location before the 2026 war.",
+      "verdict": "unverified",
+      "analysis": "Independent assessments had not established the asserted rebuilding. Congressional intelligence testimony cited a lack of rebuilding efforts after the 2025 strikes.",
+      "sources": [
+        {
+          "label": "Dated national address",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-address-prime-time-iran-april-1-2026/"
+        },
+        {
+          "label": "FactCheck.org analysis",
+          "url": "https://www.factcheck.org/2026/04/factchecking-trumps-prime-time-address-on-iran/"
+        }
+      ],
+      "claimKey": "iran-rebuild-enrichment",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-04-01-iran-us-missiles-soon",
+      "date": "2026-04-01",
+      "channel": "Prime-time address",
+      "topic": "Foreign policy",
+      "claim": "Iran was close to obtaining missiles capable of reaching the U.S. mainland.",
+      "verdict": "misleading",
+      "analysis": "Contemporaneous defense and arms-control assessments put a potential capability years away and did not establish an imminent threat.",
+      "sources": [
+        {
+          "label": "Dated national address",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-address-prime-time-iran-april-1-2026/"
+        },
+        {
+          "label": "FactCheck.org analysis",
+          "url": "https://www.factcheck.org/2026/04/factchecking-trumps-prime-time-address-on-iran/"
+        }
+      ],
+      "claimKey": "iran-us-missiles-soon",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-04-01-obama-iran-cash-gift",
+      "date": "2026-04-01",
+      "channel": "Prime-time address",
+      "topic": "Foreign policy",
+      "claim": "Obama gave Iran $1.7 billion in cash in an attempt to gain loyalty.",
+      "verdict": "misleading",
+      "analysis": "The payment settled a longstanding international legal claim: principal from Iran's earlier payment and negotiated interest, rather than an unconditional gift.",
+      "sources": [
+        {
+          "label": "Dated national address",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-address-prime-time-iran-april-1-2026/"
+        },
+        {
+          "label": "FactCheck.org analysis",
+          "url": "https://www.factcheck.org/2026/04/factchecking-trumps-prime-time-address-on-iran/"
+        }
+      ],
+      "claimKey": "obama-iran-cash-gift",
+      "reviewedOn": "2026-12-26"
+    },
+    {
       "id": "2026-04-01-oil-gas-leadership-research-apr26",
       "date": "2026-04-01",
       "channel": "Prime-time address",
@@ -3024,6 +3421,73 @@
         }
       ],
       "claimKey": "soybean-exports-china-record",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-03-19-biden-no-stockpile-replenishment",
+      "date": "2026-03-19",
+      "channel": "Oval Office press exchange",
+      "topic": "Defense spending",
+      "claim": "Biden did nothing to rebuild military supplies transferred to Ukraine.",
+      "verdict": "false",
+      "analysis": "Congress appropriated $45.8 billion for replacement under Biden, and the administration funded production expansion; delivery takes time.",
+      "sources": [
+        {
+          "label": "Dated transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-bilat-sanae-takaichi-japan-march-19-2026/"
+        },
+        {
+          "label": "FactCheck.org analysis and linked oversight data",
+          "url": "https://www.factcheck.org/2026/03/trump-links-bidens-ukraine-aid-to-pentagons-iran-war-funding-request/"
+        }
+      ],
+      "claimKey": "biden-no-stockpile-replenishment",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-03-19-ukraine-europe-aid",
+      "date": "2026-03-19",
+      "channel": "Oval Office press exchange",
+      "topic": "Foreign aid",
+      "claim": "The Biden administration provided Ukraine $350 billion in cash and military equipment.",
+      "verdict": "false",
+      "analysis": "The oversight report identified about $183 billion in available U.S. assistance, apart from a $20 billion loan; funding available is not equivalent to cash and equipment delivered.",
+      "sources": [
+        {
+          "label": "Dated transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-bilat-sanae-takaichi-japan-march-19-2026/"
+        },
+        {
+          "label": "FactCheck.org analysis and linked oversight data",
+          "url": "https://www.factcheck.org/2026/03/trump-links-bidens-ukraine-aid-to-pentagons-iran-war-funding-request/"
+        }
+      ],
+      "claimKey": "ukraine-europe-aid",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-03-09-hormuz-no-us-impact",
+      "date": "2026-03-09",
+      "channel": "Press conference",
+      "topic": "Energy",
+      "claim": "Closing the Strait of Hormuz did not really affect the United States.",
+      "verdict": "misleading",
+      "analysis": "Direct import dependence is limited, but the global oil market transmits disruptions to U.S. consumers. EIA retail gasoline prices rose substantially after the disruption.",
+      "sources": [
+        {
+          "label": "Dated transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-trump-national-doral-miami-march-9-2026/"
+        },
+        {
+          "label": "Contemporaneous analysis",
+          "url": "https://www.factcheck.org/2026/03/how-iran-blocking-the-strait-of-hormuz-affects-the-u-s/"
+        },
+        {
+          "label": "EIA historical gasoline prices",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=EMM_EPMR_PTE_NUS_DPG"
+        }
+      ],
+      "claimKey": "hormuz-no-us-impact",
       "reviewedOn": "2026-12-26"
     },
     {
@@ -8114,6 +8578,27 @@
       ]
     },
     {
+      "id": "2025-06-25-iran-nuclear-obliterated",
+      "date": "2025-06-25",
+      "channel": "NATO press conference",
+      "topic": "Foreign policy",
+      "claim": "The June 2025 strikes had completely destroyed Iran's nuclear facilities.",
+      "verdict": "unverified",
+      "analysis": "Preliminary intelligence reporting did not establish complete destruction. Subsequent assessments differed; complete elimination was not verified at the time.",
+      "sources": [
+        {
+          "label": "CNN reporting and contemporaneous fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/06/25/fact-checking-trumps-nato-news-conference/"
+        },
+        {
+          "label": "FactCheck.org later review",
+          "url": "https://www.factcheck.org/2026/04/factchecking-trumps-prime-time-address-on-iran/"
+        }
+      ],
+      "claimKey": "iran-nuclear-obliterated",
+      "reviewedOn": "2026-12-26"
+    },
+    {
       "id": "2025-06-25-isis-defeated-weeks",
       "date": "2025-06-25",
       "channel": "NATO summit press conference",
@@ -8132,6 +8617,27 @@
         }
       ],
       "claimKey": "isis-defeated-weeks",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-06-25-ukraine-24-hours-sarcastic",
+      "date": "2025-06-25",
+      "channel": "NATO press conference",
+      "topic": "Foreign policy",
+      "claim": "His promise to end Russia's war in Ukraine in 24 hours was sarcastic.",
+      "verdict": "misleading",
+      "analysis": "The campaign record contains numerous occasions on which he made this pledge seriously. A later assertion of sarcasm is inconsistent with the documented contexts.",
+      "sources": [
+        {
+          "label": "CNN reporting and contemporaneous fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/06/25/fact-checking-trumps-nato-news-conference/"
+        },
+        {
+          "label": "CNN report via Yahoo",
+          "url": "https://www.yahoo.com/news/fact-checking-trump-nato-news-155902327.html"
+        }
+      ],
+      "claimKey": "ukraine-24-hours-sarcastic",
       "reviewedOn": "2026-12-26"
     },
     {
@@ -8935,6 +9441,177 @@
         }
       ],
       "claimKey": "tourism-up",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-22-egg-prices",
+      "date": "2025-04-22",
+      "channel": "Oval Office remarks",
+      "topic": "Prices",
+      "claim": "Egg prices had fallen by 93% or 94% since inauguration.",
+      "verdict": "false",
+      "analysis": "March retail egg prices were around $6.23 per dozen versus $4.95 in January. Wholesale prices had fallen, but by less than half from the pre-inauguration benchmark.",
+      "sources": [
+        {
+          "label": "Dated event transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-paul-atkins-swearing-in-oval-office-april-22-2025/"
+        },
+        {
+          "label": "Contemporaneous analysis",
+          "url": "https://www.factcheck.org/2025/04/trumps-false-claims-about-gas-egg-prices/"
+        },
+        {
+          "label": "BLS average price data",
+          "url": "https://www.bls.gov/cpi/data.htm"
+        }
+      ],
+      "claimKey": "egg-prices",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-22-gas-most-states",
+      "date": "2025-04-22",
+      "channel": "Oval Office remarks",
+      "topic": "Energy",
+      "claim": "Gasoline was $1.98 per gallon in a couple of states.",
+      "verdict": "false",
+      "analysis": "Contemporaneous statewide average prices remained well above $2; the lowest on April 24 was $2.68 in Mississippi.",
+      "sources": [
+        {
+          "label": "Event transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-paul-atkins-swearing-in-oval-office-april-22-2025/"
+        },
+        {
+          "label": "FactCheck.org contemporaneous analysis",
+          "url": "https://www.factcheck.org/2025/04/trumps-false-claims-about-gas-egg-prices/"
+        },
+        {
+          "label": "EIA historical retail gasoline",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=EMM_EPMR_PTE_NUS_DPG"
+        }
+      ],
+      "claimKey": "gas-most-states",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-22-prices-plummeting",
+      "date": "2025-04-22",
+      "channel": "Oval Office remarks",
+      "topic": "Prices",
+      "claim": "Prices overall were declining rather than increasing.",
+      "verdict": "misleading",
+      "analysis": "March CPI declined modestly month-on-month, but the broader index remained higher than a year earlier and grocery prices had increased. A blanket claim obscures the differences.",
+      "sources": [
+        {
+          "label": "Dated event transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-paul-atkins-swearing-in-oval-office-april-22-2025/"
+        },
+        {
+          "label": "Contemporaneous analysis",
+          "url": "https://www.factcheck.org/2025/04/trumps-false-claims-about-gas-egg-prices/"
+        },
+        {
+          "label": "BLS CPI data",
+          "url": "https://www.bls.gov/cpi/data.htm"
+        }
+      ],
+      "claimKey": "prices-plummeting",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-18-gas-lower-than-biden",
+      "date": "2025-04-18",
+      "channel": "Oval Office remarks",
+      "topic": "Energy",
+      "claim": "Gasoline had reached a low not seen since his first term.",
+      "verdict": "false",
+      "analysis": "EIA national data show several months in Biden's presidency when gasoline cost less than the April 2025 level.",
+      "sources": [
+        {
+          "label": "Event transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-mehmet-oz-swearing-in-oval-office-april-18-2025/"
+        },
+        {
+          "label": "FactCheck.org contemporaneous analysis",
+          "url": "https://www.factcheck.org/2025/04/trumps-false-claims-about-gas-egg-prices/"
+        },
+        {
+          "label": "EIA historical retail gasoline",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=EMM_EPMR_PTE_NUS_DPG"
+        }
+      ],
+      "claimKey": "gas-lower-than-biden",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-18-gas-most-states",
+      "date": "2025-04-18",
+      "channel": "Oval Office remarks",
+      "topic": "Energy",
+      "claim": "Gasoline prices had reached $1.98 per gallon in three states.",
+      "verdict": "false",
+      "analysis": "No statewide average was near $1.98. A specific station may sell at a lower price, which is not a statewide average.",
+      "sources": [
+        {
+          "label": "Event transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-mehmet-oz-swearing-in-oval-office-april-18-2025/"
+        },
+        {
+          "label": "FactCheck.org contemporaneous analysis",
+          "url": "https://www.factcheck.org/2025/04/trumps-false-claims-about-gas-egg-prices/"
+        },
+        {
+          "label": "EIA historical retail gasoline",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=EMM_EPMR_PTE_NUS_DPG"
+        }
+      ],
+      "claimKey": "gas-most-states",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-18-grocery-prices-falling",
+      "date": "2025-04-18",
+      "channel": "Oval Office remarks",
+      "topic": "Prices",
+      "claim": "Grocery prices were falling.",
+      "verdict": "false",
+      "analysis": "The March food-at-home index was 0.49% higher than February; consumer data available on April 18 did not show a decline.",
+      "sources": [
+        {
+          "label": "Dated event transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-mehmet-oz-swearing-in-oval-office-april-18-2025/"
+        },
+        {
+          "label": "Contemporaneous analysis",
+          "url": "https://www.factcheck.org/2025/04/trumps-false-claims-about-gas-egg-prices/"
+        },
+        {
+          "label": "BLS CPI database",
+          "url": "https://www.bls.gov/cpi/data.htm"
+        }
+      ],
+      "claimKey": "grocery-prices-falling",
+      "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-04-17-crude-oil-prices-down",
+      "date": "2025-04-17",
+      "channel": "Remarks with Italian prime minister",
+      "topic": "Energy",
+      "claim": "The price of crude oil had fallen substantially.",
+      "verdict": "true",
+      "analysis": "Depending on the benchmark, crude oil prices fell approximately 15–17% from January 20 to mid-April; retail gasoline prices did not fall by a comparable amount.",
+      "sources": [
+        {
+          "label": "Dated event transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-bilat-giorgia-meloni-italy-april-17-2025/"
+        },
+        {
+          "label": "Contemporaneous analysis",
+          "url": "https://www.factcheck.org/2025/04/trumps-false-claims-about-gas-egg-prices/"
+        }
+      ],
+      "claimKey": "crude-oil-prices-down",
       "reviewedOn": "2026-12-26"
     },
     {
@@ -12531,6 +13208,58 @@
       ]
     },
     {
+      "id": "2026-08-10-captured-event-mmr-lethal",
+      "date": "2026-08-10",
+      "channel": "Oval Office remarks",
+      "topic": "Health",
+      "summary": "Oval Office remarks: additional selected claims reviewed.",
+      "status": "Source-linked statements; not a transcript or complete count.",
+      "sources": [
+        {
+          "label": "Dated Oval Office remarks",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-order-vaccination-schedules-august-10-2026/"
+        },
+        {
+          "label": "FactCheck.org SciCheck",
+          "url": "https://www.factcheck.org/2026/08/trumps-false-mmr-vaccine-claims/"
+        },
+        {
+          "label": "FactCheck.org SciCheck",
+          "url": "https://www.factcheck.org/2026/08/trump-and-rfk-jr-repeat-false-and-misleading-vaccine-claims/"
+        },
+        {
+          "label": "Independent PolitiFact analysis",
+          "url": "https://politifact.com/factchecks/2026/aug/11/donald-trump/vaccine-soda-bottle-injection-children/"
+        }
+      ]
+    },
+    {
+      "id": "2026-08-04-captured-event-grocery-prices-falling",
+      "date": "2026-08-04",
+      "channel": "Fox News interview",
+      "topic": "Prices",
+      "summary": "Fox News interview: additional selected claims reviewed.",
+      "status": "Source-linked statements; not a transcript or complete count.",
+      "sources": [
+        {
+          "label": "Dated interview",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-trace-gallagher-fox-news-los-angeles-august-4-2026/"
+        },
+        {
+          "label": "PolitiFact analysis",
+          "url": "https://politifact.com/factchecks/2026/aug/10/donald-trump/inflation-consumer-prices-groceries-gasoline-iran-war/"
+        },
+        {
+          "label": "BLS CPI data",
+          "url": "https://www.bls.gov/cpi/data.htm"
+        },
+        {
+          "label": "PolitiFact analysis via Houston Chronicle",
+          "url": "https://www.houstonchronicle.com/politics/texas/politifact/article/donald-trump-venezuela-oil-revenue-22378784.php"
+        }
+      ]
+    },
+    {
       "id": "2026-07-16-captured-event-12",
       "date": "2026-07-16",
       "channel": "Televised address",
@@ -12585,6 +13314,28 @@
       ]
     },
     {
+      "id": "2026-06-05-captured-event-fbi-ushered-rioters",
+      "date": "2026-06-05",
+      "channel": "NBC Meet the Press interview",
+      "topic": "Elections",
+      "summary": "NBC Meet the Press interview: additional selected claims reviewed.",
+      "status": "Source-linked statements; not a transcript or complete count.",
+      "sources": [
+        {
+          "label": "Dated interview",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-kristen-welker-nbc-meet-the-press-june-5-2026/"
+        },
+        {
+          "label": "Contemporaneous analysis",
+          "url": "https://www.factcheck.org/2026/06/factchecking-trumps-contentious-meet-the-press-interview/"
+        },
+        {
+          "label": "DOJ inspector general report",
+          "url": "https://oig.justice.gov/sites/default/files/reports/25-011.pdf"
+        }
+      ]
+    },
+    {
       "id": "2026-06-05-expanded-claim-review-jun",
       "date": "2026-06-05",
       "channel": "NBC Meet the Press interview (aired June 7)",
@@ -12599,6 +13350,28 @@
         {
           "label": "FactCheck.org reporting and evidence",
           "url": "https://www.factcheck.org/2026/06/factchecking-trumps-contentious-meet-the-press-interview/"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-04-captured-event-california-primary-rigged",
+      "date": "2026-06-04",
+      "channel": "Truth Social",
+      "topic": "Elections",
+      "summary": "Truth Social: additional selected claims reviewed.",
+      "status": "Source-linked statements; not a transcript or complete count.",
+      "sources": [
+        {
+          "label": "Dated social post",
+          "url": "https://truthsocial.com/@realDonaldTrump/posts/116690093479247202"
+        },
+        {
+          "label": "FactCheck.org analysis",
+          "url": "https://www.factcheck.org/2026/06/factchecking-trumps-contentious-meet-the-press-interview/"
+        },
+        {
+          "label": "California Secretary of State vote counting process",
+          "url": "https://www.sos.ca.gov/elections/upcoming-elections/vote-counting-process"
         }
       ]
     },
@@ -12855,6 +13628,46 @@
         {
           "label": "FactCheck.org reporting and evidence",
           "url": "https://www.factcheck.org/2026/04/trump-fumbles-the-facts-with-farmers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-03-19-captured-event-ukraine-europe-aid",
+      "date": "2026-03-19",
+      "channel": "Oval Office press exchange",
+      "topic": "Foreign aid",
+      "summary": "Oval Office press exchange: additional selected claims reviewed.",
+      "status": "Source-linked statements; not a transcript or complete count.",
+      "sources": [
+        {
+          "label": "Dated transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-bilat-sanae-takaichi-japan-march-19-2026/"
+        },
+        {
+          "label": "FactCheck.org analysis and linked oversight data",
+          "url": "https://www.factcheck.org/2026/03/trump-links-bidens-ukraine-aid-to-pentagons-iran-war-funding-request/"
+        }
+      ]
+    },
+    {
+      "id": "2026-03-09-captured-event-hormuz-no-us-impact",
+      "date": "2026-03-09",
+      "channel": "Press conference",
+      "topic": "Energy",
+      "summary": "Press conference: additional selected claims reviewed.",
+      "status": "Source-linked statements; not a transcript or complete count.",
+      "sources": [
+        {
+          "label": "Dated transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-trump-national-doral-miami-march-9-2026/"
+        },
+        {
+          "label": "Contemporaneous analysis",
+          "url": "https://www.factcheck.org/2026/03/how-iran-blocking-the-strait-of-hormuz-affects-the-u-s/"
+        },
+        {
+          "label": "EIA historical gasoline prices",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=EMM_EPMR_PTE_NUS_DPG"
         }
       ]
     },
@@ -13589,6 +14402,28 @@
       ]
     },
     {
+      "id": "2025-06-25-captured-event-ukraine-24-hours-sarcastic",
+      "date": "2025-06-25",
+      "channel": "NATO press conference",
+      "topic": "Foreign policy",
+      "summary": "NATO press conference: additional selected claims reviewed.",
+      "status": "Source-linked statements; not a transcript or complete count.",
+      "sources": [
+        {
+          "label": "CNN reporting and contemporaneous fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/06/25/fact-checking-trumps-nato-news-conference/"
+        },
+        {
+          "label": "CNN report via Yahoo",
+          "url": "https://www.yahoo.com/news/fact-checking-trump-nato-news-155902327.html"
+        },
+        {
+          "label": "FactCheck.org later review",
+          "url": "https://www.factcheck.org/2026/04/factchecking-trumps-prime-time-address-on-iran/"
+        }
+      ]
+    },
+    {
       "id": "2025-06-25-continuous-backfill-nato-summit-press-conference",
       "date": "2025-06-25",
       "channel": "NATO summit press conference",
@@ -13819,6 +14654,76 @@
         {
           "label": "Independent source review (FactCheck.org)",
           "url": "https://www.factcheck.org/2025/05/trumps-100th-day-spin/"
+        }
+      ]
+    },
+    {
+      "id": "2025-04-22-captured-event-gas-most-states",
+      "date": "2025-04-22",
+      "channel": "Oval Office remarks",
+      "topic": "Energy",
+      "summary": "Oval Office remarks: additional selected claims reviewed.",
+      "status": "Source-linked statements; not a transcript or complete count.",
+      "sources": [
+        {
+          "label": "Dated event transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-paul-atkins-swearing-in-oval-office-april-22-2025/"
+        },
+        {
+          "label": "Contemporaneous analysis",
+          "url": "https://www.factcheck.org/2025/04/trumps-false-claims-about-gas-egg-prices/"
+        },
+        {
+          "label": "EIA historical retail gasoline",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=EMM_EPMR_PTE_NUS_DPG"
+        },
+        {
+          "label": "BLS CPI data",
+          "url": "https://www.bls.gov/cpi/data.htm"
+        }
+      ]
+    },
+    {
+      "id": "2025-04-18-captured-event-grocery-prices-falling",
+      "date": "2025-04-18",
+      "channel": "Oval Office remarks",
+      "topic": "Prices",
+      "summary": "Oval Office remarks: additional selected claims reviewed.",
+      "status": "Source-linked statements; not a transcript or complete count.",
+      "sources": [
+        {
+          "label": "Event transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-mehmet-oz-swearing-in-oval-office-april-18-2025/"
+        },
+        {
+          "label": "FactCheck.org contemporaneous analysis",
+          "url": "https://www.factcheck.org/2025/04/trumps-false-claims-about-gas-egg-prices/"
+        },
+        {
+          "label": "BLS CPI database",
+          "url": "https://www.bls.gov/cpi/data.htm"
+        },
+        {
+          "label": "EIA historical retail gasoline",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=EMM_EPMR_PTE_NUS_DPG"
+        }
+      ]
+    },
+    {
+      "id": "2025-04-17-captured-event-crude-oil-prices-down",
+      "date": "2025-04-17",
+      "channel": "Remarks with Italian prime minister",
+      "topic": "Energy",
+      "summary": "Remarks with Italian prime minister: additional selected claims reviewed.",
+      "status": "Source-linked statements; not a transcript or complete count.",
+      "sources": [
+        {
+          "label": "Dated event transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-bilat-giorgia-meloni-italy-april-17-2025/"
+        },
+        {
+          "label": "Contemporaneous analysis",
+          "url": "https://www.factcheck.org/2025/04/trumps-false-claims-about-gas-egg-prices/"
         }
       ]
     },
