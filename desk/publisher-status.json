@@ -411,8 +411,8 @@
     }
   },
   "last_run": {
-    "status": "no_valid_ready_article",
-    "hour": 10,
+    "status": "nonselected_hour",
+    "hour": 11,
     "published_today": 0,
     "hours": [
       7,
@@ -425,8 +425,7 @@
       23
     ],
     "reserve_ready": 0,
-    "invalid": [],
-    "checked_at": "2026-12-27T16:46:31.366858+00:00",
+    "checked_at": "2026-12-27T17:40:50.686039+00:00",
     "local_date": "2026-12-27"
   }
 }
