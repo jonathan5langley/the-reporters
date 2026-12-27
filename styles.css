@@ -283,16 +283,21 @@ nav.nav #nav>.mobile-sections-toggle{display:none}
 }
 
 /* Secondary news thumbnails: match the established Reporters Originals 16:9 ratio.
-   Leave feature/lead photographs, placeholders and full article figures untouched. */
+   Leave primary lead photographs, placeholders and full article figures untouched. */
 .story-card .story-image.has-image,
+.lead-card:not(:first-child) .story-image.has-image,
 #news-layout.with-sidebar #lead .lead-card:not(:first-child) .story-image.has-image {
-  position:relative!important;
   height:auto!important;
   min-height:0!important;
   aspect-ratio:16/9;
   align-self:start;
 }
+.story-card .story-image.has-image,
+#news-layout.with-sidebar #lead .lead-card:not(:first-child) .story-image.has-image {
+  position:relative!important;
+}
 .story-card .story-image.has-image > img,
+.lead-card:not(:first-child) .story-image.has-image > img,
 #news-layout.with-sidebar #lead .lead-card:not(:first-child) .story-image.has-image > img {
   position:absolute;
   inset:0;
