@@ -284,17 +284,18 @@ nav.nav #nav>.mobile-sections-toggle{display:none}
 }
 
 /* Secondary news thumbnails: match the established Reporters Originals 16:9 ratio.
-   Leave primary lead photographs, placeholders and full article figures untouched. */
-.story-card .story-image.has-image,
-.lead-card:not(:first-child) .story-image.has-image,
-#news-layout.with-sidebar #lead .lead-card:not(:first-child) .story-image.has-image {
+   Match branded missing-image placeholders to their photographic counterparts.
+   Leave primary lead photographs and full article figures untouched. */
+.story-card .story-image,
+.lead-card:not(:first-child) .story-image,
+#news-layout.with-sidebar #lead .lead-card:not(:first-child) .story-image {
   height:auto!important;
   min-height:0!important;
   aspect-ratio:16/9;
   align-self:start;
 }
-.story-card .story-image.has-image,
-#news-layout.with-sidebar #lead .lead-card:not(:first-child) .story-image.has-image {
+.story-card .story-image,
+#news-layout.with-sidebar #lead .lead-card:not(:first-child) .story-image {
   position:relative!important;
 }
 .story-card .story-image.has-image > img,
@@ -306,3 +307,23 @@ nav.nav #nav>.mobile-sections-toggle{display:none}
   height:100%;
   object-fit:cover;
 }
+
+/* Compact headline cards: no summary rows or oversized missing-image blocks. */
+.story-card .story-image.no-image,
+.lead-card:not(:first-child) .story-image.no-image {container-type:inline-size}
+.story-card .story-image.no-image > .image-placeholder,
+.lead-card:not(:first-child) .story-image.no-image > .image-placeholder {
+  position:absolute;inset:0;width:100%;height:100%;padding:3px;gap:2px;text-align:center;
+}
+.story-card .story-image.no-image .image-placeholder span,
+.lead-card:not(:first-child) .story-image.no-image .image-placeholder span {
+  font-size:clamp(6px,9cqw,18px);line-height:1.08;letter-spacing:.06em;max-width:100%;
+}
+.story-card .story-image.no-image .image-placeholder small,
+.lead-card:not(:first-child) .story-image.no-image .image-placeholder small {
+  font-size:clamp(5px,6cqw,10px);line-height:1.1;letter-spacing:.04em;
+}
+.story-card .story-summary,
+.lead-card .story-summary,
+#news-layout.with-sidebar #lead .lead-card .story-body .story-summary {display:none!important}
+.story-card {min-height:0}
