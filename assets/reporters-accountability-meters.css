@@ -136,3 +136,14 @@
 .rt-data .rt-date-range{font:700 13px/1.45 Arial,sans-serif;color:var(--rt-red);overflow-wrap:anywhere;margin:7px 0 0}
 .rt-data.rt-compact .rt-date-range{font-size:11px;line-height:1.4;margin:4px 0 3px}
 @media(max-width:700px){.rt-data .rt-meter-period{padding:9px}.rt-data .rt-date-range{font-size:12px}}
+
+/* Fit growing counts within the donut opening at every viewport. */
+.rt-data .rt-ring{container-type:inline-size}
+.rt-data .rt-ring .rt-ring-center{width:70%;max-width:none;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;white-space:nowrap;overflow-wrap:normal;line-height:1.08}
+.rt-data .rt-ring .rt-ring-center strong{font-size:20px;font-size:min(30px,var(--rt-count-scale,23cqi));font-variant-numeric:tabular-nums;line-height:1.05;white-space:nowrap}
+.rt-data .rt-ring-label,.rt-data .rt-ring-total{display:block;font:600 10px/1.08 Arial,sans-serif;color:var(--rt-ink);white-space:nowrap}
+.rt-data .rt-ring-label{font-size:min(12px,10cqi)}
+.rt-data .rt-ring-total{font-size:min(11px,var(--rt-total-scale,9.6cqi));font-weight:400;color:var(--rt-muted)}
+.rt-data.rt-compact .rt-ring .rt-ring-center strong{font-size:13px;font-size:min(17px,var(--rt-count-scale,23cqi))}
+.rt-data.rt-compact .rt-ring-label{font-size:8px}
+.rt-data.rt-compact .rt-ring-total{display:none}
