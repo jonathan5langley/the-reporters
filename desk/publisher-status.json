@@ -410,19 +410,20 @@
       "verified_at": "2026-12-25T18:56:33.087005+00:00"
     },
     "american-third-places": {
-      "state": "published",
+      "state": "deployment_verified",
       "path": "original/american-third-places.html",
       "commit_sha": "754ef40a1a4176444559e4f98cf83302af464475",
       "published_local_date": "2026-12-27",
       "local_hour": 23,
       "article_url": "https://the-reporters.pages.dev/original/american-third-places.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/american-third-places.webp",
-      "verification": "Live deployment pending",
-      "backup_branch": "backup/main-originals-20261227-american-third-places-ab57ffb3"
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+      "backup_branch": "backup/main-originals-20261227-american-third-places-ab57ffb3",
+      "verified_at": "2026-12-28T05:19:09.487472+00:00"
     }
   },
   "last_run": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 23,
     "published_today": 1,
     "hours": [
@@ -438,7 +439,7 @@
     "reserve_ready": 2,
     "slug": "american-third-places",
     "commit": "754ef40a1a4176444559e4f98cf83302af464475",
-    "checked_at": "2026-12-28T05:18:36.685266+00:00",
+    "checked_at": "2026-12-28T05:19:09.738225+00:00",
     "local_date": "2026-12-27"
   }
 }

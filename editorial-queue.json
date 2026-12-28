@@ -1923,7 +1923,7 @@
     {
       "slug": "american-third-places",
       "category": "Lifestyle",
-      "stage": "published",
+      "stage": "deployment_verified",
       "title": "Where Does America Go to Be Together?",
       "angle": "Libraries, parks, cafés, community centers, civic participation and social connection; verify time use and local infrastructure data, distinguish observed closures from discourse; original human-interest analysis without invented interviews.",
       "sources": [
@@ -1976,15 +1976,16 @@
         "provenance": "Original AI-generated conceptual editorial illustration prepared for The Reporters; not documentary photography."
       },
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/american-third-places.html",
         "commit_sha": "754ef40a1a4176444559e4f98cf83302af464475",
         "published_local_date": "2026-12-27",
         "local_hour": 23,
         "article_url": "https://the-reporters.pages.dev/original/american-third-places.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/american-third-places.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261227-american-third-places-ab57ffb3"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261227-american-third-places-ab57ffb3",
+        "verified_at": "2026-12-28T05:19:09.487472+00:00"
       },
       "next": "Do not republish. Retry live verification if deployment is not yet verified."
     },
@@ -2542,7 +2543,7 @@
     "notes": "Two distinct source-verified Lifestyle and Entertainment newspaper-length manuscripts written and read back, awaiting actual optimized thumbnail validation."
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 23,
     "published_today": 1,
     "hours": [
@@ -2558,7 +2559,7 @@
     "reserve_ready": 2,
     "slug": "american-third-places",
     "commit": "754ef40a1a4176444559e4f98cf83302af464475",
-    "checked_at": "2026-12-28T05:18:36.685266+00:00",
+    "checked_at": "2026-12-28T05:19:09.738225+00:00",
     "local_date": "2026-12-27"
   },
   "last_image_check": {
