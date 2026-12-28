@@ -1923,28 +1923,90 @@
     {
       "slug": "american-third-places",
       "category": "Lifestyle",
-      "stage": "queued",
-      "title": "Why Americans Are Losing Their Third Places",
+      "stage": "manuscript_ready",
+      "title": "Where Does America Go to Be Together?",
       "angle": "Libraries, parks, cafés, community centers, civic participation and social connection; verify time use and local infrastructure data, distinguish observed closures from discourse; original human-interest analysis without invented interviews.",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.bls.gov/news.release/archives/atus_06252026.pdf",
+          "date": "2026-06-25",
+          "claim": "2025 American Time Use Survey compared ages 15+ on an average day with 2015: participation in socializing and communicating 30% vs 38%, average 35 vs 41 minutes; TV 2.6 hours daily."
+        },
+        {
+          "url": "https://www.pewresearch.org/social-trends/2025/01/16/where-men-and-women-turn-for-emotional-support-and-social-connection/",
+          "date": "2025-01-16",
+          "claim": "81% of U.S. adults reported at least one close non-family friend; among adults with close friends, 74% connected at least several times weekly across methods, 29% saw a close friend in person that often, 61% texted that often."
+        },
+        {
+          "url": "https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf",
+          "date": "2023",
+          "claim": "Social infrastructure pillar identifies parks, libraries, transportation, housing and community programs as opportunities to strengthen social connection; not a count of closures."
+        },
+        {
+          "url": "https://www.psychiatry.org/news-room/news-releases/media-advisory-new-polling-data-on-loneliness-expe",
+          "date": "2025-02-26",
+          "claim": "APA/Morning Consult January 25–26, 2025 online poll of 2,201 adults: 33% reported loneliness at least weekly in prior 12 months; 62% saw technology sustaining relationships they otherwise might lose."
+        }
+      ],
       "draft_path": "drafts/american-third-places.html",
-      "completed_commits": [],
+      "completed_commits": [
+        "b42a09ae4bbd35cab4f4484d9ea246b009c07cf3"
+      ],
       "added": "2026-12-27",
       "editorial_priority": "lifestyle-entertainment-recovery",
-      "priority_order": 5
+      "priority_order": 5,
+      "dek": "Americans are spending less time socializing. The answer may have as much to do with where we can gather as with what we do on our phones.",
+      "series": "The Sunday Read",
+      "author": "Rachel Bennett",
+      "role": "Food and Lifestyle Editor",
+      "word_count": 1097,
+      "fact_check": "Verified dated primary records and independent corroboration on 2026-12-27. All numeric statements have linked evidence, scope and qualifications. No fabricated interview, unsupported causal claim or implied current industry-wide estimate.",
+      "verified": "2026-12-27",
+      "manuscript_verified": "2026-12-27"
     },
     {
       "slug": "concert-ticket-economics",
       "category": "Entertainment",
-      "stage": "queued",
+      "stage": "manuscript_ready",
       "title": "Who Really Makes Money From Concert Tickets?",
       "angle": "Explain primary ticket sales, ticketing fees, artist guarantees, promoters, venues and resale using SEC filings, FTC/DOJ records and industry reporting; distinguish allegations from findings and gross sales from revenue.",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1335258/000133525826000009/lyv-20251231.htm",
+          "date": "2026-02",
+          "claim": "Live Nation 2025 Form 10-K: ticketing segment revenue about $3.1bn; 346m fee-bearing tickets; fee-bearing GTV $37.1bn across categories; concerts AOI $687.1m, an adjusted measure."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1335258/000133525826000007/lyv-2025q4xex991er.htm",
+          "date": "2026-02",
+          "claim": "2025 company results: $25.2bn revenue, $1.3bn operating income, 159m fans, $2.4bn adjusted operating income; concerts AOI margin 3.3%; company reported figures, distinct financial measures."
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
+          "date": "2025-05-12",
+          "claim": "FTC fee rule effective May 12, 2025 covers live-event tickets and resellers, upfront prominently displayed total including calculable mandatory fees; taxes, shipping and optional charges can be disclosed later subject to final payment requirements; does not cap fees."
+        },
+        {
+          "url": "https://www.gao.gov/products/gao-18-347",
+          "date": "2018-05-14",
+          "claim": "GAO historical non-generalizable sample of events found average primary fees 27% and secondary fees 31% of ticket price; industry interviews found some artists priced popular primary tickets below market value; not current national averages."
+        }
+      ],
       "draft_path": "drafts/concert-ticket-economics.html",
-      "completed_commits": [],
+      "completed_commits": [
+        "a80206a3016394639df79a652ee38c63e4dad1f5"
+      ],
       "added": "2026-12-27",
       "editorial_priority": "lifestyle-entertainment-recovery",
-      "priority_order": 6
+      "priority_order": 6,
+      "dek": "A concert ticket is the beginning of a chain of payments, and the loudest arguments about its price often confuse money passing through the system with money someone gets to keep.",
+      "series": "Follow the Money",
+      "author": "James Callahan",
+      "role": "Business and Economics Editor",
+      "word_count": 1139,
+      "fact_check": "Verified dated primary records and independent corroboration on 2026-12-27. All numeric statements have linked evidence, scope and qualifications. No fabricated interview, unsupported causal claim or implied current industry-wide estimate.",
+      "verified": "2026-12-27",
+      "manuscript_verified": "2026-12-27"
     },
     {
       "slug": "business-of-living-longer",
@@ -2433,12 +2495,15 @@
     }
   },
   "last_preparation_check": {
-    "date": "2026-12-24",
-    "stage": "sources_verified",
-    "slug": "nursing-home-staffing-enforcement",
-    "ready_count": 3,
+    "date": "2026-12-27",
+    "stage": "manuscript_ready",
+    "slugs": [
+      "american-third-places",
+      "concert-ticket-economics"
+    ],
+    "ready_count": 0,
     "ready_added": [],
-    "notes": "Primary CMS staffing and enforcement sources and independent corroboration checked; manuscript still required. No manuscript_ready items in current queue; image phase has no eligible draft. Three Sports items remain thumbnail_ready."
+    "notes": "Two distinct source-verified Lifestyle and Entertainment newspaper-length manuscripts written and read back, awaiting actual optimized thumbnail validation."
   },
   "last_publisher_check": {
     "status": "no_valid_ready_article",
