@@ -332,3 +332,14 @@ nav.nav #nav>.mobile-sections-toggle{display:none}
 #news-layout.with-sidebar #lead .lead-card:not(:first-child) .story-image {
   align-self:center;
 }
+
+/* Compact editorial sidebars: keep source data and refresh wiring intact. */
+#news-sidebar > .rail-panel:has(> #local-area),
+#treasury-watch #treasury-values > div:has(> #td-party-period) {
+  display:none!important;
+}
+/* The Politics preview is a score summary; the full index remains in Data Center. */
+#american-performance-index[data-placement="politics"] .api-menu,
+#american-performance-index[data-placement="politics"] .api-detail {
+  display:none!important;
+}
