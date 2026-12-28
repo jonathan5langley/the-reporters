@@ -268,7 +268,14 @@ function shortHeadline(title){
   [/^Oklahoma AG sues DOJ to release additional Epstein documents\b/i,"Oklahoma Sues DOJ Over Epstein Files"],
   [/^US soldier convicted of wire fraud in case involving Polymarket bets\b/i,"U.S. Soldier Convicted of Wire Fraud"],
   [/^(?:U\.S\.|US) stock futures fall(?:;|,|\s+as\b)/i,"U.S. Stock Futures Fall"],
-  [/^(?:U\.S\.|US) stock futures rise(?:;|,|\s+as\b)/i,"U.S. Stock Futures Rise"]
+  [/^(?:U\.S\.|US) stock futures rise(?:;|,|\s+as\b)/i,"U.S. Stock Futures Rise"],
+  [/^Trump says he (?:won't|will not) sign (?:AI )?(?:chips?|chip) export(?:[ -]control)? bill but (?:will let it become law|it will become law without him)\b/i,"Trump: Chip-Export Bill Will Become Law"],
+  [/^Trump says he will let export-control bill become law without his signature\b/i,"Trump: Export-Control Bill Will Become Law"],
+  [/^Trump says he plans to ban US cash transfers to Somalia\b/i,"Trump Plans U.S.-Somalia Cash Transfer Ban"],
+  [/^(?:U\.S\.\s+|US\s+)?lawmakers warn Trump (?:not to attack Cuba|against military action in Cuba)\b/i,"Lawmakers Warn Trump Against Cuba Attack"],
+  [/^Lawmakers recoil from potential war with Cuba, as Trump intensifies threats\b/i,"Lawmakers Oppose Potential Cuba War"],
+  [/^Democrats lay groundwork for investigating Trump from every angle\b/i,"Democrats Prepare To Investigate Trump"],
+  [/^Trump announces plan to ban money transfers from US to Somalia\b/i,"Trump Plans U.S.-Somalia Money Transfer Ban"]
  ];
  for(const [pattern,headline] of rewrites)if(pattern.test(full)&&count(headline)<=6)return headline;
  // A complete, stand-alone opening clause may be used when the rest is
@@ -277,7 +284,7 @@ function shortHeadline(title){
  const first=parts[0].trim();
  if(parts.length>1&&count(first)<=6&&count(first)>=4&&!/\?$/.test(full)&&!/\b(?:but|however|not|denies|alleged|unclear|may|could|might|claimed|if|unless|reportedly)\b/i.test(parts.slice(1).join(" ")))return first;
  // Safe lexical compression keeps the entire proposition and its modifiers.
- const compact=full.replace(/\bUnited States\b/g,"U.S.").replace(/\bUnited Kingdom\b/g,"UK").replace(/\bNational Guard\b/g,"Guard").replace(/\bis poised to\b/g,"may").replace(/\b(?:in order to)\b/g,"to").replace(/\b(?:a total of)\b/g,"").replace(/\s+/g," ").trim();
+ const compact=full.replace(/\b(?:U\.S\. )?President Donald Trump\b/g,"Trump").replace(/\bPresident Trump\b/g,"Trump").replace(/\bThe U\.S\. Supreme Court\b/gi,"Supreme Court").replace(/\bDepartment of Justice\b/g,"DOJ").replace(/\bFederal Bureau of Investigation\b/g,"FBI").replace(/\bHouse of Representatives\b/g,"House").replace(/\bTrump says he plans to\b/i,"Trump Plans to").replace(/\bUnited States\b/g,"U.S.").replace(/\bUnited Kingdom\b/g,"UK").replace(/\bNational Guard\b/g,"Guard").replace(/\bis poised to\b/g,"may").replace(/\b(?:in order to)\b/g,"to").replace(/\b(?:a total of)\b/g,"").replace(/\s+/g," ").trim();
  if(count(compact)<=6)return compact;
  // If a title cannot be safely condensed, consider another eligible story.
  return "";
@@ -316,22 +323,38 @@ function dominantGeography(a){
  if(["U.S. News","Politics","Top Stories","Business","Health","Technology"].includes(a.category)&&!foreignText(t)&&(usName(t)||usInstitution(t)||usPlace(t)))return "domestic";
  return "";
 }
+// The banner is reserved for substantive current events, not a publisher's
+// programming, retrospective panels, advice, or speculation. Evaluate the
+// full headline for a concrete development before applying the short format.
+function dominantNewsImpact(a){
+ const h=String(a.title||"").trim(),geo=dominantGeography(a);
+ if(!geo||!h||/\b(?:recipe|gift guide|celebrity|horoscope|review|opinion|op-ed|shopping|sports betting|should you buy|stocks to buy|best stocks|post mortem|show schedule|correspondents? panel|correspondents? share|roundtable|full interview|full episode|watch the full|transcript|face the nation|meet the press|sunday morning|year in (?:review|slang)|biggest stories of|notable deaths|what's ahead|what history says|could be a smart buy|what to know|what are the|what to expect|week ahead|where to watch|how to watch)\b/i.test(h)||/\?$/.test(h)||/^\s*\d{1,2}\/\d{1,2}:/i.test(h))return -Infinity;
+ const institution=/\b(?:White House|Trump|Biden|president|Congress|lawmakers|Senate|Supreme Court|federal court|Federal Reserve|Pentagon|DOJ|FBI|CDC|FDA|DHS|ICE)\b/i.test(h);
+ const governmentAction=/\b(?:signs?|signing|veto(?:es|ed)?|passes|votes?|approves?|blocks?|orders?|rules?|issues?|authorizes?|bans?|sanctions?|imposes?|deploys?|withdraws?|sues?|resigns?|impeach(?:es|ed|ment)?|indict(?:s|ed|ment)?|subpoena(?:s|ed)?|investigat(?:es|ed|ion|ing)|warns?|threatens?|plans?|announces?|declares?|repeals?|halts?|suspends?|cuts?|raises?)\b/i.test(h);
+ const policyObject=/\b(?:law|bill|legislation|tariffs?|tax(?:es)?|debt|budget|funding|shutdown|immigration|border|deportation|court|case|election|voting|investigation|subpoena|files|military|war|attack|invasion|troops|aid|healthcare|health care|Medicare|Medicaid|Social Security|ban|sanctions?|remittances|exports?|export-control|export control|cash transfers|money transfers|security|emergency|national guard|Cuba|Iran|Taiwan)\b/i.test(h);
+ const crisis=/\b(?:market crash|markets? plunge|stocks? (?:plunge|tumble)|recession|bank failure|mass layoffs|economic crisis|rate cut|rate hike|government shutdown|national emergency|major earthquake|hurricane|wildfire|outbreak|mass evacuation|nuclear attack|ceasefire|warship|airstrike|air strike|missile strike|military attack|invasion|terrorist attack|public health emergency)\b/i.test(h);
+ const publicHealth=/\b(?:CDC|FDA|public health|health officials)\b/i.test(h)&&/\b(?:reports?|confirms?|declares?|warns?|recalls?|approves?|surges?|rise|increase|outbreak|epidemic)\b/i.test(h)&&/\b(?:measles|outbreak|epidemic|pandemic|recall|vaccine|deaths|disease|hospitalizations)\b/i.test(h);
+ const consequentialLegal=/\b(?:Supreme Court|federal court|DOJ|FBI|president|Trump|Congress|governor|senator|attorney general|federal judge)\b/i.test(h)&&/\b(?:indict(?:ed|ment|s)?|convict(?:ed|ion|s)?|impeach(?:ed|ment|es)?|verdict|ruling|resign(?:s|ed|ation)?|fraud|corruption|scandal|subpoena|lawsuit|rules|orders|sues)\b/i.test(h);
+ const materialEconomy=/\b(?:inflation|unemployment|jobs report|GDP|consumer prices|interest rates|Federal Reserve|economic growth|tariffs?|stock futures|markets?|stocks?)\b/i.test(h)&&/\b(?:surges?|falls?|rises?|drops?|plunges?|tumbles?|cuts?|raises?|slows?|accelerates?|jumps?|contracts?|expands?|hits?|imposes?|announce(?:s|d)?)\b/i.test(h);
+ const directNational=institution&&governmentAction&&policyObject;
+ if(!directNational&&!crisis&&!consequentialLegal&&!materialEconomy&&!publicHealth)return -Infinity;
+ // Prefer confirmed developments, consequential decisions and fresh reporting
+ // ahead of warnings, proposals or hypothetical commentary.
+ let n=geo==="domestic"?55:45;
+ if(directNational)n+=42;
+ if(consequentialLegal)n+=39;
+ if(crisis)n+=45;
+ if(materialEconomy)n+=34;
+ if(publicHealth)n+=42;
+ if(/\b(?:signs into law|become law|passes|orders|rules|approves|indicted|convicted|resigns|declares|launches|deploys|imposes|bans)\b/i.test(h))n+=18;
+ if(/\b(?:warns?|threatens?|plans?|potential|possible|could|might|may|would|preparing|groundwork)\b/i.test(h))n-=17;
+ if(/\b(?:if|what history says|prediction|theory|forecast|explainer|preview|recap|local)\b/i.test(h))n-=26;
+ return n;
+}
 function selectDominantHeadline(pool,now){
- const impact=a=>{
-  const h=a.title.toLowerCase(),geo=dominantGeography(a);
-  if(!geo||/\b(?:recipe|gift guide|celebrity|horoscope|review|opinion|op-ed|shopping|sports betting|should you buy|stocks to buy|best stocks|year in review|post mortem|show schedule)\b/i.test(h))return -Infinity;
-  let n=geo==="domestic"?55:45;
-  if(/\b(?:white house|trump|president|congress|supreme court|federal reserve|pentagon)\b/i.test(h))n+=18;
-  if(/\b(?:indict(?:ed|ment)?|impeach(?:ment|ed)?|resign(?:s|ation|ed)?|investigation|corruption|fraud|scandal|shutdown|verdict|ruling|convicted|charged|subpoena)\b/i.test(h))n+=30;
-  if(/\b(?:market crash|stocks plunge|stocks tumble|selloff|sell-off|recession|bank failure|default|rate cut|rate hike|mass layoffs|tariffs|economic crisis)\b/i.test(h))n+=38;
-  if(/\b(?:emergency|hurricane|wildfire|outbreak|evacuation|earthquake|war|ceasefire|attack|storm)\b/i.test(h))n+=20;
-  if(/\b(?:local|preview|recap|explainer|what to know|could|might|prediction|theory)\b/i.test(h))n-=25;
-  return n;
- };
- const brevity=a=>shortHeadline(a.title)?12:0;
- const eligible=pool.map(a=>({a,geo:dominantGeography(a),impact:impact(a)})).filter(x=>Number.isFinite(x.impact)&&shortHeadline(x.a.title));
- // Rank groups independently. Brevity is only a small preference, not a gate.
- const rank=x=>leadScore(x.a)+x.impact+brevity(x.a);
+ const eligible=pool.map(a=>({a,geo:dominantGeography(a),impact:dominantNewsImpact(a)})).filter(x=>Number.isFinite(x.impact)&&shortHeadline(x.a.title));
+ // Newsworthiness dominates source/category score; reward freshness and corroboration.
+ const rank=x=>x.impact+0.35*leadScore(x.a)+Math.max(0,24-(now-time(x.a))/3600000)*1.6;
  const bestIn=geo=>{
   let best=null;
   for(const x of eligible.filter(x=>x.geo===geo).sort((a,b)=>rank(b)-rank(a)).slice(0,100)){
