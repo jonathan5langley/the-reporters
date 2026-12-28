@@ -2555,7 +2555,7 @@
   },
   "last_publisher_check": {
     "status": "nonselected_hour",
-    "hour": 8,
+    "hour": 9,
     "published_today": 0,
     "hours": [
       6,
@@ -2565,7 +2565,7 @@
       23
     ],
     "reserve_ready": 1,
-    "checked_at": "2026-12-28T14:19:32.080176+00:00",
+    "checked_at": "2026-12-28T15:57:31.796854+00:00",
     "local_date": "2026-12-28"
   },
   "last_image_check": {
