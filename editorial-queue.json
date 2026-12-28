@@ -1992,7 +1992,7 @@
     {
       "slug": "concert-ticket-economics",
       "category": "Entertainment",
-      "stage": "published",
+      "stage": "deployment_verified",
       "title": "Who Really Makes Money From Concert Tickets?",
       "angle": "Explain primary ticket sales, ticketing fees, artist guarantees, promoters, venues and resale using SEC filings, FTC/DOJ records and industry reporting; distinguish allegations from findings and gross sales from revenue.",
       "sources": [
@@ -2045,15 +2045,16 @@
         "provenance": "Original AI-generated conceptual editorial illustration prepared for The Reporters; not documentary photography."
       },
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/concert-ticket-economics.html",
         "commit_sha": "8fc0d4418e5526d9f8c64bc2eaefaab737f82a7a",
         "published_local_date": "2026-12-28",
         "local_hour": 14,
         "article_url": "https://the-reporters.pages.dev/original/concert-ticket-economics.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/concert-ticket-economics.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261228-concert-ticket-economics-8dbf5447"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261228-concert-ticket-economics-8dbf5447",
+        "verified_at": "2026-12-28T20:52:22.327804+00:00"
       },
       "next": "Do not republish. Retry live verification if deployment is not yet verified."
     },
@@ -2566,7 +2567,7 @@
     "notes": "Two distinct source-verified Lifestyle and Entertainment newspaper-length manuscripts written and read back, awaiting actual optimized thumbnail validation."
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 14,
     "published_today": 1,
     "hours": [
@@ -2579,7 +2580,7 @@
     "reserve_ready": 1,
     "slug": "concert-ticket-economics",
     "commit": "8fc0d4418e5526d9f8c64bc2eaefaab737f82a7a",
-    "checked_at": "2026-12-28T20:51:49.108683+00:00",
+    "checked_at": "2026-12-28T20:52:22.892645+00:00",
     "local_date": "2026-12-28"
   },
   "last_image_check": {
