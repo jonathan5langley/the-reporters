@@ -1992,7 +1992,7 @@
     {
       "slug": "concert-ticket-economics",
       "category": "Entertainment",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "title": "Who Really Makes Money From Concert Tickets?",
       "angle": "Explain primary ticket sales, ticketing fees, artist guarantees, promoters, venues and resale using SEC filings, FTC/DOJ records and industry reporting; distinguish allegations from findings and gross sales from revenue.",
       "sources": [
@@ -2043,7 +2043,19 @@
         "alt": "Concert crowd, stage lights and a ticket in a conceptual illustration",
         "credit": "The Reporters | Conceptual illustration",
         "provenance": "Original AI-generated conceptual editorial illustration prepared for The Reporters; not documentary photography."
-      }
+      },
+      "publication": {
+        "state": "published",
+        "path": "original/concert-ticket-economics.html",
+        "commit_sha": "8fc0d4418e5526d9f8c64bc2eaefaab737f82a7a",
+        "published_local_date": "2026-12-28",
+        "local_hour": 14,
+        "article_url": "https://the-reporters.pages.dev/original/concert-ticket-economics.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/concert-ticket-economics.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261228-concert-ticket-economics-8dbf5447"
+      },
+      "next": "Do not republish. Retry live verification if deployment is not yet verified."
     },
     {
       "slug": "business-of-living-longer",
@@ -2436,7 +2448,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 0
+      "published_count_observed": 1
     }
   },
   "last_check": {
@@ -2530,7 +2542,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 1,
+    "reserve_ready_count": 0,
     "reserve_verified_as_of": "2026-12-28",
     "queued_subjects": 27,
     "editorial_balance": {
@@ -2554,9 +2566,9 @@
     "notes": "Two distinct source-verified Lifestyle and Entertainment newspaper-length manuscripts written and read back, awaiting actual optimized thumbnail validation."
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 13,
-    "published_today": 0,
+    "status": "published",
+    "hour": 14,
+    "published_today": 1,
     "hours": [
       6,
       14,
@@ -2565,7 +2577,9 @@
       23
     ],
     "reserve_ready": 1,
-    "checked_at": "2026-12-28T19:54:23.837167+00:00",
+    "slug": "concert-ticket-economics",
+    "commit": "8fc0d4418e5526d9f8c64bc2eaefaab737f82a7a",
+    "checked_at": "2026-12-28T20:51:49.108683+00:00",
     "local_date": "2026-12-28"
   },
   "last_image_check": {
