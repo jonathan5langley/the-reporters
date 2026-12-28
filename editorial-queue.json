@@ -1923,7 +1923,7 @@
     {
       "slug": "american-third-places",
       "category": "Lifestyle",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "title": "Where Does America Go to Be Together?",
       "angle": "Libraries, parks, cafés, community centers, civic participation and social connection; verify time use and local infrastructure data, distinguish observed closures from discourse; original human-interest analysis without invented interviews.",
       "sources": [
@@ -1974,7 +1974,19 @@
         "alt": "People gathering around tables in a sunlit public community space",
         "credit": "The Reporters | Conceptual illustration",
         "provenance": "Original AI-generated conceptual editorial illustration prepared for The Reporters; not documentary photography."
-      }
+      },
+      "publication": {
+        "state": "published",
+        "path": "original/american-third-places.html",
+        "commit_sha": "754ef40a1a4176444559e4f98cf83302af464475",
+        "published_local_date": "2026-12-27",
+        "local_hour": 23,
+        "article_url": "https://the-reporters.pages.dev/original/american-third-places.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/american-third-places.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261227-american-third-places-ab57ffb3"
+      },
+      "next": "Do not republish. Retry live verification if deployment is not yet verified."
     },
     {
       "slug": "concert-ticket-economics",
@@ -2412,7 +2424,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 0
+      "published_count_observed": 1
     }
   },
   "last_check": {
@@ -2506,7 +2518,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 2,
+    "reserve_ready_count": 1,
     "reserve_verified_as_of": "2026-12-27",
     "queued_subjects": 27,
     "editorial_balance": {
@@ -2530,9 +2542,9 @@
     "notes": "Two distinct source-verified Lifestyle and Entertainment newspaper-length manuscripts written and read back, awaiting actual optimized thumbnail validation."
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 22,
-    "published_today": 0,
+    "status": "published",
+    "hour": 23,
+    "published_today": 1,
     "hours": [
       7,
       10,
@@ -2544,7 +2556,9 @@
       23
     ],
     "reserve_ready": 2,
-    "checked_at": "2026-12-28T04:07:01.634886+00:00",
+    "slug": "american-third-places",
+    "commit": "754ef40a1a4176444559e4f98cf83302af464475",
+    "checked_at": "2026-12-28T05:18:36.685266+00:00",
     "local_date": "2026-12-27"
   },
   "last_image_check": {
