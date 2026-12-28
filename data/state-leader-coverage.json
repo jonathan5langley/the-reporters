@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "observation_year": 2025,
+  "checked": "2026-12-28",
+  "baseline_year": 2024,
+  "baseline_deaths_averted": 33232,
+  "baseline_uninsured": 27500000,
+  "scope": "50 states only; excludes DC and territories",
+  "method": "Crude national uninsured-only modeled deaths prevented per uninsured resident applied to each state's 2025 ACS uninsured count. Not age-adjusted or governor-plan-specific.",
+  "sources": {
+    "census": "https://data.census.gov/table/ACSST1Y2025.S2701",
+    "census_report": "https://www2.census.gov/library/publications/2026/demo/acsbr-027.pdf",
+    "table": "https://healthcareresearcher.com/data/uninsured-rate-by-state/",
+    "study": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358689v1.full.pdf",
+    "state_benefits": "https://www.ncsl.org/health/state-employee-health-benefits-insurance-and-costs",
+    "texas_example": "https://www.ers.texas.gov/PDFs/Retirement/group4-eso-legislator-handout-2022"
+  },
+  "states": [
+    {
+      "fips": "01",
+      "state": "Alabama",
+      "population": 5105705,
+      "uninsured": 429447,
+      "moe": 16510,
+      "rate": 8.4
+    },
+    {
+      "fips": "02",
+      "state": "Alaska",
+      "population": 708834,
+      "uninsured": 96164,
+      "moe": 6544,
+      "rate": 13.6
+    },
+    {
+      "fips": "04",
+      "state": "Arizona",
+      "population": 7513153,
+      "uninsured": 884077,
+      "moe": 29260,
+      "rate": 11.8
+    },
+    {
+      "fips": "05",
+      "state": "Arkansas",
+      "population": 3058102,
+      "uninsured": 279717,
+      "moe": 14218,
+      "rate": 9.1
+    },
+    {
+      "fips": "06",
+      "state": "California",
+      "population": 38904463,
+      "uninsured": 2365117,
+      "moe": 43222,
+      "rate": 6.1
+    },
+    {
+      "fips": "08",
+      "state": "Colorado",
+      "population": 5913990,
+      "uninsured": 518173,
+      "moe": 24350,
+      "rate": 8.8
+    },
+    {
+      "fips": "09",
+      "state": "Connecticut",
+      "population": 3643158,
+      "uninsured": 188792,
+      "moe": 12686,
+      "rate": 5.2
+    },
+    {
+      "fips": "10",
+      "state": "Delaware",
+      "population": 1046507,
+      "uninsured": 80004,
+      "moe": 8012,
+      "rate": 7.6
+    },
+    {
+      "fips": "12",
+      "state": "Florida",
+      "population": 23130001,
+      "uninsured": 2424166,
+      "moe": 48341,
+      "rate": 10.5
+    },
+    {
+      "fips": "13",
+      "state": "Georgia",
+      "population": 11103935,
+      "uninsured": 1301260,
+      "moe": 34507,
+      "rate": 11.7
+    },
+    {
+      "fips": "15",
+      "state": "Hawaii",
+      "population": 1375140,
+      "uninsured": 55906,
+      "moe": 4874,
+      "rate": 4.1
+    },
+    {
+      "fips": "16",
+      "state": "Idaho",
+      "population": 2004407,
+      "uninsured": 190423,
+      "moe": 10316,
+      "rate": 9.5
+    },
+    {
+      "fips": "17",
+      "state": "Illinois",
+      "population": 12546249,
+      "uninsured": 903164,
+      "moe": 29658,
+      "rate": 7.2
+    },
+    {
+      "fips": "18",
+      "state": "Indiana",
+      "population": 6879682,
+      "uninsured": 556164,
+      "moe": 20113,
+      "rate": 8.1
+    },
+    {
+      "fips": "19",
+      "state": "Iowa",
+      "population": 3192062,
+      "uninsured": 180672,
+      "moe": 11819,
+      "rate": 5.7
+    },
+    {
+      "fips": "20",
+      "state": "Kansas",
+      "population": 2912568,
+      "uninsured": 281575,
+      "moe": 14640,
+      "rate": 9.7
+    },
+    {
+      "fips": "21",
+      "state": "Kentucky",
+      "population": 4523236,
+      "uninsured": 326939,
+      "moe": 16866,
+      "rate": 7.2
+    },
+    {
+      "fips": "22",
+      "state": "Louisiana",
+      "population": 4521161,
+      "uninsured": 365662,
+      "moe": 17046,
+      "rate": 8.1
+    },
+    {
+      "fips": "23",
+      "state": "Maine",
+      "population": 1394479,
+      "uninsured": 94839,
+      "moe": 6366,
+      "rate": 6.8
+    },
+    {
+      "fips": "24",
+      "state": "Maryland",
+      "population": 6173767,
+      "uninsured": 407267,
+      "moe": 17127,
+      "rate": 6.6
+    },
+    {
+      "fips": "25",
+      "state": "Massachusetts",
+      "population": 7087057,
+      "uninsured": 194754,
+      "moe": 13653,
+      "rate": 2.7
+    },
+    {
+      "fips": "26",
+      "state": "Michigan",
+      "population": 10022906,
+      "uninsured": 555168,
+      "moe": 15713,
+      "rate": 5.5
+    },
+    {
+      "fips": "27",
+      "state": "Minnesota",
+      "population": 5768940,
+      "uninsured": 323354,
+      "moe": 15196,
+      "rate": 5.6
+    },
+    {
+      "fips": "28",
+      "state": "Mississippi",
+      "population": 2891543,
+      "uninsured": 294950,
+      "moe": 13033,
+      "rate": 10.2
+    },
+    {
+      "fips": "29",
+      "state": "Missouri",
+      "population": 6166063,
+      "uninsured": 488103,
+      "moe": 19095,
+      "rate": 7.9
+    },
+    {
+      "fips": "30",
+      "state": "Montana",
+      "population": 1125947,
+      "uninsured": 122197,
+      "moe": 5898,
+      "rate": 10.9
+    },
+    {
+      "fips": "31",
+      "state": "Nebraska",
+      "population": 1988984,
+      "uninsured": 148447,
+      "moe": 8933,
+      "rate": 7.5
+    },
+    {
+      "fips": "32",
+      "state": "Nevada",
+      "population": 3245384,
+      "uninsured": 374737,
+      "moe": 19095,
+      "rate": 11.5
+    },
+    {
+      "fips": "33",
+      "state": "New Hampshire",
+      "population": 1397768,
+      "uninsured": 74677,
+      "moe": 7080,
+      "rate": 5.3
+    },
+    {
+      "fips": "34",
+      "state": "New Jersey",
+      "population": 9457987,
+      "uninsured": 725325,
+      "moe": 26694,
+      "rate": 7.7
+    },
+    {
+      "fips": "35",
+      "state": "New Mexico",
+      "population": 2089344,
+      "uninsured": 219171,
+      "moe": 11622,
+      "rate": 10.5
+    },
+    {
+      "fips": "36",
+      "state": "New York",
+      "population": 19796671,
+      "uninsured": 924364,
+      "moe": 30726,
+      "rate": 4.7
+    },
+    {
+      "fips": "37",
+      "state": "North Carolina",
+      "population": 10987370,
+      "uninsured": 919963,
+      "moe": 29974,
+      "rate": 8.4
+    },
+    {
+      "fips": "38",
+      "state": "North Dakota",
+      "population": 779820,
+      "uninsured": 62266,
+      "moe": 6322,
+      "rate": 8
+    },
+    {
+      "fips": "39",
+      "state": "Ohio",
+      "population": 11736602,
+      "uninsured": 835924,
+      "moe": 27470,
+      "rate": 7.1
+    },
+    {
+      "fips": "40",
+      "state": "Oklahoma",
+      "population": 4034882,
+      "uninsured": 507646,
+      "moe": 15171,
+      "rate": 12.6
+    },
+    {
+      "fips": "41",
+      "state": "Oregon",
+      "population": 4227695,
+      "uninsured": 228788,
+      "moe": 12983,
+      "rate": 5.4
+    },
+    {
+      "fips": "42",
+      "state": "Pennsylvania",
+      "population": 12872729,
+      "uninsured": 800156,
+      "moe": 27714,
+      "rate": 6.2
+    },
+    {
+      "fips": "44",
+      "state": "Rhode Island",
+      "population": 1096527,
+      "uninsured": 45645,
+      "moe": 6781,
+      "rate": 4.2
+    },
+    {
+      "fips": "45",
+      "state": "South Carolina",
+      "population": 5468174,
+      "uninsured": 555896,
+      "moe": 22437,
+      "rate": 10.2
+    },
+    {
+      "fips": "46",
+      "state": "South Dakota",
+      "population": 915308,
+      "uninsured": 78406,
+      "moe": 7314,
+      "rate": 8.6
+    },
+    {
+      "fips": "47",
+      "state": "Tennessee",
+      "population": 7217172,
+      "uninsured": 722301,
+      "moe": 24183,
+      "rate": 10
+    },
+    {
+      "fips": "48",
+      "state": "Texas",
+      "population": 31217235,
+      "uninsured": 5162677,
+      "moe": 67354,
+      "rate": 16.5
+    },
+    {
+      "fips": "49",
+      "state": "Utah",
+      "population": 3510872,
+      "uninsured": 303614,
+      "moe": 18605,
+      "rate": 8.6
+    },
+    {
+      "fips": "50",
+      "state": "Vermont",
+      "population": 638746,
+      "uninsured": 24334,
+      "moe": 3077,
+      "rate": 3.8
+    },
+    {
+      "fips": "51",
+      "state": "Virginia",
+      "population": 8651315,
+      "uninsured": 595652,
+      "moe": 22884,
+      "rate": 6.9
+    },
+    {
+      "fips": "53",
+      "state": "Washington",
+      "population": 7892148,
+      "uninsured": 549620,
+      "moe": 19196,
+      "rate": 7
+    },
+    {
+      "fips": "54",
+      "state": "West Virginia",
+      "population": 1732983,
+      "uninsured": 119707,
+      "moe": 7911,
+      "rate": 6.9
+    },
+    {
+      "fips": "55",
+      "state": "Wisconsin",
+      "population": 5908251,
+      "uninsured": 350781,
+      "moe": 14255,
+      "rate": 5.9
+    },
+    {
+      "fips": "56",
+      "state": "Wyoming",
+      "population": 578660,
+      "uninsured": 55494,
+      "moe": 4705,
+      "rate": 9.6
+    }
+  ]
+}
