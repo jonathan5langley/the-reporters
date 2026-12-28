@@ -1923,7 +1923,7 @@
     {
       "slug": "american-third-places",
       "category": "Lifestyle",
-      "stage": "manuscript_ready",
+      "stage": "thumbnail_ready",
       "title": "Where Does America Go to Be Together?",
       "angle": "Libraries, parks, cafés, community centers, civic participation and social connection; verify time use and local infrastructure data, distinguish observed closures from discourse; original human-interest analysis without invented interviews.",
       "sources": [
@@ -1962,12 +1962,24 @@
       "word_count": 1097,
       "fact_check": "Verified dated primary records and independent corroboration on 2026-12-27. All numeric statements have linked evidence, scope and qualifications. No fabricated interview, unsupported causal claim or implied current industry-wide estimate.",
       "verified": "2026-12-27",
-      "manuscript_verified": "2026-12-27"
+      "manuscript_verified": "2026-12-27",
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/american-third-places.webp",
+        "blob_sha": "b489465187fb85bac9ef2f1c1104b91423e4af21",
+        "width": 640,
+        "height": 360,
+        "bytes": 57336,
+        "mime": "image/webp",
+        "alt": "People gathering around tables in a sunlit public community space",
+        "credit": "The Reporters | Conceptual illustration",
+        "provenance": "Original AI-generated conceptual editorial illustration prepared for The Reporters; not documentary photography."
+      }
     },
     {
       "slug": "concert-ticket-economics",
       "category": "Entertainment",
-      "stage": "manuscript_ready",
+      "stage": "thumbnail_ready",
       "title": "Who Really Makes Money From Concert Tickets?",
       "angle": "Explain primary ticket sales, ticketing fees, artist guarantees, promoters, venues and resale using SEC filings, FTC/DOJ records and industry reporting; distinguish allegations from findings and gross sales from revenue.",
       "sources": [
@@ -2006,7 +2018,19 @@
       "word_count": 1139,
       "fact_check": "Verified dated primary records and independent corroboration on 2026-12-27. All numeric statements have linked evidence, scope and qualifications. No fabricated interview, unsupported causal claim or implied current industry-wide estimate.",
       "verified": "2026-12-27",
-      "manuscript_verified": "2026-12-27"
+      "manuscript_verified": "2026-12-27",
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/concert-ticket-economics.webp",
+        "blob_sha": "7b91a29ae24839c9ff556c344707f197284d19a0",
+        "width": 640,
+        "height": 360,
+        "bytes": 38254,
+        "mime": "image/webp",
+        "alt": "Concert crowd, stage lights and a ticket in a conceptual illustration",
+        "credit": "The Reporters | Conceptual illustration",
+        "provenance": "Original AI-generated conceptual editorial illustration prepared for The Reporters; not documentary photography."
+      }
     },
     {
       "slug": "business-of-living-longer",
@@ -2482,7 +2506,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 0,
+    "reserve_ready_count": 2,
     "reserve_verified_as_of": "2026-12-27",
     "queued_subjects": 27,
     "editorial_balance": {
@@ -2525,10 +2549,13 @@
     "local_date": "2026-12-27"
   },
   "last_image_check": {
-    "date": "2026-12-24",
-    "stage": "no_eligible_manuscript",
-    "ready_count": 3,
-    "ready_added": []
+    "date": "2026-12-27",
+    "ready_added": [
+      "american-third-places",
+      "concert-ticket-economics"
+    ],
+    "ready_count": 2,
+    "method": "Original generated editorial illustrations, checked WebP binary dimensions and Git blob hash."
   },
   "last_reserve_recovery": {
     "date": "2026-12-22",
