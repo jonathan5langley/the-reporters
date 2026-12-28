@@ -32,5 +32,21 @@ const quake=report("Major earthquake hits California and triggers emergency resp
 const quake2=report("Major earthquake hits California, emergency response underway","ABC News","abcnews.com","An earthquake was reported.");
 assert.equal(selectUrgentHeadline([quake,quake2],now)?.urgent,true,"Major domestic emergency may override");
 assert.equal(selectUrgentHeadline([routine],now),null,"Routine policy does not get breaking override");
+// Afternoon regression: a completed first clause remains factual even if
+// the second clause reports speculation about a future escalation.
+const revised=report("US strikes Cuba and Trump suggests 'we may go all the way'","ABC News","abcnews.com","The military confirmed the operation.");
+assert.equal(urgentDirectEvent(revised)?.headline,"U.S. Launches Strikes on Cuba");
+const lateAnchor={...ap,published:new Date(now-15*3600000).toISOString()};
+const follow1=report("World leaders react to U.S. attack on Cuba","NPR News","npr.org","International condemnation followed the U.S. military strike.");
+const follow2=report("Trump defends airstrikes on Cuba after US attacks Cuba","The Guardian - US","theguardian.com","The US military attacked Cuba earlier today.");
+const late=selectDominantHeadline([routine,follow1,follow2],now,[lateAnchor]);
+assert.equal(late?.continuing,true,"Prior verified anchor and two new independent follow-ups retain lead");
+assert.equal(late.headline,"U.S. Launches Strikes on Cuba");
+assert.equal(selectContinuingHeadline([follow1,follow2],now,[]),null,"Follow-ups alone cannot originate an event");
+assert.equal(selectContinuingHeadline([follow1,{...follow2,source:"NPR News",link:"https://npr.org/another"}],now,[lateAnchor]),null,"Duplicated source cannot keep a lead alive");
+assert.equal(selectContinuingHeadline([follow1,follow2],now,[{...lateAnchor,published:new Date(now-37*3600000).toISOString()}]),null,"Archive expires");
+assert.equal(selectContinuingHeadline([{...follow1,published:new Date(now-7*3600000).toISOString()},{...follow2,published:new Date(now-7*3600000).toISOString()}],now,[lateAnchor]),null,"Lack of current reporting releases old lead");
+assert.equal(selectDominantHeadline([routine,follow1,follow2,quake,quake2],now,[lateAnchor]).continuing,undefined,"A new corroborated emergency can replace a continuing event");
+assert.equal(urgentDirectEvent(report("US strikes Cuba and Trump says the attack never happened","CBS News","cbsnews.com")),null,"Contradictory second clause is not treated as fact");
 console.log("Urgency tests passed: actual-style Cuba, independent sources, attribution, other events, expiry, unrelated incidents, false positives.");
 `,context);

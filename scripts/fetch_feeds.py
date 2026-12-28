@@ -6,6 +6,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlparse, urljoin
 import feedparser
 import requests
+from headline_evidence import build_headline_evidence
 
 ROOT = Path(__file__).resolve().parents[1]
 feeds = json.loads((ROOT / "feeds.json").read_text(encoding="utf-8"))
@@ -208,8 +209,15 @@ for article in articles:
         continue
     balanced.append(article)
     category_counts[category] = category_counts.get(category, 0) + 1
+# Use the preceding feed snapshot to retain event evidence across changing
+# publisher headlines. This archive is separate from the regular news grid.
+try:
+    prior_snapshot = json.loads((ROOT / "data/articles.json").read_text(encoding="utf-8"))
+except (OSError, ValueError):
+    prior_snapshot = {}
 out = {
     "updated_at": datetime.now(timezone.utc).isoformat(),
+    "headline_evidence": build_headline_evidence(prior_snapshot, articles, output_now),
     "articles": balanced,
     "feed_status": statuses
 }
@@ -236,3 +244,4 @@ for name, symbol in [("Dow Jones","^DJI"),("S&P 500","^GSPC"),("Nasdaq","^IXIC")
     except Exception as e:
         print(f"Market quote unavailable: {name}: {e}")
 (ROOT / "data/markets.json").write_text(json.dumps({"updated_at":datetime.now(timezone.utc).isoformat(),"quotes":quotes}),encoding="utf-8")
+
