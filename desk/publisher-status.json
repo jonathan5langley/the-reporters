@@ -103,6 +103,16 @@
         23
       ],
       "timezone": "America/Chicago"
+    },
+    "2026-12-28": {
+      "hours": [
+        6,
+        14,
+        16,
+        18,
+        23
+      ],
+      "timezone": "America/Chicago"
     }
   },
   "publications": {
@@ -423,23 +433,18 @@
     }
   },
   "last_run": {
-    "status": "deployment_verified",
-    "hour": 23,
-    "published_today": 1,
+    "status": "nonselected_hour",
+    "hour": 1,
+    "published_today": 0,
     "hours": [
-      7,
-      10,
-      12,
+      6,
       14,
       16,
-      19,
-      21,
+      18,
       23
     ],
-    "reserve_ready": 2,
-    "slug": "american-third-places",
-    "commit": "754ef40a1a4176444559e4f98cf83302af464475",
-    "checked_at": "2026-12-28T05:19:09.738225+00:00",
-    "local_date": "2026-12-27"
+    "reserve_ready": 1,
+    "checked_at": "2026-12-28T07:39:24.506017+00:00",
+    "local_date": "2026-12-28"
   }
 }

@@ -2426,6 +2426,17 @@
       ],
       "timezone": "America/Chicago",
       "published_count_observed": 1
+    },
+    "2026-12-28": {
+      "hours": [
+        6,
+        14,
+        16,
+        18,
+        23
+      ],
+      "timezone": "America/Chicago",
+      "published_count_observed": 0
     }
   },
   "last_check": {
@@ -2520,7 +2531,7 @@
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
     "reserve_ready_count": 1,
-    "reserve_verified_as_of": "2026-12-27",
+    "reserve_verified_as_of": "2026-12-28",
     "queued_subjects": 27,
     "editorial_balance": {
       "updated": "2026-12-27",
@@ -2543,24 +2554,19 @@
     "notes": "Two distinct source-verified Lifestyle and Entertainment newspaper-length manuscripts written and read back, awaiting actual optimized thumbnail validation."
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 23,
-    "published_today": 1,
+    "status": "nonselected_hour",
+    "hour": 1,
+    "published_today": 0,
     "hours": [
-      7,
-      10,
-      12,
+      6,
       14,
       16,
-      19,
-      21,
+      18,
       23
     ],
-    "reserve_ready": 2,
-    "slug": "american-third-places",
-    "commit": "754ef40a1a4176444559e4f98cf83302af464475",
-    "checked_at": "2026-12-28T05:19:09.738225+00:00",
-    "local_date": "2026-12-27"
+    "reserve_ready": 1,
+    "checked_at": "2026-12-28T07:39:24.506017+00:00",
+    "local_date": "2026-12-28"
   },
   "last_image_check": {
     "date": "2026-12-27",
