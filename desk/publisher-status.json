@@ -457,19 +457,20 @@
       "verified_at": "2026-12-28T20:52:22.327804+00:00"
     },
     "retirement-affordability": {
-      "state": "published",
+      "state": "deployment_verified",
       "path": "original/retirement-affordability.html",
       "commit_sha": "f07c031b67f70d292a9d0807981e8dc011539412",
       "published_local_date": "2026-12-29",
       "local_hour": 17,
       "article_url": "https://the-reporters.pages.dev/original/retirement-affordability.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/retirement-affordability.webp",
-      "verification": "Live deployment pending",
-      "backup_branch": "backup/main-originals-20261229-retirement-affordability-43eab809"
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+      "backup_branch": "backup/main-originals-20261229-retirement-affordability-43eab809",
+      "verified_at": "2026-12-29T23:46:17.564038+00:00"
     }
   },
   "last_run": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 17,
     "published_today": 1,
     "hours": [
@@ -485,7 +486,7 @@
     "reserve_ready": 15,
     "slug": "retirement-affordability",
     "commit": "f07c031b67f70d292a9d0807981e8dc011539412",
-    "checked_at": "2026-12-29T23:45:33.869253+00:00",
+    "checked_at": "2026-12-29T23:46:17.862006+00:00",
     "local_date": "2026-12-29"
   }
 }
