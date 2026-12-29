@@ -3,7 +3,7 @@
   "observation_year": 2025,
   "checked": "2026-12-29",
   "scope": "50 states only; excludes DC and territories",
-  "method": "Exploratory editorial scenario using published elected-office benefit eligibility, representative state plan terms, Census uninsured and KFF insured working-age populations, and a national preprint mortality model. Not a validated plan-specific causal estimate.",
+  "method": "Research unique to The Reporters. Independently unverified editorial scenarios using published state group plan terms and national mortality research. Elected-office eligibility and state-employee proxies are distinguished; neither confirms personal enrollment. Not a validated plan-specific causal estimate.",
   "sources": {
     "census": "https://data.census.gov/table/ACSST1Y2025.S2701",
     "census_report": "https://www2.census.gov/library/publications/2026/demo/acsbr-027.pdf",
@@ -35,7 +35,8 @@
       "working_age_2024": 2890000,
       "uninsured_working_age_2024": 361200,
       "benchmark": null,
-      "scenario": null
+      "scenario": null,
+      "research_status": "Not Enough Data: a sufficiently matched individual premium and medical deductible have not been verified."
     },
     {
       "fips": "02",
@@ -50,11 +51,32 @@
       "benefits_source": "https://doa.alaska.gov/dop/employeeOrientation/insuranceInfo/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 80,
       "working_age_2024": 412400,
       "uninsured_working_age_2024": 58400,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "AlaskaCare Standard",
+        "monthly_premium": 146,
+        "annual_premium": 1752,
+        "medical_deductible": 400,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 full-time employee-only rate; $1,800 out-of-pocket limit.",
+        "sources": [
+          "https://drb.alaska.gov/docs/materials/SelectBenefitPremiumSheetFT_2026.pdf",
+          "https://drb.alaska.gov/docs/materials/EmployeeOEGuide_WEB.pdf"
+        ],
+        "scope": "elected_office"
+      },
+      "scenario": {
+        "central": 80,
+        "low": 50,
+        "high": 110,
+        "adequacy_fraction": 0.27423063318004953,
+        "uninsured_component": 60,
+        "underinsured_component": 20
+      },
+      "eligibility_source": "https://law.justia.com/codes/alaska/title-39/chapter-20/article-1/section-39-20-060/",
+      "eligibility_note": "State law explicitly provides health insurance eligibility for the governor."
     },
     {
       "fips": "04",
@@ -69,11 +91,31 @@
       "benefits_source": "https://benefitoptions.az.gov/eligibility",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 1180,
       "working_age_2024": 4284500,
       "uninsured_working_age_2024": 592200,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "State PPO",
+        "monthly_premium": 56.7,
+        "annual_premium": 680.42,
+        "medical_deductible": 0,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 employee-only biweekly rate annualized over 26 pay periods.",
+        "sources": [
+          "https://www.azdps.gov/sites/default/files/2025-12/2026-Benefits-Reference-Sheet.pdf",
+          "https://www.azjlbc.gov/27AR/doa.pdf#page=13"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 1180,
+        "low": 850,
+        "high": 1500,
+        "adequacy_fraction": 0.5995711001061196,
+        "uninsured_component": 800,
+        "underinsured_component": 380
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "05",
@@ -88,11 +130,32 @@
       "benefits_source": "https://auditor.ar.gov/wp-content/uploads/2026-ASE-New-Hire-Benefit-Book.pdf#page=4",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 240,
       "working_age_2024": 1725500,
       "uninsured_working_age_2024": 225200,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "ASE Premium",
+        "monthly_premium": 151.8,
+        "annual_premium": 1821.6,
+        "medical_deductible": 500,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 active employee-only premium.",
+        "sources": [
+          "https://sas.arkansas.gov/wp-content/uploads/2026-ASE-Active-Employee-Rate-Sheet.pdf",
+          "https://auth.healthadvantage-hmo.com/members/employer-coverage/arkansas-state-public-school/ase-plans/2026-premium-plan"
+        ],
+        "scope": "elected_office"
+      },
+      "scenario": {
+        "central": 240,
+        "low": 130,
+        "high": 350,
+        "adequacy_fraction": 0.2367350548284401,
+        "uninsured_component": 180,
+        "underinsured_component": 60
+      },
+      "eligibility_source": "https://law.justia.com/codes/arkansas/title-21/chapter-5/subchapter-4/section-21-5-410/",
+      "eligibility_note": "The statute extends coverage eligibility to elected constitutional officers."
     },
     {
       "fips": "06",
@@ -107,11 +170,33 @@
       "benefits_source": "https://benefits.calhr.ca.gov/state-employees/general-benefits/health/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 3280,
       "working_age_2024": 23441700,
       "uninsured_working_age_2024": 1951600,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Kaiser HMO (CoBen)",
+        "monthly_premium": 129.94,
+        "annual_premium": 1559.28,
+        "medical_deductible": 0,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 medical-only net cost: $1,097.94 less $968 combined benefits allowance. Dental and vision may use part of the allowance, increasing actual payroll cost.",
+        "sources": [
+          "https://www.calpers.ca.gov/sites/default/files/documents/2025/08/health-rates-in-state-2026.pdf",
+          "https://www.calpers.ca.gov/documents/2026-health-benefit-summary/download?inline=",
+          "https://benefits.calhr.ca.gov/state-employees/general-benefits/consolidated-benefits-coben/"
+        ],
+        "scope": "elected_office"
+      },
+      "scenario": {
+        "central": 3280,
+        "low": 1920,
+        "high": 4640,
+        "adequacy_fraction": 0.40527060488149985,
+        "uninsured_component": 1800,
+        "underinsured_component": 1490
+      },
+      "eligibility_source": "https://www.calhr.ca.gov/california-citizens-compensation-commission/cccc-2025-summary-of-constitutional-and-legislative-officer-benefits/",
+      "eligibility_note": "Constitutional officers receive managerial employee benefits."
     },
     {
       "fips": "08",
@@ -126,11 +211,32 @@
       "benefits_source": "https://dhr.colorado.gov/sites/dhr/files/documents/SOC_Benefits-Guide-NAV_2024_25_POSTING%201.pdf#page=5",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 620,
       "working_age_2024": 3588800,
       "uninsured_working_age_2024": 367200,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Kaiser Copay Plus",
+        "monthly_premium": 65.82,
+        "annual_premium": 789.8399999999999,
+        "medical_deductible": 750,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "FY25–26 premium and deductible, the most recent matched schedule verified; FY26–27 deductible unchanged but current premium not established.",
+        "sources": [
+          "https://dhr.colorado.gov/sites/dhr/files/documents/SOC_Benefits-Guide-NAV_2025_26_ESP_POSTING_0.pdf#page=17",
+          "https://choose.kaiserpermanente.org/content/dam/kp/secondsales/microsites/contents/pdf/stateofcolorado/2025-documents/StateofColorado_Enrollment%20Guide_CO_Actives_2025.pdf#page=20"
+        ],
+        "scope": "elected_office"
+      },
+      "scenario": {
+        "central": 620,
+        "low": 380,
+        "high": 860,
+        "adequacy_fraction": 0.40956844711708523,
+        "uninsured_component": 400,
+        "underinsured_component": 230
+      },
+      "eligibility_source": "https://content.leg.colorado.gov/sites/default/files/documents/audits/2073employeebenefitsnov2010.pdf#page=16",
+      "eligibility_note": "State audit cites statutory elected-official eligibility."
     },
     {
       "fips": "09",
@@ -145,11 +251,31 @@
       "benefits_source": "https://portal.ct.gov/das/knowledge-base/articles/services-for-state-employees/hr-policies-and-general-letters/ct-state-employee-health-coverage-eligibility",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 210,
       "working_age_2024": 2119700,
       "uninsured_working_age_2024": 180700,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Expanded Access POS (HEP)",
+        "monthly_premium": 186.68,
+        "annual_premium": 2240.16,
+        "medical_deductible": 0,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026–27 employee-only biweekly premium; $0 network deductible assumes Health Enhancement Program participation; nonparticipation increases costs.",
+        "sources": [
+          "https://carecompass.ct.gov/wp-content/uploads/2026/04/ActiveEmployee_Premiums_2026_2027.pdf",
+          "https://carecompass.ct.gov/wp-content/uploads/2026/04/ActiveEmployee_ComparisonCharts_2026_2027.pdf"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 210,
+        "low": 90,
+        "high": 320,
+        "adequacy_fraction": 0.2547400070746375,
+        "uninsured_component": 120,
+        "underinsured_component": 80
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "10",
@@ -164,11 +290,31 @@
       "benefits_source": "https://dhr.delaware.gov/benefits/sebc/documents/2026/0420-ghip-eligibility-and-enrollment-rules.pdf#page=1",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 110,
       "working_age_2024": 578800,
       "uninsured_working_age_2024": 54300,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "First State Basic",
+        "monthly_premium": 44.7,
+        "annual_premium": 536.4,
+        "medical_deductible": 500,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "Published employee-only rate; FY27 benefit design, $2,000 individual out-of-pocket limit.",
+        "sources": [
+          "https://dhr.delaware.gov/benefits/documents/planrates.pdf?ver=0325",
+          "https://dhr.delaware.gov/benefits/medical/documents/fy27-health-plan-comparison-chart.pdf"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 110,
+        "low": 80,
+        "high": 150,
+        "adequacy_fraction": 0.5208701804032543,
+        "uninsured_component": 70,
+        "underinsured_component": 50
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "12",
@@ -208,7 +354,8 @@
         "sources": [
           "https://www.justiceadmin.org/hr/2026%20Premium%20Rate%20Table%20-%20updated.pdf",
           "https://www.mybenefits.myflorida.com/content/download/444517/file/SBC%20PPO%20Standard%202026%20English.pdf"
-        ]
+        ],
+        "scope": "elected_office"
       },
       "scenario": {
         "central": 3200,
@@ -232,11 +379,31 @@
       "benefits_source": "https://shbp.georgia.gov/about-us/whos-eligible",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 590,
       "working_age_2024": 6506000,
       "uninsured_working_age_2024": 1073800,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Anthem HMO",
+        "monthly_premium": 177.21,
+        "annual_premium": 2126.52,
+        "medical_deductible": 1300,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 active-member employee-only rate.",
+        "sources": [
+          "https://shbp.georgia.gov/archive-2026-active-member-rates",
+          "https://shbp.georgia.gov/document/document/2026-anthem-hmo-summary-plan-description-0/download"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 590,
+        "low": 590,
+        "high": 1070,
+        "adequacy_fraction": 0,
+        "uninsured_component": 590,
+        "underinsured_component": 0
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "15",
@@ -251,11 +418,31 @@
       "benefits_source": "https://dhrd.hawaii.gov/state-employees/employee-benefits/health-and-life-insurance-benefits/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 110,
       "working_age_2024": 770400,
       "uninsured_working_age_2024": 36100,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "HMSA 75/25 PPO",
+        "monthly_premium": 63.56,
+        "annual_premium": 762.72,
+        "medical_deductible": 300,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026–27 employee-only rate for listed bargaining units and excluded counterparts with 90% employer contribution; other groups pay more.",
+        "sources": [
+          "https://eutf.hawaii.gov/wp-content/uploads/2026/04/2026-Active-Employee-Reference-Guide.pdf#page=24",
+          "https://eutf.hawaii.gov/wp-content/uploads/2026/04/2026-Active-Employee-Reference-Guide.pdf"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 110,
+        "low": 70,
+        "high": 150,
+        "adequacy_fraction": 0.5150512911213301,
+        "uninsured_component": 50,
+        "underinsured_component": 60
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "16",
@@ -285,7 +472,8 @@
         "sources": [
           "https://ogi.idaho.gov/premium-rates/",
           "https://ogi.idaho.gov/wp-content/uploads/2027/FY27%20Regence%20Health%20Plan%20Overview.pdf"
-        ]
+        ],
+        "scope": "elected_office"
       },
       "scenario": {
         "central": 240,
@@ -324,7 +512,8 @@
         "sources": [
           "https://cms.illinois.gov/benefits/stateemployee/fy2027-rate.html",
           "https://cms.illinois.gov/benefits/stateemployee/healthmaintenanceorganizations.html"
-        ]
+        ],
+        "scope": "elected_office"
       },
       "scenario": {
         "central": 410,
@@ -363,7 +552,8 @@
         "sources": [
           "https://www.in.gov/spd/benefits/plan-rates/",
           "https://secure.in.gov/spd/benefits/files/2026-Traditional-Summary.pdf"
-        ]
+        ],
+        "scope": "elected_office"
       },
       "scenario": {
         "central": 250,
@@ -387,11 +577,31 @@
       "benefits_source": "https://das.iowa.gov/state-employees/human-resources/employee-benefits-programs/health-insurance",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 300,
       "working_age_2024": 1804600,
       "uninsured_working_age_2024": 146300,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Iowa Choice",
+        "monthly_premium": 64,
+        "annual_premium": 768,
+        "medical_deductible": 250,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 full-time employee-only rate; $1,000 medical out-of-pocket maximum.",
+        "sources": [
+          "https://das.iowa.gov/media/5203#page=3",
+          "https://das.iowa.gov/media/5266/download?inline=#page=3"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 300,
+        "low": 200,
+        "high": 410,
+        "adequacy_fraction": 0.5249380969225327,
+        "uninsured_component": 150,
+        "underinsured_component": 150
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "20",
@@ -406,11 +616,32 @@
       "benefits_source": "https://healthbenefitsprogram.ks.gov/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 130,
       "working_age_2024": 1642300,
       "uninsured_working_age_2024": 194100,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Plan A",
+        "monthly_premium": 235.98,
+        "annual_premium": 2831.76,
+        "medical_deductible": 1000,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 active employee-only semimonthly premium before wellness incentive; 2027 deductible changes.",
+        "sources": [
+          "https://sehp.healthbenefitsprogram.ks.gov/media/cms/Active_Guide_PY26_web_c0b812bd795d3.pdf#page=38",
+          "https://sehp.healthbenefitsprogram.ks.gov/benefits/py2027-enrollment-resources"
+        ],
+        "scope": "elected_office"
+      },
+      "scenario": {
+        "central": 130,
+        "low": 130,
+        "high": 240,
+        "adequacy_fraction": 0,
+        "uninsured_component": 130,
+        "underinsured_component": 0
+      },
+      "eligibility_source": "https://budget.kansas.gov/wp-content/uploads/173-Administration-Narrative-FY-2027.pdf#page=50",
+      "eligibility_note": "Budget eligibility includes elected officials."
     },
     {
       "fips": "21",
@@ -425,11 +656,31 @@
       "benefits_source": "https://personnel.ky.gov/kentucky-employees-health-plan",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 330,
       "working_age_2024": 2595400,
       "uninsured_working_age_2024": 251000,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "LivingWell PPO",
+        "monthly_premium": 89.14,
+        "annual_premium": 1069.68,
+        "medical_deductible": 1050,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 employee-only rate assuming applicable wellness/non-tobacco discounts.",
+        "sources": [
+          "https://extranet.personnel.ky.gov/KEHP/DEI%20Memo%2025-06%20Open%20Enrollment%20ID%20Letters.pdf",
+          "https://extranet.personnel.ky.gov/KEHP/2026%20Benefits%20Grid.pdf"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 330,
+        "low": 170,
+        "high": 490,
+        "adequacy_fraction": 0.28137601697912973,
+        "uninsured_component": 220,
+        "underinsured_component": 110
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "22",
@@ -444,11 +695,31 @@
       "benefits_source": "https://ogb.la.gov/Benefits",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 170,
       "working_age_2024": 2561000,
       "uninsured_working_age_2024": 293600,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Magnolia Local Plus Plan A",
+        "monthly_premium": 250.42,
+        "annual_premium": 3005.04,
+        "medical_deductible": 400,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 active employee-only rate published by Louisiana House; $400 active-member network deductible.",
+        "sources": [
+          "https://house.louisiana.gov/h_staff/HR_REPS/2026/2026%20Medical%20Premiums%20For%20Active%20Employees.pdf#page=1",
+          "https://info.groupbenefits.org/docs/OGBforms/Plans/2025/40HR1608-R0126-OGB-MAGNOLIA-LOCAL-PLUS-PLAN-A-SOB-acc_.pdf#page=1"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 170,
+        "low": 170,
+        "high": 330,
+        "adequacy_fraction": 0,
+        "uninsured_component": 170,
+        "underinsured_component": 0
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "23",
@@ -477,7 +748,8 @@
         "rate_note": "Highest salary tier without wellness credit; semimonthly rate doubled.",
         "sources": [
           "https://www.maine.gov/bhr/oeh/sites/maine.gov.bhr.oeh/files/inline-files/StateOfMaine2026_BenefitsGuide_v11_LowRes.pdf"
-        ]
+        ],
+        "scope": "elected_office"
       },
       "scenario": {
         "central": 60,
@@ -526,7 +798,8 @@
         "sources": [
           "https://dbm.maryland.gov/benefits/Documents/2026_ERRS26_EmployeeRetiree_RateSheet_ADA.pdf",
           "https://dbm.maryland.gov/benefits/Documents/CY26_Health_Benefits_Guide.pdf"
-        ]
+        ],
+        "scope": "elected_office"
       },
       "scenario": {
         "central": 360,
@@ -564,7 +837,8 @@
         "rate_note": "2026–27 new-hire 25% contribution including basic life; representative option.",
         "sources": [
           "https://www.mass.gov/doc/2026-2027-state-employees-retirees-survivors-benefit-guide/download"
-        ]
+        ],
+        "scope": "elected_office"
       },
       "scenario": {
         "central": 90,
@@ -588,11 +862,31 @@
       "benefits_source": "https://www.michigan.gov/mdcs/employeebenefits/insurance-info/benefit-plan-information",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 510,
       "working_age_2024": 5799500,
       "uninsured_working_age_2024": 414200,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "State Health Plan PPO",
+        "monthly_premium": 175.74,
+        "annual_premium": 2108.92,
+        "medical_deductible": 400,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 nonrepresented employee-only annual premium converted to monthly.",
+        "sources": [
+          "https://www.michigan.gov/-/media/Project/Websites/mdcs/RATES/Active_Annual_Rates.pdf?rev=0450424238044cd18739c3d5a1839e9b",
+          "https://www.michigan.gov/mdcs/-/media/Project/Websites/mdcs/EBD/INS/HealthPlanComparison.pdf?rev=c69208e095f242e59138b93d01654cab"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 510,
+        "low": 250,
+        "high": 850,
+        "adequacy_fraction": 0.19532189600282984,
+        "uninsured_component": 330,
+        "underinsured_component": 180
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "27",
@@ -607,11 +901,32 @@
       "benefits_source": "https://www.revisor.mn.gov/statutes/cite/43A.24",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 560,
       "working_age_2024": 3323700,
       "uninsured_working_age_2024": 242500,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Minnesota Advantage",
+        "monthly_premium": 48.94,
+        "annual_premium": 587.28,
+        "medical_deductible": 400,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 employee-only premium, cost level 2 provider deductible; other tiers differ.",
+        "sources": [
+          "https://dnr.mn.gov/mmb/segip/2027-benefits/medical.jsp",
+          "https://mn.gov/mmb-stat/segip/doc/SoB_current_AHP.pdf"
+        ],
+        "scope": "elected_office"
+      },
+      "scenario": {
+        "central": 560,
+        "low": 360,
+        "high": 750,
+        "adequacy_fraction": 0.5317297488503714,
+        "uninsured_component": 280,
+        "underinsured_component": 280
+      },
+      "eligibility_source": "https://www.house.mn.gov/hrd/pubs/ss/ssebcomp.pdf",
+      "eligibility_note": "House Research identifies managerial-plan benefits for constitutional officers."
     },
     {
       "fips": "28",
@@ -641,7 +956,8 @@
         "sources": [
           "https://www.dfa.ms.gov/rates-and-coverage",
           "https://www.hrm.msstate.edu/sites/www.hrm.msstate.edu/files/2026-05/2026%20Benefits%20Guide.pdf"
-        ]
+        ],
+        "scope": "elected_office"
       },
       "scenario": {
         "central": 230,
@@ -667,11 +983,30 @@
       "eligibility_source": "https://www.sos.mo.gov/cmsimages/bluebook/2025-2026/9_Information.pdf#page=74",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 410,
       "working_age_2024": 3526900,
       "uninsured_working_age_2024": 366600,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "MCHCP PPO 750",
+        "monthly_premium": 141,
+        "annual_premium": 1692,
+        "medical_deductible": 750,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 standard active employee-only premium without tobacco-free or partnership discounts.",
+        "sources": [
+          "https://www.mchcp.org/documents/st_enrollmentGuide_stateEmployees_2026.pdf#page=28",
+          "https://www.mchcp.org/documents/st_enrollmentGuide_stateEmployees_2026.pdf"
+        ],
+        "scope": "elected_office"
+      },
+      "scenario": {
+        "central": 410,
+        "low": 220,
+        "high": 640,
+        "adequacy_fraction": 0.21011673151750973,
+        "uninsured_component": 300,
+        "underinsured_component": 110
+      }
     },
     {
       "fips": "30",
@@ -701,7 +1036,8 @@
         "sources": [
           "https://doa.mt.gov/HCBD/resources/rates",
           "https://doa.mt.gov/_docs/hcbd/2026-Benefits-at-a-Glance.pdf"
-        ]
+        ],
+        "scope": "elected_office"
       },
       "scenario": {
         "central": 120,
@@ -740,7 +1076,8 @@
         "sources": [
           "https://das.nebraska.gov/personnel/wellness/2027/index.html",
           "https://das.nebraska.gov/personnel/docs/NE_DAS_Personnel_Wellness_and_Benefits-2026_2027_Open_Enrollment_Benefits_Guide_for_Printing.pdf"
-        ]
+        ],
+        "scope": "elected_office"
       },
       "scenario": {
         "central": 70,
@@ -764,11 +1101,30 @@
       "benefits_source": "https://www.pebp.nv.gov/siteassets/content/plans/2026/PY26PEBPBenefitGuide.pdf#page=21",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 320,
       "working_age_2024": 1931400,
       "uninsured_working_age_2024": 298800,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "PEBP Low Deductible Plan",
+        "monthly_premium": 160.18,
+        "annual_premium": 1922.16,
+        "medical_deductible": 300,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "FY27 employee-only premium; combined medical/prescription deductible.",
+        "sources": [
+          "https://www.pebp.nv.gov/siteassets/content/plans/2027/py2027-documents/py27-pebp-benefit-guide.pdf"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 320,
+        "low": 170,
+        "high": 460,
+        "adequacy_fraction": 0.25871949062610544,
+        "uninsured_component": 240,
+        "underinsured_component": 70
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "33",
@@ -787,7 +1143,8 @@
       "working_age_2024": 818800,
       "uninsured_working_age_2024": 55600,
       "benchmark": null,
-      "scenario": null
+      "scenario": null,
+      "research_status": "Not Enough Data: a sufficiently matched individual premium and medical deductible have not been verified."
     },
     {
       "fips": "34",
@@ -808,7 +1165,8 @@
       "working_age_2024": 5536700,
       "uninsured_working_age_2024": 604900,
       "benchmark": null,
-      "scenario": null
+      "scenario": null,
+      "research_status": "Not Enough Data: a sufficiently matched individual premium and medical deductible have not been verified."
     },
     {
       "fips": "35",
@@ -825,11 +1183,30 @@
       "eligibility_note": "The benefits guide identifies elected state officials as eligible without the usual 20-hour work schedule.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 190,
       "working_age_2024": 1190000,
       "uninsured_working_age_2024": 178600,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Clear Cost Platinum HMO",
+        "monthly_premium": 179.49,
+        "annual_premium": 2153.84,
+        "medical_deductible": 0,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "FY27 standard 80/20 employee-only biweekly rate, annualized over 26 pay periods; $3,500 out-of-pocket limit.",
+        "sources": [
+          "https://www.mybenefitsnm.com/documents/2026_2027_Open_Enrollment/FY27_State_Employee_Rate_Sheet_FINAL_final_final.pdf#page=1",
+          "https://www.mybenefitsnm.com/documents/2026_2027_Open_Enrollment/BCBS/BCBSNM_SONM_PLAT%20HMO%20Plan_070126_Final.pdf#page=1"
+        ],
+        "scope": "elected_office"
+      },
+      "scenario": {
+        "central": 190,
+        "low": 110,
+        "high": 280,
+        "adequacy_fraction": 0.27382384152812167,
+        "uninsured_component": 140,
+        "underinsured_component": 50
+      }
     },
     {
       "fips": "36",
@@ -859,7 +1236,8 @@
         "sources": [
           "https://www.cs.ny.gov/employee-benefits/shared/publications/rates/2026/ny-active-rates-2026.pdf",
           "https://www.cs.ny.gov/employee-benefits/sbc/pdfs/2026/ny-settled-sbc-2026.pdf"
-        ]
+        ],
+        "scope": "elected_office"
       },
       "scenario": {
         "central": 1040,
@@ -883,11 +1261,31 @@
       "benefits_source": "https://www.ncdhhs.gov/about/administrative-offices/dhhs-human-resources/benefits-and-wellness",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 420,
       "working_age_2024": 6323700,
       "uninsured_working_age_2024": 771500,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Plus PPO",
+        "monthly_premium": 160,
+        "annual_premium": 1920,
+        "medical_deductible": 1500,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 employee-only premium at highest salary tier.",
+        "sources": [
+          "https://www.shpnc.gov/media/3776/download",
+          "https://www.shpnc.gov/documents/open-enrollment-documents/2026-uniform-summary-coverage-plus-plan/download"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 420,
+        "low": 420,
+        "high": 830,
+        "adequacy_fraction": 0,
+        "uninsured_component": 420,
+        "underinsured_component": 0
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "38",
@@ -902,11 +1300,32 @@
       "benefits_source": "https://www.ndpers.nd.gov/active-members/annual-enrollment/health-insurance-ae",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 100,
       "working_age_2024": 443700,
       "uninsured_working_age_2024": 34500,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "State NDPERS PPO",
+        "monthly_premium": 0,
+        "annual_premium": 0,
+        "medical_deductible": 500,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "State-paid premium for the standard state group; individual network deductible remains.",
+        "sources": [
+          "https://ndlegis.gov/sites/default/files/resource/committee-memorandum/27.9109.01000.pdf#page=4",
+          "https://www.ndpers.nd.gov/sites/www/files/documents/members-additional-information/all-health/shp-sbc-ngf.pdf"
+        ],
+        "scope": "elected_office"
+      },
+      "scenario": {
+        "central": 100,
+        "low": 70,
+        "high": 130,
+        "adequacy_fraction": 0.6394587902370004,
+        "uninsured_component": 60,
+        "underinsured_component": 40
+      },
+      "eligibility_source": "https://www.ndpers.nd.gov/sites/www/files/documents/about/board/board-book-january-13-2026.pdf#page=73",
+      "eligibility_note": "NDPERS materials identify elective state officers in plan eligibility."
     },
     {
       "fips": "39",
@@ -936,7 +1355,8 @@
         "sources": [
           "https://dam.assets.ohio.gov/image/upload/serb.ohio.gov/PDF/Insurance_Report/Health_Insurance_Report_2026.pdf#page=29",
           "https://das.ohio.gov/employee-relations/benefits-administration/medical/in-network-and-out-of-network-costs"
-        ]
+        ],
+        "scope": "elected_office"
       },
       "scenario": {
         "central": 770,
@@ -960,11 +1380,32 @@
       "benefits_source": "https://oklahoma.gov/omes/divisions/human-capital-management/employee-benefits/health-insurance.html",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 650,
       "working_age_2024": 2303400,
       "uninsured_working_age_2024": 371500,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "HealthChoice High",
+        "monthly_premium": 0,
+        "annual_premium": 0,
+        "medical_deductible": 750,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 medical-only estimated net premium: $707 less $754.30 allowance; other selected benefits may consume the allowance.",
+        "sources": [
+          "https://oklahoma.gov/content/dam/ok/en/egid/documents/premiums/2026/2026BOG-rates.pdf",
+          "https://oklahoma.gov/content/dam/ok/en/egid/documents/benefits-and-coverage/2026/2026-SBCHCHigh.pdf",
+          "https://oklahoma.gov/content/dam/ok/en/omes/documents/2026-beg-UA.pdf"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 650,
+        "low": 470,
+        "high": 820,
+        "adequacy_fraction": 0.5841881853555005,
+        "uninsured_component": 450,
+        "underinsured_component": 190
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "41",
@@ -979,11 +1420,32 @@
       "benefits_source": "https://www.oregon.gov/oha/PEBB/Documents/SPD-summary-plan-description.pdf#page=32",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 480,
       "working_age_2024": 2498800,
       "uninsured_working_age_2024": 192000,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Providence Choice (medical home)",
+        "monthly_premium": 9.33,
+        "annual_premium": 111.91,
+        "medical_deductible": 250,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 full-time state employee medical-only share: 1% of $932.59 total monthly premium; medical-home deductible.",
+        "sources": [
+          "https://www.oregon.gov/oha/PEBB/Documents/2026-PEBB-OE-Guide.pdf",
+          "https://www.oregon.gov/oha/PEBB/Documents/2026-PEBB-Benefits-Comparison-Summary.pdf"
+        ],
+        "scope": "elected_office"
+      },
+      "scenario": {
+        "central": 480,
+        "low": 340,
+        "high": 620,
+        "adequacy_fraction": 0.6699880615493456,
+        "uninsured_component": 220,
+        "underinsured_component": 260
+      },
+      "eligibility_source": "https://www.oregon.gov/oha/PEBB/Documents/SPD-summary-plan-description.pdf#page=6",
+      "eligibility_note": "Plan document includes elected officials."
     },
     {
       "fips": "42",
@@ -1002,7 +1464,8 @@
       "working_age_2024": 7346600,
       "uninsured_working_age_2024": 583000,
       "benchmark": null,
-      "scenario": null
+      "scenario": null,
+      "research_status": "Not Enough Data: a sufficiently matched individual premium and medical deductible have not been verified."
     },
     {
       "fips": "44",
@@ -1017,11 +1480,31 @@
       "benefits_source": "https://employeebenefits.ri.gov/benefit-programs/active-employees/health-benefits/medical",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 20,
       "working_age_2024": 646700,
       "uninsured_working_age_2024": 42500,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Anchor Plus",
+        "monthly_premium": 243.68,
+        "annual_premium": 2924.22,
+        "medical_deductible": 500,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "Published 2026 high-salary classified/unclassified biweekly rate and 2027 benefit comparison (no material plan changes stated).",
+        "sources": [
+          "https://employeebenefits.ri.gov/sites/g/files/xkgbur816/files/2026-10/SoRI-health-plan-rates-co-shares-2026-26PP--Ratified%207.1.26.pdf",
+          "https://employeebenefits.ri.gov/sites/g/files/xkgbur816/files/2026-10/SoRI-medical-rx-plan-comparison-2027-%20Ratified.pdf"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 20,
+        "low": 20,
+        "high": 60,
+        "adequacy_fraction": 0,
+        "uninsured_component": 20,
+        "underinsured_component": 0
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "45",
@@ -1046,11 +1529,31 @@
         ]
       },
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 580,
       "working_age_2024": 3060300,
       "uninsured_working_age_2024": 404600,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Standard Plan",
+        "monthly_premium": 97.68,
+        "annual_premium": 1172.16,
+        "medical_deductible": 515,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 employee-only premium.",
+        "sources": [
+          "https://www.peba.sc.gov/sites/default/files/ibt_health.pdf",
+          "https://peba.sc.gov/sites/default/files/2026_ibg.pdf"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 580,
+        "low": 360,
+        "high": 800,
+        "adequacy_fraction": 0.37699858507251505,
+        "uninsured_component": 410,
+        "underinsured_component": 170
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "46",
@@ -1065,11 +1568,31 @@
       "benefits_source": "https://www.sd.gov/bhra?id=kb_article_view&sys_kb_id=19c371fd1b419b106cbca93be54bcbc4",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 90,
       "working_age_2024": 504000,
       "uninsured_working_age_2024": 55300,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Roosevelt Plan",
+        "monthly_premium": 141.12,
+        "annual_premium": 1693.44,
+        "medical_deductible": 0,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "FY26–27 employee-only premium; no general network deductible.",
+        "sources": [
+          "https://www.sd.gov/sys_attachment.do?sys_id=703d03b14771839022dc4080236d4378",
+          "https://mylrc.sdlegislature.gov/api/Documents/Attachment/293227.pdf?Year=2026#page=22"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 90,
+        "low": 50,
+        "high": 120,
+        "adequacy_fraction": 0.3756101874778917,
+        "uninsured_component": 60,
+        "underinsured_component": 30
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "47",
@@ -1084,11 +1607,32 @@
       "benefits_source": "https://www.tn.gov/content/dam/tn/hr/documents/EmployeeHandbook.pdf#page=9",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 510,
       "working_age_2024": 4183300,
       "uninsured_working_age_2024": 569700,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Standard PPO",
+        "monthly_premium": 114,
+        "annual_premium": 1368,
+        "medical_deductible": 1300,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 employee-only rate.",
+        "sources": [
+          "https://www.tn.gov/content/dam/tn/partnersforhealth/documents/2026-premiums/premium_state_active_26.pdf",
+          "https://www.tn.gov/content/dam/tn/partnersforhealth/documents/sbc_standard_2026.pdf"
+        ],
+        "scope": "elected_office"
+      },
+      "scenario": {
+        "central": 510,
+        "low": 330,
+        "high": 800,
+        "adequacy_fraction": 0.16015210470463392,
+        "uninsured_component": 410,
+        "underinsured_component": 100
+      },
+      "eligibility_source": "https://law.justia.com/codes/tennessee/title-8/chapter-27/part-2/section-8-27-204/",
+      "eligibility_note": "State law includes state officials."
     },
     {
       "fips": "48",
@@ -1132,7 +1676,8 @@
         "sources": [
           "https://www.ers.texas.gov/active-employees/health-benefits",
           "https://healthselect.bcbstx.com/medical-benefits/healthselect-of-texas"
-        ]
+        ],
+        "scope": "elected_office"
       },
       "scenario": {
         "central": 7100,
@@ -1168,11 +1713,29 @@
         ]
       },
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 420,
       "working_age_2024": 2040900,
       "uninsured_working_age_2024": 216200,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Traditional Summit",
+        "monthly_premium": 53.71,
+        "annual_premium": 644.54,
+        "medical_deductible": 350,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "Last verified FY25–26 annual employee-only cost; current-period rate not established.",
+        "sources": [
+          "https://www.pehp.org/mango/pdf/pehp/pdc/state_oe_interactive_25-26_ff889781.pdf#page=8"
+        ],
+        "scope": "elected_office"
+      },
+      "scenario": {
+        "central": 420,
+        "low": 290,
+        "high": 560,
+        "adequacy_fraction": 0.5301246904846126,
+        "uninsured_component": 260,
+        "underinsured_component": 160
+      }
     },
     {
       "fips": "50",
@@ -1187,11 +1750,31 @@
       "benefits_source": "https://humanresources.vermont.gov/content/state-employee-medical-insurance",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 10,
       "working_age_2024": 363300,
       "uninsured_working_age_2024": 23700,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "SelectCare",
+        "monthly_premium": 297.05,
+        "annual_premium": 3564.6,
+        "medical_deductible": 0,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 employee-only biweekly premium; $0 general deductible.",
+        "sources": [
+          "https://humanresources.vermont.gov/sites/humanresources/files/documents/2026%20Active%20%20Employee%20MED-DEN%20Rates.pdf",
+          "https://humanresources.vermont.gov/sites/humanresources/files/documents/Health_SelectCare_Benefits%20Summary_0.pdf"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 10,
+        "low": 10,
+        "high": 30,
+        "adequacy_fraction": 0,
+        "uninsured_component": 10,
+        "underinsured_component": 0
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "51",
@@ -1206,11 +1789,31 @@
       "benefits_source": "https://www.dhrm.virginia.gov/employeebenefits/health-benefits/eligibility-for-coverage",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 710,
       "working_age_2024": 4997100,
       "uninsured_working_age_2024": 466600,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "COVA Care",
+        "monthly_premium": 123,
+        "annual_premium": 1476,
+        "medical_deductible": 300,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "FY26–27 employee-only premium; $1,500 individual out-of-pocket limit.",
+        "sources": [
+          "https://dhrm.vi-vn.virginia.gov/docs/default-source/benefitsdocuments/health-benefits/open-enrollment-2026/premiumratesheet2026r.pdf",
+          "https://www.vdh.virginia.gov/content/uploads/sites/21/2026-2027_benefits-at-a-glance.pdf"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 710,
+        "low": 400,
+        "high": 1010,
+        "adequacy_fraction": 0.35735762292182527,
+        "uninsured_component": 430,
+        "underinsured_component": 280
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "53",
@@ -1254,7 +1857,8 @@
         "sources": [
           "https://www.hca.wa.gov/assets/perspay/pebb-state-july-dec-2026.pdf#page=2",
           "https://www.hca.wa.gov/employee-retiree-benefits/pebb-virtual-benefits-fair/uniform-medical-plan"
-        ]
+        ],
+        "scope": "elected_office"
       },
       "scenario": {
         "central": 600,
@@ -1278,11 +1882,30 @@
       "benefits_source": "https://personnel.wv.gov/employee-benefits",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 50,
       "working_age_2024": 976300,
       "uninsured_working_age_2024": 88800,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "PPB Gold",
+        "monthly_premium": 361,
+        "annual_premium": 4332,
+        "medical_deductible": 1175,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "FY27 high-salary employee-only premium; $4,600 out-of-pocket maximum.",
+        "sources": [
+          "https://peia.wv.gov/media/38462/download?inline=#page=40"
+        ],
+        "scope": "state_employee_proxy"
+      },
+      "scenario": {
+        "central": 50,
+        "low": 50,
+        "high": 110,
+        "adequacy_fraction": 0,
+        "uninsured_component": 50,
+        "underinsured_component": 0
+      },
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established."
     },
     {
       "fips": "55",
@@ -1297,11 +1920,32 @@
       "benefits_source": "https://dpm.wi.gov/Pages/Employees/Health.aspx",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 440,
       "working_age_2024": 3408900,
       "uninsured_working_age_2024": 255700,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "IYC Health Plan",
+        "monthly_premium": 128,
+        "annual_premium": 1536,
+        "medical_deductible": 250,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 medical-only standard employee-only rate.",
+        "sources": [
+          "https://etf.wi.gov/its-your-choice/2026/state-employee-and-retiree-health-plan-supplemental-benefits/health-insurance-employees-cobra-and-retirees-without-medicare/health-care-premiums/health-plan-premium-rates-active-employees-and-graduate-assistants",
+          "https://etf.wi.gov/publications/26et-2107sb/download?inline="
+        ],
+        "scope": "elected_office"
+      },
+      "scenario": {
+        "central": 440,
+        "low": 240,
+        "high": 640,
+        "adequacy_fraction": 0.3551467987265653,
+        "uninsured_component": 250,
+        "underinsured_component": 190
+      },
+      "eligibility_source": "https://etf.wi.gov/insurance/health-benefits/state-member-eligibility-faqs",
+      "eligibility_note": "ETF FAQ explicitly includes elected state officials."
     },
     {
       "fips": "56",
@@ -1318,11 +1962,30 @@
       "eligibility_source": "https://codes.findlaw.com/wy/title-9-administration-of-the-government/wy-st-sect-9-3-201/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null,
+      "annual_deaths_averted": 40,
       "working_age_2024": 327300,
       "uninsured_working_age_2024": 45400,
-      "benchmark": null,
-      "scenario": null
+      "benchmark": {
+        "name": "Cigna state group benchmark",
+        "monthly_premium": 161.68,
+        "annual_premium": 1940.16,
+        "medical_deductible": 900,
+        "terms": "Published individual state-group benefit design.",
+        "rate_note": "2026 medical-only estimate using university group total rate of $1,118.25 and state DOT contribution of $956.57; actual office payroll may differ.",
+        "sources": [
+          "https://www.uwyo.edu/hr/_files/docs/employee-benefits/medical-dental-rates-2026.pdf",
+          "https://www.dot.state.wy.us/files/live/sites/wydot/files/shared/Human_Resources/2026%20Benefit%20Overview%20A%26I.pdf"
+        ],
+        "scope": "elected_office"
+      },
+      "scenario": {
+        "central": 40,
+        "low": 30,
+        "high": 60,
+        "adequacy_fraction": 0.1220905553590379,
+        "uninsured_component": 30,
+        "underinsured_component": 10
+      }
     }
   ],
   "governor_roster_as_of": "2026-12-28",
