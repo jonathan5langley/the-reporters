@@ -2581,8 +2581,8 @@
     "notes": "Two distinct source-verified Lifestyle and Entertainment newspaper-length manuscripts written and read back, awaiting actual optimized thumbnail validation."
   },
   "last_publisher_check": {
-    "status": "no_valid_ready_article",
-    "hour": 9,
+    "status": "nonselected_hour",
+    "hour": 10,
     "published_today": 0,
     "hours": [
       7,
@@ -2595,8 +2595,7 @@
       23
     ],
     "reserve_ready": 0,
-    "invalid": [],
-    "checked_at": "2026-12-29T15:57:16.262931+00:00",
+    "checked_at": "2026-12-29T16:57:46.025945+00:00",
     "local_date": "2026-12-29"
   },
   "last_image_check": {
