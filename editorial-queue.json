@@ -1871,54 +1871,194 @@
     {
       "slug": "retirement-affordability",
       "category": "Lifestyle",
-      "stage": "queued",
+      "stage": "thumbnail_ready",
       "title": "Why Retirement Doesn't Feel Affordable Anymore",
       "angle": "Household retirement budgets, spending, housing and care costs; use BLS expenditure data, Census/SSA retirement income and independent retirement research. Distinguish household differences; no personalized investment advice.",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.investopedia.com/how-americans-spending-habits-in-retirement-differ-from-past-generations-12011784",
+          "date": "2026",
+          "claim": "Analysis of BLS Consumer Expenditure Survey reports $61,432 annual spending for households headed by someone 65 or older in 2024."
+        },
+        {
+          "url": "https://www.ssa.gov/OACT/FACTS/index.html",
+          "date": "2025-12-31",
+          "claim": "SSA reports Social Security beneficiaries and average benefits by type, not combined household retirement income."
+        }
+      ],
       "draft_path": "drafts/retirement-affordability.html",
       "completed_commits": [],
       "added": "2026-12-27",
       "editorial_priority": "lifestyle-entertainment-recovery",
-      "priority_order": 1
+      "priority_order": 1,
+      "dek": "Retirement may remove the commute, but it does not remove the cost of having somewhere to live.",
+      "author": "Rachel Bennett",
+      "role": "Food and Lifestyle Editor",
+      "series": "The Cost of Being American",
+      "verified": "2026-12-29",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 640,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/retirement-affordability.webp",
+        "blob_sha": "909de26c46a8cf517c007255318833587cfca9e3",
+        "width": 640,
+        "height": 360,
+        "bytes": 30732,
+        "mime": "image/webp",
+        "alt": "Older couple at a kitchen table reviewing household paperwork",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     },
     {
       "slug": "streaming-bundles-cable",
       "category": "Entertainment",
-      "stage": "queued",
+      "stage": "thumbnail_ready",
       "title": "The Streaming Revolution That Became Cable Television",
       "angle": "Compare streaming bundles, pricing, ads, fragmentation and churn; use verified dated platform price pages, corporate filings and independent viewing or consumer data. Distinguish service fees from household spending.",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.nielsen.com/news-center/2026/tv-viewing-cools-off-in-nielsens-august-gauge-reports-as-sports-take-a-breather-and-school-resumes/",
+          "date": "2026-10-22",
+          "claim": "August 2026 streaming held 49.6% of total TV usage, cable 18.9%; share of TV time, not households."
+        },
+        {
+          "url": "https://www.deloitte.com/global/en/insights/industry/technology/streaming-portfolio-strategy.html",
+          "date": "2026",
+          "claim": "Fall survey of 3,518 US consumers found average paid SVOD services among subscribers stable; churn and fatigue remain concerns."
+        }
+      ],
       "draft_path": "drafts/streaming-bundles-cable.html",
       "completed_commits": [],
       "added": "2026-12-27",
       "editorial_priority": "lifestyle-entertainment-recovery",
-      "priority_order": 2
+      "priority_order": 2,
+      "dek": "The technology has changed dramatically. The uncomfortable familiarity of the monthly bill has not.",
+      "author": "James Callahan",
+      "role": "Business and Economics Editor",
+      "series": "Behind the Billions",
+      "verified": "2026-12-29",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 643,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/streaming-bundles-cable.webp",
+        "blob_sha": "6dd13fc22f3193a61e2609307cc729e437ff4ce1",
+        "width": 640,
+        "height": 360,
+        "bytes": 11600,
+        "mime": "image/webp",
+        "alt": "Remote control in front of a screen showing abstract streaming tiles",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     },
     {
       "slug": "american-vacation-costs",
       "category": "Lifestyle",
-      "stage": "queued",
-      "title": "The Disappearing American Vacation",
+      "stage": "thumbnail_ready",
+      "title": "The Vacation America Can't Always Afford",
       "angle": "Travel affordability, paid vacation access and time away from work; use BLS benefits and consumer prices, travel survey methodology, airline/hotel evidence; avoid claiming travel participation declined unless data establish it.",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.bls.gov/ebs/factsheets/paid-vacations.htm",
+          "date": "2026",
+          "claim": "BLS reports 32% of private industry workers received 10–14 paid vacation days after one year of service."
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/flsa/faq",
+          "date": "accessed 2026-12-29",
+          "claim": "Federal FLSA does not generally require paid vacations; vacation pay generally determined by agreement."
+        }
+      ],
       "draft_path": "drafts/american-vacation-costs.html",
       "completed_commits": [],
       "added": "2026-12-27",
       "editorial_priority": "lifestyle-entertainment-recovery",
-      "priority_order": 3
+      "priority_order": 3,
+      "dek": "A holiday requires two things that an airline cannot sell together: money and time.",
+      "author": "Rachel Bennett",
+      "role": "Food and Lifestyle Editor",
+      "series": "The Cost of Being American",
+      "verified": "2026-12-29",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 660,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/american-vacation-costs.webp",
+        "blob_sha": "82e4a3cb39d272146d39265dbbf08622973e9abd",
+        "width": 640,
+        "height": 360,
+        "bytes": 36192,
+        "mime": "image/webp",
+        "alt": "Suitcase on a sofa beside household paperwork",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     },
     {
       "slug": "hollywood-original-movies",
       "category": "Entertainment",
-      "stage": "queued",
-      "title": "Why Hollywood Is Making Fewer Original Movies",
+      "stage": "thumbnail_ready",
+      "title": "Why Hollywood Keeps Returning to Familiar Worlds",
       "angle": "Test the premise with dated film release/box-office samples; define original stories vs remakes, sequels and adaptations, document sample selection and studio risk economics; revise title if evidence does not support trend.",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.the-numbers.com/market/2025/sources",
+          "date": "2025",
+          "claim": "Domestic grosses during calendar 2025: original screenplay classification 45.55%; source classes differ from sequel status."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000155/dis-20250927.htm",
+          "date": "2025-09-27",
+          "claim": "Disney annual report discusses sensitivity of theatrical distribution revenue to release slate and commercial performance."
+        }
+      ],
       "draft_path": "drafts/hollywood-original-movies.html",
       "completed_commits": [],
       "added": "2026-12-27",
       "editorial_priority": "lifestyle-entertainment-recovery",
-      "priority_order": 4
+      "priority_order": 4,
+      "dek": "A sequel is not the absence of creativity. It is often the purchase of a little less uncertainty.",
+      "author": "James Callahan",
+      "role": "Business and Economics Editor",
+      "series": "Behind the Billions",
+      "verified": "2026-12-29",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 622,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/hollywood-original-movies.webp",
+        "blob_sha": "455ef3641453db0a127e88623a9b58ccef149036",
+        "width": 640,
+        "height": 360,
+        "bytes": 29754,
+        "mime": "image/webp",
+        "alt": "Film camera and empty director chair on a soundstage",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     },
     {
       "slug": "american-third-places",
@@ -2061,80 +2201,295 @@
     {
       "slug": "business-of-living-longer",
       "category": "Lifestyle",
-      "stage": "queued",
+      "stage": "thumbnail_ready",
       "title": "The Business of Living Longer",
       "angle": "Evidence-led scrutiny of longevity industry marketing, healthy aging evidence, consumer spending and regulatory limits; avoid medical recommendations, unproven supplements and unsupported lifespan claims.",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.nia.nih.gov/health/healthy-aging/what-do-we-know-about-healthy-aging",
+          "date": "accessed 2026-12-29",
+          "claim": "NIA describes research on healthy aging, including activity, sleep, care and mental health; genetics also matter."
+        },
+        {
+          "url": "https://www.fda.gov/drugs/medication-health-fraud/medication-health-fraud-specific-diseases-and-conditions",
+          "date": "2026",
+          "claim": "FDA states no medication has been proved to slow or reverse aging."
+        },
+        {
+          "url": "https://www.nature.com/articles/s41591-026-04611-3",
+          "date": "2026",
+          "claim": "Nature Medicine commentary distinguishes preclinical aging targets from sparse evidence of clinical benefits in humans."
+        }
+      ],
       "draft_path": "drafts/business-of-living-longer.html",
       "completed_commits": [],
       "added": "2026-12-27",
       "editorial_priority": "lifestyle-entertainment-recovery",
-      "priority_order": 7
+      "priority_order": 7,
+      "dek": "The promise of a longer life has become a consumer market. The evidence has not always kept pace with the sales pitch.",
+      "author": "Rachel Bennett",
+      "role": "Food and Lifestyle Editor",
+      "series": "The Sunday Read",
+      "verified": "2026-12-29",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 626,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/business-of-living-longer.webp",
+        "blob_sha": "7dca73e5b39dd4b3fa288c9e56496900ab47d8fc",
+        "width": 640,
+        "height": 360,
+        "bytes": 49514,
+        "mime": "image/webp",
+        "alt": "Older couple walking along a leafy street",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     },
     {
       "slug": "television-sitcom-evolution",
       "category": "Entertainment",
-      "stage": "queued",
-      "title": "Whatever Happened to the Television Sitcom?",
+      "stage": "thumbnail_ready",
+      "title": "Whatever Happened to the Twenty-Two-Minute Sitcom?",
       "angle": "Compare broadcast and streaming comedy formats, episode counts, commissioning, audience measurement and distribution economics; use documented series and independent industry sources; no unsupported sweeping conclusions.",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.televisionacademy.com/features/news/mix/22-minute-sitcom",
+          "date": "2023",
+          "claim": "Television Academy describes conventional 22-minute sitcom and streaming examples with varying episode runtimes."
+        },
+        {
+          "url": "https://about.netflix.com/en/news/what-we-watched-the-second-half-of-2025",
+          "date": "2026",
+          "claim": "Netflix engagement report defines views as hours watched divided by runtime; service-specific self-reported metric."
+        }
+      ],
       "draft_path": "drafts/television-sitcom-evolution.html",
       "completed_commits": [],
       "added": "2026-12-27",
       "editorial_priority": "lifestyle-entertainment-recovery",
-      "priority_order": 8
+      "priority_order": 8,
+      "dek": "Streaming changed the economics of the clock. It did not eliminate the craft of making an audience laugh.",
+      "author": "James Callahan",
+      "role": "Business and Economics Editor",
+      "series": "The Sunday Read",
+      "verified": "2026-12-29",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 616,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/television-sitcom-evolution.webp",
+        "blob_sha": "329317160a35de7cce63e9a241b1ff5cad18c098",
+        "width": 640,
+        "height": 360,
+        "bytes": 35826,
+        "mime": "image/webp",
+        "alt": "Empty sitcom living room set and studio camera",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     },
     {
       "slug": "american-dream-luxury",
       "category": "Lifestyle",
-      "stage": "queued",
+      "stage": "thumbnail_ready",
       "title": "Is the American Dream Becoming a Luxury Product?",
       "angle": "Explore household affordability of homeownership, transport, leisure and savings; Census, BLS, Fed and independent research; distinguish household composition, geographic variation and real vs nominal figures.",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_The_State_of_the_Nations_Housing_2025.pdf",
+          "date": "2025",
+          "claim": "Harvard housing report estimates $2,570 median home monthly mortgage payment under specific first-time buyer terms in 2024; income threshold $126,700."
+        },
+        {
+          "url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-housing.htm",
+          "date": "2026-05",
+          "claim": "2025 survey: ownership 33% for adults with income below $50k and 86% for $100k or more."
+        }
+      ],
       "draft_path": "drafts/american-dream-luxury.html",
       "completed_commits": [],
       "added": "2026-12-27",
       "editorial_priority": "lifestyle-entertainment-recovery",
-      "priority_order": 9
+      "priority_order": 9,
+      "dek": "The traditional milestones of adulthood increasingly ask households to pass a financial test before they can participate.",
+      "author": "Rachel Bennett",
+      "role": "Food and Lifestyle Editor",
+      "series": "The Cost of Being American",
+      "verified": "2026-12-29",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 647,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/american-dream-luxury.webp",
+        "blob_sha": "2970170cf15520f6772c3fbb8d2c0321a5eb51aa",
+        "width": 640,
+        "height": 360,
+        "bytes": 49120,
+        "mime": "image/webp",
+        "alt": "Modest American house seen from a car with paperwork on the dashboard",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     },
     {
       "slug": "moviegoing-affordability",
       "category": "Entertainment",
-      "stage": "queued",
-      "title": "Why Going to the Movies Became So Expensive",
+      "stage": "thumbnail_ready",
+      "title": "What Really Makes a Night at the Movies Expensive?",
       "angle": "Track comparable ticket-price measures and concessions when defensible; BLS CPI, cinema trade sources/filings, independent reporting; account for inflation and varied premium formats.",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.bls.gov/cpi/factsheets/admissions.htm",
+          "date": "2026",
+          "claim": "BLS admissions CPI includes movies, theaters, concerts and other recurring events; separate measures and coverage matter."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1411579/000141157926000016/amc-20251231x10k.htm",
+          "date": "2026",
+          "claim": "AMC fiscal 2025 report says food/beverage revenue per patron rose from $8.30 to $8.57; company metric, not average household bill."
+        }
+      ],
       "draft_path": "drafts/moviegoing-affordability.html",
       "completed_commits": [],
       "added": "2026-12-27",
       "editorial_priority": "lifestyle-entertainment-recovery",
-      "priority_order": 10
+      "priority_order": 10,
+      "dek": "The movie ticket is only the opening act in the economics of a trip to the cinema.",
+      "author": "James Callahan",
+      "role": "Business and Economics Editor",
+      "series": "The Cost of Being American",
+      "verified": "2026-12-29",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 662,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/moviegoing-affordability.webp",
+        "blob_sha": "0939a108d9eef68bd77574238a2799c19535b571",
+        "width": 640,
+        "height": 360,
+        "bytes": 32144,
+        "mime": "image/webp",
+        "alt": "Popcorn and cinema tickets at a theater counter",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     },
     {
       "slug": "psychology-of-decluttering",
       "category": "Lifestyle",
-      "stage": "queued",
+      "stage": "thumbnail_ready",
       "title": "The Psychology of Decluttering",
       "angle": "Explore possessions, habits, decision fatigue and well-being; review reputable peer-reviewed evidence, distinguish ordinary clutter from clinical conditions, avoid overclaiming treatment benefits.",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/0146167209352864",
+          "date": "2010",
+          "claim": "Saxbe and Repetti studied home-tour language and cortisol/mood patterns in 60 spouses; observational."
+        },
+        {
+          "url": "https://dictionary.apa.org/hoarding",
+          "date": "2023-11-15",
+          "claim": "APA distinguishes clinically impairing accumulation and difficulty discarding from ordinary possessions."
+        }
+      ],
       "draft_path": "drafts/psychology-of-decluttering.html",
       "completed_commits": [],
       "added": "2026-12-27",
       "editorial_priority": "lifestyle-entertainment-recovery",
-      "priority_order": 11
+      "priority_order": 11,
+      "dek": "A home full of possessions can be comforting, demanding or both. Tidiness is not a universal measure of well-being.",
+      "author": "Rachel Bennett",
+      "role": "Food and Lifestyle Editor",
+      "series": "The Sunday Read",
+      "verified": "2026-12-29",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 653,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/psychology-of-decluttering.webp",
+        "blob_sha": "c564d8abe758a2c0c7ba4340f7a9419d2007fae2",
+        "width": 640,
+        "height": 360,
+        "bytes": 35026,
+        "mime": "image/webp",
+        "alt": "Organized bookshelf and crowded shelving in a home",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     },
     {
       "slug": "american-movie-star",
       "category": "Entertainment",
-      "stage": "queued",
-      "title": "The Death of the American Movie Star",
+      "stage": "thumbnail_ready",
+      "title": "The Movie Star Is Not Dead. The Business Has Changed.",
       "angle": "Test shifts from star-led marketing to franchise/streaming brands with verifiable box-office and studio examples; distinguish the thesis from literal death or unsupported industry-wide claims.",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://www.the-numbers.com/market/2025/sources",
+          "date": "2025",
+          "claim": "2025 calendar-year domestic box office varies by underlying source; does not identify effect of individual stars."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000155/dis-20250927.htm",
+          "date": "2025-09-27",
+          "claim": "Disney annual filing discusses theatrical distribution results and release slate, without isolating actor contribution."
+        }
+      ],
       "draft_path": "drafts/american-movie-star.html",
       "completed_commits": [],
       "added": "2026-12-27",
       "editorial_priority": "lifestyle-entertainment-recovery",
-      "priority_order": 12
+      "priority_order": 12,
+      "dek": "An actor's fame remains valuable, but a recognizable character and a recognizable brand can now compete with the name above the title.",
+      "author": "James Callahan",
+      "role": "Business and Economics Editor",
+      "series": "Behind the Billions",
+      "verified": "2026-12-29",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 647,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/american-movie-star.webp",
+        "blob_sha": "fdd7d131813c2a13604ec8c9d781f95080496d9e",
+        "width": 640,
+        "height": 360,
+        "bytes": 47304,
+        "mime": "image/webp",
+        "alt": "Empty red carpet and cameras at a movie theater",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     },
     {
       "slug": "manufacturing-subsidy-accountability",
@@ -2149,7 +2504,7 @@
     {
       "slug": "nursing-home-staffing-enforcement",
       "category": "Health",
-      "stage": "sources_verified",
+      "stage": "thumbnail_ready",
       "sources": [
         {
           "url": "https://www.cms.gov/medicare/health-safety-standards/enforcement/nursing-home-enforcement",
@@ -2175,13 +2530,52 @@
           "url": "https://www.sfchronicle.com/health/article/nursing-home-care-california-22080424.php",
           "date": "2026",
           "claim": "Independent reporting on California inspection records and limits of inspection data for detecting staffing shortages."
+        },
+        {
+          "url": "https://www.cms.gov/medicare/quality/nursing-home-improvement/staffing-data-submission",
+          "date": "accessed 2026-12-29",
+          "claim": "CMS explains mandatory electronically submitted direct-care staffing based on payroll and other auditable records, including contract/agency staff, used in public ratings."
+        },
+        {
+          "url": "https://data.cms.gov/resources/payroll-based-journal-methodology",
+          "date": "2026-10-28",
+          "claim": "Daily paid staffing hours and resident census data; public use files and methodology."
+        },
+        {
+          "url": "https://www.healthaffairs.org/doi/full/10.1377/hlthaff.2018.05322",
+          "date": "2019",
+          "claim": "Research based on payroll data documented variation by day, weekend staffing and staffing relative to then-applicable CMS expectations."
         }
       ],
       "draft_path": "drafts/nursing-home-staffing-enforcement.html",
       "completed_commits": [],
       "angle": "Nursing home staffing and oversight: compare payroll-based staffing measures, inspection deficiencies, and actual enforcement; check CMS rules and current litigation.",
       "added": "2026-12-22",
-      "verified": "2026-12-24"
+      "verified": "2026-12-29",
+      "title": "Who Is There When a Nursing Home Resident Needs Help?",
+      "dek": "A facility can report its staffing levels and pass an inspection. Whether adequate help is available on an ordinary shift is a harder question.",
+      "author": "Sarah Mitchell",
+      "role": "Health Policy Editor",
+      "series": "The Accountability Project",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 1774,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/nursing-home-staffing-enforcement.webp",
+        "blob_sha": "28a85d16d2014cd66a849fe0d0efc18d3be9e81f",
+        "width": 640,
+        "height": 360,
+        "bytes": 29968,
+        "mime": "image/webp",
+        "alt": "Walker and chair in a sunlit nursing home corridor",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     },
     {
       "slug": "maternity-leave-policy-gap",
@@ -2196,12 +2590,53 @@
     {
       "slug": "fiscal-tax-expenditures-sunset",
       "category": "Opinion",
-      "stage": "queued",
-      "sources": [],
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://www.jct.gov/publications/2026/jcx-56-26/",
+          "date": "2026",
+          "claim": "JCT estimates federal tax expenditures for fiscal years 2026–2030; defines special exclusions, deductions, credits, preferential rates and deferrals."
+        },
+        {
+          "url": "https://www.crfb.org/blogs/jct-projects-tax-expenditures-will-be-23t-2026",
+          "date": "2026-02-09",
+          "claim": "CRFB summarized earlier JCT FY2026 estimates of $2.3T; estimates from separate provisions are not revenue from wholesale repeal."
+        },
+        {
+          "url": "https://www.gao.gov/assets/gao-17-775.pdf#page=35",
+          "date": "2017",
+          "claim": "GAO flagged inadequate examination of how specific tax expenditures achieve objectives and compares to direct spending; sum excludes interactions."
+        }
+      ],
       "draft_path": "drafts/fiscal-tax-expenditures-sunset.html",
       "completed_commits": [],
       "angle": "Tax expenditures deserve the same sunset and outcome reviews as direct spending; Treasury and JCT estimates with counterarguments.",
-      "added": "2026-12-22"
+      "added": "2026-12-22",
+      "title": "Washington's Favorite Spending Is the Spending It Refuses to Call Spending",
+      "dek": "A tax preference can pursue a perfectly legitimate policy goal. It should still have to demonstrate that it works.",
+      "author": "Michael Sullivan",
+      "role": "Opinion Columnist",
+      "series": "The Accountability Project",
+      "verified": "2026-12-29",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 1125,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/fiscal-tax-expenditures-sunset.webp",
+        "blob_sha": "930e35998cefa06d6c7c54675ecaf1d78da75bf8",
+        "width": 640,
+        "height": 360,
+        "bytes": 28990,
+        "mime": "image/webp",
+        "alt": "Ledger and calculator on a desk overlooking the US Capitol",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     },
     {
       "slug": "congressional-committee-attendance",
@@ -2226,12 +2661,53 @@
     {
       "slug": "electricity-rate-fixed-charges",
       "category": "Business",
-      "stage": "queued",
-      "sources": [],
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://www.naruc.org/commissioners-desk-reference-manual/3-ratemaking-fundamentals-and-principles/",
+          "date": "accessed 2026-12-29",
+          "claim": "NARUC manual describes variable, demand and customer charge components and ratemaking principles."
+        },
+        {
+          "url": "https://eta-publications.lbl.gov/sites/default/files/lbnl-1005742.pdf#page=11",
+          "date": "2016",
+          "claim": "Lawrence Berkeley National Laboratory explains fixed and volumetric components and tradeoffs among efficiency, fairness and revenue stability."
+        },
+        {
+          "url": "https://neep.org/sites/default/files/media-files/neep_modern_rate_design.pdf#page=15",
+          "date": "2025",
+          "claim": "NEEP describes residential fixed/volumetric pricing and potential demand charges or other provisions."
+        }
+      ],
       "draft_path": "drafts/electricity-rate-fixed-charges.html",
       "completed_commits": [],
       "angle": "Fixed charges in household electricity bills, compare tariff filings, impacts by consumption level distinct from interconnection queues.",
-      "added": "2026-12-22"
+      "added": "2026-12-22",
+      "title": "The Electricity Bill You Cannot Switch Off",
+      "dek": "A household can reduce how much electricity it uses, but its ability to reduce its bill depends on how regulators divide fixed and variable charges.",
+      "author": "James Callahan",
+      "role": "Business and Economics Editor",
+      "series": "The Cost of Being American",
+      "verified": "2026-12-29",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 1327,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/electricity-rate-fixed-charges.webp",
+        "blob_sha": "4df91f7ff4dac648cd7f83aca836292033e8d486",
+        "width": 640,
+        "height": 360,
+        "bytes": 24994,
+        "mime": "image/webp",
+        "alt": "Household electricity meter beside an illustrative bill",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     },
     {
       "slug": "auto-insurance-premium-costs",
@@ -2296,22 +2772,104 @@
     {
       "slug": "repairability-consumer-costs",
       "category": "Technology",
-      "stage": "queued",
-      "sources": [],
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-report-congress-examines-anti-competitive-repair-restrictions-recommends-ways-expand-consumers",
+          "date": "2021-05",
+          "claim": "FTC identifies repair constraints including adhesives, limited parts availability and unavailable diagnostic software."
+        },
+        {
+          "url": "https://ilsr.org/article/independent-business/enact-right-to-repair-laws/",
+          "date": "2026",
+          "claim": "Independent Business report describes varying state-law coverage for electronics, appliances, farm equipment and other categories."
+        }
+      ],
       "draft_path": "drafts/repairability-consumer-costs.html",
       "completed_commits": [],
       "angle": "Right-to-repair rules, actual access to parts and documentation; FTC, state laws and independent research.",
-      "added": "2026-12-22"
+      "added": "2026-12-22",
+      "title": "The Right to Repair What You Already Own",
+      "dek": "When an ordinary repair becomes an authorized transaction, ownership starts to look rather more conditional.",
+      "author": "Thomas Reed",
+      "role": "Data and Research Editor",
+      "series": "The Accountability Project",
+      "verified": "2026-12-29",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 589,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/repairability-consumer-costs.webp",
+        "blob_sha": "87f7fc94046e19241325c755ba56feb5b1e2e548",
+        "width": 640,
+        "height": 360,
+        "bytes": 33730,
+        "mime": "image/webp",
+        "alt": "Opened smartphone and precision repair tools on a workbench",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     },
     {
       "slug": "local-news-coverage-democracy",
       "category": "Opinion",
-      "stage": "queued",
-      "sources": [],
+      "stage": "thumbnail_ready",
+      "sources": [
+        {
+          "url": "https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/",
+          "date": "2025",
+          "claim": "Medill county-by-county study documents local outlet availability, across several outlet types."
+        },
+        {
+          "url": "https://www.medill.northwestern.edu/news/2025/news-deserts-hit-new-high-and-50-million-have-limited-access-to-local-news-study-finds.html",
+          "date": "2025",
+          "claim": "Nearly 50 million people had limited/no local news access; 300-plus local news startups launched in five years."
+        },
+        {
+          "url": "https://www.pewresearch.org/2024/05/07/local-news-topics/",
+          "date": "2024-05-07",
+          "claim": "Survey measures which local news topics Americans follow, revealing varied interests."
+        },
+        {
+          "url": "https://www.sej.org/headlines/state-local-news-2025-20-years-data-deserts-and-dynamic-change",
+          "date": "2025",
+          "claim": "Independent summary reports 213 news-desert counties in 2025, alongside digital-only outlets growth."
+        }
+      ],
       "draft_path": "drafts/local-news-coverage-democracy.html",
       "completed_commits": [],
       "angle": "Economic incentives behind the shrinking local reporting ecosystem; cite research and independent data; separate from news aggregation ethics.",
-      "added": "2026-12-22"
+      "added": "2026-12-22",
+      "title": "The Most Dangerous News Story Is the One Nobody Is Paid to Cover",
+      "dek": "Politicians of every persuasion find accountability easier to endorse when somebody else is paying for the reporter.",
+      "author": "Michael Sullivan",
+      "role": "Opinion Columnist",
+      "series": "The Accountability Project",
+      "verified": "2026-12-29",
+      "manuscript_verified": "2026-12-29",
+      "word_count": 1063,
+      "thumbnail": {
+        "stage": "verified",
+        "path": "assets/originals/local-news-coverage-democracy.webp",
+        "blob_sha": "488f8646247571399f169e04701549454bf98f1c",
+        "width": 640,
+        "height": 360,
+        "bytes": 41298,
+        "mime": "image/webp",
+        "alt": "Empty local newsroom overlooking a small town street",
+        "credit": "Original AI-generated editorial illustration, not documentary photography.",
+        "provenance": "Generated original conceptual illustration 2026-12-29 for this story in a distinct contact-sheet panel; reviewed visually, isolated and optimized to 640x360 WebP, Pillow decoded and Git blob SHA calculated."
+      },
+      "fact_check": {
+        "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
+        "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
+      },
+      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
     }
   ],
   "cadence": {
@@ -2557,9 +3115,9 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 0,
+    "reserve_ready_count": 15,
     "reserve_verified_as_of": "2026-12-29",
-    "queued_subjects": 27,
+    "queued_subjects": 10,
     "editorial_balance": {
       "updated": "2026-12-27",
       "ready_target": 15,
@@ -2570,15 +3128,27 @@
     }
   },
   "last_preparation_check": {
-    "date": "2026-12-27",
+    "date": "2026-12-29",
     "stage": "manuscript_ready",
     "slugs": [
-      "american-third-places",
-      "concert-ticket-economics"
+      "retirement-affordability",
+      "streaming-bundles-cable",
+      "american-vacation-costs",
+      "hollywood-original-movies",
+      "business-of-living-longer",
+      "television-sitcom-evolution",
+      "american-dream-luxury",
+      "moviegoing-affordability",
+      "psychology-of-decluttering",
+      "american-movie-star",
+      "repairability-consumer-costs",
+      "fiscal-tax-expenditures-sunset",
+      "local-news-coverage-democracy",
+      "electricity-rate-fixed-charges",
+      "nursing-home-staffing-enforcement"
     ],
-    "ready_count": 0,
-    "ready_added": [],
-    "notes": "Two distinct source-verified Lifestyle and Entertainment newspaper-length manuscripts written and read back, awaiting actual optimized thumbnail validation."
+    "ready_count": 15,
+    "notes": "15 original manuscripts completed, sources linked, publisher word-count, markup, metadata and source-host safeguards passed locally. Actual binaries also validated."
   },
   "last_publisher_check": {
     "status": "no_valid_ready_article",
@@ -2600,18 +3170,31 @@
     "local_date": "2026-12-29"
   },
   "last_image_check": {
-    "date": "2026-12-27",
+    "date": "2026-12-29",
     "ready_added": [
-      "american-third-places",
-      "concert-ticket-economics"
+      "retirement-affordability",
+      "streaming-bundles-cable",
+      "american-vacation-costs",
+      "hollywood-original-movies",
+      "business-of-living-longer",
+      "television-sitcom-evolution",
+      "american-dream-luxury",
+      "moviegoing-affordability",
+      "psychology-of-decluttering",
+      "american-movie-star",
+      "repairability-consumer-costs",
+      "fiscal-tax-expenditures-sunset",
+      "local-news-coverage-democracy",
+      "electricity-rate-fixed-charges",
+      "nursing-home-staffing-enforcement"
     ],
-    "ready_count": 2,
-    "method": "Original generated editorial illustrations, checked WebP binary dimensions and Git blob hash."
+    "ready_count": 15,
+    "method": "15 visually reviewed distinct generated editorial panels, optimized and decoded 640x360 WebP, matching uploaded Git SHA; original unchanged publisher validate_item passed for each."
   },
   "last_reserve_recovery": {
-    "date": "2026-12-22",
+    "date": "2026-12-29",
     "new_ready": 15,
     "ready_at_commit": 15,
-    "notes": "15 manuscripts validated against unchanged publisher and real WebP images; new independent research ideas added, not counted as ready. Sustainable daily target >=9 when reserve below 15; future actual rate not yet proven."
+    "notes": "Editorial creation recovery, not direct publication. Retain existing hourly workflow and unchanged schedule; next replenishment prioritizes Opinion, Sports, U.S. News and Politics."
   }
 }
