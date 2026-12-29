@@ -1,9 +1,9 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "observation_year": 2025,
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "scope": "50 states only; excludes DC and territories",
-  "method": "Compare published eligibility and plan terms for elected state leaders. Annual deaths averted under each governor’s actual plan are not established: exact enrollment and a valid plan-specific counterfactual model are required. Census uninsured totals are context only and never converted into mortality estimates.",
+  "method": "Exploratory editorial scenario using published elected-office benefit eligibility, representative state plan terms, Census uninsured and KFF insured working-age populations, and a national preprint mortality model. Not a validated plan-specific causal estimate.",
   "sources": {
     "census": "https://data.census.gov/table/ACSST1Y2025.S2701",
     "census_report": "https://www2.census.gov/library/publications/2026/demo/acsbr-027.pdf",
@@ -12,7 +12,10 @@
     "texas_example": "https://www.ers.texas.gov/active-employees/health-benefits",
     "governors": "https://ballotpedia.org/Governor",
     "governors_primary": "https://www.nga.org/governors/",
-    "state_plan_context": "https://www.ncsl.org/health/strategies-for-containing-costs-in-state-employee-health-plans"
+    "state_plan_context": "https://www.ncsl.org/health/strategies-for-containing-costs-in-state-employee-health-plans",
+    "mortality_preprint": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358689v1.full.pdf",
+    "age_population": "https://www.kff.org/state-health-policy-data/state-indicator/adults-19-64/",
+    "cost_benchmark": "https://files.kff.org/attachment/Employer-Health-Benefits-Survey-2026-Annual-Survey-Summary-of-Findings.pdf"
   },
   "states": [
     {
@@ -28,7 +31,11 @@
       "benefits_source": "https://www.alseib.org/health",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 2890000,
+      "uninsured_working_age_2024": 361200,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "02",
@@ -43,7 +50,11 @@
       "benefits_source": "https://doa.alaska.gov/dop/employeeOrientation/insuranceInfo/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 412400,
+      "uninsured_working_age_2024": 58400,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "04",
@@ -58,7 +69,11 @@
       "benefits_source": "https://benefitoptions.az.gov/eligibility",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 4284500,
+      "uninsured_working_age_2024": 592200,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "05",
@@ -73,7 +88,11 @@
       "benefits_source": "https://auditor.ar.gov/wp-content/uploads/2026-ASE-New-Hire-Benefit-Book.pdf#page=4",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 1725500,
+      "uninsured_working_age_2024": 225200,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "06",
@@ -88,7 +107,11 @@
       "benefits_source": "https://benefits.calhr.ca.gov/state-employees/general-benefits/health/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 23441700,
+      "uninsured_working_age_2024": 1951600,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "08",
@@ -103,7 +126,11 @@
       "benefits_source": "https://dhr.colorado.gov/sites/dhr/files/documents/SOC_Benefits-Guide-NAV_2024_25_POSTING%201.pdf#page=5",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 3588800,
+      "uninsured_working_age_2024": 367200,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "09",
@@ -118,7 +145,11 @@
       "benefits_source": "https://portal.ct.gov/das/knowledge-base/articles/services-for-state-employees/hr-policies-and-general-letters/ct-state-employee-health-coverage-eligibility",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 2119700,
+      "uninsured_working_age_2024": 180700,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "10",
@@ -133,7 +164,11 @@
       "benefits_source": "https://dhr.delaware.gov/benefits/sebc/documents/2026/0420-ghip-eligibility-and-enrollment-rules.pdf#page=1",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 578800,
+      "uninsured_working_age_2024": 54300,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "12",
@@ -160,7 +195,29 @@
         ]
       },
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": 3200,
+      "working_age_2024": 13191200,
+      "uninsured_working_age_2024": 2042200,
+      "benchmark": {
+        "name": "State Standard PPO",
+        "monthly_premium": 50,
+        "annual_premium": 600,
+        "medical_deductible": 250,
+        "terms": "$15 primary care; $25 specialist; $250 inpatient admission charge.",
+        "rate_note": "Standard career-service rate used conservatively; executive rate may be $8.34; office category unconfirmed.",
+        "sources": [
+          "https://www.justiceadmin.org/hr/2026%20Premium%20Rate%20Table%20-%20updated.pdf",
+          "https://www.mybenefits.myflorida.com/content/download/444517/file/SBC%20PPO%20Standard%202026%20English.pdf"
+        ]
+      },
+      "scenario": {
+        "central": 3200,
+        "low": 2260,
+        "high": 4130,
+        "adequacy_fraction": 0.5620799434029006,
+        "uninsured_component": 2130,
+        "underinsured_component": 1070
+      }
     },
     {
       "fips": "13",
@@ -175,7 +232,11 @@
       "benefits_source": "https://shbp.georgia.gov/about-us/whos-eligible",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 6506000,
+      "uninsured_working_age_2024": 1073800,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "15",
@@ -190,7 +251,11 @@
       "benefits_source": "https://dhrd.hawaii.gov/state-employees/employee-benefits/health-and-life-insurance-benefits/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 770400,
+      "uninsured_working_age_2024": 36100,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "16",
@@ -207,7 +272,29 @@
       "eligibility_note": "Plan document includes elected state officials meeting the relevant work requirements.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": 240,
+      "working_age_2024": 1113600,
+      "uninsured_working_age_2024": 135500,
+      "benchmark": {
+        "name": "Regence PPO FY2027",
+        "monthly_premium": 70.74,
+        "annual_premium": 848.88,
+        "medical_deductible": 350,
+        "terms": "$20 primary care.",
+        "rate_note": "Published individual PPO rate.",
+        "sources": [
+          "https://ogi.idaho.gov/premium-rates/",
+          "https://ogi.idaho.gov/wp-content/uploads/2027/FY27%20Regence%20Health%20Plan%20Overview.pdf"
+        ]
+      },
+      "scenario": {
+        "central": 240,
+        "low": 160,
+        "high": 310,
+        "adequacy_fraction": 0.4849487088786699,
+        "uninsured_component": 160,
+        "underinsured_component": 80
+      }
     },
     {
       "fips": "17",
@@ -224,7 +311,29 @@
       "eligibility_note": "The state group insurance program includes sitting elected state officials; health, dental and life coverage are listed.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": 410,
+      "working_age_2024": 7411100,
+      "uninsured_working_age_2024": 731100,
+      "benchmark": {
+        "name": "Aetna HMO FY2027",
+        "monthly_premium": 308,
+        "annual_premium": 3696,
+        "medical_deductible": 0,
+        "terms": "Separate $175 prescription deductible.",
+        "rate_note": "Highest published employee salary tier; not confirmation of governor's actual election.",
+        "sources": [
+          "https://cms.illinois.gov/benefits/stateemployee/fy2027-rate.html",
+          "https://cms.illinois.gov/benefits/stateemployee/healthmaintenanceorganizations.html"
+        ]
+      },
+      "scenario": {
+        "central": 410,
+        "low": 410,
+        "high": 860,
+        "adequacy_fraction": 0,
+        "uninsured_component": 410,
+        "underinsured_component": 0
+      }
     },
     {
       "fips": "18",
@@ -241,7 +350,29 @@
       "eligibility_note": "The state personnel department explicitly includes elected and appointed officials in group benefit eligibility.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": 250,
+      "working_age_2024": 3923300,
+      "uninsured_working_age_2024": 391500,
+      "benchmark": {
+        "name": "Traditional PPO 2026",
+        "monthly_premium": 305.54,
+        "annual_premium": 3666.52,
+        "medical_deductible": 1000,
+        "terms": "Tier 1 HealthSync deductible and 10% coinsurance; tier 2 deductible $4,000.",
+        "rate_note": "Without wellness incentive; biweekly contribution annualized.",
+        "sources": [
+          "https://www.in.gov/spd/benefits/plan-rates/",
+          "https://secure.in.gov/spd/benefits/files/2026-Traditional-Summary.pdf"
+        ]
+      },
+      "scenario": {
+        "central": 250,
+        "low": 250,
+        "high": 510,
+        "adequacy_fraction": 0,
+        "uninsured_component": 250,
+        "underinsured_component": 0
+      }
     },
     {
       "fips": "19",
@@ -256,7 +387,11 @@
       "benefits_source": "https://das.iowa.gov/state-employees/human-resources/employee-benefits-programs/health-insurance",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 1804600,
+      "uninsured_working_age_2024": 146300,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "20",
@@ -271,7 +406,11 @@
       "benefits_source": "https://healthbenefitsprogram.ks.gov/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 1642300,
+      "uninsured_working_age_2024": 194100,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "21",
@@ -286,7 +425,11 @@
       "benefits_source": "https://personnel.ky.gov/kentucky-employees-health-plan",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 2595400,
+      "uninsured_working_age_2024": 251000,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "22",
@@ -301,7 +444,11 @@
       "benefits_source": "https://ogb.la.gov/Benefits",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 2561000,
+      "uninsured_working_age_2024": 293600,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "23",
@@ -318,7 +465,28 @@
       "eligibility_note": "State law includes elective state officers who satisfy the retirement-system eligibility conditions.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": 60,
+      "working_age_2024": 789700,
+      "uninsured_working_age_2024": 63900,
+      "benchmark": {
+        "name": "State PPO 2026",
+        "monthly_premium": 179.62,
+        "annual_premium": 2155.44,
+        "medical_deductible": 800,
+        "terms": "$25 primary care; 15% coinsurance.",
+        "rate_note": "Highest salary tier without wellness credit; semimonthly rate doubled.",
+        "sources": [
+          "https://www.maine.gov/bhr/oeh/sites/maine.gov.bhr.oeh/files/inline-files/StateOfMaine2026_BenefitsGuide_v11_LowRes.pdf"
+        ]
+      },
+      "scenario": {
+        "central": 60,
+        "low": 40,
+        "high": 110,
+        "adequacy_fraction": 0.09660417403608063,
+        "uninsured_component": 50,
+        "underinsured_component": 10
+      }
     },
     {
       "fips": "24",
@@ -345,7 +513,29 @@
         ]
       },
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": 360,
+      "working_age_2024": 3612700,
+      "uninsured_working_age_2024": 306800,
+      "benchmark": {
+        "name": "CareFirst PPO 2026",
+        "monthly_premium": 205.32,
+        "annual_premium": 2463.84,
+        "medical_deductible": 0,
+        "terms": "$2,000 medical out-of-pocket maximum.",
+        "rate_note": "Medical plus separate prescription premium.",
+        "sources": [
+          "https://dbm.maryland.gov/benefits/Documents/2026_ERRS26_EmployeeRetiree_RateSheet_ADA.pdf",
+          "https://dbm.maryland.gov/benefits/Documents/CY26_Health_Benefits_Guide.pdf"
+        ]
+      },
+      "scenario": {
+        "central": 360,
+        "low": 180,
+        "high": 580,
+        "adequacy_fraction": 0.20528829147506186,
+        "uninsured_component": 250,
+        "underinsured_component": 120
+      }
     },
     {
       "fips": "25",
@@ -362,7 +552,28 @@
       "eligibility_source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIV/Chapter32a/Section2",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": 90,
+      "working_age_2024": 4194400,
+      "uninsured_working_age_2024": 154700,
+      "benchmark": {
+        "name": "Mass General Brigham Complete HMO",
+        "monthly_premium": 311.04,
+        "annual_premium": 3732.48,
+        "medical_deductible": 500,
+        "terms": "$5,000 individual out-of-pocket maximum.",
+        "rate_note": "2026–27 new-hire 25% contribution including basic life; representative option.",
+        "sources": [
+          "https://www.mass.gov/doc/2026-2027-state-employees-retirees-survivors-benefit-guide/download"
+        ]
+      },
+      "scenario": {
+        "central": 90,
+        "low": 90,
+        "high": 300,
+        "adequacy_fraction": 0,
+        "uninsured_component": 90,
+        "underinsured_component": 0
+      }
     },
     {
       "fips": "26",
@@ -377,7 +588,11 @@
       "benefits_source": "https://www.michigan.gov/mdcs/employeebenefits/insurance-info/benefit-plan-information",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 5799500,
+      "uninsured_working_age_2024": 414200,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "27",
@@ -392,7 +607,11 @@
       "benefits_source": "https://www.revisor.mn.gov/statutes/cite/43A.24",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 3323700,
+      "uninsured_working_age_2024": 242500,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "28",
@@ -409,7 +628,29 @@
       "eligibility_source": "https://www.legislature.ms.gov/media/1228/0996_001.pdf#page=60",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": 230,
+      "working_age_2024": 1628400,
+      "uninsured_working_age_2024": 230600,
+      "benchmark": {
+        "name": "Select PPO 2026",
+        "monthly_premium": 53,
+        "annual_premium": 636,
+        "medical_deductible": 1800,
+        "terms": "Published Select plan deductible.",
+        "rate_note": "Horizon rate used; legacy rate is $20.",
+        "sources": [
+          "https://www.dfa.ms.gov/rates-and-coverage",
+          "https://www.hrm.msstate.edu/sites/www.hrm.msstate.edu/files/2026-05/2026%20Benefits%20Guide.pdf"
+        ]
+      },
+      "scenario": {
+        "central": 230,
+        "low": 130,
+        "high": 350,
+        "adequacy_fraction": 0.2114432260346657,
+        "uninsured_component": 180,
+        "underinsured_component": 50
+      }
     },
     {
       "fips": "29",
@@ -426,7 +667,11 @@
       "eligibility_source": "https://www.sos.mo.gov/cmsimages/bluebook/2025-2026/9_Information.pdf#page=74",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 3526900,
+      "uninsured_working_age_2024": 366600,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "30",
@@ -443,7 +688,29 @@
       "eligibility_source": "https://archive.legmt.gov/content/Publications/fiscal/interim/Dec-2017/Green-sheets-Dec-2017.pdf#page=34",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": 120,
+      "working_age_2024": 636100,
+      "uninsured_working_age_2024": 77200,
+      "benchmark": {
+        "name": "State Employee Group Benefit Plan",
+        "monthly_premium": 60,
+        "annual_premium": 720,
+        "medical_deductible": 1000,
+        "terms": "$25 primary care; $35 specialist.",
+        "rate_note": "Before wellness incentive.",
+        "sources": [
+          "https://doa.mt.gov/HCBD/resources/rates",
+          "https://doa.mt.gov/_docs/hcbd/2026-Benefits-at-a-Glance.pdf"
+        ]
+      },
+      "scenario": {
+        "central": 120,
+        "low": 80,
+        "high": 170,
+        "adequacy_fraction": 0.36973823841528125,
+        "uninsured_component": 90,
+        "underinsured_component": 40
+      }
     },
     {
       "fips": "31",
@@ -460,7 +727,29 @@
       "eligibility_note": "The plan document includes designated elected officials during their terms; confirmation that this governor is enrolled is unavailable.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": 70,
+      "working_age_2024": 1118300,
+      "uninsured_working_age_2024": 120000,
+      "benchmark": {
+        "name": "NEtwork Blue 2026–27",
+        "monthly_premium": 225.98,
+        "annual_premium": 2711.76,
+        "medical_deductible": 1400,
+        "terms": "State contribution 79%.",
+        "rate_note": "Regular full-time broad network individual rate.",
+        "sources": [
+          "https://das.nebraska.gov/personnel/wellness/2027/index.html",
+          "https://das.nebraska.gov/personnel/docs/NE_DAS_Personnel_Wellness_and_Benefits-2026_2027_Open_Enrollment_Benefits_Guide_for_Printing.pdf"
+        ]
+      },
+      "scenario": {
+        "central": 70,
+        "low": 70,
+        "high": 140,
+        "adequacy_fraction": 0,
+        "uninsured_component": 70,
+        "underinsured_component": 0
+      }
     },
     {
       "fips": "32",
@@ -475,7 +764,11 @@
       "benefits_source": "https://www.pebp.nv.gov/siteassets/content/plans/2026/PY26PEBPBenefitGuide.pdf#page=21",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 1931400,
+      "uninsured_working_age_2024": 298800,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "33",
@@ -490,7 +783,11 @@
       "benefits_source": "https://www.gc.nh.gov/rsa/html/I/21-I/21-I-32.htm",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 818800,
+      "uninsured_working_age_2024": 55600,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "34",
@@ -507,7 +804,11 @@
       "eligibility_note": "The State Health Benefits Program includes full-time elected state officers.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 5536700,
+      "uninsured_working_age_2024": 604900,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "35",
@@ -524,7 +825,11 @@
       "eligibility_note": "The benefits guide identifies elected state officials as eligible without the usual 20-hour work schedule.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 1190000,
+      "uninsured_working_age_2024": 178600,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "36",
@@ -541,7 +846,29 @@
       "eligibility_note": "NYSHIP eligibility includes elected state positions, subject to employee-group rules.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": 1040,
+      "working_age_2024": 11596400,
+      "uninsured_working_age_2024": 822200,
+      "benchmark": {
+        "name": "Empire Plan 2026",
+        "monthly_premium": 190.65,
+        "annual_premium": 2287.74,
+        "medical_deductible": 0,
+        "terms": "Participating providers generally use copays; some service-specific cost sharing.",
+        "rate_note": "Upper-grade published biweekly rate annualized.",
+        "sources": [
+          "https://www.cs.ny.gov/employee-benefits/shared/publications/rates/2026/ny-active-rates-2026.pdf",
+          "https://www.cs.ny.gov/employee-benefits/sbc/pdfs/2026/ny-settled-sbc-2026.pdf"
+        ]
+      },
+      "scenario": {
+        "central": 1040,
+        "low": 420,
+        "high": 1670,
+        "adequacy_fraction": 0.2442209055535904,
+        "uninsured_component": 590,
+        "underinsured_component": 450
+      }
     },
     {
       "fips": "37",
@@ -556,7 +883,11 @@
       "benefits_source": "https://www.ncdhhs.gov/about/administrative-offices/dhhs-human-resources/benefits-and-wellness",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 6323700,
+      "uninsured_working_age_2024": 771500,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "38",
@@ -571,7 +902,11 @@
       "benefits_source": "https://www.ndpers.nd.gov/active-members/annual-enrollment/health-insurance-ae",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 443700,
+      "uninsured_working_age_2024": 34500,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "39",
@@ -588,7 +923,29 @@
       "eligibility_note": "Administrative rules include qualifying elected and appointed officials in the state health benefit fund.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": 770,
+      "working_age_2024": 6721100,
+      "uninsured_working_age_2024": 620000,
+      "benchmark": {
+        "name": "Ohio Med PPO 2026",
+        "monthly_premium": 162,
+        "annual_premium": 1944,
+        "medical_deductible": 400,
+        "terms": "$30 primary care.",
+        "rate_note": "State of Ohio PPO single contribution benchmark from SERB survey; not the actual elected officer's payroll deduction.",
+        "sources": [
+          "https://dam.assets.ohio.gov/image/upload/serb.ohio.gov/PDF/Insurance_Report/Health_Insurance_Report_2026.pdf#page=29",
+          "https://das.ohio.gov/employee-relations/benefits-administration/medical/in-network-and-out-of-network-costs"
+        ]
+      },
+      "scenario": {
+        "central": 770,
+        "low": 380,
+        "high": 1180,
+        "adequacy_fraction": 0.2317828086310577,
+        "uninsured_component": 530,
+        "underinsured_component": 240
+      }
     },
     {
       "fips": "40",
@@ -603,7 +960,11 @@
       "benefits_source": "https://oklahoma.gov/omes/divisions/human-capital-management/employee-benefits/health-insurance.html",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 2303400,
+      "uninsured_working_age_2024": 371500,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "41",
@@ -618,7 +979,11 @@
       "benefits_source": "https://www.oregon.gov/oha/PEBB/Documents/SPD-summary-plan-description.pdf#page=32",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 2498800,
+      "uninsured_working_age_2024": 192000,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "42",
@@ -633,7 +998,11 @@
       "benefits_source": "https://www.pa.gov/agencies/employment/benefits/health-and-wellness",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 7346600,
+      "uninsured_working_age_2024": 583000,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "44",
@@ -648,7 +1017,11 @@
       "benefits_source": "https://employeebenefits.ri.gov/benefit-programs/active-employees/health-benefits/medical",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 646700,
+      "uninsured_working_age_2024": 42500,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "45",
@@ -673,7 +1046,11 @@
         ]
       },
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 3060300,
+      "uninsured_working_age_2024": 404600,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "46",
@@ -688,7 +1065,11 @@
       "benefits_source": "https://www.sd.gov/bhra?id=kb_article_view&sys_kb_id=19c371fd1b419b106cbca93be54bcbc4",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 504000,
+      "uninsured_working_age_2024": 55300,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "47",
@@ -703,7 +1084,11 @@
       "benefits_source": "https://www.tn.gov/content/dam/tn/hr/documents/EmployeeHandbook.pdf#page=9",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 4183300,
+      "uninsured_working_age_2024": 569700,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "48",
@@ -734,7 +1119,29 @@
         ]
       },
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": 7100,
+      "working_age_2024": 18328300,
+      "uninsured_working_age_2024": 3966100,
+      "benchmark": {
+        "name": "HealthSelect of Texas",
+        "monthly_premium": 0,
+        "annual_premium": 0,
+        "medical_deductible": 0,
+        "terms": "$25 primary care; $40 referred specialist. State pays employee-only premium; dependent coverage is not free.",
+        "rate_note": "Published employee-only standard plan",
+        "sources": [
+          "https://www.ers.texas.gov/active-employees/health-benefits",
+          "https://healthselect.bcbstx.com/medical-benefits/healthselect-of-texas"
+        ]
+      },
+      "scenario": {
+        "central": 7100,
+        "low": 5510,
+        "high": 8690,
+        "adequacy_fraction": 0.75,
+        "uninsured_component": 5260,
+        "underinsured_component": 1840
+      }
     },
     {
       "fips": "49",
@@ -761,7 +1168,11 @@
         ]
       },
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 2040900,
+      "uninsured_working_age_2024": 216200,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "50",
@@ -776,7 +1187,11 @@
       "benefits_source": "https://humanresources.vermont.gov/content/state-employee-medical-insurance",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 363300,
+      "uninsured_working_age_2024": 23700,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "51",
@@ -791,7 +1206,11 @@
       "benefits_source": "https://www.dhrm.virginia.gov/employeebenefits/health-benefits/eligibility-for-coverage",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 4997100,
+      "uninsured_working_age_2024": 466600,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "53",
@@ -822,7 +1241,29 @@
         ]
       },
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": 600,
+      "working_age_2024": 4717000,
+      "uninsured_working_age_2024": 431300,
+      "benchmark": {
+        "name": "UMP Classic 2026",
+        "monthly_premium": 145,
+        "annual_premium": 1740,
+        "medical_deductible": 250,
+        "terms": "$100 separate prescription deductible; $2,000 medical and $2,000 prescription out-of-pocket limits.",
+        "rate_note": "Published state agency employee-only rate.",
+        "sources": [
+          "https://www.hca.wa.gov/assets/perspay/pebb-state-july-dec-2026.pdf#page=2",
+          "https://www.hca.wa.gov/employee-retiree-benefits/pebb-virtual-benefits-fair/uniform-medical-plan"
+        ]
+      },
+      "scenario": {
+        "central": 600,
+        "low": 320,
+        "high": 890,
+        "adequacy_fraction": 0.3100459851432614,
+        "uninsured_component": 380,
+        "underinsured_component": 230
+      }
     },
     {
       "fips": "54",
@@ -837,7 +1278,11 @@
       "benefits_source": "https://personnel.wv.gov/employee-benefits",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 976300,
+      "uninsured_working_age_2024": 88800,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "55",
@@ -852,7 +1297,11 @@
       "benefits_source": "https://dpm.wi.gov/Pages/Employees/Health.aspx",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 3408900,
+      "uninsured_working_age_2024": 255700,
+      "benchmark": null,
+      "scenario": null
     },
     {
       "fips": "56",
@@ -869,8 +1318,24 @@
       "eligibility_source": "https://codes.findlaw.com/wy/title-9-administration-of-the-government/wy-st-sect-9-3-201/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": null
+      "annual_deaths_averted": null,
+      "working_age_2024": 327300,
+      "uninsured_working_age_2024": 45400,
+      "benchmark": null,
+      "scenario": null
     }
   ],
-  "governor_roster_as_of": "2026-12-28"
+  "governor_roster_as_of": "2026-12-28",
+  "model": {
+    "uninsured_annual_burden": 33232,
+    "underinsured_annual_burden": 29631,
+    "national_uninsured_2024": 27500000,
+    "national_insured_working_age_2024": 173713900,
+    "insured_cost_proxy": 3392.4,
+    "uninsured_hazard_ratio": 1.4,
+    "underinsured_hazard_ratio": 1.25,
+    "adequacy_factor": 0.75,
+    "sensitivity_delta": 0.25,
+    "round_to": 10
+  }
 }
