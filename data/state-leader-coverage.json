@@ -1,19 +1,15 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "observation_year": 2025,
   "checked": "2026-12-28",
-  "baseline_year": 2024,
-  "baseline_deaths_averted": 33232,
-  "baseline_uninsured": 27500000,
   "scope": "50 states only; excludes DC and territories",
-  "method": "Crude national uninsured-only modeled deaths prevented per uninsured resident applied to each state's 2025 ACS uninsured count. Not age-adjusted or governor-plan-specific.",
+  "method": "Compare published eligibility and plan terms for elected state leaders. Annual deaths averted under each governor’s actual plan are not established: exact enrollment and a valid plan-specific counterfactual model are required. Census uninsured totals are context only and never converted into mortality estimates.",
   "sources": {
     "census": "https://data.census.gov/table/ACSST1Y2025.S2701",
     "census_report": "https://www2.census.gov/library/publications/2026/demo/acsbr-027.pdf",
     "table": "https://healthcareresearcher.com/data/uninsured-rate-by-state/",
-    "study": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358689v1.full.pdf",
     "state_benefits": "https://www.ncsl.org/health/state-employee-health-benefits-insurance-and-costs",
-    "texas_example": "https://www.ers.texas.gov/PDFs/Retirement/group4-eso-legislator-handout-2022",
+    "texas_example": "https://www.ers.texas.gov/active-employees/health-benefits",
     "governors": "https://ballotpedia.org/Governor",
     "governors_primary": "https://www.nga.org/governors/",
     "state_plan_context": "https://www.ncsl.org/health/strategies-for-containing-costs-in-state-employee-health-plans"
@@ -29,7 +25,10 @@
       "abbr": "AL",
       "governor": "Kay Ivey",
       "party": "R",
-      "benefits_source": "https://www.alseib.org/health"
+      "benefits_source": "https://www.alseib.org/health",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "02",
@@ -41,7 +40,10 @@
       "abbr": "AK",
       "governor": "Jonathan Kreiss-Tomkins",
       "party": "D",
-      "benefits_source": "https://doa.alaska.gov/dop/employeeOrientation/insuranceInfo/"
+      "benefits_source": "https://doa.alaska.gov/dop/employeeOrientation/insuranceInfo/",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "04",
@@ -53,7 +55,10 @@
       "abbr": "AZ",
       "governor": "Katie Hobbs",
       "party": "D",
-      "benefits_source": "https://benefitoptions.az.gov/eligibility"
+      "benefits_source": "https://benefitoptions.az.gov/eligibility",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "05",
@@ -65,7 +70,10 @@
       "abbr": "AR",
       "governor": "Sarah Huckabee Sanders",
       "party": "R",
-      "benefits_source": "https://auditor.ar.gov/wp-content/uploads/2026-ASE-New-Hire-Benefit-Book.pdf#page=4"
+      "benefits_source": "https://auditor.ar.gov/wp-content/uploads/2026-ASE-New-Hire-Benefit-Book.pdf#page=4",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "06",
@@ -77,7 +85,10 @@
       "abbr": "CA",
       "governor": "Gavin Newsom",
       "party": "D",
-      "benefits_source": "https://benefits.calhr.ca.gov/state-employees/general-benefits/health/"
+      "benefits_source": "https://benefits.calhr.ca.gov/state-employees/general-benefits/health/",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "08",
@@ -89,7 +100,10 @@
       "abbr": "CO",
       "governor": "Jared Polis",
       "party": "D",
-      "benefits_source": "https://dhr.colorado.gov/sites/dhr/files/documents/SOC_Benefits-Guide-NAV_2024_25_POSTING%201.pdf#page=5"
+      "benefits_source": "https://dhr.colorado.gov/sites/dhr/files/documents/SOC_Benefits-Guide-NAV_2024_25_POSTING%201.pdf#page=5",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "09",
@@ -101,7 +115,10 @@
       "abbr": "CT",
       "governor": "Ned Lamont",
       "party": "D",
-      "benefits_source": "https://portal.ct.gov/das/knowledge-base/articles/services-for-state-employees/hr-policies-and-general-letters/ct-state-employee-health-coverage-eligibility"
+      "benefits_source": "https://portal.ct.gov/das/knowledge-base/articles/services-for-state-employees/hr-policies-and-general-letters/ct-state-employee-health-coverage-eligibility",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "10",
@@ -113,7 +130,10 @@
       "abbr": "DE",
       "governor": "Matt Meyer",
       "party": "D",
-      "benefits_source": "https://dhr.delaware.gov/benefits/sebc/documents/2026/0420-ghip-eligibility-and-enrollment-rules.pdf#page=1"
+      "benefits_source": "https://dhr.delaware.gov/benefits/sebc/documents/2026/0420-ghip-eligibility-and-enrollment-rules.pdf#page=1",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "12",
@@ -127,7 +147,20 @@
       "party": "R",
       "benefits_source": "https://www.mybenefits.myflorida.com/content/download/169601/file/2025%20Benefits%20Guide.pdf#page=13",
       "eligibility_source": "https://flhouse.gov/Statutes/2025/0110.123/",
-      "eligibility_note": "State law describes the group insurance program for state officers and employees; specific plan participation is not established."
+      "eligibility_note": "State law describes the group insurance program for state officers and employees; specific plan participation is not established.",
+      "governor_plan": {
+        "name": "State Group Insurance Program",
+        "premium": "2026 state schedule: $8.34/month employee-only and $30/month family for qualifying SES/SMS categories; $50 and $180 for standard career-service coverage. The governor’s payroll category and enrollment are not established.",
+        "terms": "Standard HMO/PPO and high-deductible options. These rates are published categories, not proof of the governor’s own premium.",
+        "sources": [
+          [
+            "2026 official rate schedule",
+            "https://www.justiceadmin.org/hr/2026%20Premium%20Rate%20Table%20-%20updated.pdf"
+          ]
+        ]
+      },
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "13",
@@ -139,7 +172,10 @@
       "abbr": "GA",
       "governor": "Brian Kemp",
       "party": "R",
-      "benefits_source": "https://shbp.georgia.gov/about-us/whos-eligible"
+      "benefits_source": "https://shbp.georgia.gov/about-us/whos-eligible",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "15",
@@ -151,7 +187,10 @@
       "abbr": "HI",
       "governor": "Joshua Green",
       "party": "D",
-      "benefits_source": "https://dhrd.hawaii.gov/state-employees/employee-benefits/health-and-life-insurance-benefits/"
+      "benefits_source": "https://dhrd.hawaii.gov/state-employees/employee-benefits/health-and-life-insurance-benefits/",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "16",
@@ -165,7 +204,10 @@
       "party": "R",
       "benefits_source": "https://ogi.idaho.gov/medical/",
       "eligibility_source": "https://ogi.idaho.gov/wp-content/uploads/2027/FY27%20SOID%20Active%20Vision.pdf?_t=1790012141#page=29",
-      "eligibility_note": "Plan document includes elected state officials meeting the relevant work requirements."
+      "eligibility_note": "Plan document includes elected state officials meeting the relevant work requirements.",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "17",
@@ -179,7 +221,10 @@
       "party": "D",
       "benefits_source": "https://cms.illinois.gov/personnel/benefits/groupinsurancebenefits.html",
       "eligibility_source": "https://cms.illinois.gov/personnel/benefits/groupinsurancebenefits.html",
-      "eligibility_note": "The state group insurance program includes sitting elected state officials; health, dental and life coverage are listed."
+      "eligibility_note": "The state group insurance program includes sitting elected state officials; health, dental and life coverage are listed.",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "18",
@@ -193,7 +238,10 @@
       "party": "R",
       "benefits_source": "https://secure.in.gov/spd/benefits/eligibility/eligibility-requirements-to-enroll",
       "eligibility_source": "https://secure.in.gov/spd/benefits/eligibility/eligibility-requirements-to-enroll",
-      "eligibility_note": "The state personnel department explicitly includes elected and appointed officials in group benefit eligibility."
+      "eligibility_note": "The state personnel department explicitly includes elected and appointed officials in group benefit eligibility.",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "19",
@@ -205,7 +253,10 @@
       "abbr": "IA",
       "governor": "Kim Reynolds",
       "party": "R",
-      "benefits_source": "https://das.iowa.gov/state-employees/human-resources/employee-benefits-programs/health-insurance"
+      "benefits_source": "https://das.iowa.gov/state-employees/human-resources/employee-benefits-programs/health-insurance",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "20",
@@ -217,7 +268,10 @@
       "abbr": "KS",
       "governor": "Laura Kelly",
       "party": "D",
-      "benefits_source": "https://healthbenefitsprogram.ks.gov/"
+      "benefits_source": "https://healthbenefitsprogram.ks.gov/",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "21",
@@ -229,7 +283,10 @@
       "abbr": "KY",
       "governor": "Andy Beshear",
       "party": "D",
-      "benefits_source": "https://personnel.ky.gov/kentucky-employees-health-plan"
+      "benefits_source": "https://personnel.ky.gov/kentucky-employees-health-plan",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "22",
@@ -241,7 +298,10 @@
       "abbr": "LA",
       "governor": "Jeff Landry",
       "party": "R",
-      "benefits_source": "https://ogb.la.gov/Benefits"
+      "benefits_source": "https://ogb.la.gov/Benefits",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "23",
@@ -255,7 +315,10 @@
       "party": "D",
       "benefits_source": "https://www.maine.gov/bhr/oeh/sites/maine.gov.bhr.oeh/files/inline-files/StateOfMaine2026_BenefitsGuide_v11_LowRes.pdf#page=3",
       "eligibility_source": "https://legislature.maine.gov/legis/statutes/5/title5sec285.html",
-      "eligibility_note": "State law includes elective state officers who satisfy the retirement-system eligibility conditions."
+      "eligibility_note": "State law includes elective state officers who satisfy the retirement-system eligibility conditions.",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "24",
@@ -267,7 +330,22 @@
       "abbr": "MD",
       "governor": "Wes Moore",
       "party": "D",
-      "benefits_source": "https://dbm.maryland.gov/benefits/Documents/2026_SOMHB_GUIDE.pdf?v=20260103010701#page=45"
+      "benefits_source": "https://dbm.maryland.gov/benefits/Documents/2026_SOMHB_GUIDE.pdf?v=20260103010701#page=45",
+      "eligibility_note": "A Governor’s Salary Commission report documents optional state employee health benefits for the governor and constitutional officers, with state/employee cost sharing; current premium and plan choice are unconfirmed.",
+      "eligibility_source": "https://2014mdmanual.msa.maryland.gov/msa/mdmanual/26excom/reports/pdf/18govsr2006.pdf#page=24",
+      "governor_plan": {
+        "name": "State employee health benefits",
+        "premium": "Governor’s Salary Commission documented shared state/employee health and prescription costs; current individual premium not established.",
+        "terms": "Coverage is optional according to the commission report; 2026 plan choices are described in the state benefits guide.",
+        "sources": [
+          [
+            "Governor’s Salary Commission report",
+            "https://2014mdmanual.msa.maryland.gov/msa/mdmanual/26excom/reports/pdf/18govsr2006.pdf#page=24"
+          ]
+        ]
+      },
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "25",
@@ -279,7 +357,12 @@
       "abbr": "MA",
       "governor": "Maura Healey",
       "party": "D",
-      "benefits_source": "https://www.mass.gov/info-details/mass-general-laws-c32a-ss-5"
+      "benefits_source": "https://www.mass.gov/info-details/mass-general-laws-c32a-ss-5",
+      "eligibility_note": "Massachusetts law includes elected officials in the definition of employees for group insurance throughout their terms.",
+      "eligibility_source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIV/Chapter32a/Section2",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "26",
@@ -291,7 +374,10 @@
       "abbr": "MI",
       "governor": "Gretchen Whitmer",
       "party": "D",
-      "benefits_source": "https://www.michigan.gov/mdcs/employeebenefits/insurance-info/benefit-plan-information"
+      "benefits_source": "https://www.michigan.gov/mdcs/employeebenefits/insurance-info/benefit-plan-information",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "27",
@@ -303,7 +389,10 @@
       "abbr": "MN",
       "governor": "Tim Walz",
       "party": "D",
-      "benefits_source": "https://www.revisor.mn.gov/statutes/cite/43A.24"
+      "benefits_source": "https://www.revisor.mn.gov/statutes/cite/43A.24",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "28",
@@ -315,7 +404,12 @@
       "abbr": "MS",
       "governor": "Tate Reeves",
       "party": "R",
-      "benefits_source": "https://www.dfa.ms.gov/rates-and-coverage"
+      "benefits_source": "https://www.dfa.ms.gov/rates-and-coverage",
+      "eligibility_note": "A legislative briefing identifies statewide elected officials as eligible for the State and School Employees’ Life & Health Insurance Plan.",
+      "eligibility_source": "https://www.legislature.ms.gov/media/1228/0996_001.pdf#page=60",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "29",
@@ -327,7 +421,12 @@
       "abbr": "MO",
       "governor": "Mike Kehoe",
       "party": "R",
-      "benefits_source": "https://www.mosers.org/members/benefit-providers"
+      "benefits_source": "https://www.mosers.org/members/benefit-providers",
+      "eligibility_note": "Missouri’s 2025–2026 Official Manual identifies elected officials as eligible for medical coverage through the Missouri Consolidated Health Care Plan.",
+      "eligibility_source": "https://www.sos.mo.gov/cmsimages/bluebook/2025-2026/9_Information.pdf#page=74",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "30",
@@ -339,7 +438,12 @@
       "abbr": "MT",
       "governor": "Greg Gianforte",
       "party": "R",
-      "benefits_source": "https://ccac.mt.gov/HCBD/enrollment-claims/"
+      "benefits_source": "https://ccac.mt.gov/HCBD/enrollment-claims/",
+      "eligibility_note": "A legislative fiscal briefing documents medical and prescription benefits for elected officials through the State Employee Group Benefit Plan. Current individual participation is unconfirmed.",
+      "eligibility_source": "https://archive.legmt.gov/content/Publications/fiscal/interim/Dec-2017/Green-sheets-Dec-2017.pdf#page=34",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "31",
@@ -353,7 +457,10 @@
       "party": "R",
       "benefits_source": "https://das.nebraska.gov/personnel/wellness/health-and-prescription-benefits.html",
       "eligibility_source": "https://das.nebraska.gov/personnel/docs/NE_DAS_Personnel_Wellness_and_Benefits-2025_2026_Medical_Regular_Plan_Summary_Plan_Description.pdf#page=12",
-      "eligibility_note": "The plan document includes designated elected officials during their terms; confirmation that this governor is enrolled is unavailable."
+      "eligibility_note": "The plan document includes designated elected officials during their terms; confirmation that this governor is enrolled is unavailable.",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "32",
@@ -365,7 +472,10 @@
       "abbr": "NV",
       "governor": "Joe Lombardo",
       "party": "R",
-      "benefits_source": "https://www.pebp.nv.gov/siteassets/content/plans/2026/PY26PEBPBenefitGuide.pdf#page=21"
+      "benefits_source": "https://www.pebp.nv.gov/siteassets/content/plans/2026/PY26PEBPBenefitGuide.pdf#page=21",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "33",
@@ -377,7 +487,10 @@
       "abbr": "NH",
       "governor": "Kelly Ayotte",
       "party": "R",
-      "benefits_source": "https://www.gc.nh.gov/rsa/html/I/21-I/21-I-32.htm"
+      "benefits_source": "https://www.gc.nh.gov/rsa/html/I/21-I/21-I-32.htm",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "34",
@@ -391,7 +504,10 @@
       "party": "D",
       "benefits_source": "https://nj.gov/treasury/pensions/hb-active-shbp.shtml",
       "eligibility_source": "https://nj.gov/treasury/pensions/hb-active-shbp.shtml",
-      "eligibility_note": "The State Health Benefits Program includes full-time elected state officers."
+      "eligibility_note": "The State Health Benefits Program includes full-time elected state officers.",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "35",
@@ -405,7 +521,10 @@
       "party": "D",
       "benefits_source": "https://www.mybenefitsnm.com/documents/Administrative_Guide_July_2024.pdf#page=9",
       "eligibility_source": "https://www.mybenefitsnm.com/documents/Administrative_Guide_July_2024.pdf#page=9",
-      "eligibility_note": "The benefits guide identifies elected state officials as eligible without the usual 20-hour work schedule."
+      "eligibility_note": "The benefits guide identifies elected state officials as eligible without the usual 20-hour work schedule.",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "36",
@@ -419,7 +538,10 @@
       "party": "D",
       "benefits_source": "https://nyship.ny.gov/eligibility",
       "eligibility_source": "https://nyship.ny.gov/eligibility",
-      "eligibility_note": "NYSHIP eligibility includes elected state positions, subject to employee-group rules."
+      "eligibility_note": "NYSHIP eligibility includes elected state positions, subject to employee-group rules.",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "37",
@@ -431,7 +553,10 @@
       "abbr": "NC",
       "governor": "Josh Stein",
       "party": "D",
-      "benefits_source": "https://www.ncdhhs.gov/about/administrative-offices/dhhs-human-resources/benefits-and-wellness"
+      "benefits_source": "https://www.ncdhhs.gov/about/administrative-offices/dhhs-human-resources/benefits-and-wellness",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "38",
@@ -443,7 +568,10 @@
       "abbr": "ND",
       "governor": "Kelly Armstrong",
       "party": "R",
-      "benefits_source": "https://www.ndpers.nd.gov/active-members/annual-enrollment/health-insurance-ae"
+      "benefits_source": "https://www.ndpers.nd.gov/active-members/annual-enrollment/health-insurance-ae",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "39",
@@ -457,7 +585,10 @@
       "party": "R",
       "benefits_source": "https://das.ohio.gov/employee-relations/benefits-administration/about-my-benefits/eligibility-and-enrollment",
       "eligibility_source": "https://codes.state.oh.us/ohio-administrative-code/rule-123%3A1-71-03",
-      "eligibility_note": "Administrative rules include qualifying elected and appointed officials in the state health benefit fund."
+      "eligibility_note": "Administrative rules include qualifying elected and appointed officials in the state health benefit fund.",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "40",
@@ -469,7 +600,10 @@
       "abbr": "OK",
       "governor": "Kevin Stitt",
       "party": "R",
-      "benefits_source": "https://oklahoma.gov/omes/divisions/human-capital-management/employee-benefits/health-insurance.html"
+      "benefits_source": "https://oklahoma.gov/omes/divisions/human-capital-management/employee-benefits/health-insurance.html",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "41",
@@ -481,7 +615,10 @@
       "abbr": "OR",
       "governor": "Tina Kotek",
       "party": "D",
-      "benefits_source": "https://www.oregon.gov/oha/PEBB/Documents/SPD-summary-plan-description.pdf#page=32"
+      "benefits_source": "https://www.oregon.gov/oha/PEBB/Documents/SPD-summary-plan-description.pdf#page=32",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "42",
@@ -493,7 +630,10 @@
       "abbr": "PA",
       "governor": "Josh Shapiro",
       "party": "D",
-      "benefits_source": "https://www.pa.gov/agencies/employment/benefits/health-and-wellness"
+      "benefits_source": "https://www.pa.gov/agencies/employment/benefits/health-and-wellness",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "44",
@@ -505,7 +645,10 @@
       "abbr": "RI",
       "governor": "Daniel McKee",
       "party": "D",
-      "benefits_source": "https://employeebenefits.ri.gov/benefit-programs/active-employees/health-benefits/medical"
+      "benefits_source": "https://employeebenefits.ri.gov/benefit-programs/active-employees/health-benefits/medical",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "45",
@@ -517,7 +660,20 @@
       "abbr": "SC",
       "governor": "Henry McMaster",
       "party": "R",
-      "benefits_source": "https://peba.sc.gov/eligibility"
+      "benefits_source": "https://peba.sc.gov/eligibility",
+      "governor_plan": {
+        "name": "State Health Plan (2025 Standard Plan benchmark)",
+        "premium": "2025 standard plan: $97.68/month employee-only and $306.56/month full family. Governor-specific eligibility or enrollment not verified.",
+        "terms": "2025 standard plan: $515 individual deductible, 80% plan / 20% subscriber in-network coinsurance. Benchmark only, not the governor’s confirmed coverage.",
+        "sources": [
+          [
+            "2025 PEBA survey",
+            "https://www.peba.sc.gov/sites/default/files/50_state_survey_2025.pdf"
+          ]
+        ]
+      },
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "46",
@@ -529,7 +685,10 @@
       "abbr": "SD",
       "governor": "Larry Rhoden",
       "party": "R",
-      "benefits_source": "https://www.sd.gov/bhra?id=kb_article_view&sys_kb_id=19c371fd1b419b106cbca93be54bcbc4"
+      "benefits_source": "https://www.sd.gov/bhra?id=kb_article_view&sys_kb_id=19c371fd1b419b106cbca93be54bcbc4",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "47",
@@ -541,7 +700,10 @@
       "abbr": "TN",
       "governor": "Bill Lee",
       "party": "R",
-      "benefits_source": "https://www.tn.gov/content/dam/tn/hr/documents/EmployeeHandbook.pdf#page=9"
+      "benefits_source": "https://www.tn.gov/content/dam/tn/hr/documents/EmployeeHandbook.pdf#page=9",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "48",
@@ -554,8 +716,25 @@
       "governor": "Greg Abbott",
       "party": "R",
       "benefits_source": "https://www.ers.texas.gov/Active-Employees/Health-Benefits",
-      "eligibility_source": "https://sao.texas.gov/reports/main/24-303.pdf#page=180",
-      "eligibility_note": "The state auditor describes health insurance eligibility for elected or appointed officers; the ERS plan pays the full eligible full-time employee premium and half eligible dependent premiums."
+      "eligibility_source": "https://tcss.legis.texas.gov/resources/IN/htm/IN.1551.htm#1551.101",
+      "eligibility_note": "Texas Insurance Code §1551.101 establishes group benefits eligibility for qualifying elected state officers.",
+      "governor_plan": {
+        "name": "Texas Employees Group Benefits Program / HealthSelect",
+        "premium": "$0 employee-only premium for eligible full-time members; state pays 50% of eligible dependent premiums.",
+        "terms": "Standard HealthSelect: $0 in-network medical deductible; $25 primary care and $40 referred specialist copays; in-network preventive care covered in full. Consumer Directed HealthSelect is a separate high-deductible option. Medical services can still incur costs.",
+        "sources": [
+          [
+            "ERS premium policy",
+            "https://www.ers.texas.gov/active-employees/health-benefits"
+          ],
+          [
+            "HealthSelect plan options and cost sharing",
+            "https://healthselect.bcbstx.com/medical-benefits/healthselect-plans"
+          ]
+        ]
+      },
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "49",
@@ -567,7 +746,22 @@
       "abbr": "UT",
       "governor": "Spencer Cox",
       "party": "R",
-      "benefits_source": "https://adminrules.utah.gov/Rule/1155"
+      "benefits_source": "https://adminrules.utah.gov/Rule/1155",
+      "eligibility_note": "The 2025 legislative compensation briefing lists health and dental insurance as benefits of the governor under Utah Code 67-22-1.",
+      "eligibility_source": "https://le.utah.gov/interim/2025/pdf/00004299.pdf#page=8",
+      "governor_plan": {
+        "name": "Statutory governor health and dental benefit",
+        "premium": "Health and dental benefits explicitly listed for the office; actual premium and selected plan not confirmed.",
+        "terms": "No documented plan-specific mortality effect.",
+        "sources": [
+          [
+            "Legislative compensation briefing",
+            "https://le.utah.gov/interim/2025/pdf/00004299.pdf#page=8"
+          ]
+        ]
+      },
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "50",
@@ -579,7 +773,10 @@
       "abbr": "VT",
       "governor": "Phil Scott",
       "party": "R",
-      "benefits_source": "https://humanresources.vermont.gov/content/state-employee-medical-insurance"
+      "benefits_source": "https://humanresources.vermont.gov/content/state-employee-medical-insurance",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "51",
@@ -591,7 +788,10 @@
       "abbr": "VA",
       "governor": "Abigail Spanberger",
       "party": "D",
-      "benefits_source": "https://www.dhrm.virginia.gov/employeebenefits/health-benefits/eligibility-for-coverage"
+      "benefits_source": "https://www.dhrm.virginia.gov/employeebenefits/health-benefits/eligibility-for-coverage",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "53",
@@ -604,8 +804,25 @@
       "governor": "Bob Ferguson",
       "party": "D",
       "benefits_source": "https://www.hca.wa.gov/pebb-benefits-admins/state-agencies-and-higher-education-institutions/elected-and-appointed-officials-justices-and-judges",
-      "eligibility_source": "https://www.hca.wa.gov/pebb-benefits-admins/state-agencies-and-higher-education-institutions/elected-and-appointed-officials-justices-and-judges",
-      "eligibility_note": "PEBB eligibility guidance explicitly includes elected executive-branch officials, with an employer contribution."
+      "eligibility_source": "https://apps.leg.wa.gov/wAc/default.aspx?cite=182-12-114",
+      "eligibility_note": "WAC 182-12-114 explicitly establishes PEBB eligibility for elected executive branch officials on taking office.",
+      "governor_plan": {
+        "name": "Public Employees Benefits Board (PEBB)",
+        "premium": "Employer contribution available to eligible elected executive officials; employee medical premium depends on selected plan. Dental and vision premiums paid by employer.",
+        "terms": "Multiple medical plans; the published 2026 rate schedule differentiates employee-only and family rates. No specific elected plan established.",
+        "sources": [
+          [
+            "2026 premium schedule",
+            "https://www.hca.wa.gov/assets/pebb/50-0626-pebb-employee-monthly-premiums-2026.pdf"
+          ],
+          [
+            "Eligibility and employer contribution",
+            "https://www.hca.wa.gov/pebb-benefits-admins/state-agencies-and-higher-education-institutions/elected-and-appointed-officials-justices-and-judges"
+          ]
+        ]
+      },
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "54",
@@ -617,7 +834,10 @@
       "abbr": "WV",
       "governor": "Patrick Morrisey",
       "party": "R",
-      "benefits_source": "https://personnel.wv.gov/employee-benefits"
+      "benefits_source": "https://personnel.wv.gov/employee-benefits",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "55",
@@ -629,7 +849,10 @@
       "abbr": "WI",
       "governor": "Tony Evers",
       "party": "D",
-      "benefits_source": "https://dpm.wi.gov/Pages/Employees/Health.aspx"
+      "benefits_source": "https://dpm.wi.gov/Pages/Employees/Health.aspx",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     },
     {
       "fips": "56",
@@ -641,7 +864,12 @@
       "abbr": "WY",
       "governor": "Mark Gordon",
       "party": "R",
-      "benefits_source": "https://ai.wyo.gov/for-job-seekers/benefit-information"
+      "benefits_source": "https://ai.wyo.gov/for-job-seekers/benefit-information",
+      "eligibility_note": "Wyoming Statutes §9-3-201 authorizes group health insurance for elected officials other than legislators; individual plan selection remains unverified.",
+      "eligibility_source": "https://codes.findlaw.com/wy/title-9-administration-of-the-government/wy-st-sect-9-3-201/",
+      "governor_plan": null,
+      "governor_enrollment": "Not established",
+      "annual_deaths_averted": null
     }
   ],
   "governor_roster_as_of": "2026-12-28"

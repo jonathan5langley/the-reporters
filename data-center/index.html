@@ -250,73 +250,71 @@ function stateLeaderCoverageCard(cat){
  if(cat!=="All"&&cat!=="Health")return;
  const card=document.createElement("article");card.id="state-leader-coverage";el("cards").append(card);
  mortNode(card,"small","THE REPORTERS DATA CENTER | ORIGINAL RESEARCH","leader-kicker");
- mortNode(card,"h2","Lives Saved With State Leaders’ Healthcare");
- mortNode(card,"small","Illustrative annual estimate · all 50 states · 2025 insurance data");
- const body=mortNode(card,"div","Loading state health insurance estimates…");
+ mortNode(card,"h2","If Residents Had Their Governor’s Healthcare");
+ mortNode(card,"small","50-state benefits comparison · potential annual lives saved");
+ const body=mortNode(card,"div","Loading governor healthcare evidence…");
  if(!stateLeaderCoveragePromise)stateLeaderCoveragePromise=fetch("/data/state-leader-coverage.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("State coverage unavailable");return r.json()}).catch(e=>{stateLeaderCoveragePromise=null;throw e;});
  stateLeaderCoveragePromise.then(d=>{
   if(!card.isConnected)return;
-  const fmt=n=>Math.round(n).toLocaleString("en-US"), rounded=n=>Math.round(n/10)*10, factor=d.baseline_deaths_averted/d.baseline_uninsured;
-  const states=d.states;if(states.length!==50||new Set(states.map(s=>s.fips)).size!==50||new Set(states.map(s=>s.abbr)).size!==50||states.some(s=>!Number.isFinite(s.uninsured)||s.uninsured<0||s.uninsured>s.population||!s.governor||!s.benefits_source)||!Number.isFinite(factor)||factor<=0)throw Error("Invalid state data");
-  const total=states.reduce((a,s)=>a+s.uninsured,0), population=states.reduce((a,s)=>a+s.population,0);
-  const lives=s=>rounded(s.uninsured*factor),per100k=s=>s.uninsured*factor/s.population*100000;
-  const ranked=[...states].sort((a,b)=>b.uninsured-a.uninsured);
+  const fmt=n=>Math.round(n).toLocaleString("en-US"),states=d.states;
+  if(d.schema_version!==3||states.length!==50||new Set(states.map(s=>s.fips)).size!==50||new Set(states.map(s=>s.abbr)).size!==50||states.some(s=>!Number.isFinite(s.uninsured)||s.uninsured<0||s.uninsured>s.population||!s.governor||!s.benefits_source||s.annual_deaths_averted!==null))throw Error("Invalid state data");
+  const eligible=states.filter(s=>s.eligibility_source).length, detailed=states.filter(s=>s.governor_plan).length;
   const party=s=>s.party==="D"?"Democratic":s.party==="R"?"Republican":"Other";
   body.replaceChildren();
-  mortNode(body,"div","≈ "+fmt(rounded(total*factor)),"leader-total");
-  mortNode(body,"small","Potential annual deaths averted nationally if uninsured residents gained adequate, affordable coverage. This is a coverage scenario, not a measured effect of governors’ individual plans.");
+  mortNode(body,"div","Not established","leader-total");
+  mortNode(body,"small","Annual deaths averted under governors’ actual health plans. No validated state-specific estimate is available; uninsured counts alone cannot answer this question.");
   const label=mortNode(body,"label","Select a state");label.htmlFor="leader-coverage-state";label.style.cssText="display:block;margin:12px 0 0;font-weight:bold";
   const select=mortNode(body,"select",undefined,"leader-select");select.id="leader-coverage-state";
   const opt=(parent,v,t)=>{const a=mortNode(parent,"option",t);a.value=v};
   opt(select,"all","All 50 states");[...states].sort((a,b)=>a.state.localeCompare(b.state)).forEach(s=>opt(select,s.fips,s.state));
+  select.value="48";
   const summary=mortNode(body,"div",undefined,"leader-summary");summary.setAttribute("aria-live","polite");
   const positions=["AK:1:1 ME:1:12","WA:2:1 ID:2:2 MT:2:3 ND:2:4 MN:2:5 WI:2:6 MI:2:8 VT:2:10 NH:2:11 MA:2:12","OR:3:1 NV:3:2 WY:3:3 SD:3:4 IA:3:5 IL:3:6 IN:3:7 OH:3:8 PA:3:9 NY:3:10 CT:3:11 RI:3:12","CA:4:1 UT:4:2 CO:4:3 NE:4:4 MO:4:5 KY:4:6 WV:4:7 VA:4:8 MD:4:9 NJ:4:10 DE:4:11","AZ:5:2 NM:5:3 KS:5:4 AR:5:5 TN:5:6 NC:5:8 SC:5:9","HI:6:1 OK:6:4 LA:6:5 MS:6:6 AL:6:7 GA:6:8","TX:7:4 FL:7:9"].join(" ").split(" ").map(x=>x.split(":"));
-  const colors=["#f7e8eb","#eeb9c3","#d78092","#ad3a54","#86132d"];
-  const bucket=n=>n<100?0:n<500?1:n<1000?2:n<2000?3:4;
-  mortNode(body,"b","State tile map · estimated lives per year");
-  mortNode(body,"small","Choose a state on the map or in the dropdown. Color represents the estimated raw annual count, not political party.");
-  const map=mortNode(body,"div",undefined,"leader-map");map.setAttribute("role","group");map.setAttribute("aria-label","Interactive 50-state estimated annual lives saved tile map");
+  const status=s=>s.eligibility_source?"Elected-office evidence":"Employee-plan source only";
+  mortNode(body,"b","State tile map · evidence status");
+  mortNode(body,"small","Select a state to view its sources and documented benefits. Map color represents evidence, not political party or lives saved.");
+  const map=mortNode(body,"div",undefined,"leader-map");map.setAttribute("role","group");map.setAttribute("aria-label","Select one of 50 states to compare governor healthcare evidence");
   const buttons=new Map();
   const choose=s=>{select.value=s.fips;render()};
-  positions.forEach(([ab,row,col])=>{const s=states.find(x=>x.abbr===ab);if(!s)throw Error("Missing state tile "+ab);const b=mortNode(map,"button",ab);b.type="button";b.style.gridRow=row;b.style.gridColumn=col;const k=bucket(lives(s));b.style.background=colors[k];if(k>=3)b.style.color="#fff";b.setAttribute("aria-label",s.state+": approximately "+fmt(lives(s))+" potential annual lives saved");b.title=s.state+" · ≈ "+fmt(lives(s))+" per year";b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>choose(s));buttons.set(s.fips,b)});
+  positions.forEach(([ab,row,col])=>{const s=states.find(x=>x.abbr===ab);if(!s)throw Error("Missing state tile "+ab);const b=mortNode(map,"button",ab);b.type="button";b.style.gridRow=row;b.style.gridColumn=col;b.style.background=s.eligibility_source?"#264e70":"#e2e8ef";b.style.color=s.eligibility_source?"#fff":"#1b344c";b.setAttribute("aria-label",s.state+": "+status(s));b.title=s.state+" · "+status(s);b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>choose(s));buttons.set(s.fips,b)});
   if(buttons.size!==50)throw Error("Invalid map");
-  const key=mortNode(body,"div",undefined,"leader-key");["Under 100","100–499","500–999","1,000–1,999","2,000+"].forEach((t,i)=>{const item=mortNode(key,"span");const sw=mortNode(item,"i");sw.style.background=colors[i];sw.setAttribute("aria-hidden","true");item.append(t)});
+  const key=mortNode(body,"div",undefined,"leader-key");[["#264e70","Elected-office evidence"],["#e2e8ef","Employee-plan source only"]].forEach(([c,t])=>{const item=mortNode(key,"span"),sw=mortNode(item,"i");sw.style.background=c;sw.setAttribute("aria-hidden","true");item.append(t)});
   function render(){summary.replaceChildren();const s=states.find(x=>x.fips===select.value);
    buttons.forEach((b,id)=>b.setAttribute("aria-pressed",String(id===select.value)));
    if(s){
     mortNode(summary,"b",s.state+" · Governor "+s.governor+" ("+party(s)+")");
-    mortNode(summary,"div","≈ "+fmt(lives(s)),"leader-total");mortNode(summary,"small","Potential deaths averted annually · scenario estimate");
+    mortNode(summary,"div","Not established","leader-total");mortNode(summary,"small","Annual deaths averted with the governor’s actual coverage");
+    mortNode(summary,"p",s.eligibility_note||"A state employee plan is documented; the office’s particular eligibility and benefits remain unverified.");
+    if(s.governor_plan){const p=s.governor_plan;mortNode(summary,"b",p.name);mortNode(summary,"p",p.premium);mortNode(summary,"p",p.terms);const l=mortNode(summary,"p");p.sources.forEach(([t,u],i)=>{if(i)l.append(" · ");mortLink(l,t,u)});}
+    else mortNode(summary,"p","Specific premium, deductible, copays and selected plan are not established.");
+    mortNode(summary,"small","Actual governor enrollment: not established. Published benefits are not proof of personal enrollment.");
     const stats=mortNode(summary,"div",undefined,"leader-stats");
-    [[fmt(s.uninsured),"Uninsured residents"],[s.rate.toFixed(1)+"%","Uninsured rate"],[per100k(s).toFixed(1),"Per 100,000 residents"]].forEach(([v,t])=>{const box=mortNode(stats,"div",undefined,"leader-stat");mortNode(box,"b",v);mortNode(box,"small",t)});
-    mortNode(summary,"p",s.eligibility_note||"State employee health benefits are documented, but governor-specific eligibility has not been verified in this review.");
-    const links=mortNode(summary,"p");mortLink(links,"State employee health benefits",s.benefits_source);if(s.eligibility_source&&s.eligibility_source!==s.benefits_source){links.append(" · ");mortLink(links,"Elected-official eligibility source",s.eligibility_source)}
-    mortNode(summary,"small","Actual personal insurance enrollment and plan details not established. Governor roster as of "+d.governor_roster_as_of+".");
+    [[fmt(s.uninsured),"Uninsured residents ("+d.observation_year+")"],[s.rate.toFixed(1)+"%","Uninsured rate"]].forEach(([v,t])=>{const box=mortNode(stats,"div",undefined,"leader-stat");mortNode(box,"b",v);mortNode(box,"small",t)});
+    mortNode(summary,"small","Population context only; not a count of preventable deaths.");
+    const links=mortNode(summary,"p");mortLink(links,"State health benefits",s.benefits_source);if(s.eligibility_source){links.append(" · ");mortLink(links,"Elected-office evidence",s.eligibility_source)}
    }else{
-    mortNode(summary,"b","National overview");
-    const stats=mortNode(summary,"div",undefined,"leader-stats");
-    [[fmt(total),"Uninsured residents"],[(total/population*100).toFixed(1)+"%","Uninsured rate"],[(total*factor/population*100000).toFixed(1),"Per 100,000 residents"]].forEach(([v,t])=>{const box=mortNode(stats,"div",undefined,"leader-stat");mortNode(box,"b",v);mortNode(box,"small",t)});
-    mortNode(summary,"b","Five largest estimated annual totals");ranked.slice(0,5).forEach(s=>mortBar(summary,s.state,lives(s),lives(ranked[0]),"#a31635"));
+    mortNode(summary,"b","National evidence overview");
+    const stats=mortNode(summary,"div",undefined,"leader-stats");[[eligible+" / 50","States with elected-office evidence"],[detailed+" / 50","States with benefit detail"],["0 / 50","Validated mortality estimates"]].forEach(([v,t])=>{const box=mortNode(stats,"div",undefined,"leader-stat");mortNode(box,"b",v);mortNode(box,"small",t)});
+    mortNode(summary,"small","Every state has a state employee benefits source; not every source verifies the office’s own plan. Missing figures do not mean zero deaths.");
    }
   }
   select.addEventListener("change",render);render();
-  const details=mortNode(body,"details");mortNode(details,"summary","Rank and compare all 50 states");
+  const details=mortNode(body,"details");mortNode(details,"summary","Compare all 50 states");
   const sortLabel=mortNode(details,"label","Sort by");sortLabel.htmlFor="leader-coverage-sort";sortLabel.style.cssText="display:block;margin:8px 0 0;font-weight:bold";
-  const sort=mortNode(details,"select",undefined,"leader-select");sort.id="leader-coverage-sort";[["lives","Estimated annual lives saved (highest first)"],["rate","Estimated deaths averted per 100,000"],["uninsured","Uninsured rate"],["name","State A–Z"]].forEach(([v,t])=>opt(sort,v,t));
-  const scroll=mortNode(details,"div",undefined,"leader-table-scroll");scroll.tabIndex=0;scroll.setAttribute("role","region");scroll.setAttribute("aria-label","All state rankings, scroll to view");
-  const table=mortNode(scroll,"table",undefined,"leader-table"),thead=mortNode(table,"thead"),header=mortNode(thead,"tr");["State / governor","Lives/yr*","Per 100k*","Uninsured %"].forEach(x=>{const th=mortNode(header,"th",x);th.scope="col"});
+  const sort=mortNode(details,"select",undefined,"leader-select");sort.id="leader-coverage-sort";[["name","State A–Z"],["evidence","Elected-office evidence first"],["uninsured","Uninsured residents (highest first)"]].forEach(([v,t])=>opt(sort,v,t));
+  const scroll=mortNode(details,"div",undefined,"leader-table-scroll");scroll.tabIndex=0;scroll.setAttribute("role","region");scroll.setAttribute("aria-label","State benefits comparison table");
+  const table=mortNode(scroll,"table",undefined,"leader-table"),thead=mortNode(table,"thead"),header=mortNode(thead,"tr");["State / governor","Benefits evidence","Uninsured residents","Lives/yr"].forEach(x=>{const th=mortNode(header,"th",x);th.scope="col"});
   const tbody=mortNode(table,"tbody");
-  const sorting=()=>[...states].sort((a,b)=>sort.value==="name"?a.state.localeCompare(b.state):sort.value==="rate"?per100k(b)-per100k(a):sort.value==="uninsured"?b.rate-a.rate:b.uninsured-a.uninsured);
-  function renderRows(){tbody.replaceChildren();sorting().forEach(s=>{const row=mortNode(tbody,"tr");const cell=mortNode(row,"td"),btn=mortNode(cell,"button",s.state);btn.type="button";btn.addEventListener("click",()=>{choose(s);select.focus();});mortNode(cell,"small",s.governor+" ("+s.party+")");[ "≈ "+fmt(lives(s)),per100k(s).toFixed(1),s.rate.toFixed(1)+"%"].forEach(x=>mortNode(row,"td",x))})}
+  const sorting=()=>[...states].sort((a,b)=>sort.value==="uninsured"?b.uninsured-a.uninsured:sort.value==="evidence"?Number(!!b.eligibility_source)-Number(!!a.eligibility_source)||a.state.localeCompare(b.state):a.state.localeCompare(b.state));
+  function renderRows(){tbody.replaceChildren();sorting().forEach(s=>{const row=mortNode(tbody,"tr");const cell=mortNode(row,"td"),btn=mortNode(cell,"button",s.state);btn.type="button";btn.addEventListener("click",()=>{choose(s);select.focus()});mortNode(cell,"small",s.governor+" ("+s.party+")");[status(s),fmt(s.uninsured),"Not established"].forEach(x=>mortNode(row,"td",x))})}
   sort.addEventListener("change",renderRows);renderRows();
-  const csv=mortNode(details,"button","Download CSV");csv.type="button";csv.addEventListener("click",()=>{const q=x=>'"'+String(x??"").replace(/"/g,'""')+'"';const lines=[["State","Insurance data year","Governor roster date","Governor","Party","Uninsured residents","ACS margin of error","Uninsured percent","Illustrative annual deaths averted rounded to 10","Illustrative annual deaths averted per 100k residents","State health benefits source","Elected-official eligibility evidence","Eligibility source","Actual governor enrollment"],...sorting().map(s=>[s.state,d.observation_year,d.governor_roster_as_of,s.governor,party(s),s.uninsured,s.moe,s.rate,lives(s),per100k(s).toFixed(1),s.benefits_source,s.eligibility_note||"Not verified",s.eligibility_source||"","Not established"])].map(row=>row.map(q).join(","));const url=URL.createObjectURL(new Blob([lines.join("\n")],{type:"text/csv;charset=utf-8"}));const a=document.createElement("a");a.href=url;a.download="reporters-state-leader-coverage-scenario-"+d.observation_year+".csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
-  mortNode(body,"small","* Estimates, not observed or guaranteed lives saved. Only uninsured residents are modeled; underinsured residents are excluded. Actual health plan enrollment of individual governors is not established. The scenario preserves better existing coverage.");
+  const csv=mortNode(details,"button","Download CSV");csv.type="button";csv.addEventListener("click",()=>{const q=x=>'"'+String(x??"").replace(/"/g,'""')+'"';const lines=[["State","Governor roster date","Governor","Party","Elected-office evidence","Eligibility source","State benefits source","Published plan or benchmark","Premium","Plan terms","Plan sources","Actual governor enrollment","Governor-plan annual deaths averted","ACS year","Uninsured residents (context only)","Uninsured rate"],...sorting().map(s=>[s.state,d.governor_roster_as_of,s.governor,party(s),s.eligibility_note||"Not verified",s.eligibility_source||"",s.benefits_source,s.governor_plan?.name||"",s.governor_plan?.premium||"",s.governor_plan?.terms||"",(s.governor_plan?.sources||[]).map(p=>p[1]).join(" | "),s.governor_enrollment,"Not established",d.observation_year,s.uninsured,s.rate])].map(row=>row.map(q).join(","));const url=URL.createObjectURL(new Blob([lines.join("\n")],{type:"text/csv;charset=utf-8"}));const a=document.createElement("a");a.href=url;a.download="reporters-governor-healthcare-evidence.csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
   const method=mortNode(body,"details");mortNode(method,"summary","Methodology, evidence & sources");
-  mortNode(method,"p","All 50 states offer state employee health plans, with varying eligibility and cost sharing. A source for each state’s employee benefits is included; an explicit elected-official eligibility source is provided where established. This is not a claim that each governor is enrolled or has identical coverage. Actual governor-plan-specific mortality effects cannot be established from available evidence.");
-  mortNode(method,"p","A 2026 Yale-led preprint (not peer reviewed) modeled 33,232 annual deaths averted among 27.5 million uninsured Americans in 2024. The Reporters applies that crude national average (about "+(factor*1000).toFixed(2)+" per 1,000 uninsured) to 2025 ACS state counts. This is not the study’s age-specific calculation and assumes universal adequate, affordable coverage. States differ in age, health and provider access. Raw counts rounded to nearest ten; the national figure is calculated before rounding. Per-100,000 estimates use unrounded modeled effects and the ACS civilian noninstitutionalized population. Rounding is not an uncertainty interval. No causal attribution to governors. Excludes DC and territories.");
-  mortNode(method,"p","2025 ACS figures are survey estimates. Governor roster is a dated political snapshot, not the governor in office during every 2025 observation.");
-  const links=mortNode(method,"p");[["U.S. Census ACS S2701",d.sources.census],["Census state report",d.sources.census_report],["ACS table transcription",d.sources.table],["Yale-led preprint",d.sources.study],["NCSL state benefits",d.sources.state_plan_context],["Governor roster",d.sources.governors],["NGA governors",d.sources.governors_primary]].forEach(([t,u],i)=>{if(i)links.append(" · ");mortLink(links,t,u)});
+  mortNode(method,"p","The comparison is of published benefits, not private medical records. Eligibility for state insurance does not prove that a governor has enrolled, chosen a particular plan, or paid a particular premium. Employer-paid premiums are not the same as free medical care.");
+  mortNode(method,"p","A defensible state-specific annual death estimate requires a confirmed plan and its cost sharing, baseline coverage and underinsurance, age-specific mortality, access to healthcare providers and a validated causal model of switching to that plan. No generic national mortality multiplier is used here. Missing estimates are not zero.");
+  const links=mortNode(method,"p");[["U.S. Census ACS S2701",d.sources.census],["Census state report",d.sources.census_report],["NCSL state employee benefits",d.sources.state_benefits],["Governor roster",d.sources.governors_primary]].forEach(([t,u],i)=>{if(i)links.append(" · ");mortLink(links,t,u)});
   mortNode(body,"small","Insurance observation: "+d.observation_year+" · Governors as of "+d.governor_roster_as_of+" · Sources checked "+d.checked,"source-check");
- }).catch(()=>{if(card.isConnected)body.textContent="State figures temporarily unavailable. Please refresh."});
+ }).catch(()=>{if(card.isConnected)body.textContent="State benefits temporarily unavailable. Please refresh."});
 }
 
 function coverageMortalityCard(cat){
