@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "observation_year": 2025,
   "checked": "2026-12-28",
   "baseline_year": 2024,
@@ -13,7 +13,10 @@
     "table": "https://healthcareresearcher.com/data/uninsured-rate-by-state/",
     "study": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358689v1.full.pdf",
     "state_benefits": "https://www.ncsl.org/health/state-employee-health-benefits-insurance-and-costs",
-    "texas_example": "https://www.ers.texas.gov/PDFs/Retirement/group4-eso-legislator-handout-2022"
+    "texas_example": "https://www.ers.texas.gov/PDFs/Retirement/group4-eso-legislator-handout-2022",
+    "governors": "https://ballotpedia.org/Governor",
+    "governors_primary": "https://www.nga.org/governors/",
+    "state_plan_context": "https://www.ncsl.org/health/strategies-for-containing-costs-in-state-employee-health-plans"
   },
   "states": [
     {
@@ -22,7 +25,11 @@
       "population": 5105705,
       "uninsured": 429447,
       "moe": 16510,
-      "rate": 8.4
+      "rate": 8.4,
+      "abbr": "AL",
+      "governor": "Kay Ivey",
+      "party": "R",
+      "benefits_source": "https://www.alseib.org/health"
     },
     {
       "fips": "02",
@@ -30,7 +37,11 @@
       "population": 708834,
       "uninsured": 96164,
       "moe": 6544,
-      "rate": 13.6
+      "rate": 13.6,
+      "abbr": "AK",
+      "governor": "Jonathan Kreiss-Tomkins",
+      "party": "D",
+      "benefits_source": "https://doa.alaska.gov/dop/employeeOrientation/insuranceInfo/"
     },
     {
       "fips": "04",
@@ -38,7 +49,11 @@
       "population": 7513153,
       "uninsured": 884077,
       "moe": 29260,
-      "rate": 11.8
+      "rate": 11.8,
+      "abbr": "AZ",
+      "governor": "Katie Hobbs",
+      "party": "D",
+      "benefits_source": "https://benefitoptions.az.gov/eligibility"
     },
     {
       "fips": "05",
@@ -46,7 +61,11 @@
       "population": 3058102,
       "uninsured": 279717,
       "moe": 14218,
-      "rate": 9.1
+      "rate": 9.1,
+      "abbr": "AR",
+      "governor": "Sarah Huckabee Sanders",
+      "party": "R",
+      "benefits_source": "https://auditor.ar.gov/wp-content/uploads/2026-ASE-New-Hire-Benefit-Book.pdf#page=4"
     },
     {
       "fips": "06",
@@ -54,7 +73,11 @@
       "population": 38904463,
       "uninsured": 2365117,
       "moe": 43222,
-      "rate": 6.1
+      "rate": 6.1,
+      "abbr": "CA",
+      "governor": "Gavin Newsom",
+      "party": "D",
+      "benefits_source": "https://benefits.calhr.ca.gov/state-employees/general-benefits/health/"
     },
     {
       "fips": "08",
@@ -62,7 +85,11 @@
       "population": 5913990,
       "uninsured": 518173,
       "moe": 24350,
-      "rate": 8.8
+      "rate": 8.8,
+      "abbr": "CO",
+      "governor": "Jared Polis",
+      "party": "D",
+      "benefits_source": "https://dhr.colorado.gov/sites/dhr/files/documents/SOC_Benefits-Guide-NAV_2024_25_POSTING%201.pdf#page=5"
     },
     {
       "fips": "09",
@@ -70,7 +97,11 @@
       "population": 3643158,
       "uninsured": 188792,
       "moe": 12686,
-      "rate": 5.2
+      "rate": 5.2,
+      "abbr": "CT",
+      "governor": "Ned Lamont",
+      "party": "D",
+      "benefits_source": "https://portal.ct.gov/das/knowledge-base/articles/services-for-state-employees/hr-policies-and-general-letters/ct-state-employee-health-coverage-eligibility"
     },
     {
       "fips": "10",
@@ -78,7 +109,11 @@
       "population": 1046507,
       "uninsured": 80004,
       "moe": 8012,
-      "rate": 7.6
+      "rate": 7.6,
+      "abbr": "DE",
+      "governor": "Matt Meyer",
+      "party": "D",
+      "benefits_source": "https://dhr.delaware.gov/benefits/sebc/documents/2026/0420-ghip-eligibility-and-enrollment-rules.pdf#page=1"
     },
     {
       "fips": "12",
@@ -86,7 +121,13 @@
       "population": 23130001,
       "uninsured": 2424166,
       "moe": 48341,
-      "rate": 10.5
+      "rate": 10.5,
+      "abbr": "FL",
+      "governor": "Ron DeSantis",
+      "party": "R",
+      "benefits_source": "https://www.mybenefits.myflorida.com/content/download/169601/file/2025%20Benefits%20Guide.pdf#page=13",
+      "eligibility_source": "https://flhouse.gov/Statutes/2025/0110.123/",
+      "eligibility_note": "State law describes the group insurance program for state officers and employees; specific plan participation is not established."
     },
     {
       "fips": "13",
@@ -94,7 +135,11 @@
       "population": 11103935,
       "uninsured": 1301260,
       "moe": 34507,
-      "rate": 11.7
+      "rate": 11.7,
+      "abbr": "GA",
+      "governor": "Brian Kemp",
+      "party": "R",
+      "benefits_source": "https://shbp.georgia.gov/about-us/whos-eligible"
     },
     {
       "fips": "15",
@@ -102,7 +147,11 @@
       "population": 1375140,
       "uninsured": 55906,
       "moe": 4874,
-      "rate": 4.1
+      "rate": 4.1,
+      "abbr": "HI",
+      "governor": "Joshua Green",
+      "party": "D",
+      "benefits_source": "https://dhrd.hawaii.gov/state-employees/employee-benefits/health-and-life-insurance-benefits/"
     },
     {
       "fips": "16",
@@ -110,7 +159,13 @@
       "population": 2004407,
       "uninsured": 190423,
       "moe": 10316,
-      "rate": 9.5
+      "rate": 9.5,
+      "abbr": "ID",
+      "governor": "Brad Little",
+      "party": "R",
+      "benefits_source": "https://ogi.idaho.gov/medical/",
+      "eligibility_source": "https://ogi.idaho.gov/wp-content/uploads/2027/FY27%20SOID%20Active%20Vision.pdf?_t=1790012141#page=29",
+      "eligibility_note": "Plan document includes elected state officials meeting the relevant work requirements."
     },
     {
       "fips": "17",
@@ -118,7 +173,13 @@
       "population": 12546249,
       "uninsured": 903164,
       "moe": 29658,
-      "rate": 7.2
+      "rate": 7.2,
+      "abbr": "IL",
+      "governor": "JB Pritzker",
+      "party": "D",
+      "benefits_source": "https://cms.illinois.gov/personnel/benefits/groupinsurancebenefits.html",
+      "eligibility_source": "https://cms.illinois.gov/personnel/benefits/groupinsurancebenefits.html",
+      "eligibility_note": "The state group insurance program includes sitting elected state officials; health, dental and life coverage are listed."
     },
     {
       "fips": "18",
@@ -126,7 +187,13 @@
       "population": 6879682,
       "uninsured": 556164,
       "moe": 20113,
-      "rate": 8.1
+      "rate": 8.1,
+      "abbr": "IN",
+      "governor": "Mike Braun",
+      "party": "R",
+      "benefits_source": "https://secure.in.gov/spd/benefits/eligibility/eligibility-requirements-to-enroll",
+      "eligibility_source": "https://secure.in.gov/spd/benefits/eligibility/eligibility-requirements-to-enroll",
+      "eligibility_note": "The state personnel department explicitly includes elected and appointed officials in group benefit eligibility."
     },
     {
       "fips": "19",
@@ -134,7 +201,11 @@
       "population": 3192062,
       "uninsured": 180672,
       "moe": 11819,
-      "rate": 5.7
+      "rate": 5.7,
+      "abbr": "IA",
+      "governor": "Kim Reynolds",
+      "party": "R",
+      "benefits_source": "https://das.iowa.gov/state-employees/human-resources/employee-benefits-programs/health-insurance"
     },
     {
       "fips": "20",
@@ -142,7 +213,11 @@
       "population": 2912568,
       "uninsured": 281575,
       "moe": 14640,
-      "rate": 9.7
+      "rate": 9.7,
+      "abbr": "KS",
+      "governor": "Laura Kelly",
+      "party": "D",
+      "benefits_source": "https://healthbenefitsprogram.ks.gov/"
     },
     {
       "fips": "21",
@@ -150,7 +225,11 @@
       "population": 4523236,
       "uninsured": 326939,
       "moe": 16866,
-      "rate": 7.2
+      "rate": 7.2,
+      "abbr": "KY",
+      "governor": "Andy Beshear",
+      "party": "D",
+      "benefits_source": "https://personnel.ky.gov/kentucky-employees-health-plan"
     },
     {
       "fips": "22",
@@ -158,7 +237,11 @@
       "population": 4521161,
       "uninsured": 365662,
       "moe": 17046,
-      "rate": 8.1
+      "rate": 8.1,
+      "abbr": "LA",
+      "governor": "Jeff Landry",
+      "party": "R",
+      "benefits_source": "https://ogb.la.gov/Benefits"
     },
     {
       "fips": "23",
@@ -166,7 +249,13 @@
       "population": 1394479,
       "uninsured": 94839,
       "moe": 6366,
-      "rate": 6.8
+      "rate": 6.8,
+      "abbr": "ME",
+      "governor": "Janet Mills",
+      "party": "D",
+      "benefits_source": "https://www.maine.gov/bhr/oeh/sites/maine.gov.bhr.oeh/files/inline-files/StateOfMaine2026_BenefitsGuide_v11_LowRes.pdf#page=3",
+      "eligibility_source": "https://legislature.maine.gov/legis/statutes/5/title5sec285.html",
+      "eligibility_note": "State law includes elective state officers who satisfy the retirement-system eligibility conditions."
     },
     {
       "fips": "24",
@@ -174,7 +263,11 @@
       "population": 6173767,
       "uninsured": 407267,
       "moe": 17127,
-      "rate": 6.6
+      "rate": 6.6,
+      "abbr": "MD",
+      "governor": "Wes Moore",
+      "party": "D",
+      "benefits_source": "https://dbm.maryland.gov/benefits/Documents/2026_SOMHB_GUIDE.pdf?v=20260103010701#page=45"
     },
     {
       "fips": "25",
@@ -182,7 +275,11 @@
       "population": 7087057,
       "uninsured": 194754,
       "moe": 13653,
-      "rate": 2.7
+      "rate": 2.7,
+      "abbr": "MA",
+      "governor": "Maura Healey",
+      "party": "D",
+      "benefits_source": "https://www.mass.gov/info-details/mass-general-laws-c32a-ss-5"
     },
     {
       "fips": "26",
@@ -190,7 +287,11 @@
       "population": 10022906,
       "uninsured": 555168,
       "moe": 15713,
-      "rate": 5.5
+      "rate": 5.5,
+      "abbr": "MI",
+      "governor": "Gretchen Whitmer",
+      "party": "D",
+      "benefits_source": "https://www.michigan.gov/mdcs/employeebenefits/insurance-info/benefit-plan-information"
     },
     {
       "fips": "27",
@@ -198,7 +299,11 @@
       "population": 5768940,
       "uninsured": 323354,
       "moe": 15196,
-      "rate": 5.6
+      "rate": 5.6,
+      "abbr": "MN",
+      "governor": "Tim Walz",
+      "party": "D",
+      "benefits_source": "https://www.revisor.mn.gov/statutes/cite/43A.24"
     },
     {
       "fips": "28",
@@ -206,7 +311,11 @@
       "population": 2891543,
       "uninsured": 294950,
       "moe": 13033,
-      "rate": 10.2
+      "rate": 10.2,
+      "abbr": "MS",
+      "governor": "Tate Reeves",
+      "party": "R",
+      "benefits_source": "https://www.dfa.ms.gov/rates-and-coverage"
     },
     {
       "fips": "29",
@@ -214,7 +323,11 @@
       "population": 6166063,
       "uninsured": 488103,
       "moe": 19095,
-      "rate": 7.9
+      "rate": 7.9,
+      "abbr": "MO",
+      "governor": "Mike Kehoe",
+      "party": "R",
+      "benefits_source": "https://www.mosers.org/members/benefit-providers"
     },
     {
       "fips": "30",
@@ -222,7 +335,11 @@
       "population": 1125947,
       "uninsured": 122197,
       "moe": 5898,
-      "rate": 10.9
+      "rate": 10.9,
+      "abbr": "MT",
+      "governor": "Greg Gianforte",
+      "party": "R",
+      "benefits_source": "https://ccac.mt.gov/HCBD/enrollment-claims/"
     },
     {
       "fips": "31",
@@ -230,7 +347,13 @@
       "population": 1988984,
       "uninsured": 148447,
       "moe": 8933,
-      "rate": 7.5
+      "rate": 7.5,
+      "abbr": "NE",
+      "governor": "Jim Pillen",
+      "party": "R",
+      "benefits_source": "https://das.nebraska.gov/personnel/wellness/health-and-prescription-benefits.html",
+      "eligibility_source": "https://das.nebraska.gov/personnel/docs/NE_DAS_Personnel_Wellness_and_Benefits-2025_2026_Medical_Regular_Plan_Summary_Plan_Description.pdf#page=12",
+      "eligibility_note": "The plan document includes designated elected officials during their terms; confirmation that this governor is enrolled is unavailable."
     },
     {
       "fips": "32",
@@ -238,7 +361,11 @@
       "population": 3245384,
       "uninsured": 374737,
       "moe": 19095,
-      "rate": 11.5
+      "rate": 11.5,
+      "abbr": "NV",
+      "governor": "Joe Lombardo",
+      "party": "R",
+      "benefits_source": "https://www.pebp.nv.gov/siteassets/content/plans/2026/PY26PEBPBenefitGuide.pdf#page=21"
     },
     {
       "fips": "33",
@@ -246,7 +373,11 @@
       "population": 1397768,
       "uninsured": 74677,
       "moe": 7080,
-      "rate": 5.3
+      "rate": 5.3,
+      "abbr": "NH",
+      "governor": "Kelly Ayotte",
+      "party": "R",
+      "benefits_source": "https://www.gc.nh.gov/rsa/html/I/21-I/21-I-32.htm"
     },
     {
       "fips": "34",
@@ -254,7 +385,13 @@
       "population": 9457987,
       "uninsured": 725325,
       "moe": 26694,
-      "rate": 7.7
+      "rate": 7.7,
+      "abbr": "NJ",
+      "governor": "Mikie Sherrill",
+      "party": "D",
+      "benefits_source": "https://nj.gov/treasury/pensions/hb-active-shbp.shtml",
+      "eligibility_source": "https://nj.gov/treasury/pensions/hb-active-shbp.shtml",
+      "eligibility_note": "The State Health Benefits Program includes full-time elected state officers."
     },
     {
       "fips": "35",
@@ -262,7 +399,13 @@
       "population": 2089344,
       "uninsured": 219171,
       "moe": 11622,
-      "rate": 10.5
+      "rate": 10.5,
+      "abbr": "NM",
+      "governor": "Michelle Lujan Grisham",
+      "party": "D",
+      "benefits_source": "https://www.mybenefitsnm.com/documents/Administrative_Guide_July_2024.pdf#page=9",
+      "eligibility_source": "https://www.mybenefitsnm.com/documents/Administrative_Guide_July_2024.pdf#page=9",
+      "eligibility_note": "The benefits guide identifies elected state officials as eligible without the usual 20-hour work schedule."
     },
     {
       "fips": "36",
@@ -270,7 +413,13 @@
       "population": 19796671,
       "uninsured": 924364,
       "moe": 30726,
-      "rate": 4.7
+      "rate": 4.7,
+      "abbr": "NY",
+      "governor": "Kathy Hochul",
+      "party": "D",
+      "benefits_source": "https://nyship.ny.gov/eligibility",
+      "eligibility_source": "https://nyship.ny.gov/eligibility",
+      "eligibility_note": "NYSHIP eligibility includes elected state positions, subject to employee-group rules."
     },
     {
       "fips": "37",
@@ -278,7 +427,11 @@
       "population": 10987370,
       "uninsured": 919963,
       "moe": 29974,
-      "rate": 8.4
+      "rate": 8.4,
+      "abbr": "NC",
+      "governor": "Josh Stein",
+      "party": "D",
+      "benefits_source": "https://www.ncdhhs.gov/about/administrative-offices/dhhs-human-resources/benefits-and-wellness"
     },
     {
       "fips": "38",
@@ -286,7 +439,11 @@
       "population": 779820,
       "uninsured": 62266,
       "moe": 6322,
-      "rate": 8
+      "rate": 8,
+      "abbr": "ND",
+      "governor": "Kelly Armstrong",
+      "party": "R",
+      "benefits_source": "https://www.ndpers.nd.gov/active-members/annual-enrollment/health-insurance-ae"
     },
     {
       "fips": "39",
@@ -294,7 +451,13 @@
       "population": 11736602,
       "uninsured": 835924,
       "moe": 27470,
-      "rate": 7.1
+      "rate": 7.1,
+      "abbr": "OH",
+      "governor": "Mike DeWine",
+      "party": "R",
+      "benefits_source": "https://das.ohio.gov/employee-relations/benefits-administration/about-my-benefits/eligibility-and-enrollment",
+      "eligibility_source": "https://codes.state.oh.us/ohio-administrative-code/rule-123%3A1-71-03",
+      "eligibility_note": "Administrative rules include qualifying elected and appointed officials in the state health benefit fund."
     },
     {
       "fips": "40",
@@ -302,7 +465,11 @@
       "population": 4034882,
       "uninsured": 507646,
       "moe": 15171,
-      "rate": 12.6
+      "rate": 12.6,
+      "abbr": "OK",
+      "governor": "Kevin Stitt",
+      "party": "R",
+      "benefits_source": "https://oklahoma.gov/omes/divisions/human-capital-management/employee-benefits/health-insurance.html"
     },
     {
       "fips": "41",
@@ -310,7 +477,11 @@
       "population": 4227695,
       "uninsured": 228788,
       "moe": 12983,
-      "rate": 5.4
+      "rate": 5.4,
+      "abbr": "OR",
+      "governor": "Tina Kotek",
+      "party": "D",
+      "benefits_source": "https://www.oregon.gov/oha/PEBB/Documents/SPD-summary-plan-description.pdf#page=32"
     },
     {
       "fips": "42",
@@ -318,7 +489,11 @@
       "population": 12872729,
       "uninsured": 800156,
       "moe": 27714,
-      "rate": 6.2
+      "rate": 6.2,
+      "abbr": "PA",
+      "governor": "Josh Shapiro",
+      "party": "D",
+      "benefits_source": "https://www.pa.gov/agencies/employment/benefits/health-and-wellness"
     },
     {
       "fips": "44",
@@ -326,7 +501,11 @@
       "population": 1096527,
       "uninsured": 45645,
       "moe": 6781,
-      "rate": 4.2
+      "rate": 4.2,
+      "abbr": "RI",
+      "governor": "Daniel McKee",
+      "party": "D",
+      "benefits_source": "https://employeebenefits.ri.gov/benefit-programs/active-employees/health-benefits/medical"
     },
     {
       "fips": "45",
@@ -334,7 +513,11 @@
       "population": 5468174,
       "uninsured": 555896,
       "moe": 22437,
-      "rate": 10.2
+      "rate": 10.2,
+      "abbr": "SC",
+      "governor": "Henry McMaster",
+      "party": "R",
+      "benefits_source": "https://peba.sc.gov/eligibility"
     },
     {
       "fips": "46",
@@ -342,7 +525,11 @@
       "population": 915308,
       "uninsured": 78406,
       "moe": 7314,
-      "rate": 8.6
+      "rate": 8.6,
+      "abbr": "SD",
+      "governor": "Larry Rhoden",
+      "party": "R",
+      "benefits_source": "https://www.sd.gov/bhra?id=kb_article_view&sys_kb_id=19c371fd1b419b106cbca93be54bcbc4"
     },
     {
       "fips": "47",
@@ -350,7 +537,11 @@
       "population": 7217172,
       "uninsured": 722301,
       "moe": 24183,
-      "rate": 10
+      "rate": 10,
+      "abbr": "TN",
+      "governor": "Bill Lee",
+      "party": "R",
+      "benefits_source": "https://www.tn.gov/content/dam/tn/hr/documents/EmployeeHandbook.pdf#page=9"
     },
     {
       "fips": "48",
@@ -358,7 +549,13 @@
       "population": 31217235,
       "uninsured": 5162677,
       "moe": 67354,
-      "rate": 16.5
+      "rate": 16.5,
+      "abbr": "TX",
+      "governor": "Greg Abbott",
+      "party": "R",
+      "benefits_source": "https://www.ers.texas.gov/Active-Employees/Health-Benefits",
+      "eligibility_source": "https://sao.texas.gov/reports/main/24-303.pdf#page=180",
+      "eligibility_note": "The state auditor describes health insurance eligibility for elected or appointed officers; the ERS plan pays the full eligible full-time employee premium and half eligible dependent premiums."
     },
     {
       "fips": "49",
@@ -366,7 +563,11 @@
       "population": 3510872,
       "uninsured": 303614,
       "moe": 18605,
-      "rate": 8.6
+      "rate": 8.6,
+      "abbr": "UT",
+      "governor": "Spencer Cox",
+      "party": "R",
+      "benefits_source": "https://adminrules.utah.gov/Rule/1155"
     },
     {
       "fips": "50",
@@ -374,7 +575,11 @@
       "population": 638746,
       "uninsured": 24334,
       "moe": 3077,
-      "rate": 3.8
+      "rate": 3.8,
+      "abbr": "VT",
+      "governor": "Phil Scott",
+      "party": "R",
+      "benefits_source": "https://humanresources.vermont.gov/content/state-employee-medical-insurance"
     },
     {
       "fips": "51",
@@ -382,7 +587,11 @@
       "population": 8651315,
       "uninsured": 595652,
       "moe": 22884,
-      "rate": 6.9
+      "rate": 6.9,
+      "abbr": "VA",
+      "governor": "Abigail Spanberger",
+      "party": "D",
+      "benefits_source": "https://www.dhrm.virginia.gov/employeebenefits/health-benefits/eligibility-for-coverage"
     },
     {
       "fips": "53",
@@ -390,7 +599,13 @@
       "population": 7892148,
       "uninsured": 549620,
       "moe": 19196,
-      "rate": 7
+      "rate": 7,
+      "abbr": "WA",
+      "governor": "Bob Ferguson",
+      "party": "D",
+      "benefits_source": "https://www.hca.wa.gov/pebb-benefits-admins/state-agencies-and-higher-education-institutions/elected-and-appointed-officials-justices-and-judges",
+      "eligibility_source": "https://www.hca.wa.gov/pebb-benefits-admins/state-agencies-and-higher-education-institutions/elected-and-appointed-officials-justices-and-judges",
+      "eligibility_note": "PEBB eligibility guidance explicitly includes elected executive-branch officials, with an employer contribution."
     },
     {
       "fips": "54",
@@ -398,7 +613,11 @@
       "population": 1732983,
       "uninsured": 119707,
       "moe": 7911,
-      "rate": 6.9
+      "rate": 6.9,
+      "abbr": "WV",
+      "governor": "Patrick Morrisey",
+      "party": "R",
+      "benefits_source": "https://personnel.wv.gov/employee-benefits"
     },
     {
       "fips": "55",
@@ -406,7 +625,11 @@
       "population": 5908251,
       "uninsured": 350781,
       "moe": 14255,
-      "rate": 5.9
+      "rate": 5.9,
+      "abbr": "WI",
+      "governor": "Tony Evers",
+      "party": "D",
+      "benefits_source": "https://dpm.wi.gov/Pages/Employees/Health.aspx"
     },
     {
       "fips": "56",
@@ -414,7 +637,12 @@
       "population": 578660,
       "uninsured": 55494,
       "moe": 4705,
-      "rate": 9.6
+      "rate": 9.6,
+      "abbr": "WY",
+      "governor": "Mark Gordon",
+      "party": "R",
+      "benefits_source": "https://ai.wyo.gov/for-job-seekers/benefit-information"
     }
-  ]
+  ],
+  "governor_roster_as_of": "2026-12-28"
 }
