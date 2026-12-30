@@ -266,7 +266,14 @@ function fitDominantHeadline(){
  const el=document.querySelector("#dominant-headline");if(!el||el.hidden)return;
  const heading=el.querySelector("h2");
  heading.style.fontSize="";heading.style.webkitLineClamp="unset";
- if(window.matchMedia("(max-width:700px)").matches)return;
+ if(window.matchMedia("(max-width:700px)").matches){
+  let size=parseFloat(getComputedStyle(heading).fontSize);
+  // Preserve the entire headline; prefer two lines without making text unreadably small.
+  while(size>20&&heading.getBoundingClientRect().height>parseFloat(getComputedStyle(heading).lineHeight)*2+1){
+   size=Math.max(20,size-1);heading.style.fontSize=size+"px";
+  }
+  return;
+ }
  const max=parseFloat(getComputedStyle(heading).fontSize);
  let size=max;
  while(size>10&&heading.getBoundingClientRect().height>size*1.04*2+1){
