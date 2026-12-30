@@ -543,8 +543,8 @@
     }
   },
   "last_run": {
-    "status": "deployment_verified",
-    "hour": 13,
+    "status": "nonselected_hour",
+    "hour": 14,
     "published_today": 3,
     "hours": [
       6,
@@ -556,10 +556,8 @@
       20,
       22
     ],
-    "reserve_ready": 10,
-    "slug": "television-sitcom-evolution",
-    "commit": "367c4f4ebf48c033e06acaa28e416bfe6ae4fd22",
-    "checked_at": "2026-12-30T19:57:03.392323+00:00",
+    "reserve_ready": 9,
+    "checked_at": "2026-12-30T20:52:18.489665+00:00",
     "local_date": "2026-12-30"
   }
 }
