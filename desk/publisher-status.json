@@ -494,7 +494,7 @@
     }
   },
   "last_run": {
-    "status": "deployment_verified",
+    "status": "already_published_this_hour",
     "hour": 23,
     "published_today": 3,
     "hours": [
@@ -507,10 +507,8 @@
       21,
       23
     ],
-    "reserve_ready": 13,
-    "slug": "american-vacation-costs",
-    "commit": "c6ef0dceedd1f3d34fcd126ff92a513aa7656f68",
-    "checked_at": "2026-12-30T05:05:48.745074+00:00",
+    "reserve_ready": 12,
+    "checked_at": "2026-12-30T05:59:18.208937+00:00",
     "local_date": "2026-12-29"
   }
 }
