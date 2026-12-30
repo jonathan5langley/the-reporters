@@ -51,18 +51,18 @@
     {
       "date": "2025-01-05",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-01-06",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-01-07",
@@ -75,18 +75,18 @@
     {
       "date": "2025-01-08",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 4,
+      "flaggedRecords": 4,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-01-09",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-01-10",
@@ -259,10 +259,10 @@
     {
       "date": "2025-01-29",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-01-30",
@@ -587,8 +587,8 @@
     {
       "date": "2025-03-11",
       "status": "partial-or-unreviewed",
-      "claimRecords": 1,
-      "flaggedRecords": 1,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
       "recordCoverage": "represented"
     },
@@ -659,10 +659,10 @@
     {
       "date": "2025-03-20",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-03-21",
@@ -811,8 +811,8 @@
     {
       "date": "2025-04-07",
       "status": "partial-or-unreviewed",
-      "claimRecords": 2,
-      "flaggedRecords": 2,
+      "claimRecords": 4,
+      "flaggedRecords": 4,
       "unverifiedRecords": 0,
       "recordCoverage": "represented"
     },
@@ -859,26 +859,26 @@
     {
       "date": "2025-04-13",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-04-14",
       "status": "partial-or-unreviewed",
-      "claimRecords": 2,
-      "flaggedRecords": 2,
+      "claimRecords": 3,
+      "flaggedRecords": 3,
       "unverifiedRecords": 0,
       "recordCoverage": "represented"
     },
     {
       "date": "2025-04-15",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-04-16",
@@ -891,8 +891,8 @@
     {
       "date": "2025-04-17",
       "status": "partial-or-unreviewed",
-      "claimRecords": 1,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
       "recordCoverage": "represented"
     },
@@ -923,10 +923,10 @@
     {
       "date": "2025-04-21",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-04-22",
@@ -947,10 +947,10 @@
     {
       "date": "2025-04-24",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-04-25",
@@ -1003,18 +1003,18 @@
     {
       "date": "2025-05-01",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-05-02",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-05-03",
@@ -1043,10 +1043,10 @@
     {
       "date": "2025-05-06",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-05-07",
@@ -1059,18 +1059,18 @@
     {
       "date": "2025-05-08",
       "status": "partial-or-unreviewed",
-      "claimRecords": 1,
-      "flaggedRecords": 0,
+      "claimRecords": 3,
+      "flaggedRecords": 2,
       "unverifiedRecords": 1,
       "recordCoverage": "represented"
     },
     {
       "date": "2025-05-09",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-05-10",
@@ -1091,18 +1091,18 @@
     {
       "date": "2025-05-12",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-05-13",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-05-14",
@@ -1123,18 +1123,18 @@
     {
       "date": "2025-05-16",
       "status": "partial-or-unreviewed",
-      "claimRecords": 2,
-      "flaggedRecords": 2,
+      "claimRecords": 3,
+      "flaggedRecords": 3,
       "unverifiedRecords": 0,
       "recordCoverage": "represented"
     },
     {
       "date": "2025-05-17",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-05-18",
@@ -1211,10 +1211,10 @@
     {
       "date": "2025-05-27",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-05-28",
@@ -1243,10 +1243,10 @@
     {
       "date": "2025-05-31",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-06-01",
@@ -1275,26 +1275,26 @@
     {
       "date": "2025-06-04",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-06-05",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-06-06",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-06-07",
@@ -1339,8 +1339,8 @@
     {
       "date": "2025-06-12",
       "status": "partial-or-unreviewed",
-      "claimRecords": 1,
-      "flaggedRecords": 1,
+      "claimRecords": 3,
+      "flaggedRecords": 3,
       "unverifiedRecords": 0,
       "recordCoverage": "represented"
     },
@@ -1403,10 +1403,10 @@
     {
       "date": "2025-06-20",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-06-21",
@@ -1419,10 +1419,10 @@
     {
       "date": "2025-06-22",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-06-23",
@@ -1435,10 +1435,10 @@
     {
       "date": "2025-06-24",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-06-25",
@@ -1467,26 +1467,26 @@
     {
       "date": "2025-06-28",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-06-29",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-06-30",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-07-01",
@@ -1555,18 +1555,18 @@
     {
       "date": "2025-07-09",
       "status": "partial-or-unreviewed",
-      "claimRecords": 3,
-      "flaggedRecords": 2,
+      "claimRecords": 4,
+      "flaggedRecords": 3,
       "unverifiedRecords": 0,
       "recordCoverage": "represented"
     },
     {
       "date": "2025-07-10",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-07-11",
@@ -1579,10 +1579,10 @@
     {
       "date": "2025-07-12",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-07-13",
@@ -1731,10 +1731,10 @@
     {
       "date": "2025-07-30",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-07-31",
@@ -1835,10 +1835,10 @@
     {
       "date": "2025-08-12",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-08-13",
@@ -1851,10 +1851,10 @@
     {
       "date": "2025-08-14",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-08-15",
@@ -1875,26 +1875,26 @@
     {
       "date": "2025-08-17",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-08-18",
       "status": "partial-or-unreviewed",
-      "claimRecords": 4,
-      "flaggedRecords": 3,
+      "claimRecords": 6,
+      "flaggedRecords": 5,
       "unverifiedRecords": 1,
       "recordCoverage": "represented"
     },
     {
       "date": "2025-08-19",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-08-20",
@@ -1987,10 +1987,10 @@
     {
       "date": "2025-08-31",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 3,
+      "flaggedRecords": 3,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-09-01",
@@ -2051,10 +2051,10 @@
     {
       "date": "2025-09-08",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-09-09",
@@ -2067,10 +2067,10 @@
     {
       "date": "2025-09-10",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-09-11",
@@ -2283,10 +2283,10 @@
     {
       "date": "2025-10-06",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-10-07",
@@ -2427,10 +2427,10 @@
     {
       "date": "2025-10-24",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-10-25",
@@ -2443,10 +2443,10 @@
     {
       "date": "2025-10-26",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-10-27",
@@ -2499,18 +2499,18 @@
     {
       "date": "2025-11-02",
       "status": "partial-or-unreviewed",
-      "claimRecords": 13,
-      "flaggedRecords": 11,
+      "claimRecords": 14,
+      "flaggedRecords": 12,
       "unverifiedRecords": 1,
       "recordCoverage": "represented"
     },
     {
       "date": "2025-11-03",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-11-04",
@@ -2523,8 +2523,8 @@
     {
       "date": "2025-11-05",
       "status": "partial-or-unreviewed",
-      "claimRecords": 1,
-      "flaggedRecords": 1,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
       "recordCoverage": "represented"
     },
@@ -2555,10 +2555,10 @@
     {
       "date": "2025-11-09",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 3,
+      "flaggedRecords": 3,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-11-10",
@@ -2659,18 +2659,18 @@
     {
       "date": "2025-11-22",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-11-23",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-11-24",
@@ -2691,10 +2691,10 @@
     {
       "date": "2025-11-26",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 5,
+      "flaggedRecords": 5,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-11-27",
@@ -2715,10 +2715,10 @@
     {
       "date": "2025-11-29",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-11-30",
@@ -2779,10 +2779,10 @@
     {
       "date": "2025-12-07",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-12-08",
@@ -2795,8 +2795,8 @@
     {
       "date": "2025-12-09",
       "status": "partial-or-unreviewed",
-      "claimRecords": 9,
-      "flaggedRecords": 6,
+      "claimRecords": 11,
+      "flaggedRecords": 8,
       "unverifiedRecords": 0,
       "recordCoverage": "represented"
     },
@@ -2811,10 +2811,10 @@
     {
       "date": "2025-12-11",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-12-12",
@@ -2907,18 +2907,18 @@
     {
       "date": "2025-12-23",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-12-24",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-12-25",
@@ -2939,10 +2939,10 @@
     {
       "date": "2025-12-27",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-12-28",
@@ -2963,10 +2963,10 @@
     {
       "date": "2025-12-30",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2025-12-31",
@@ -3035,8 +3035,8 @@
     {
       "date": "2026-01-07",
       "status": "partial-or-unreviewed",
-      "claimRecords": 1,
-      "flaggedRecords": 1,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
       "recordCoverage": "represented"
     },
@@ -3107,10 +3107,10 @@
     {
       "date": "2026-01-15",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-01-16",
@@ -3139,10 +3139,10 @@
     {
       "date": "2026-01-19",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-01-20",
@@ -3163,10 +3163,10 @@
     {
       "date": "2026-01-22",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-01-23",
@@ -3275,8 +3275,8 @@
     {
       "date": "2026-02-04",
       "status": "partial-or-unreviewed",
-      "claimRecords": 15,
-      "flaggedRecords": 13,
+      "claimRecords": 17,
+      "flaggedRecords": 15,
       "unverifiedRecords": 2,
       "recordCoverage": "represented",
       "auditedEvents": [
@@ -3395,10 +3395,10 @@
     {
       "date": "2026-02-17",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 3,
+      "flaggedRecords": 3,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-02-18",
@@ -3427,10 +3427,10 @@
     {
       "date": "2026-02-21",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-02-22",
@@ -3603,10 +3603,10 @@
     {
       "date": "2026-03-15",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-03-16",
@@ -3619,10 +3619,10 @@
     {
       "date": "2026-03-17",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-03-18",
@@ -3691,10 +3691,10 @@
     {
       "date": "2026-03-26",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-03-27",
@@ -3739,8 +3739,8 @@
     {
       "date": "2026-04-01",
       "status": "partial-or-unreviewed",
-      "claimRecords": 9,
-      "flaggedRecords": 8,
+      "claimRecords": 10,
+      "flaggedRecords": 9,
       "unverifiedRecords": 1,
       "recordCoverage": "represented"
     },
@@ -3843,10 +3843,10 @@
     {
       "date": "2026-04-14",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 3,
+      "flaggedRecords": 3,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-04-15",
@@ -3891,10 +3891,10 @@
     {
       "date": "2026-04-20",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-04-21",
@@ -3987,10 +3987,10 @@
     {
       "date": "2026-05-02",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-05-03",
@@ -4011,10 +4011,10 @@
     {
       "date": "2026-05-05",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-05-06",
@@ -4051,10 +4051,10 @@
     {
       "date": "2026-05-10",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-05-11",
@@ -4083,10 +4083,10 @@
     {
       "date": "2026-05-14",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-05-15",
@@ -4267,8 +4267,8 @@
     {
       "date": "2026-06-05",
       "status": "partial-or-unreviewed",
-      "claimRecords": 10,
-      "flaggedRecords": 8,
+      "claimRecords": 11,
+      "flaggedRecords": 9,
       "unverifiedRecords": 2,
       "recordCoverage": "represented"
     },
@@ -4291,10 +4291,10 @@
     {
       "date": "2026-06-08",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-06-09",
@@ -4363,10 +4363,10 @@
     {
       "date": "2026-06-17",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-06-18",
@@ -4403,10 +4403,10 @@
     {
       "date": "2026-06-22",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-06-23",
@@ -4515,10 +4515,10 @@
     {
       "date": "2026-07-06",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-07-07",
@@ -4747,16 +4747,16 @@
     {
       "date": "2026-08-03",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-08-04",
       "status": "partial-or-unreviewed",
-      "claimRecords": 2,
-      "flaggedRecords": 2,
+      "claimRecords": 3,
+      "flaggedRecords": 3,
       "unverifiedRecords": 0,
       "recordCoverage": "represented"
     },
@@ -4827,10 +4827,10 @@
     {
       "date": "2026-08-13",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-08-14",
@@ -4851,10 +4851,10 @@
     {
       "date": "2026-08-16",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 2,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-08-17",
@@ -5003,10 +5003,10 @@
     {
       "date": "2026-09-04",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-09-05",
@@ -5091,10 +5091,10 @@
     {
       "date": "2026-09-15",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-09-16",
@@ -5179,10 +5179,10 @@
     {
       "date": "2026-09-26",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-09-27",
@@ -5283,16 +5283,16 @@
     {
       "date": "2026-10-09",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-10-10",
       "status": "partial-or-unreviewed",
-      "claimRecords": 1,
-      "flaggedRecords": 0,
+      "claimRecords": 2,
+      "flaggedRecords": 1,
       "unverifiedRecords": 1,
       "recordCoverage": "represented"
     },
@@ -5363,10 +5363,10 @@
     {
       "date": "2026-10-19",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 8,
+      "flaggedRecords": 8,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-10-20",
@@ -5419,10 +5419,10 @@
     {
       "date": "2026-10-26",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-10-27",
@@ -5459,10 +5459,10 @@
     {
       "date": "2026-10-31",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 3,
+      "flaggedRecords": 3,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-11-01",
@@ -5475,18 +5475,18 @@
     {
       "date": "2026-11-02",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 5,
+      "flaggedRecords": 5,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-11-03",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-11-04",
@@ -5587,10 +5587,10 @@
     {
       "date": "2026-11-16",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-11-17",
@@ -5659,10 +5659,10 @@
     {
       "date": "2026-11-25",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-11-26",
@@ -5707,10 +5707,10 @@
     {
       "date": "2026-12-01",
       "status": "partial-or-unreviewed",
-      "claimRecords": 0,
-      "flaggedRecords": 0,
+      "claimRecords": 1,
+      "flaggedRecords": 1,
       "unverifiedRecords": 0,
-      "recordCoverage": "no-records"
+      "recordCoverage": "represented"
     },
     {
       "date": "2026-12-02",
@@ -5944,5 +5944,5855 @@
       "unverifiedRecords": 0,
       "recordCoverage": "represented"
     }
-  ]
+  ],
+  "socialCorpusAudit": {
+    "scope": "Corpus-wide targeted text scan, not a census of all factual claims; each selected match checked against dated post and evidence; media, link-only posts, retransmissions and unmatched text require additional review.",
+    "sources": [
+      {
+        "repository": "sechan9999/trump-truth-analysis",
+        "path": "data/posts.csv",
+        "blobSha": "6fbeff77b1a38bc0cafdde13c8798d8b3f2816e6",
+        "source": "CNN Truth Social archive",
+        "rows": 13879,
+        "originalText": 7191,
+        "mediaOnly": 3922,
+        "retruth": 1477,
+        "linkOnly": 1289,
+        "start": "2025-01-19",
+        "end": "2026-12-27"
+      },
+      {
+        "repository": "stiles/trump-truth-social-archive",
+        "path": "data/truth_archive.csv",
+        "blobSha": "f2cdf6a5399b78d94b4e2c75738d71e9995031a2",
+        "rows": 252,
+        "start": "2025-01-01",
+        "end": "2025-01-18",
+        "note": "Filtered early-period records; not classified by post kind."
+      }
+    ],
+    "timezone": "America/Chicago",
+    "candidateFamilies": [
+      "election",
+      "inflation",
+      "groceries",
+      "wars",
+      "mail",
+      "socialsecurity",
+      "drug",
+      "taxcuts",
+      "investment",
+      "tariffs",
+      "immigration",
+      "ukraine",
+      "birthright",
+      "gas",
+      "prison",
+      "border",
+      "taxincrease",
+      "dc",
+      "autopen",
+      "trade",
+      "aid",
+      "china",
+      "fentanyl",
+      "wind",
+      "nato",
+      "largest",
+      "medicare"
+    ],
+    "publishedNew": 151,
+    "remaining": [
+      "All text not resolved by targeted claim families",
+      "Media-only posts and quoted/reposted content with clear attribution",
+      "Missing or deleted posts, including Dec 28–30 source reconciliation",
+      "Full speech, interview, press gaggle and official statement inventories for every date"
+    ],
+    "dailySourceInventory": {
+      "2025-01-01": {
+        "total": 11,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 11
+      },
+      "2025-01-02": {
+        "total": 31,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 31
+      },
+      "2025-01-03": {
+        "total": 13,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 13
+      },
+      "2025-01-04": {
+        "total": 2,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 2
+      },
+      "2025-01-05": {
+        "total": 2,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 2
+      },
+      "2025-01-06": {
+        "total": 9,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 9
+      },
+      "2025-01-07": {
+        "total": 33,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 33
+      },
+      "2025-01-08": {
+        "total": 23,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 23
+      },
+      "2025-01-09": {
+        "total": 9,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 9
+      },
+      "2025-01-10": {
+        "total": 3,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 3
+      },
+      "2025-01-11": {
+        "total": 18,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 18
+      },
+      "2025-01-12": {
+        "total": 16,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 16
+      },
+      "2025-01-13": {
+        "total": 19,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 19
+      },
+      "2025-01-14": {
+        "total": 10,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 10
+      },
+      "2025-01-15": {
+        "total": 14,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 14
+      },
+      "2025-01-16": {
+        "total": 14,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 14
+      },
+      "2025-01-17": {
+        "total": 16,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 16
+      },
+      "2025-01-18": {
+        "total": 9,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 9
+      },
+      "2025-01-19": {
+        "total": 3,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-01-20": {
+        "total": 2,
+        "text": 1,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-01-21": {
+        "total": 24,
+        "text": 2,
+        "mediaOnly": 9,
+        "retruth": 11,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-01-22": {
+        "total": 14,
+        "text": 7,
+        "mediaOnly": 1,
+        "retruth": 6,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-01-23": {
+        "total": 6,
+        "text": 1,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-01-24": {
+        "total": 10,
+        "text": 6,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-01-25": {
+        "total": 36,
+        "text": 11,
+        "mediaOnly": 3,
+        "retruth": 3,
+        "linkOnly": 19,
+        "unclassifiedEarly": 0
+      },
+      "2025-01-26": {
+        "total": 15,
+        "text": 8,
+        "mediaOnly": 5,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-01-27": {
+        "total": 7,
+        "text": 2,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-01-28": {
+        "total": 21,
+        "text": 7,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 10,
+        "unclassifiedEarly": 0
+      },
+      "2025-01-29": {
+        "total": 8,
+        "text": 5,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-01-30": {
+        "total": 8,
+        "text": 5,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-01-31": {
+        "total": 15,
+        "text": 9,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-01": {
+        "total": 7,
+        "text": 6,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-02": {
+        "total": 33,
+        "text": 7,
+        "mediaOnly": 13,
+        "retruth": 12,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-03": {
+        "total": 16,
+        "text": 10,
+        "mediaOnly": 4,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-04": {
+        "total": 7,
+        "text": 2,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-05": {
+        "total": 16,
+        "text": 10,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-06": {
+        "total": 16,
+        "text": 12,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-07": {
+        "total": 17,
+        "text": 11,
+        "mediaOnly": 4,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-08": {
+        "total": 5,
+        "text": 3,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-09": {
+        "total": 29,
+        "text": 6,
+        "mediaOnly": 10,
+        "retruth": 2,
+        "linkOnly": 11,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-10": {
+        "total": 10,
+        "text": 8,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-11": {
+        "total": 23,
+        "text": 12,
+        "mediaOnly": 3,
+        "retruth": 6,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-12": {
+        "total": 8,
+        "text": 7,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-13": {
+        "total": 18,
+        "text": 10,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-14": {
+        "total": 6,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-15": {
+        "total": 34,
+        "text": 8,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 24,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-16": {
+        "total": 45,
+        "text": 8,
+        "mediaOnly": 16,
+        "retruth": 0,
+        "linkOnly": 21,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-17": {
+        "total": 27,
+        "text": 3,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 18,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-18": {
+        "total": 33,
+        "text": 4,
+        "mediaOnly": 6,
+        "retruth": 3,
+        "linkOnly": 20,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-19": {
+        "total": 19,
+        "text": 15,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-20": {
+        "total": 14,
+        "text": 11,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-21": {
+        "total": 7,
+        "text": 4,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-22": {
+        "total": 12,
+        "text": 8,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-23": {
+        "total": 25,
+        "text": 8,
+        "mediaOnly": 3,
+        "retruth": 8,
+        "linkOnly": 6,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-24": {
+        "total": 20,
+        "text": 12,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-25": {
+        "total": 15,
+        "text": 8,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-26": {
+        "total": 24,
+        "text": 21,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-27": {
+        "total": 12,
+        "text": 6,
+        "mediaOnly": 3,
+        "retruth": 2,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-02-28": {
+        "total": 5,
+        "text": 3,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-01": {
+        "total": 18,
+        "text": 5,
+        "mediaOnly": 1,
+        "retruth": 2,
+        "linkOnly": 10,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-02": {
+        "total": 11,
+        "text": 6,
+        "mediaOnly": 4,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-03": {
+        "total": 7,
+        "text": 7,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-04": {
+        "total": 8,
+        "text": 4,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-05": {
+        "total": 8,
+        "text": 7,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-06": {
+        "total": 8,
+        "text": 4,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-07": {
+        "total": 32,
+        "text": 12,
+        "mediaOnly": 8,
+        "retruth": 2,
+        "linkOnly": 10,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-08": {
+        "total": 24,
+        "text": 2,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 19,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-09": {
+        "total": 15,
+        "text": 10,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-10": {
+        "total": 139,
+        "text": 8,
+        "mediaOnly": 11,
+        "retruth": 2,
+        "linkOnly": 118,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-11": {
+        "total": 15,
+        "text": 12,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-12": {
+        "total": 24,
+        "text": 16,
+        "mediaOnly": 3,
+        "retruth": 2,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-13": {
+        "total": 10,
+        "text": 6,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-14": {
+        "total": 17,
+        "text": 15,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-15": {
+        "total": 4,
+        "text": 3,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-16": {
+        "total": 7,
+        "text": 6,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-17": {
+        "total": 35,
+        "text": 16,
+        "mediaOnly": 10,
+        "retruth": 0,
+        "linkOnly": 9,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-18": {
+        "total": 23,
+        "text": 12,
+        "mediaOnly": 6,
+        "retruth": 1,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-19": {
+        "total": 22,
+        "text": 15,
+        "mediaOnly": 5,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-20": {
+        "total": 17,
+        "text": 12,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-21": {
+        "total": 13,
+        "text": 9,
+        "mediaOnly": 1,
+        "retruth": 2,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-22": {
+        "total": 8,
+        "text": 3,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-23": {
+        "total": 22,
+        "text": 11,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 7,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-24": {
+        "total": 29,
+        "text": 13,
+        "mediaOnly": 9,
+        "retruth": 0,
+        "linkOnly": 7,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-25": {
+        "total": 18,
+        "text": 8,
+        "mediaOnly": 8,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-26": {
+        "total": 17,
+        "text": 14,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-27": {
+        "total": 17,
+        "text": 15,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-28": {
+        "total": 15,
+        "text": 8,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-29": {
+        "total": 8,
+        "text": 4,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-30": {
+        "total": 9,
+        "text": 8,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-03-31": {
+        "total": 52,
+        "text": 12,
+        "mediaOnly": 4,
+        "retruth": 2,
+        "linkOnly": 34,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-01": {
+        "total": 28,
+        "text": 16,
+        "mediaOnly": 7,
+        "retruth": 0,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-02": {
+        "total": 14,
+        "text": 5,
+        "mediaOnly": 6,
+        "retruth": 1,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-03": {
+        "total": 17,
+        "text": 7,
+        "mediaOnly": 8,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-04": {
+        "total": 14,
+        "text": 10,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-05": {
+        "total": 5,
+        "text": 3,
+        "mediaOnly": 0,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-06": {
+        "total": 7,
+        "text": 1,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-07": {
+        "total": 22,
+        "text": 20,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-08": {
+        "total": 15,
+        "text": 7,
+        "mediaOnly": 5,
+        "retruth": 1,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-09": {
+        "total": 17,
+        "text": 15,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-10": {
+        "total": 16,
+        "text": 12,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-11": {
+        "total": 15,
+        "text": 13,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-12": {
+        "total": 5,
+        "text": 1,
+        "mediaOnly": 2,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-13": {
+        "total": 11,
+        "text": 7,
+        "mediaOnly": 2,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-14": {
+        "total": 14,
+        "text": 9,
+        "mediaOnly": 1,
+        "retruth": 2,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-15": {
+        "total": 12,
+        "text": 6,
+        "mediaOnly": 5,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-16": {
+        "total": 18,
+        "text": 11,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-17": {
+        "total": 17,
+        "text": 8,
+        "mediaOnly": 4,
+        "retruth": 1,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-18": {
+        "total": 9,
+        "text": 4,
+        "mediaOnly": 5,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-19": {
+        "total": 3,
+        "text": 3,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-20": {
+        "total": 23,
+        "text": 14,
+        "mediaOnly": 2,
+        "retruth": 2,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-21": {
+        "total": 20,
+        "text": 12,
+        "mediaOnly": 5,
+        "retruth": 2,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-22": {
+        "total": 4,
+        "text": 3,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-23": {
+        "total": 7,
+        "text": 2,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-24": {
+        "total": 11,
+        "text": 8,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-25": {
+        "total": 17,
+        "text": 9,
+        "mediaOnly": 5,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-26": {
+        "total": 11,
+        "text": 3,
+        "mediaOnly": 8,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-27": {
+        "total": 10,
+        "text": 6,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-28": {
+        "total": 29,
+        "text": 17,
+        "mediaOnly": 5,
+        "retruth": 3,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-29": {
+        "total": 46,
+        "text": 25,
+        "mediaOnly": 14,
+        "retruth": 1,
+        "linkOnly": 6,
+        "unclassifiedEarly": 0
+      },
+      "2025-04-30": {
+        "total": 9,
+        "text": 4,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-01": {
+        "total": 23,
+        "text": 9,
+        "mediaOnly": 8,
+        "retruth": 1,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-02": {
+        "total": 13,
+        "text": 5,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-03": {
+        "total": 3,
+        "text": 1,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-04": {
+        "total": 16,
+        "text": 11,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-05": {
+        "total": 23,
+        "text": 16,
+        "mediaOnly": 2,
+        "retruth": 2,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-06": {
+        "total": 31,
+        "text": 18,
+        "mediaOnly": 7,
+        "retruth": 1,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-07": {
+        "total": 12,
+        "text": 9,
+        "mediaOnly": 0,
+        "retruth": 2,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-08": {
+        "total": 31,
+        "text": 25,
+        "mediaOnly": 4,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-09": {
+        "total": 20,
+        "text": 15,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-10": {
+        "total": 20,
+        "text": 8,
+        "mediaOnly": 7,
+        "retruth": 0,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-11": {
+        "total": 10,
+        "text": 8,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-12": {
+        "total": 23,
+        "text": 13,
+        "mediaOnly": 2,
+        "retruth": 2,
+        "linkOnly": 6,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-13": {
+        "total": 30,
+        "text": 6,
+        "mediaOnly": 3,
+        "retruth": 16,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-14": {
+        "total": 12,
+        "text": 1,
+        "mediaOnly": 8,
+        "retruth": 1,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-15": {
+        "total": 13,
+        "text": 4,
+        "mediaOnly": 5,
+        "retruth": 1,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-16": {
+        "total": 24,
+        "text": 14,
+        "mediaOnly": 9,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-17": {
+        "total": 25,
+        "text": 8,
+        "mediaOnly": 11,
+        "retruth": 3,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-18": {
+        "total": 20,
+        "text": 3,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 11,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-19": {
+        "total": 15,
+        "text": 6,
+        "mediaOnly": 5,
+        "retruth": 1,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-20": {
+        "total": 8,
+        "text": 4,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-21": {
+        "total": 10,
+        "text": 4,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-22": {
+        "total": 11,
+        "text": 5,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-23": {
+        "total": 9,
+        "text": 7,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-24": {
+        "total": 8,
+        "text": 3,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-25": {
+        "total": 11,
+        "text": 9,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-26": {
+        "total": 21,
+        "text": 9,
+        "mediaOnly": 9,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-27": {
+        "total": 12,
+        "text": 9,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-28": {
+        "total": 18,
+        "text": 11,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-29": {
+        "total": 6,
+        "text": 4,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-30": {
+        "total": 26,
+        "text": 16,
+        "mediaOnly": 8,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-05-31": {
+        "total": 16,
+        "text": 6,
+        "mediaOnly": 3,
+        "retruth": 2,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-01": {
+        "total": 10,
+        "text": 4,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-02": {
+        "total": 12,
+        "text": 11,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-03": {
+        "total": 2,
+        "text": 2,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-04": {
+        "total": 16,
+        "text": 10,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-05": {
+        "total": 12,
+        "text": 8,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-06": {
+        "total": 17,
+        "text": 11,
+        "mediaOnly": 3,
+        "retruth": 2,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-07": {
+        "total": 14,
+        "text": 3,
+        "mediaOnly": 5,
+        "retruth": 0,
+        "linkOnly": 6,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-08": {
+        "total": 9,
+        "text": 7,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-09": {
+        "total": 27,
+        "text": 4,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 19,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-10": {
+        "total": 19,
+        "text": 13,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-11": {
+        "total": 15,
+        "text": 8,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-12": {
+        "total": 18,
+        "text": 16,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-13": {
+        "total": 3,
+        "text": 3,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-14": {
+        "total": 14,
+        "text": 7,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-15": {
+        "total": 2,
+        "text": 2,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-16": {
+        "total": 7,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-17": {
+        "total": 25,
+        "text": 11,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 12,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-18": {
+        "total": 13,
+        "text": 9,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-19": {
+        "total": 29,
+        "text": 19,
+        "mediaOnly": 7,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-20": {
+        "total": 16,
+        "text": 11,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-21": {
+        "total": 13,
+        "text": 7,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-22": {
+        "total": 7,
+        "text": 7,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-23": {
+        "total": 35,
+        "text": 15,
+        "mediaOnly": 15,
+        "retruth": 1,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-24": {
+        "total": 45,
+        "text": 18,
+        "mediaOnly": 19,
+        "retruth": 3,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-25": {
+        "total": 24,
+        "text": 17,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-26": {
+        "total": 18,
+        "text": 12,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-27": {
+        "total": 13,
+        "text": 11,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-28": {
+        "total": 23,
+        "text": 15,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-29": {
+        "total": 23,
+        "text": 17,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-06-30": {
+        "total": 18,
+        "text": 12,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 6,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-01": {
+        "total": 33,
+        "text": 11,
+        "mediaOnly": 13,
+        "retruth": 1,
+        "linkOnly": 8,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-02": {
+        "total": 32,
+        "text": 20,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 8,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-03": {
+        "total": 34,
+        "text": 15,
+        "mediaOnly": 7,
+        "retruth": 3,
+        "linkOnly": 9,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-04": {
+        "total": 20,
+        "text": 6,
+        "mediaOnly": 13,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-05": {
+        "total": 8,
+        "text": 3,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-06": {
+        "total": 6,
+        "text": 5,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-07": {
+        "total": 20,
+        "text": 2,
+        "mediaOnly": 16,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-08": {
+        "total": 10,
+        "text": 7,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-09": {
+        "total": 33,
+        "text": 14,
+        "mediaOnly": 11,
+        "retruth": 4,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-10": {
+        "total": 12,
+        "text": 11,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-11": {
+        "total": 12,
+        "text": 7,
+        "mediaOnly": 1,
+        "retruth": 2,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-12": {
+        "total": 10,
+        "text": 6,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-13": {
+        "total": 4,
+        "text": 1,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-14": {
+        "total": 5,
+        "text": 2,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-15": {
+        "total": 19,
+        "text": 15,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-16": {
+        "total": 25,
+        "text": 11,
+        "mediaOnly": 6,
+        "retruth": 3,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-17": {
+        "total": 23,
+        "text": 5,
+        "mediaOnly": 6,
+        "retruth": 2,
+        "linkOnly": 10,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-18": {
+        "total": 30,
+        "text": 22,
+        "mediaOnly": 4,
+        "retruth": 1,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-19": {
+        "total": 13,
+        "text": 6,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-20": {
+        "total": 33,
+        "text": 16,
+        "mediaOnly": 13,
+        "retruth": 3,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-21": {
+        "total": 26,
+        "text": 17,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 6,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-22": {
+        "total": 15,
+        "text": 12,
+        "mediaOnly": 0,
+        "retruth": 2,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-23": {
+        "total": 24,
+        "text": 9,
+        "mediaOnly": 11,
+        "retruth": 1,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-24": {
+        "total": 17,
+        "text": 13,
+        "mediaOnly": 2,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-25": {
+        "total": 21,
+        "text": 4,
+        "mediaOnly": 15,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-26": {
+        "total": 15,
+        "text": 10,
+        "mediaOnly": 5,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-27": {
+        "total": 3,
+        "text": 1,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-28": {
+        "total": 12,
+        "text": 7,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-29": {
+        "total": 14,
+        "text": 8,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-30": {
+        "total": 50,
+        "text": 13,
+        "mediaOnly": 7,
+        "retruth": 0,
+        "linkOnly": 30,
+        "unclassifiedEarly": 0
+      },
+      "2025-07-31": {
+        "total": 49,
+        "text": 20,
+        "mediaOnly": 18,
+        "retruth": 4,
+        "linkOnly": 7,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-01": {
+        "total": 21,
+        "text": 14,
+        "mediaOnly": 1,
+        "retruth": 4,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-02": {
+        "total": 8,
+        "text": 7,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-03": {
+        "total": 11,
+        "text": 5,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-04": {
+        "total": 15,
+        "text": 13,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-05": {
+        "total": 11,
+        "text": 9,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-06": {
+        "total": 13,
+        "text": 8,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-07": {
+        "total": 32,
+        "text": 17,
+        "mediaOnly": 5,
+        "retruth": 4,
+        "linkOnly": 6,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-08": {
+        "total": 30,
+        "text": 9,
+        "mediaOnly": 4,
+        "retruth": 1,
+        "linkOnly": 16,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-09": {
+        "total": 11,
+        "text": 5,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-10": {
+        "total": 6,
+        "text": 5,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-11": {
+        "total": 25,
+        "text": 13,
+        "mediaOnly": 3,
+        "retruth": 3,
+        "linkOnly": 6,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-12": {
+        "total": 22,
+        "text": 11,
+        "mediaOnly": 5,
+        "retruth": 2,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-13": {
+        "total": 16,
+        "text": 13,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-14": {
+        "total": 19,
+        "text": 12,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-15": {
+        "total": 9,
+        "text": 6,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-16": {
+        "total": 9,
+        "text": 3,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-17": {
+        "total": 39,
+        "text": 20,
+        "mediaOnly": 4,
+        "retruth": 1,
+        "linkOnly": 14,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-18": {
+        "total": 20,
+        "text": 10,
+        "mediaOnly": 4,
+        "retruth": 3,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-19": {
+        "total": 36,
+        "text": 20,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 14,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-20": {
+        "total": 15,
+        "text": 12,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-21": {
+        "total": 22,
+        "text": 14,
+        "mediaOnly": 4,
+        "retruth": 1,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-22": {
+        "total": 19,
+        "text": 15,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-23": {
+        "total": 6,
+        "text": 3,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-24": {
+        "total": 13,
+        "text": 9,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-25": {
+        "total": 17,
+        "text": 5,
+        "mediaOnly": 4,
+        "retruth": 2,
+        "linkOnly": 6,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-26": {
+        "total": 16,
+        "text": 11,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-27": {
+        "total": 8,
+        "text": 7,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-28": {
+        "total": 7,
+        "text": 6,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-29": {
+        "total": 6,
+        "text": 3,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-30": {
+        "total": 42,
+        "text": 12,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 24,
+        "unclassifiedEarly": 0
+      },
+      "2025-08-31": {
+        "total": 36,
+        "text": 18,
+        "mediaOnly": 12,
+        "retruth": 0,
+        "linkOnly": 6,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-01": {
+        "total": 8,
+        "text": 5,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-02": {
+        "total": 5,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-03": {
+        "total": 24,
+        "text": 6,
+        "mediaOnly": 15,
+        "retruth": 2,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-04": {
+        "total": 18,
+        "text": 1,
+        "mediaOnly": 9,
+        "retruth": 0,
+        "linkOnly": 8,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-05": {
+        "total": 9,
+        "text": 8,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-06": {
+        "total": 10,
+        "text": 1,
+        "mediaOnly": 8,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-07": {
+        "total": 4,
+        "text": 4,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-08": {
+        "total": 33,
+        "text": 15,
+        "mediaOnly": 16,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-09": {
+        "total": 12,
+        "text": 6,
+        "mediaOnly": 4,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-10": {
+        "total": 9,
+        "text": 8,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-11": {
+        "total": 19,
+        "text": 9,
+        "mediaOnly": 8,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-12": {
+        "total": 8,
+        "text": 3,
+        "mediaOnly": 5,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-13": {
+        "total": 7,
+        "text": 3,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-14": {
+        "total": 6,
+        "text": 6,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-15": {
+        "total": 16,
+        "text": 14,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-16": {
+        "total": 52,
+        "text": 11,
+        "mediaOnly": 12,
+        "retruth": 7,
+        "linkOnly": 22,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-17": {
+        "total": 2,
+        "text": 2,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-18": {
+        "total": 12,
+        "text": 8,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-19": {
+        "total": 15,
+        "text": 9,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-20": {
+        "total": 18,
+        "text": 9,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 8,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-21": {
+        "total": 5,
+        "text": 0,
+        "mediaOnly": 1,
+        "retruth": 3,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-22": {
+        "total": 4,
+        "text": 3,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-23": {
+        "total": 14,
+        "text": 6,
+        "mediaOnly": 2,
+        "retruth": 5,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-24": {
+        "total": 5,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-25": {
+        "total": 22,
+        "text": 9,
+        "mediaOnly": 8,
+        "retruth": 3,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-26": {
+        "total": 17,
+        "text": 10,
+        "mediaOnly": 7,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-27": {
+        "total": 23,
+        "text": 5,
+        "mediaOnly": 17,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-28": {
+        "total": 22,
+        "text": 9,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 11,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-29": {
+        "total": 6,
+        "text": 3,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-09-30": {
+        "total": 7,
+        "text": 1,
+        "mediaOnly": 5,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-01": {
+        "total": 14,
+        "text": 8,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-02": {
+        "total": 19,
+        "text": 4,
+        "mediaOnly": 9,
+        "retruth": 0,
+        "linkOnly": 6,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-03": {
+        "total": 13,
+        "text": 8,
+        "mediaOnly": 5,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-04": {
+        "total": 9,
+        "text": 4,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-05": {
+        "total": 12,
+        "text": 6,
+        "mediaOnly": 2,
+        "retruth": 3,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-06": {
+        "total": 22,
+        "text": 7,
+        "mediaOnly": 9,
+        "retruth": 1,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-07": {
+        "total": 23,
+        "text": 8,
+        "mediaOnly": 7,
+        "retruth": 1,
+        "linkOnly": 7,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-08": {
+        "total": 10,
+        "text": 5,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-09": {
+        "total": 34,
+        "text": 11,
+        "mediaOnly": 16,
+        "retruth": 2,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-10": {
+        "total": 23,
+        "text": 4,
+        "mediaOnly": 16,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-11": {
+        "total": 5,
+        "text": 4,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-12": {
+        "total": 10,
+        "text": 4,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-13": {
+        "total": 13,
+        "text": 2,
+        "mediaOnly": 4,
+        "retruth": 7,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-14": {
+        "total": 26,
+        "text": 20,
+        "mediaOnly": 1,
+        "retruth": 2,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-15": {
+        "total": 2,
+        "text": 0,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-16": {
+        "total": 8,
+        "text": 7,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-17": {
+        "total": 5,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-18": {
+        "total": 20,
+        "text": 1,
+        "mediaOnly": 13,
+        "retruth": 3,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-19": {
+        "total": 6,
+        "text": 4,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-20": {
+        "total": 8,
+        "text": 6,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-21": {
+        "total": 5,
+        "text": 2,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-22": {
+        "total": 23,
+        "text": 18,
+        "mediaOnly": 4,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-23": {
+        "total": 17,
+        "text": 6,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 9,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-24": {
+        "total": 17,
+        "text": 17,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-25": {
+        "total": 31,
+        "text": 23,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 7,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-26": {
+        "total": 11,
+        "text": 6,
+        "mediaOnly": 4,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-27": {
+        "total": 10,
+        "text": 8,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-28": {
+        "total": 13,
+        "text": 1,
+        "mediaOnly": 6,
+        "retruth": 4,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-29": {
+        "total": 42,
+        "text": 25,
+        "mediaOnly": 3,
+        "retruth": 7,
+        "linkOnly": 7,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-30": {
+        "total": 15,
+        "text": 10,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2025-10-31": {
+        "total": 12,
+        "text": 6,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-01": {
+        "total": 13,
+        "text": 8,
+        "mediaOnly": 5,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-02": {
+        "total": 69,
+        "text": 62,
+        "mediaOnly": 2,
+        "retruth": 3,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-03": {
+        "total": 71,
+        "text": 69,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-04": {
+        "total": 18,
+        "text": 18,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-05": {
+        "total": 38,
+        "text": 29,
+        "mediaOnly": 4,
+        "retruth": 3,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-06": {
+        "total": 5,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-07": {
+        "total": 19,
+        "text": 14,
+        "mediaOnly": 3,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-08": {
+        "total": 11,
+        "text": 8,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-09": {
+        "total": 45,
+        "text": 24,
+        "mediaOnly": 6,
+        "retruth": 4,
+        "linkOnly": 11,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-10": {
+        "total": 20,
+        "text": 10,
+        "mediaOnly": 9,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-11": {
+        "total": 17,
+        "text": 4,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 11,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-12": {
+        "total": 5,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-13": {
+        "total": 2,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-14": {
+        "total": 26,
+        "text": 12,
+        "mediaOnly": 12,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-15": {
+        "total": 4,
+        "text": 3,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-16": {
+        "total": 25,
+        "text": 4,
+        "mediaOnly": 2,
+        "retruth": 6,
+        "linkOnly": 13,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-17": {
+        "total": 10,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-18": {
+        "total": 6,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-19": {
+        "total": 23,
+        "text": 15,
+        "mediaOnly": 5,
+        "retruth": 1,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-20": {
+        "total": 21,
+        "text": 2,
+        "mediaOnly": 1,
+        "retruth": 17,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-21": {
+        "total": 5,
+        "text": 2,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-22": {
+        "total": 33,
+        "text": 8,
+        "mediaOnly": 21,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-23": {
+        "total": 42,
+        "text": 6,
+        "mediaOnly": 24,
+        "retruth": 6,
+        "linkOnly": 6,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-24": {
+        "total": 12,
+        "text": 7,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-25": {
+        "total": 16,
+        "text": 4,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 11,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-26": {
+        "total": 16,
+        "text": 14,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-27": {
+        "total": 4,
+        "text": 4,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-28": {
+        "total": 8,
+        "text": 5,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-29": {
+        "total": 18,
+        "text": 6,
+        "mediaOnly": 5,
+        "retruth": 0,
+        "linkOnly": 7,
+        "unclassifiedEarly": 0
+      },
+      "2025-11-30": {
+        "total": 11,
+        "text": 9,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-01": {
+        "total": 118,
+        "text": 7,
+        "mediaOnly": 56,
+        "retruth": 54,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-02": {
+        "total": 21,
+        "text": 11,
+        "mediaOnly": 8,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-03": {
+        "total": 8,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-04": {
+        "total": 28,
+        "text": 13,
+        "mediaOnly": 9,
+        "retruth": 5,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-05": {
+        "total": 9,
+        "text": 7,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-06": {
+        "total": 20,
+        "text": 15,
+        "mediaOnly": 0,
+        "retruth": 2,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-07": {
+        "total": 12,
+        "text": 5,
+        "mediaOnly": 4,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-08": {
+        "total": 5,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-09": {
+        "total": 12,
+        "text": 4,
+        "mediaOnly": 7,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-10": {
+        "total": 6,
+        "text": 3,
+        "mediaOnly": 1,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-11": {
+        "total": 5,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-12": {
+        "total": 22,
+        "text": 2,
+        "mediaOnly": 20,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-13": {
+        "total": 9,
+        "text": 6,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-14": {
+        "total": 3,
+        "text": 3,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-15": {
+        "total": 11,
+        "text": 1,
+        "mediaOnly": 0,
+        "retruth": 10,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-16": {
+        "total": 18,
+        "text": 13,
+        "mediaOnly": 3,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-17": {
+        "total": 1,
+        "text": 1,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-18": {
+        "total": 9,
+        "text": 9,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-19": {
+        "total": 14,
+        "text": 12,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-20": {
+        "total": 5,
+        "text": 2,
+        "mediaOnly": 1,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-21": {
+        "total": 8,
+        "text": 1,
+        "mediaOnly": 7,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-22": {
+        "total": 4,
+        "text": 2,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-23": {
+        "total": 14,
+        "text": 11,
+        "mediaOnly": 1,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-24": {
+        "total": 13,
+        "text": 6,
+        "mediaOnly": 3,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-25": {
+        "total": 34,
+        "text": 3,
+        "mediaOnly": 15,
+        "retruth": 15,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-26": {
+        "total": 18,
+        "text": 12,
+        "mediaOnly": 4,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-27": {
+        "total": 3,
+        "text": 3,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-28": {
+        "total": 7,
+        "text": 2,
+        "mediaOnly": 3,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-30": {
+        "total": 19,
+        "text": 12,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2025-12-31": {
+        "total": 16,
+        "text": 16,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-01": {
+        "total": 3,
+        "text": 3,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-02": {
+        "total": 10,
+        "text": 8,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-03": {
+        "total": 62,
+        "text": 4,
+        "mediaOnly": 38,
+        "retruth": 19,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-04": {
+        "total": 1,
+        "text": 0,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-05": {
+        "total": 28,
+        "text": 6,
+        "mediaOnly": 13,
+        "retruth": 9,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-06": {
+        "total": 15,
+        "text": 14,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-07": {
+        "total": 11,
+        "text": 11,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-08": {
+        "total": 15,
+        "text": 9,
+        "mediaOnly": 5,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-09": {
+        "total": 18,
+        "text": 11,
+        "mediaOnly": 6,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-10": {
+        "total": 15,
+        "text": 14,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-11": {
+        "total": 20,
+        "text": 11,
+        "mediaOnly": 9,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-12": {
+        "total": 8,
+        "text": 8,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-13": {
+        "total": 10,
+        "text": 8,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-14": {
+        "total": 10,
+        "text": 6,
+        "mediaOnly": 2,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-15": {
+        "total": 8,
+        "text": 8,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-16": {
+        "total": 8,
+        "text": 5,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-17": {
+        "total": 9,
+        "text": 8,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-18": {
+        "total": 12,
+        "text": 11,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-19": {
+        "total": 14,
+        "text": 10,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-20": {
+        "total": 44,
+        "text": 10,
+        "mediaOnly": 18,
+        "retruth": 13,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-21": {
+        "total": 5,
+        "text": 3,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-22": {
+        "total": 72,
+        "text": 21,
+        "mediaOnly": 29,
+        "retruth": 21,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-23": {
+        "total": 63,
+        "text": 39,
+        "mediaOnly": 7,
+        "retruth": 17,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-24": {
+        "total": 13,
+        "text": 9,
+        "mediaOnly": 2,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-25": {
+        "total": 10,
+        "text": 9,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-26": {
+        "total": 15,
+        "text": 13,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-27": {
+        "total": 13,
+        "text": 10,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-28": {
+        "total": 29,
+        "text": 8,
+        "mediaOnly": 11,
+        "retruth": 10,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-29": {
+        "total": 34,
+        "text": 4,
+        "mediaOnly": 13,
+        "retruth": 16,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-30": {
+        "total": 14,
+        "text": 10,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-01-31": {
+        "total": 18,
+        "text": 4,
+        "mediaOnly": 7,
+        "retruth": 7,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-01": {
+        "total": 29,
+        "text": 11,
+        "mediaOnly": 6,
+        "retruth": 9,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-02": {
+        "total": 19,
+        "text": 16,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-03": {
+        "total": 9,
+        "text": 8,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-04": {
+        "total": 23,
+        "text": 13,
+        "mediaOnly": 0,
+        "retruth": 10,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-05": {
+        "total": 79,
+        "text": 10,
+        "mediaOnly": 34,
+        "retruth": 35,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-06": {
+        "total": 30,
+        "text": 19,
+        "mediaOnly": 6,
+        "retruth": 4,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-07": {
+        "total": 5,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-08": {
+        "total": 12,
+        "text": 9,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-09": {
+        "total": 3,
+        "text": 1,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-10": {
+        "total": 23,
+        "text": 11,
+        "mediaOnly": 8,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-11": {
+        "total": 46,
+        "text": 9,
+        "mediaOnly": 19,
+        "retruth": 18,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-12": {
+        "total": 11,
+        "text": 11,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-13": {
+        "total": 9,
+        "text": 7,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-14": {
+        "total": 2,
+        "text": 1,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-15": {
+        "total": 1,
+        "text": 1,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-16": {
+        "total": 31,
+        "text": 29,
+        "mediaOnly": 0,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-17": {
+        "total": 33,
+        "text": 8,
+        "mediaOnly": 23,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-18": {
+        "total": 19,
+        "text": 8,
+        "mediaOnly": 6,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-19": {
+        "total": 14,
+        "text": 8,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-20": {
+        "total": 10,
+        "text": 7,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-21": {
+        "total": 19,
+        "text": 12,
+        "mediaOnly": 7,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-22": {
+        "total": 8,
+        "text": 6,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-23": {
+        "total": 28,
+        "text": 12,
+        "mediaOnly": 9,
+        "retruth": 7,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-24": {
+        "total": 1,
+        "text": 1,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-25": {
+        "total": 10,
+        "text": 10,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-26": {
+        "total": 4,
+        "text": 2,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-27": {
+        "total": 71,
+        "text": 56,
+        "mediaOnly": 11,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-02-28": {
+        "total": 8,
+        "text": 4,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-01": {
+        "total": 28,
+        "text": 10,
+        "mediaOnly": 15,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-02": {
+        "total": 29,
+        "text": 12,
+        "mediaOnly": 12,
+        "retruth": 3,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-03": {
+        "total": 53,
+        "text": 12,
+        "mediaOnly": 39,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-04": {
+        "total": 22,
+        "text": 10,
+        "mediaOnly": 11,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-05": {
+        "total": 24,
+        "text": 18,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-06": {
+        "total": 40,
+        "text": 26,
+        "mediaOnly": 12,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-07": {
+        "total": 8,
+        "text": 5,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-08": {
+        "total": 3,
+        "text": 3,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-09": {
+        "total": 15,
+        "text": 11,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-10": {
+        "total": 20,
+        "text": 13,
+        "mediaOnly": 7,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-11": {
+        "total": 15,
+        "text": 14,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-12": {
+        "total": 8,
+        "text": 7,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-13": {
+        "total": 30,
+        "text": 16,
+        "mediaOnly": 6,
+        "retruth": 8,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-14": {
+        "total": 6,
+        "text": 5,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-15": {
+        "total": 5,
+        "text": 3,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-16": {
+        "total": 16,
+        "text": 13,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-17": {
+        "total": 5,
+        "text": 4,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-18": {
+        "total": 21,
+        "text": 12,
+        "mediaOnly": 8,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-19": {
+        "total": 17,
+        "text": 15,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-20": {
+        "total": 7,
+        "text": 6,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-21": {
+        "total": 9,
+        "text": 9,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-22": {
+        "total": 18,
+        "text": 8,
+        "mediaOnly": 2,
+        "retruth": 4,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-23": {
+        "total": 22,
+        "text": 7,
+        "mediaOnly": 11,
+        "retruth": 3,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-24": {
+        "total": 28,
+        "text": 25,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-25": {
+        "total": 10,
+        "text": 10,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-26": {
+        "total": 17,
+        "text": 11,
+        "mediaOnly": 0,
+        "retruth": 6,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-27": {
+        "total": 5,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-28": {
+        "total": 6,
+        "text": 5,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-29": {
+        "total": 26,
+        "text": 14,
+        "mediaOnly": 8,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-30": {
+        "total": 7,
+        "text": 3,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-03-31": {
+        "total": 16,
+        "text": 9,
+        "mediaOnly": 7,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-01": {
+        "total": 13,
+        "text": 12,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-02": {
+        "total": 13,
+        "text": 10,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-03": {
+        "total": 8,
+        "text": 7,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-04": {
+        "total": 11,
+        "text": 6,
+        "mediaOnly": 4,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-05": {
+        "total": 14,
+        "text": 5,
+        "mediaOnly": 4,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-06": {
+        "total": 16,
+        "text": 10,
+        "mediaOnly": 5,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-07": {
+        "total": 33,
+        "text": 31,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-08": {
+        "total": 9,
+        "text": 8,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-09": {
+        "total": 11,
+        "text": 10,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-10": {
+        "total": 20,
+        "text": 19,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-11": {
+        "total": 16,
+        "text": 8,
+        "mediaOnly": 5,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-12": {
+        "total": 17,
+        "text": 10,
+        "mediaOnly": 5,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-13": {
+        "total": 17,
+        "text": 15,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-14": {
+        "total": 24,
+        "text": 24,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-15": {
+        "total": 14,
+        "text": 8,
+        "mediaOnly": 5,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-16": {
+        "total": 33,
+        "text": 20,
+        "mediaOnly": 3,
+        "retruth": 9,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-17": {
+        "total": 43,
+        "text": 29,
+        "mediaOnly": 12,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-18": {
+        "total": 45,
+        "text": 2,
+        "mediaOnly": 27,
+        "retruth": 15,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-19": {
+        "total": 14,
+        "text": 11,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-20": {
+        "total": 19,
+        "text": 12,
+        "mediaOnly": 3,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-21": {
+        "total": 28,
+        "text": 18,
+        "mediaOnly": 6,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-22": {
+        "total": 26,
+        "text": 15,
+        "mediaOnly": 5,
+        "retruth": 6,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-23": {
+        "total": 27,
+        "text": 13,
+        "mediaOnly": 8,
+        "retruth": 6,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-24": {
+        "total": 17,
+        "text": 9,
+        "mediaOnly": 3,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-25": {
+        "total": 10,
+        "text": 6,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-26": {
+        "total": 7,
+        "text": 5,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-27": {
+        "total": 11,
+        "text": 4,
+        "mediaOnly": 3,
+        "retruth": 3,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-28": {
+        "total": 9,
+        "text": 4,
+        "mediaOnly": 5,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-29": {
+        "total": 10,
+        "text": 8,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2026-04-30": {
+        "total": 14,
+        "text": 13,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-01": {
+        "total": 29,
+        "text": 15,
+        "mediaOnly": 11,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-02": {
+        "total": 3,
+        "text": 3,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-03": {
+        "total": 15,
+        "text": 10,
+        "mediaOnly": 5,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-04": {
+        "total": 33,
+        "text": 10,
+        "mediaOnly": 20,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-05": {
+        "total": 39,
+        "text": 15,
+        "mediaOnly": 23,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-06": {
+        "total": 17,
+        "text": 13,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-07": {
+        "total": 12,
+        "text": 10,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-08": {
+        "total": 16,
+        "text": 9,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-09": {
+        "total": 23,
+        "text": 4,
+        "mediaOnly": 19,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-10": {
+        "total": 43,
+        "text": 15,
+        "mediaOnly": 7,
+        "retruth": 5,
+        "linkOnly": 16,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-11": {
+        "total": 32,
+        "text": 10,
+        "mediaOnly": 11,
+        "retruth": 11,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-12": {
+        "total": 35,
+        "text": 9,
+        "mediaOnly": 24,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-13": {
+        "total": 3,
+        "text": 0,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-14": {
+        "total": 1,
+        "text": 1,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-15": {
+        "total": 17,
+        "text": 8,
+        "mediaOnly": 6,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-16": {
+        "total": 58,
+        "text": 22,
+        "mediaOnly": 28,
+        "retruth": 5,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-17": {
+        "total": 36,
+        "text": 5,
+        "mediaOnly": 28,
+        "retruth": 2,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-18": {
+        "total": 55,
+        "text": 37,
+        "mediaOnly": 12,
+        "retruth": 6,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-19": {
+        "total": 35,
+        "text": 4,
+        "mediaOnly": 26,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-20": {
+        "total": 25,
+        "text": 7,
+        "mediaOnly": 18,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-21": {
+        "total": 15,
+        "text": 9,
+        "mediaOnly": 2,
+        "retruth": 3,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-22": {
+        "total": 17,
+        "text": 10,
+        "mediaOnly": 6,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-23": {
+        "total": 26,
+        "text": 11,
+        "mediaOnly": 10,
+        "retruth": 3,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-24": {
+        "total": 17,
+        "text": 10,
+        "mediaOnly": 7,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-25": {
+        "total": 26,
+        "text": 8,
+        "mediaOnly": 9,
+        "retruth": 5,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-26": {
+        "total": 34,
+        "text": 13,
+        "mediaOnly": 8,
+        "retruth": 2,
+        "linkOnly": 11,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-27": {
+        "total": 19,
+        "text": 9,
+        "mediaOnly": 10,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-28": {
+        "total": 8,
+        "text": 4,
+        "mediaOnly": 2,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-29": {
+        "total": 30,
+        "text": 12,
+        "mediaOnly": 7,
+        "retruth": 10,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-30": {
+        "total": 73,
+        "text": 15,
+        "mediaOnly": 47,
+        "retruth": 11,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-05-31": {
+        "total": 18,
+        "text": 10,
+        "mediaOnly": 5,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-01": {
+        "total": 39,
+        "text": 37,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-02": {
+        "total": 32,
+        "text": 14,
+        "mediaOnly": 18,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-03": {
+        "total": 8,
+        "text": 8,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-04": {
+        "total": 28,
+        "text": 15,
+        "mediaOnly": 9,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-05": {
+        "total": 22,
+        "text": 10,
+        "mediaOnly": 9,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-06": {
+        "total": 9,
+        "text": 3,
+        "mediaOnly": 5,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-07": {
+        "total": 2,
+        "text": 1,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-08": {
+        "total": 29,
+        "text": 27,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-09": {
+        "total": 24,
+        "text": 7,
+        "mediaOnly": 13,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-10": {
+        "total": 21,
+        "text": 12,
+        "mediaOnly": 9,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-11": {
+        "total": 14,
+        "text": 10,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-12": {
+        "total": 10,
+        "text": 5,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-13": {
+        "total": 13,
+        "text": 7,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-14": {
+        "total": 13,
+        "text": 10,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-15": {
+        "total": 27,
+        "text": 18,
+        "mediaOnly": 2,
+        "retruth": 7,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-16": {
+        "total": 16,
+        "text": 5,
+        "mediaOnly": 11,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-17": {
+        "total": 23,
+        "text": 20,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-18": {
+        "total": 23,
+        "text": 15,
+        "mediaOnly": 4,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-19": {
+        "total": 27,
+        "text": 7,
+        "mediaOnly": 18,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-20": {
+        "total": 21,
+        "text": 17,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-21": {
+        "total": 13,
+        "text": 10,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-22": {
+        "total": 43,
+        "text": 33,
+        "mediaOnly": 8,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-23": {
+        "total": 41,
+        "text": 13,
+        "mediaOnly": 22,
+        "retruth": 4,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-24": {
+        "total": 20,
+        "text": 11,
+        "mediaOnly": 4,
+        "retruth": 4,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-25": {
+        "total": 15,
+        "text": 6,
+        "mediaOnly": 5,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-26": {
+        "total": 15,
+        "text": 15,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-27": {
+        "total": 35,
+        "text": 13,
+        "mediaOnly": 9,
+        "retruth": 12,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-28": {
+        "total": 17,
+        "text": 7,
+        "mediaOnly": 7,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-29": {
+        "total": 21,
+        "text": 19,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-06-30": {
+        "total": 26,
+        "text": 22,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-01": {
+        "total": 11,
+        "text": 8,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-02": {
+        "total": 7,
+        "text": 6,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-03": {
+        "total": 12,
+        "text": 8,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-04": {
+        "total": 20,
+        "text": 7,
+        "mediaOnly": 12,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-05": {
+        "total": 110,
+        "text": 37,
+        "mediaOnly": 50,
+        "retruth": 23,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-06": {
+        "total": 29,
+        "text": 7,
+        "mediaOnly": 20,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-07": {
+        "total": 22,
+        "text": 13,
+        "mediaOnly": 7,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-08": {
+        "total": 22,
+        "text": 8,
+        "mediaOnly": 14,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-09": {
+        "total": 1,
+        "text": 1,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-10": {
+        "total": 27,
+        "text": 19,
+        "mediaOnly": 5,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-11": {
+        "total": 14,
+        "text": 7,
+        "mediaOnly": 4,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-12": {
+        "total": 13,
+        "text": 5,
+        "mediaOnly": 4,
+        "retruth": 3,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-13": {
+        "total": 44,
+        "text": 27,
+        "mediaOnly": 12,
+        "retruth": 4,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-14": {
+        "total": 37,
+        "text": 16,
+        "mediaOnly": 13,
+        "retruth": 5,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-15": {
+        "total": 25,
+        "text": 11,
+        "mediaOnly": 13,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-16": {
+        "total": 8,
+        "text": 1,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-17": {
+        "total": 15,
+        "text": 12,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-19": {
+        "total": 40,
+        "text": 17,
+        "mediaOnly": 18,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-20": {
+        "total": 11,
+        "text": 7,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-21": {
+        "total": 36,
+        "text": 15,
+        "mediaOnly": 15,
+        "retruth": 5,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-22": {
+        "total": 19,
+        "text": 8,
+        "mediaOnly": 10,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-23": {
+        "total": 15,
+        "text": 9,
+        "mediaOnly": 3,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-24": {
+        "total": 8,
+        "text": 7,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-25": {
+        "total": 3,
+        "text": 2,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-26": {
+        "total": 55,
+        "text": 2,
+        "mediaOnly": 43,
+        "retruth": 9,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-27": {
+        "total": 39,
+        "text": 14,
+        "mediaOnly": 11,
+        "retruth": 9,
+        "linkOnly": 5,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-28": {
+        "total": 45,
+        "text": 28,
+        "mediaOnly": 3,
+        "retruth": 13,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-29": {
+        "total": 4,
+        "text": 3,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-30": {
+        "total": 6,
+        "text": 4,
+        "mediaOnly": 0,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-07-31": {
+        "total": 6,
+        "text": 4,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-01": {
+        "total": 44,
+        "text": 7,
+        "mediaOnly": 25,
+        "retruth": 12,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-02": {
+        "total": 9,
+        "text": 7,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-03": {
+        "total": 49,
+        "text": 44,
+        "mediaOnly": 3,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-04": {
+        "total": 71,
+        "text": 24,
+        "mediaOnly": 37,
+        "retruth": 10,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-05": {
+        "total": 11,
+        "text": 7,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-06": {
+        "total": 32,
+        "text": 14,
+        "mediaOnly": 16,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-07": {
+        "total": 22,
+        "text": 11,
+        "mediaOnly": 10,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-08": {
+        "total": 30,
+        "text": 12,
+        "mediaOnly": 15,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-09": {
+        "total": 15,
+        "text": 9,
+        "mediaOnly": 5,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-10": {
+        "total": 28,
+        "text": 23,
+        "mediaOnly": 4,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-11": {
+        "total": 25,
+        "text": 7,
+        "mediaOnly": 16,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-12": {
+        "total": 33,
+        "text": 28,
+        "mediaOnly": 4,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-13": {
+        "total": 30,
+        "text": 22,
+        "mediaOnly": 2,
+        "retruth": 6,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-14": {
+        "total": 42,
+        "text": 15,
+        "mediaOnly": 21,
+        "retruth": 6,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-15": {
+        "total": 21,
+        "text": 10,
+        "mediaOnly": 10,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-16": {
+        "total": 23,
+        "text": 19,
+        "mediaOnly": 0,
+        "retruth": 3,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-17": {
+        "total": 39,
+        "text": 35,
+        "mediaOnly": 1,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-18": {
+        "total": 55,
+        "text": 23,
+        "mediaOnly": 30,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-19": {
+        "total": 18,
+        "text": 7,
+        "mediaOnly": 6,
+        "retruth": 4,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-20": {
+        "total": 15,
+        "text": 3,
+        "mediaOnly": 8,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-21": {
+        "total": 66,
+        "text": 41,
+        "mediaOnly": 17,
+        "retruth": 7,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-22": {
+        "total": 9,
+        "text": 2,
+        "mediaOnly": 6,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-23": {
+        "total": 16,
+        "text": 13,
+        "mediaOnly": 1,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-24": {
+        "total": 38,
+        "text": 15,
+        "mediaOnly": 12,
+        "retruth": 5,
+        "linkOnly": 6,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-25": {
+        "total": 33,
+        "text": 22,
+        "mediaOnly": 8,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-26": {
+        "total": 49,
+        "text": 22,
+        "mediaOnly": 20,
+        "retruth": 7,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-27": {
+        "total": 27,
+        "text": 10,
+        "mediaOnly": 15,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-28": {
+        "total": 49,
+        "text": 27,
+        "mediaOnly": 17,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-29": {
+        "total": 20,
+        "text": 6,
+        "mediaOnly": 11,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-30": {
+        "total": 28,
+        "text": 19,
+        "mediaOnly": 7,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-08-31": {
+        "total": 25,
+        "text": 21,
+        "mediaOnly": 1,
+        "retruth": 2,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-01": {
+        "total": 42,
+        "text": 39,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-02": {
+        "total": 9,
+        "text": 8,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-03": {
+        "total": 14,
+        "text": 10,
+        "mediaOnly": 2,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-04": {
+        "total": 24,
+        "text": 15,
+        "mediaOnly": 4,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-05": {
+        "total": 1,
+        "text": 1,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-06": {
+        "total": 64,
+        "text": 22,
+        "mediaOnly": 41,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-07": {
+        "total": 39,
+        "text": 14,
+        "mediaOnly": 23,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-08": {
+        "total": 19,
+        "text": 6,
+        "mediaOnly": 9,
+        "retruth": 3,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-09": {
+        "total": 7,
+        "text": 2,
+        "mediaOnly": 5,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-10": {
+        "total": 25,
+        "text": 3,
+        "mediaOnly": 9,
+        "retruth": 6,
+        "linkOnly": 7,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-11": {
+        "total": 11,
+        "text": 4,
+        "mediaOnly": 6,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-12": {
+        "total": 1,
+        "text": 1,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-13": {
+        "total": 12,
+        "text": 5,
+        "mediaOnly": 6,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-14": {
+        "total": 28,
+        "text": 18,
+        "mediaOnly": 5,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-15": {
+        "total": 8,
+        "text": 7,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-16": {
+        "total": 11,
+        "text": 3,
+        "mediaOnly": 4,
+        "retruth": 3,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-17": {
+        "total": 21,
+        "text": 9,
+        "mediaOnly": 12,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-18": {
+        "total": 25,
+        "text": 22,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-19": {
+        "total": 5,
+        "text": 3,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-20": {
+        "total": 14,
+        "text": 8,
+        "mediaOnly": 6,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-21": {
+        "total": 17,
+        "text": 14,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-22": {
+        "total": 7,
+        "text": 6,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-23": {
+        "total": 8,
+        "text": 6,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-24": {
+        "total": 25,
+        "text": 13,
+        "mediaOnly": 6,
+        "retruth": 6,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-25": {
+        "total": 30,
+        "text": 7,
+        "mediaOnly": 19,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-26": {
+        "total": 60,
+        "text": 20,
+        "mediaOnly": 38,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-27": {
+        "total": 32,
+        "text": 2,
+        "mediaOnly": 29,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-28": {
+        "total": 13,
+        "text": 11,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-29": {
+        "total": 6,
+        "text": 2,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-09-30": {
+        "total": 33,
+        "text": 19,
+        "mediaOnly": 9,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-01": {
+        "total": 19,
+        "text": 9,
+        "mediaOnly": 8,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-02": {
+        "total": 23,
+        "text": 14,
+        "mediaOnly": 4,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-03": {
+        "total": 24,
+        "text": 11,
+        "mediaOnly": 8,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-04": {
+        "total": 37,
+        "text": 12,
+        "mediaOnly": 23,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-05": {
+        "total": 14,
+        "text": 12,
+        "mediaOnly": 0,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-06": {
+        "total": 8,
+        "text": 8,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-07": {
+        "total": 15,
+        "text": 8,
+        "mediaOnly": 5,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-08": {
+        "total": 12,
+        "text": 11,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-09": {
+        "total": 7,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-10": {
+        "total": 25,
+        "text": 9,
+        "mediaOnly": 13,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-11": {
+        "total": 17,
+        "text": 9,
+        "mediaOnly": 4,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-12": {
+        "total": 36,
+        "text": 7,
+        "mediaOnly": 19,
+        "retruth": 10,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-13": {
+        "total": 29,
+        "text": 12,
+        "mediaOnly": 13,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-14": {
+        "total": 34,
+        "text": 10,
+        "mediaOnly": 21,
+        "retruth": 2,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-15": {
+        "total": 17,
+        "text": 6,
+        "mediaOnly": 10,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-16": {
+        "total": 15,
+        "text": 4,
+        "mediaOnly": 7,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-17": {
+        "total": 7,
+        "text": 6,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-18": {
+        "total": 19,
+        "text": 10,
+        "mediaOnly": 5,
+        "retruth": 3,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-19": {
+        "total": 84,
+        "text": 44,
+        "mediaOnly": 34,
+        "retruth": 6,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-20": {
+        "total": 25,
+        "text": 13,
+        "mediaOnly": 8,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-21": {
+        "total": 37,
+        "text": 15,
+        "mediaOnly": 10,
+        "retruth": 12,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-22": {
+        "total": 114,
+        "text": 56,
+        "mediaOnly": 16,
+        "retruth": 42,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-23": {
+        "total": 6,
+        "text": 4,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-24": {
+        "total": 23,
+        "text": 10,
+        "mediaOnly": 5,
+        "retruth": 6,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-25": {
+        "total": 18,
+        "text": 9,
+        "mediaOnly": 6,
+        "retruth": 1,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-26": {
+        "total": 44,
+        "text": 40,
+        "mediaOnly": 1,
+        "retruth": 2,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-27": {
+        "total": 34,
+        "text": 14,
+        "mediaOnly": 8,
+        "retruth": 8,
+        "linkOnly": 4,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-28": {
+        "total": 17,
+        "text": 8,
+        "mediaOnly": 1,
+        "retruth": 5,
+        "linkOnly": 3,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-29": {
+        "total": 50,
+        "text": 27,
+        "mediaOnly": 9,
+        "retruth": 14,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-30": {
+        "total": 83,
+        "text": 55,
+        "mediaOnly": 10,
+        "retruth": 16,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2026-10-31": {
+        "total": 114,
+        "text": 91,
+        "mediaOnly": 9,
+        "retruth": 12,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-01": {
+        "total": 58,
+        "text": 51,
+        "mediaOnly": 2,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-02": {
+        "total": 142,
+        "text": 123,
+        "mediaOnly": 3,
+        "retruth": 14,
+        "linkOnly": 2,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-03": {
+        "total": 138,
+        "text": 129,
+        "mediaOnly": 5,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-04": {
+        "total": 3,
+        "text": 2,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-05": {
+        "total": 6,
+        "text": 4,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-06": {
+        "total": 8,
+        "text": 5,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-07": {
+        "total": 23,
+        "text": 4,
+        "mediaOnly": 13,
+        "retruth": 6,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-08": {
+        "total": 8,
+        "text": 4,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-09": {
+        "total": 7,
+        "text": 5,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-10": {
+        "total": 9,
+        "text": 8,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-11": {
+        "total": 5,
+        "text": 2,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-12": {
+        "total": 12,
+        "text": 12,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-13": {
+        "total": 4,
+        "text": 2,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-14": {
+        "total": 17,
+        "text": 6,
+        "mediaOnly": 4,
+        "retruth": 7,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-15": {
+        "total": 14,
+        "text": 6,
+        "mediaOnly": 5,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-16": {
+        "total": 12,
+        "text": 3,
+        "mediaOnly": 7,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-17": {
+        "total": 2,
+        "text": 1,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-18": {
+        "total": 1,
+        "text": 1,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-19": {
+        "total": 28,
+        "text": 9,
+        "mediaOnly": 14,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-20": {
+        "total": 1,
+        "text": 0,
+        "mediaOnly": 0,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-21": {
+        "total": 40,
+        "text": 0,
+        "mediaOnly": 40,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-22": {
+        "total": 24,
+        "text": 7,
+        "mediaOnly": 11,
+        "retruth": 6,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-23": {
+        "total": 7,
+        "text": 4,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-24": {
+        "total": 8,
+        "text": 5,
+        "mediaOnly": 1,
+        "retruth": 1,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-25": {
+        "total": 10,
+        "text": 7,
+        "mediaOnly": 0,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-26": {
+        "total": 9,
+        "text": 5,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-27": {
+        "total": 13,
+        "text": 1,
+        "mediaOnly": 12,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-28": {
+        "total": 10,
+        "text": 3,
+        "mediaOnly": 7,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-29": {
+        "total": 11,
+        "text": 4,
+        "mediaOnly": 3,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-11-30": {
+        "total": 2,
+        "text": 1,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-01": {
+        "total": 6,
+        "text": 3,
+        "mediaOnly": 3,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-02": {
+        "total": 4,
+        "text": 3,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-03": {
+        "total": 13,
+        "text": 6,
+        "mediaOnly": 4,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-04": {
+        "total": 16,
+        "text": 9,
+        "mediaOnly": 6,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-05": {
+        "total": 15,
+        "text": 1,
+        "mediaOnly": 14,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-06": {
+        "total": 45,
+        "text": 9,
+        "mediaOnly": 15,
+        "retruth": 21,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-07": {
+        "total": 3,
+        "text": 3,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-08": {
+        "total": 18,
+        "text": 10,
+        "mediaOnly": 2,
+        "retruth": 5,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-09": {
+        "total": 5,
+        "text": 5,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-10": {
+        "total": 11,
+        "text": 2,
+        "mediaOnly": 4,
+        "retruth": 5,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-11": {
+        "total": 2,
+        "text": 2,
+        "mediaOnly": 0,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-12": {
+        "total": 13,
+        "text": 8,
+        "mediaOnly": 4,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-13": {
+        "total": 5,
+        "text": 2,
+        "mediaOnly": 2,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-14": {
+        "total": 1,
+        "text": 0,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-16": {
+        "total": 13,
+        "text": 2,
+        "mediaOnly": 8,
+        "retruth": 3,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-17": {
+        "total": 11,
+        "text": 3,
+        "mediaOnly": 2,
+        "retruth": 5,
+        "linkOnly": 1,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-18": {
+        "total": 10,
+        "text": 6,
+        "mediaOnly": 3,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-19": {
+        "total": 12,
+        "text": 2,
+        "mediaOnly": 9,
+        "retruth": 1,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-20": {
+        "total": 27,
+        "text": 13,
+        "mediaOnly": 10,
+        "retruth": 4,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-21": {
+        "total": 7,
+        "text": 3,
+        "mediaOnly": 4,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-22": {
+        "total": 32,
+        "text": 4,
+        "mediaOnly": 21,
+        "retruth": 7,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-23": {
+        "total": 6,
+        "text": 5,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-24": {
+        "total": 2,
+        "text": 1,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-25": {
+        "total": 10,
+        "text": 5,
+        "mediaOnly": 3,
+        "retruth": 2,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-26": {
+        "total": 1,
+        "text": 0,
+        "mediaOnly": 1,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      },
+      "2026-12-27": {
+        "total": 7,
+        "text": 5,
+        "mediaOnly": 2,
+        "retruth": 0,
+        "linkOnly": 0,
+        "unclassifiedEarly": 0
+      }
+    }
+  }
 }
