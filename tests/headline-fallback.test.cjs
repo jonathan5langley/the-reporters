@@ -17,6 +17,14 @@ const long=report("Congress approves a major new bill to improve rural healthcar
 assert.equal(selectDominantHeadline([long],now),null);
 assert.equal(selectHeadlineWithFallback([long],now).headline,long.title,"Verbatim fallback never invents or truncates facts");
 assert.equal(selectHeadlineWithFallback([],now,[],{a:long}).mode,"cached");
+const old=report("Trump signs sweeping bipartisan health package into law",15);
+assert.equal(selectHeadlineWithFallback([old,long],now).a,long,"A new substantive long headline beats an old short headline");
+const recap=report("A year of US protest in 2026, from ICE Out to No Kings – in pictures",0.1);
+assert.equal(frontPageNews(recap),false,"Year-end recap not a lead");
+assert.equal(frontPageNews(report("Catch up on the AP coverage of the strikes",0.1)),false,"Roundup not a lead");
+assert.equal(frontPageNews(report("Live updates: Trump says something",0.1)),false,"Live wrapper not a new headline");
+assert.equal(freshFrontPage(report("Yesterday's article",25),now),false,"24-hour landing page cutoff");
+
 for(const a of [report(long.title,25),report(long.title,-2),report(long.title,1,"Politics","javascript:alert(1)"),report("Congress faces speculation over a possible bill?",1),report("WATCH: Congress passes a healthcare bill in Washington",1,"Politics","https://example.org/video/a")]){
  assert.equal(selectHeadlineWithFallback([a],now),null,a.title);
 }

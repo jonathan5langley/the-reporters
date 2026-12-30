@@ -7,6 +7,7 @@ from urllib.parse import urlparse, urljoin
 import feedparser
 import requests
 from headline_evidence import build_headline_evidence
+from publication_history import stabilize_publications
 
 ROOT = Path(__file__).resolve().parents[1]
 feeds = json.loads((ROOT / "feeds.json").read_text(encoding="utf-8"))
@@ -200,6 +201,15 @@ for feed in feeds:
 output_now = datetime.now(timezone.utc)
 articles = [a for a in articles if not a["category"].startswith("Local:")
             or fresh_local_publication(parse_local_publication(a["published"]), output_now)]
+try:
+    prior_snapshot = json.loads((ROOT / "data/articles.json").read_text(encoding="utf-8"))
+except (OSError, ValueError):
+    prior_snapshot = {}
+try:
+    publication_seed = json.loads((ROOT / "data/headline-publication-seed.json").read_text(encoding="utf-8"))
+except (OSError, ValueError):
+    publication_seed = {}
+publication_history = stabilize_publications(prior_snapshot, articles, output_now, publication_seed)
 articles.sort(key=lambda a: a.get("published") or "", reverse=True)
 balanced = []
 category_counts = {}
@@ -211,13 +221,11 @@ for article in articles:
     category_counts[category] = category_counts.get(category, 0) + 1
 # Use the preceding feed snapshot to retain event evidence across changing
 # publisher headlines. This archive is separate from the regular news grid.
-try:
-    prior_snapshot = json.loads((ROOT / "data/articles.json").read_text(encoding="utf-8"))
-except (OSError, ValueError):
-    prior_snapshot = {}
+
 out = {
     "updated_at": datetime.now(timezone.utc).isoformat(),
     "headline_evidence": build_headline_evidence(prior_snapshot, articles, output_now),
+    "publication_history": publication_history,
     "articles": balanced,
     "feed_status": statuses
 }

@@ -9,6 +9,8 @@ on:
       - app.js
       - index.html
       - tests/headline-*.test.cjs
+      - scripts/publication_history.py
+      - scripts/test_publication_history.py
       - .github/workflows/check-headline.yml
 permissions:
   contents: read
@@ -21,5 +23,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: python scripts/test_publication_history.py
       - run: node tests/headline-urgency.test.cjs
       - run: node tests/headline-fallback.test.cjs data/articles.json --current-time

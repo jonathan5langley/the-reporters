@@ -24,7 +24,7 @@ const iran=report("U.S. launches military strikes on Iran in escalating conflict
 const iran2=report("United States strikes Iran in major escalation","Associated Press","apnews.com","U.S. military operation reported.");
 assert.equal(selectUrgentHeadline([iran,iran2],now).headline,"U.S. Launches Strikes on Iran","Not limited to Cuba");
 assert.equal(selectUrgentHeadline([ap,iran],now),null,"Different incidents cannot corroborate one another");
-assert.equal(selectUrgentHeadline([{...ap,published:new Date(now-13*3600000).toISOString()},{...cbs,published:new Date(now-13*3600000).toISOString()}],now),null,"Old incidents expire");
+assert.equal(selectUrgentHeadline([{...ap,published:new Date(now-9*3600000).toISOString()},{...cbs,published:new Date(now-9*3600000).toISOString()}],now),null,"Old incidents expire");
 for(const title of ["Trump threatens to attack Cuba","Lawmakers warn Trump not to attack Cuba","US could launch strikes on Cuba","US strikes Cuba deal","U.S. hits Cuba with sanctions","WATCH: US strikes Cuba","US strikes Cuba: What to know?"]){
  assert.equal(urgentDirectEvent(report(title,"CBS News","cbsnews.com")),null,title);
 }
@@ -39,9 +39,10 @@ assert.equal(urgentDirectEvent(revised)?.headline,"U.S. Launches Strikes on Cuba
 const lateAnchor={...ap,published:new Date(now-15*3600000).toISOString()};
 const follow1=report("World leaders react to U.S. attack on Cuba","NPR News","npr.org","International condemnation followed the U.S. military strike.");
 const follow2=report("Trump defends airstrikes on Cuba after US attacks Cuba","The Guardian - US","theguardian.com","The US military attacked Cuba earlier today.");
-const late=selectDominantHeadline([routine,follow1,follow2],now,[lateAnchor]);
-assert.equal(late?.continuing,true,"Prior verified anchor and two new independent follow-ups retain lead");
-assert.equal(late.headline,"U.S. Launches Strikes on Cuba");
+const timely=report("Trump signs sweeping bipartisan health package into law","The Hill","thehill.com");
+const late=selectDominantHeadline([timely,follow1,follow2],now,[lateAnchor]);
+assert.equal(late?.continuing,undefined,"Old anchors must not be replayed even with current follow-ups");
+assert.equal(late.a,timely,"A current substantive development takes precedence over old breaking wording");
 assert.equal(selectContinuingHeadline([follow1,follow2],now,[]),null,"Follow-ups alone cannot originate an event");
 assert.equal(selectContinuingHeadline([follow1,{...follow2,source:"NPR News",link:"https://npr.org/another"}],now,[lateAnchor]),null,"Duplicated source cannot keep a lead alive");
 assert.equal(selectContinuingHeadline([follow1,follow2],now,[{...lateAnchor,published:new Date(now-37*3600000).toISOString()}]),null,"Archive expires");
