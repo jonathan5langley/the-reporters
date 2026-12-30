@@ -2249,7 +2249,7 @@
     {
       "slug": "business-of-living-longer",
       "category": "Lifestyle",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "title": "The Business of Living Longer",
       "angle": "Evidence-led scrutiny of longevity industry marketing, healthy aging evidence, consumer spending and regulatory limits; avoid medical recommendations, unproven supplements and unsupported lifespan claims.",
       "sources": [
@@ -2297,7 +2297,18 @@
         "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
         "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
       },
-      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
+      "publication": {
+        "state": "published",
+        "path": "original/business-of-living-longer.html",
+        "commit_sha": "4b864b379a9c9b4394177b852200b886b7086d3c",
+        "published_local_date": "2026-12-30",
+        "local_hour": 11,
+        "article_url": "https://the-reporters.pages.dev/original/business-of-living-longer.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/business-of-living-longer.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261230-business-of-living-longer-0a8ee519"
+      }
     },
     {
       "slug": "television-sitcom-evolution",
@@ -3083,7 +3094,7 @@
         22
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 1
+      "published_count_observed": 2
     }
   },
   "last_check": {
@@ -3177,7 +3188,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 11,
+    "reserve_ready_count": 10,
     "reserve_verified_as_of": "2026-12-30",
     "queued_subjects": 10,
     "editorial_balance": {
@@ -3213,9 +3224,9 @@
     "notes": "15 original manuscripts completed, sources linked, publisher word-count, markup, metadata and source-host safeguards passed locally. Actual binaries also validated."
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 10,
-    "published_today": 1,
+    "status": "published",
+    "hour": 11,
+    "published_today": 2,
     "hours": [
       6,
       8,
@@ -3227,7 +3238,9 @@
       22
     ],
     "reserve_ready": 11,
-    "checked_at": "2026-12-30T16:55:44.933635+00:00",
+    "slug": "business-of-living-longer",
+    "commit": "4b864b379a9c9b4394177b852200b886b7086d3c",
+    "checked_at": "2026-12-30T17:52:08.764667+00:00",
     "local_date": "2026-12-30"
   },
   "last_image_check": {

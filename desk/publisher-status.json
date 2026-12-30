@@ -516,12 +516,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261230-hollywood-original-movies-89aa9966",
       "verified_at": "2026-12-30T14:08:40.667379+00:00"
+    },
+    "business-of-living-longer": {
+      "state": "published",
+      "path": "original/business-of-living-longer.html",
+      "commit_sha": "4b864b379a9c9b4394177b852200b886b7086d3c",
+      "published_local_date": "2026-12-30",
+      "local_hour": 11,
+      "article_url": "https://the-reporters.pages.dev/original/business-of-living-longer.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/business-of-living-longer.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261230-business-of-living-longer-0a8ee519"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 10,
-    "published_today": 1,
+    "status": "published",
+    "hour": 11,
+    "published_today": 2,
     "hours": [
       6,
       8,
@@ -533,7 +544,9 @@
       22
     ],
     "reserve_ready": 11,
-    "checked_at": "2026-12-30T16:55:44.933635+00:00",
+    "slug": "business-of-living-longer",
+    "commit": "4b864b379a9c9b4394177b852200b886b7086d3c",
+    "checked_at": "2026-12-30T17:52:08.764667+00:00",
     "local_date": "2026-12-30"
   }
 }
