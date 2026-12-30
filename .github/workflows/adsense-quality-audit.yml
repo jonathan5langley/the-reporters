@@ -1,0 +1,50 @@
+name: AdSense quality audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/adsense-quality-audit.yml']
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify category generation, site metadata and local paths
+        run: |
+          python scripts/generate_categories.py --check
+          python scripts/audit_adsense.py
+          python scripts/test_generate_sitemap.py
+          python scripts/generate_sitemap.py --output "$RUNNER_TEMP/sitemap-preview.xml"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sitemap-preview-not-for-submission
+          path: ${{ runner.temp }}/sitemap-preview.xml
+  browsers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-package-lock playwright lighthouse
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - name: Live desktop and mobile viewport test
+        run: node tests/adsense-live-audit.cjs
+      - name: Lighthouse mobile and desktop
+        if: always()
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: |
+          npx lighthouse https://thereporters.com/ --chrome-flags="--headless --no-sandbox" --output=json --output-path=mobile-lighthouse.json --quiet
+          npx lighthouse https://thereporters.com/ --preset=desktop --chrome-flags="--headless --no-sandbox" --output=json --output-path=desktop-lighthouse.json --quiet
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-and-performance-audit
+          path: |
+            site-audit.json
+            mobile-lighthouse.json
+            desktop-lighthouse.json
