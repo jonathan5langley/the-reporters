@@ -3,12 +3,12 @@
   "publisher": "The Reporters",
   "research": "The Reporters Data Center",
   "updatedOn": "2026-12-30",
-  "coverage": "Selected source-linked evidence from 2017–2026, including historical backfill and recent public statements. The Lie-O-Meter defaults to January 1, 2025 through the current date and has reviewed occurrences in every calendar month of 2025 and 2026; actual earliest and latest claim dates are stated separately from the selected window. Monthly coverage is not continuous coverage or a census; large numbers of statements remain unreviewed. This is not a representative estimate of accuracy. The Reporters research counts reviewed occurrences, not unique allegations. Distinct repeated utterances are counted once per reviewed event. Timing overlaps include comparison cases, preplanned events and announcements before scrutiny; timing alone does not establish motive or media diversion. Hourly checks do not guarantee complete or live transcription. Historical audit tracks distinct calendar days containing reviewed claims, not continuous coverage. 110 of 729 dates contain reviewed claim records as of December 30, 2026; no inference about other days is permitted.",
+  "coverage": "Selected source-linked evidence from 2017–2026, including historical backfill and recent public statements. The Lie-O-Meter defaults to January 1, 2025 through the current date and has reviewed occurrences in every calendar month of 2025 and 2026; actual earliest and latest claim dates are stated separately from the selected window. Monthly coverage is not continuous coverage or a census; large numbers of statements remain unreviewed. This is not a representative estimate of accuracy. The Reporters research counts reviewed occurrences, not unique allegations. Distinct repeated utterances are counted once per reviewed event. Timing overlaps include comparison cases, preplanned events and announcements before scrutiny; timing alone does not establish motive or media diversion. Hourly checks do not guarantee complete or live transcription. Historical audit tracks distinct calendar days containing reviewed claims, not continuous coverage. 123 of 729 dates contain reviewed claim records as of December 30, 2026; no inference about other days is permitted.",
   "monitoring": {
     "lastChecked": "2026-12-30",
-    "scope": "Historical backfill across 12 previously unrepresented public events in 2025 and 2026; 110 distinct dates with reviewed claims out of 729 calendar days since Jan 1, 2025. Dates without claim records have not been certified as reviewed or claim-free. Event coverage remains partial.",
-    "lastCheckedAt": "2026-12-30T17:31:30.503Z",
-    "lastRunStatus": "Historical event audit added 107 claim occurrences, with original statement links and contemporaneous fact-check evidence. No current-hour comprehensive review is claimed in this historical pass."
+    "scope": "Historical event backfill; 123 distinct dates have reviewed claim records out of 729 calendar days since Jan 1, 2025. No-record dates are not certified as claim-free; current-hour review is not claimed.",
+    "lastCheckedAt": "2026-12-30T17:38:24.733Z",
+    "lastRunStatus": "Historical audit added 35 dated claim occurrences, including 33 false or misleading findings, using CNN and TIME fact-checks and available dated transcripts. This is a partial historical evidence pass."
   },
   "claims": [
     {
@@ -11992,6 +11992,300 @@
       "reviewedOn": "2026-12-26"
     },
     {
+      "id": "2025-04-22-trade-loss-2t",
+      "date": "2025-04-22",
+      "channel": "TIME interview",
+      "topic": "Trade",
+      "claim": "The US was losing $2 trillion annually through trade.",
+      "verdict": "false",
+      "analysis": "The 2024 goods and services deficit was $917.8 billion; a deficit is not money lost.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://time.com/7280114/donald-trump-2025-interview-transcript/"
+        },
+        {
+          "label": "TIME interview fact-check",
+          "url": "https://time.com/7280129/donald-trump-fact-check-2025-interview/"
+        }
+      ],
+      "claimKey": "trade-loss-2t",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-22-prisons-emptied",
+      "date": "2025-04-22",
+      "channel": "TIME interview",
+      "topic": "Immigration",
+      "claim": "Most countries emptied prisons to send criminals to America.",
+      "verdict": "unverified",
+      "analysis": "Migration researchers found no evidence of such a widespread practice.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://time.com/7280114/donald-trump-2025-interview-transcript/"
+        },
+        {
+          "label": "TIME interview fact-check",
+          "url": "https://time.com/7280129/donald-trump-fact-check-2025-interview/"
+        }
+      ],
+      "claimKey": "prisons-emptied",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-22-grocery-prices-down",
+      "date": "2025-04-22",
+      "channel": "TIME interview",
+      "topic": "Economy",
+      "claim": "Grocery prices had declined.",
+      "verdict": "false",
+      "analysis": "March grocery prices increased 0.5% month over month and 2.4% over the previous year.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://time.com/7280114/donald-trump-2025-interview-transcript/"
+        },
+        {
+          "label": "TIME interview fact-check",
+          "url": "https://time.com/7280129/donald-trump-fact-check-2025-interview/"
+        }
+      ],
+      "claimKey": "grocery-prices-down",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-22-no-inflation-first-term",
+      "date": "2025-04-22",
+      "channel": "TIME interview",
+      "topic": "Economy",
+      "claim": "There was no inflation during Trump's first term.",
+      "verdict": "false",
+      "analysis": "Inflation was positive both in January 2020 and at the end of his first term.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://time.com/7280114/donald-trump-2025-interview-transcript/"
+        },
+        {
+          "label": "TIME interview fact-check",
+          "url": "https://time.com/7280129/donald-trump-fact-check-2025-interview/"
+        }
+      ],
+      "claimKey": "no-inflation-first-term",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-22-biden-record-inflation",
+      "date": "2025-04-22",
+      "channel": "TIME interview",
+      "topic": "Economy",
+      "claim": "Inflation under Biden was the highest in US history.",
+      "verdict": "false",
+      "analysis": "The 2022 increase was below rates recorded in 1980 and other historic periods.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://time.com/7280114/donald-trump-2025-interview-transcript/"
+        },
+        {
+          "label": "TIME interview fact-check",
+          "url": "https://time.com/7280129/donald-trump-fact-check-2025-interview/"
+        }
+      ],
+      "claimKey": "biden-record-inflation",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-22-india-tariffs-100-150",
+      "date": "2025-04-22",
+      "channel": "TIME interview",
+      "topic": "Trade",
+      "claim": "India applied tariffs of 100–150% to US goods as a general rule.",
+      "verdict": "false",
+      "analysis": "The 2024 average was 17%, and agricultural tariffs averaged 39%.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://time.com/7280114/donald-trump-2025-interview-transcript/"
+        },
+        {
+          "label": "TIME interview fact-check",
+          "url": "https://time.com/7280129/donald-trump-fact-check-2025-interview/"
+        }
+      ],
+      "claimKey": "india-tariffs-100-150",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-22-crime-biden",
+      "date": "2025-04-22",
+      "channel": "TIME interview",
+      "topic": "Crime",
+      "claim": "Crime rates surged under Biden.",
+      "verdict": "false",
+      "analysis": "FBI data show violent crime and homicide declined from 2020 to 2023; the aggregate claim is not supported.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://time.com/7280114/donald-trump-2025-interview-transcript/"
+        },
+        {
+          "label": "TIME interview fact-check",
+          "url": "https://time.com/7280129/donald-trump-fact-check-2025-interview/"
+        }
+      ],
+      "claimKey": "crime-biden",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-22-eu-trade-loss-300b",
+      "date": "2025-04-22",
+      "channel": "TIME interview",
+      "topic": "Trade",
+      "claim": "Trade with the EU was costing the United States $300 billion in losses.",
+      "verdict": "misleading",
+      "analysis": "A trade deficit measures net imports, not financial loss; goods and services trade figures do not support that description.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://time.com/7280114/donald-trump-2025-interview-transcript/"
+        },
+        {
+          "label": "TIME interview fact-check",
+          "url": "https://time.com/7280129/donald-trump-fact-check-2025-interview/"
+        }
+      ],
+      "claimKey": "eu-trade-loss-300b",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-22-abrams-2b-grant",
+      "date": "2025-04-22",
+      "channel": "TIME interview",
+      "topic": "Government spending",
+      "claim": "Stacey Abrams personally received a $2 billion environmental grant.",
+      "verdict": "false",
+      "analysis": "The grant was awarded to a multi-organization consortium. Abrams was a former employee of one participant and her spokesperson and employer said she received none of the grant.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://time.com/7280114/donald-trump-2025-interview-transcript/"
+        },
+        {
+          "label": "TIME interview fact-check",
+          "url": "https://time.com/7280129/donald-trump-fact-check-2025-interview/"
+        }
+      ],
+      "claimKey": "abrams-2b-grant",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-22-2020-election-stolen",
+      "date": "2025-04-22",
+      "channel": "TIME interview",
+      "topic": "Elections",
+      "claim": "Widespread cheating affected the 2020 presidential election.",
+      "verdict": "false",
+      "analysis": "Election officials, audits and court proceedings did not establish widespread fraud that changed the result.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://time.com/7280114/donald-trump-2025-interview-transcript/"
+        },
+        {
+          "label": "TIME interview fact-check",
+          "url": "https://time.com/7280129/donald-trump-fact-check-2025-interview/"
+        }
+      ],
+      "claimKey": "2020-election-stolen",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-22-2024-election-cheating",
+      "date": "2025-04-22",
+      "channel": "TIME interview",
+      "topic": "Elections",
+      "claim": "There was substantial cheating in the 2024 presidential election.",
+      "verdict": "false",
+      "analysis": "Federal and state election officials reported no evidence of malicious activity materially affecting the election.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://time.com/7280114/donald-trump-2025-interview-transcript/"
+        },
+        {
+          "label": "TIME interview fact-check",
+          "url": "https://time.com/7280129/donald-trump-fact-check-2025-interview/"
+        }
+      ],
+      "claimKey": "2024-election-cheating",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-22-biden-time-interview-minutes",
+      "date": "2025-04-22",
+      "channel": "TIME interview",
+      "topic": "Media",
+      "claim": "Biden cut his 2024 TIME interview short to just a few minutes.",
+      "verdict": "false",
+      "analysis": "TIME published the 35-minute interview.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://time.com/7280114/donald-trump-2025-interview-transcript/"
+        },
+        {
+          "label": "TIME interview fact-check",
+          "url": "https://time.com/7280129/donald-trump-fact-check-2025-interview/"
+        }
+      ],
+      "claimKey": "biden-time-interview-minutes",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-22-canada-subsidy-200b",
+      "date": "2025-04-22",
+      "channel": "TIME interview",
+      "topic": "Trade",
+      "claim": "The United States lost $200–250 billion a year supporting Canada.",
+      "verdict": "false",
+      "analysis": "The 2024 goods trade deficit was about $63 billion; trade deficits are not subsidies. The cited military arrangements do not substantiate the claimed amount.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://time.com/7280114/donald-trump-2025-interview-transcript/"
+        },
+        {
+          "label": "TIME interview fact-check",
+          "url": "https://time.com/7280129/donald-trump-fact-check-2025-interview/"
+        }
+      ],
+      "claimKey": "canada-subsidy-200b",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-22-debt-36t",
+      "date": "2025-04-22",
+      "channel": "TIME interview",
+      "topic": "Economy",
+      "claim": "US federal debt was roughly $36 trillion.",
+      "verdict": "true",
+      "analysis": "Treasury data support the approximate amount.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://time.com/7280114/donald-trump-2025-interview-transcript/"
+        },
+        {
+          "label": "TIME interview fact-check",
+          "url": "https://time.com/7280129/donald-trump-fact-check-2025-interview/"
+        }
+      ],
+      "claimKey": "debt-36t",
+      "reviewedOn": "2026-12-30"
+    },
+    {
       "id": "2025-04-18-gas-lower-than-biden",
       "date": "2025-04-18",
       "channel": "Oval Office remarks",
@@ -12375,6 +12669,69 @@
       "reviewedOn": "2026-12-26"
     },
     {
+      "id": "2025-04-08-smelt-policy-ca-fires",
+      "date": "2025-04-08",
+      "channel": "Coal executive order remarks",
+      "topic": "Climate",
+      "claim": "California policies protecting the delta smelt caused the wildfires.",
+      "verdict": "false",
+      "analysis": "Water and fire experts rejected the causal connection; the cited policies did not cause the fires.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-energy-exploration-executive-order-april-8-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "smelt-policy-ca-fires",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-07-eu-no-us-cars",
+      "date": "2025-04-07",
+      "channel": "Meeting with Israeli prime minister",
+      "topic": "Trade",
+      "claim": "The European Union accepted no American cars.",
+      "verdict": "false",
+      "analysis": "About 165,000 US-made cars were exported to the EU in 2024.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-bilat-benjamin-netanyahu-israel-april-7-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "eu-no-us-cars",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-04-07-eu-bowling-ball-test",
+      "date": "2025-04-07",
+      "channel": "Meeting with Israeli prime minister",
+      "topic": "Trade",
+      "claim": "The EU imposed an automotive regulation requiring a bowling ball to leave no dent.",
+      "verdict": "false",
+      "analysis": "There is no such EU automotive test.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-bilat-benjamin-netanyahu-israel-april-7-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "eu-bowling-ball-test",
+      "reviewedOn": "2026-12-30"
+    },
+    {
       "id": "2025-04-02-canada-dairy-tariffs-research-rose",
       "date": "2025-04-02",
       "channel": "Rose Garden tariff address",
@@ -12468,6 +12825,69 @@
           "url": "https://kvia.com/politics/cnn-us-politics/2025/02/22/fact-check-trump-lies-at-cpac-about-the-2024-election-he-won/"
         }
       ]
+    },
+    {
+      "id": "2025-03-31-wisconsin-three-wins",
+      "date": "2025-03-31",
+      "channel": "Oval Office signing",
+      "topic": "Elections",
+      "claim": "Trump won Wisconsin in three presidential elections.",
+      "verdict": "false",
+      "analysis": "He lost Wisconsin in 2020.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-orders-white-house-march-31-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "wisconsin-three-wins",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-31-rallies-never-empty-seats",
+      "date": "2025-03-31",
+      "channel": "Oval Office signing",
+      "topic": "Elections",
+      "claim": "His 2024 campaign rallies never had empty seats.",
+      "verdict": "false",
+      "analysis": "Photographic and video records show unoccupied seats at some events.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-orders-white-house-march-31-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "rallies-never-empty-seats",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-26-ev-chargers-9b",
+      "date": "2025-03-26",
+      "channel": "Auto tariff announcement",
+      "topic": "Economy",
+      "claim": "Nine billion dollars had been spent on only eight electric vehicle charging stations.",
+      "verdict": "false",
+      "analysis": "The $7.5 billion national charging infrastructure allocation was not the construction cost of the eight stations reported as built by March 2024.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-auto-tariffs-oval-office-march-26-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "ev-chargers-9b",
+      "reviewedOn": "2026-12-30"
     },
     {
       "id": "2025-03-21-2024-vote-total-event-audit",
@@ -12918,6 +13338,116 @@
       ]
     },
     {
+      "id": "2025-03-12-nord-stream-dead",
+      "date": "2025-03-12",
+      "channel": "Meeting with Irish prime minister",
+      "topic": "Foreign policy",
+      "claim": "Nord Stream 2 was dead when his first term ended.",
+      "verdict": "false",
+      "analysis": "Construction had resumed in December 2020.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-bilat-micheal-martin-ireland-march-12-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "nord-stream-dead",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-11-canada-highest-tariffs",
+      "date": "2025-03-11",
+      "channel": "Truth Social",
+      "topic": "Trade",
+      "claim": "Canada ranked among the world's highest-tariff countries.",
+      "verdict": "false",
+      "analysis": "In 2022 World Bank data Canada's trade-weighted tariffs ranked 102nd out of 137 and averaged less than US tariffs. Recent bilateral retaliation does not substantiate the broad ranking.",
+      "sources": [
+        {
+          "label": "CNN dated claim fact-check",
+          "url": "https://www.wral.com/archive/21906193/"
+        }
+      ],
+      "claimKey": "canada-highest-tariffs",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-09-sea-level-300-years",
+      "date": "2025-03-09",
+      "channel": "Fox News interview",
+      "topic": "Climate",
+      "claim": "Climate change advocates predict just one-eighth of an inch of sea-level rise over three centuries.",
+      "verdict": "false",
+      "analysis": "NASA reported about 0.3 inches of global mean sea-level rise from 2022 to 2023 alone; the claimed prediction misrepresents scientific estimates.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-maria-bartiromo-fox-news-sunday-futures-march-9-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "sea-level-300-years",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-07-canada-dairy-tariffs-raised-biden",
+      "date": "2025-03-07",
+      "channel": "Press remarks",
+      "topic": "Trade",
+      "claim": "Canada repeatedly increased its dairy tariffs under Biden.",
+      "verdict": "false",
+      "analysis": "The over-quota tariff rates remained unchanged; the rates were retained in Trump's USMCA agreement.",
+      "sources": [
+        {
+          "label": "CNN dated claim fact-check",
+          "url": "https://www.wral.com/archive/21902259/"
+        }
+      ],
+      "claimKey": "canada-dairy-tariffs-raised-biden",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-07-canada-dairy-tariffs-context",
+      "date": "2025-03-07",
+      "channel": "Press remarks",
+      "topic": "Trade",
+      "claim": "Canadian dairy tariffs exceeding 200% were presented as the charges facing US dairy shipments generally.",
+      "verdict": "misleading",
+      "analysis": "The high rates apply above negotiated duty-free quotas; US shipments did not reach those quotas, though market access disputes remained.",
+      "sources": [
+        {
+          "label": "CNN dated claim fact-check",
+          "url": "https://www.wral.com/archive/21902259/"
+        }
+      ],
+      "claimKey": "canada-dairy-tariffs-context",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-06-trudeau-running-again",
+      "date": "2025-03-06",
+      "channel": "Truth Social",
+      "topic": "Foreign policy",
+      "claim": "Trudeau was using the tariff dispute to run again for prime minister.",
+      "verdict": "false",
+      "analysis": "Trudeau had announced his resignation and was not standing for Liberal leadership.",
+      "sources": [
+        {
+          "label": "CNN dated claim fact-check",
+          "url": "https://www.wral.com/archive/21906193/"
+        }
+      ],
+      "claimKey": "trudeau-running-again",
+      "reviewedOn": "2026-12-30"
+    },
+    {
       "id": "2025-03-04-21m-immigrants",
       "date": "2025-03-04",
       "channel": "Congressional address",
@@ -13226,6 +13756,48 @@
       ],
       "claimKey": "ukraine-350b",
       "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-02-27-schools-never-closed-sc-tn",
+      "date": "2025-02-27",
+      "channel": "Spectator interview",
+      "topic": "Education",
+      "claim": "South Carolina and Tennessee kept schools open throughout the pandemic.",
+      "verdict": "false",
+      "analysis": "South Carolina ordered closures; Tennessee recommended closures and school districts closed.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-domenech-the-spectator-february-27-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "schools-never-closed-sc-tn",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-02-27-michigan-rally-no-departures",
+      "date": "2025-02-27",
+      "channel": "Spectator interview",
+      "topic": "Elections",
+      "claim": "Nobody departed his delayed Michigan campaign rally in 2024.",
+      "verdict": "false",
+      "analysis": "Contemporaneous video shows attendees leaving before he arrived.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-domenech-the-spectator-february-27-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "michigan-rally-no-departures",
+      "reviewedOn": "2026-12-30"
     },
     {
       "id": "2025-02-26-canada-fentanyl",
@@ -13868,6 +14440,69 @@
       "reviewedOn": "2026-12-26"
     },
     {
+      "id": "2025-02-21-invented-caravan-term",
+      "date": "2025-02-21",
+      "channel": "Governors address",
+      "topic": "Immigration",
+      "claim": "Trump originated the term migrant caravan.",
+      "verdict": "false",
+      "analysis": "The expression was in use before his adoption of it.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-governors-white-house-february-21-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "invented-caravan-term",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-02-21-carter-mail-voting-commission",
+      "date": "2025-02-21",
+      "channel": "Governors address",
+      "topic": "Elections",
+      "claim": "The Carter election commission established that voting by mail inevitably produces massive fraud.",
+      "verdict": "false",
+      "analysis": "The commission discussed risks and recommended safeguards; it also cited Oregon's experience. Its findings did not establish inevitable mass fraud.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-governors-white-house-february-21-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "carter-mail-voting-commission",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-02-21-california-still-voting",
+      "date": "2025-02-21",
+      "channel": "Governors address",
+      "topic": "Elections",
+      "claim": "People in California were still voting in the November 2024 election roughly a week and a half before the speech.",
+      "verdict": "false",
+      "analysis": "California certified the result on December 13, 2024.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-governors-white-house-february-21-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "california-still-voting",
+      "reviewedOn": "2026-12-30"
+    },
+    {
       "id": "2025-02-19-ukraine-aid-missing",
       "date": "2025-02-19",
       "channel": "Truth Social",
@@ -13975,6 +14610,86 @@
       ],
       "claimKey": "ukraine-started-war",
       "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-02-11-california-still-counting",
+      "date": "2025-02-11",
+      "channel": "Truth Social",
+      "topic": "Elections",
+      "claim": "California had only just finished counting the November 2024 votes.",
+      "verdict": "false",
+      "analysis": "The state had certified the election on December 13, 2024.",
+      "sources": [
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "california-still-counting",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-02-04-world-peace-first-term",
+      "date": "2025-02-04",
+      "channel": "Oval Office remarks",
+      "topic": "Foreign policy",
+      "claim": "There was peace throughout the world when Trump left office in 2021.",
+      "verdict": "false",
+      "analysis": "Armed conflicts continued in multiple countries at that point.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-executive-order-signing-oval-office-february-4-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "world-peace-first-term",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-27-bacon-quadrupled",
+      "date": "2025-01-27",
+      "channel": "House GOP conference, Miami",
+      "topic": "Economy",
+      "claim": "Bacon prices had quadrupled during Biden's presidency.",
+      "verdict": "false",
+      "analysis": "Federal price data show an increase of about 19% through December 2024, nowhere near 300%.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-house-gop-conference-miami-january-27-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "bacon-quadrupled",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-27-apples-doubled",
+      "date": "2025-01-27",
+      "channel": "House GOP conference, Miami",
+      "topic": "Economy",
+      "claim": "Apple prices doubled under Biden.",
+      "verdict": "false",
+      "analysis": "Federal price data put the increase in the single digits.",
+      "sources": [
+        {
+          "label": "Dated statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-house-gop-conference-miami-january-27-2025/"
+        },
+        {
+          "label": "CNN first-100-days fact-check",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
+        }
+      ],
+      "claimKey": "apples-doubled",
+      "reviewedOn": "2026-12-30"
     },
     {
       "id": "2025-01-23-canada-trade-deficit-200b",
