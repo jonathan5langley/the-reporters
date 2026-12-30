@@ -2374,7 +2374,7 @@
     {
       "slug": "american-dream-luxury",
       "category": "Lifestyle",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "title": "Is the American Dream Becoming a Luxury Product?",
       "angle": "Explore household affordability of homeownership, transport, leisure and savings; Census, BLS, Fed and independent research; distinguish household composition, geographic variation and real vs nominal figures.",
       "sources": [
@@ -2417,7 +2417,18 @@
         "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
         "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
       },
-      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
+      "publication": {
+        "state": "published",
+        "path": "original/american-dream-luxury.html",
+        "commit_sha": "3ff8f49ce5876d07d314e5c9654daa29dac8089b",
+        "published_local_date": "2026-12-30",
+        "local_hour": 16,
+        "article_url": "https://the-reporters.pages.dev/original/american-dream-luxury.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/american-dream-luxury.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261230-american-dream-luxury-dabb9e19"
+      }
     },
     {
       "slug": "moviegoing-affordability",
@@ -3138,7 +3149,7 @@
         22
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 3
+      "published_count_observed": 4
     }
   },
   "last_check": {
@@ -3232,7 +3243,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 9,
+    "reserve_ready_count": 8,
     "reserve_verified_as_of": "2026-12-30",
     "queued_subjects": 10,
     "editorial_balance": {
@@ -3255,9 +3266,9 @@
     "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 15,
-    "published_today": 3,
+    "status": "published",
+    "hour": 16,
+    "published_today": 4,
     "hours": [
       6,
       8,
@@ -3269,7 +3280,9 @@
       22
     ],
     "reserve_ready": 9,
-    "checked_at": "2026-12-30T21:50:30.762814+00:00",
+    "slug": "american-dream-luxury",
+    "commit": "3ff8f49ce5876d07d314e5c9654daa29dac8089b",
+    "checked_at": "2026-12-30T22:50:07.022401+00:00",
     "local_date": "2026-12-30"
   },
   "last_image_check": {

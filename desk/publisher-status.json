@@ -540,12 +540,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261230-television-sitcom-evolution-8729e86b",
       "verified_at": "2026-12-30T19:57:03.043756+00:00"
+    },
+    "american-dream-luxury": {
+      "state": "published",
+      "path": "original/american-dream-luxury.html",
+      "commit_sha": "3ff8f49ce5876d07d314e5c9654daa29dac8089b",
+      "published_local_date": "2026-12-30",
+      "local_hour": 16,
+      "article_url": "https://the-reporters.pages.dev/original/american-dream-luxury.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/american-dream-luxury.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261230-american-dream-luxury-dabb9e19"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 15,
-    "published_today": 3,
+    "status": "published",
+    "hour": 16,
+    "published_today": 4,
     "hours": [
       6,
       8,
@@ -557,7 +568,9 @@
       22
     ],
     "reserve_ready": 9,
-    "checked_at": "2026-12-30T21:50:30.762814+00:00",
+    "slug": "american-dream-luxury",
+    "commit": "3ff8f49ce5876d07d314e5c9654daa29dac8089b",
+    "checked_at": "2026-12-30T22:50:07.022401+00:00",
     "local_date": "2026-12-30"
   }
 }
