@@ -13368,6 +13368,10 @@
       "analysis": "In 2022 World Bank data Canada's trade-weighted tariffs ranked 102nd out of 137 and averaged less than US tariffs. Recent bilateral retaliation does not substantiate the broad ranking.",
       "sources": [
         {
+          "label": "Dated original statement archive",
+          "url": "https://www.presidency.ucsb.edu/documents/truth-social-posts-march-11-2025"
+        },
+        {
           "label": "CNN dated claim fact-check",
           "url": "https://www.wral.com/archive/21906193/"
         }
@@ -13406,6 +13410,10 @@
       "analysis": "The over-quota tariff rates remained unchanged; the rates were retained in Trump's USMCA agreement.",
       "sources": [
         {
+          "label": "Dated original statement archive",
+          "url": "https://www.rollcall.com/factbase/trump/transcript/donald-trump-remarks-economy-oval-office-march-7-2025/"
+        },
+        {
           "label": "CNN dated claim fact-check",
           "url": "https://www.wral.com/archive/21902259/"
         }
@@ -13423,6 +13431,10 @@
       "analysis": "The high rates apply above negotiated duty-free quotas; US shipments did not reach those quotas, though market access disputes remained.",
       "sources": [
         {
+          "label": "Dated original statement archive",
+          "url": "https://www.rollcall.com/factbase/trump/transcript/donald-trump-remarks-economy-oval-office-march-7-2025/"
+        },
+        {
           "label": "CNN dated claim fact-check",
           "url": "https://www.wral.com/archive/21902259/"
         }
@@ -13439,6 +13451,10 @@
       "verdict": "false",
       "analysis": "Trudeau had announced his resignation and was not standing for Liberal leadership.",
       "sources": [
+        {
+          "label": "Dated original statement archive",
+          "url": "https://www.presidency.ucsb.edu/documents/truth-social-posts-march-6-2025"
+        },
         {
           "label": "CNN dated claim fact-check",
           "url": "https://www.wral.com/archive/21906193/"
@@ -14620,6 +14636,10 @@
       "verdict": "false",
       "analysis": "The state had certified the election on December 13, 2024.",
       "sources": [
+        {
+          "label": "Dated original statement archive",
+          "url": "https://www.presidency.ucsb.edu/documents/truth-social-posts-february-11-2025"
+        },
         {
           "label": "CNN first-100-days fact-check",
           "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/04/29/fact-check-debunking-100-trump-false-claims-from-his-first-100-days/"
