@@ -2,15 +2,186 @@
   "schemaVersion": 1,
   "publisher": "The Reporters",
   "research": "The Reporters Data Center",
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-30",
   "coverage": "Selected source-linked evidence from 2017–2026, including historical backfill and recent public statements. The Lie-O-Meter defaults to January 1, 2025 through the current date and has reviewed occurrences in every calendar month of 2025 and 2026; actual earliest and latest claim dates are stated separately from the selected window. Monthly coverage is not continuous coverage or a census; large numbers of statements remain unreviewed. This is not a representative estimate of accuracy. The Reporters research counts reviewed occurrences, not unique allegations. Distinct repeated utterances are counted once per reviewed event. Timing overlaps include comparison cases, preplanned events and announcements before scrutiny; timing alone does not establish motive or media diversion. Hourly checks do not guarantee complete or live transcription.",
   "monitoring": {
-    "lastChecked": "2026-12-26",
-    "scope": "Public statements, interviews, speeches, press exchanges, social posts, policy announcements and contemporaneous coverage. Collection is subject to source access; no continuous audio monitoring is claimed.",
-    "lastCheckedAt": "2026-12-27T01:16:36.783Z",
-    "lastRunStatus": "Added 28 source-linked claim occurrences in under-reviewed 2025 and 2026 dates. Historical backfill and current-statement monitoring continue."
+    "lastChecked": "2026-12-30",
+    "scope": "Latest review focused on Cuba and Russia/Ukraine, including dated social posts, public remarks, reporting and independent corroboration. Not a complete review of all channels or all current statements. Collection is subject to source access; no continuous audio monitoring is claimed.",
+    "lastCheckedAt": "2026-12-30T17:04:52.131Z",
+    "lastRunStatus": "Reviewed accessible Dec 28–30 Cuba and Russia/Ukraine reporting, White House remarks, archived social statements, independent intelligence reporting and polling; added seven claim occurrences (one false, three true/mostly true, three unverified). Full channel coverage is not established."
   },
   "claims": [
+    {
+      "id": "2026-12-30-putin-phone-call",
+      "date": "2026-12-30",
+      "channel": "Truth Social",
+      "topic": "Russia / Ukraine",
+      "claim": "Trump had spoken with Russian President Vladimir Putin concerning the war.",
+      "verdict": "true",
+      "analysis": "Reuters reported that the Kremlin confirmed the two leaders had spoken. This verdict concerns the occurrence of the conversation only, not Putin's intentions or the eventual outcome of negotiations.",
+      "sources": [
+        {
+          "label": "Dated public archive of Dec 30 Trump Truth Social post",
+          "url": "https://supertrumptracker.com/day/2026-12-30"
+        },
+        {
+          "label": "Reuters Dec 30 report, Kremlin confirmation and exchange details",
+          "url": "https://www.investing.com/news/world-news/russian-air-attack-strikes-buildings-in-kyiv-mayor-says-5106894"
+        }
+      ],
+      "claimKey": "putin-phone-call",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-30-russia-prisoner-release",
+      "date": "2026-12-30",
+      "channel": "Truth Social",
+      "topic": "Russia / Ukraine",
+      "claim": "Putin had released 1,000 prisoners in the recent prisoner exchanges.",
+      "verdict": "mostly_true",
+      "analysis": "Reuters reported that earlier December exchanges released more than 1,000 prisoners from each side, so the approximate number is supported. The releases were reciprocal and occurred earlier in December rather than being a unilateral new release; the announced next exchange is a plan, not a completed event.",
+      "sources": [
+        {
+          "label": "Dated public archive of Dec 30 Trump Truth Social post",
+          "url": "https://supertrumptracker.com/day/2026-12-30"
+        },
+        {
+          "label": "Reuters Dec 30 report, Kremlin confirmation and exchange details",
+          "url": "https://www.investing.com/news/world-news/russian-air-attack-strikes-buildings-in-kyiv-mayor-says-5106894"
+        },
+        {
+          "label": "Reuters Dec 29 exchange reporting",
+          "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
+        }
+      ],
+      "claimKey": "russia-prisoner-release",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-29-cuba-direct-talks",
+      "date": "2026-12-29",
+      "channel": "Public remarks",
+      "topic": "Cuba",
+      "claim": "Secretary of State Marco Rubio was speaking to Cuban officials daily and hourly.",
+      "verdict": "unverified",
+      "analysis": "Associated Press reported Trump's assertion during his December 29 remarks, alongside the Cuban UN representative's denial that talks had taken place. Public evidence does not resolve the conflicting accounts or establish their frequency. The Hill also reported a separately reported brief phone contact on Monday. That does not substantiate daily or hourly talks.",
+      "sources": [
+        {
+          "label": "Associated Press, Dec 29, reporting both sides",
+          "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895"
+        },
+        {
+          "label": "CBS News live coverage and administration response",
+          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+        },
+        {
+          "label": "The Hill, Dec 30, including independently reported contact",
+          "url": "https://www.aol.com/articles/trump-says-rubio-cuban-government-021117000.html"
+        }
+      ],
+      "claimKey": "cuba-direct-talks",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-28-cuba-all-offensive-capability-eliminated",
+      "date": "2026-12-28",
+      "channel": "Truth Social",
+      "topic": "Cuba",
+      "claim": "The US operation eliminated all of Cuba's offensive weapons involved in the buildup.",
+      "verdict": "unverified",
+      "analysis": "The administration asserted complete success. The contemporaneous reporting confirms the announcement, not a comprehensive and independently verified assessment of all relevant Cuban capabilities. Await independent evidence.",
+      "sources": [
+        {
+          "label": "Roll Call Factbase archive of Trump public social posts",
+          "url": "https://rollcall.com/factbase/trump/topic/social"
+        },
+        {
+          "label": "Reuters confirmation of Dec 28 public announcement",
+          "url": "https://www.investing.com/news/world-news/trump-says-us-military-launched-precision-strike-against-cuba-5104274"
+        },
+        {
+          "label": "Reuters independent reporting on intelligence and threat assessment, Dec 29",
+          "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/"
+        }
+      ],
+      "claimKey": "cuba-all-offensive-capability-eliminated",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-28-cuba-direct-threat",
+      "date": "2026-12-28",
+      "channel": "Press conference",
+      "topic": "Cuba",
+      "claim": "Cuba posed a direct, rather than merely theoretical, threat to the United States.",
+      "verdict": "unverified",
+      "analysis": "Reuters reports that US intelligence had not corroborated the original foreign intelligence report, and experts and lawmakers questioned the asserted danger. The White House maintains its threat assessment. The available public record does not establish the direct threat as claimed, but does not prove absence of any potential threat. Keep pending independent corroboration; do not count as false or misleading solely on this basis.",
+      "sources": [
+        {
+          "label": "White House statement, Dec 29, quoting Dec 28 remarks",
+          "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/"
+        },
+        {
+          "label": "Reuters independent reporting on intelligence and threat assessment, Dec 29",
+          "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/"
+        },
+        {
+          "label": "CBS News live coverage and administration response",
+          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+        }
+      ],
+      "claimKey": "cuba-direct-threat",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-28-cuba-strike-popular",
+      "date": "2026-12-28",
+      "channel": "Truth Social",
+      "topic": "Cuba",
+      "claim": "The attack on Cuba was very popular with the American public.",
+      "verdict": "false",
+      "analysis": "Two contemporaneous national polls contradict the general claim: the Washington Post/SSRS survey found 27% support and 58% opposition among 1,019 adults; a separate YouGov survey found 26% support and 52% opposition. These are early estimates, not a finding about every demographic group. The post's separate claim about Hispanic Americans requires subgroup evidence.",
+      "sources": [
+        {
+          "label": "Dated independent archive of Dec 28 Truth Social post",
+          "url": "https://www.trumpstruth.org/?cursor=eyJzdGF0dXNfY3JlYXRlZF9hdCI6IjIwMjYtMTItMjkgMDE6MjM6MzgiLCJfcG9pbnRzVG9OZXh0SXRlbXMiOnRydWV9&per_page=10&sort=desc"
+        },
+        {
+          "label": "Washington Post / SSRS Dec 28 poll, question wording and topline",
+          "url": "https://www.washingtonpost.com/documents/33a0cf5c-fa84-4205-a2ab-7fd89bcce6e3.pdf?itid=lk_inline_manual_2#page=1"
+        },
+        {
+          "label": "Dec 29 coverage of separate YouGov survey",
+          "url": "https://www.aa.com.tr/en/americas/majority-of-americans-disapprove-of-us-strikes-on-cuba-poll-finds/4174268"
+        }
+      ],
+      "claimKey": "cuba-strike-popular",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-28-cuba-us-operation-occurred",
+      "date": "2026-12-28",
+      "channel": "Truth Social",
+      "topic": "Cuba",
+      "claim": "The United States carried out a military strike against Cuba.",
+      "verdict": "true",
+      "analysis": "The operation is confirmed by the administration, Reuters coverage and subsequent reporting of the international response. This verdict concerns the occurrence of the strike only, not its justification or effectiveness.",
+      "sources": [
+        {
+          "label": "Roll Call Factbase archive of Trump public social posts",
+          "url": "https://rollcall.com/factbase/trump/topic/social"
+        },
+        {
+          "label": "White House statement, Dec 29, quoting Dec 28 remarks",
+          "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/"
+        },
+        {
+          "label": "Associated Press, Dec 29, reporting both sides",
+          "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895"
+        }
+      ],
+      "claimKey": "cuba-us-operation-occurred",
+      "reviewedOn": "2026-12-30"
+    },
     {
       "id": "2026-12-25-congress-won-three-times",
       "date": "2026-12-25",
@@ -12791,6 +12962,80 @@
     }
   ],
   "statements": [
+    {
+      "id": "2026-12-30-russia-social-statement",
+      "date": "2026-12-30",
+      "channel": "Truth Social",
+      "topic": "Russia / Ukraine",
+      "summary": "Reported a conversation with Putin and discussed the prisoner exchanges and prospects for peace.",
+      "status": "Two factual claims reviewed. Planned future exchange and impressions of leaders' intentions not rated as established facts.",
+      "sources": [
+        {
+          "label": "Dated public archive of Dec 30 Trump Truth Social post",
+          "url": "https://supertrumptracker.com/day/2026-12-30"
+        },
+        {
+          "label": "Reuters Dec 30 report, Kremlin confirmation and exchange details",
+          "url": "https://www.investing.com/news/world-news/russian-air-attack-strikes-buildings-in-kyiv-mayor-says-5106894"
+        },
+        {
+          "label": "Reuters Dec 29 exchange reporting",
+          "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-cuba-public-remarks-review",
+      "date": "2026-12-29",
+      "channel": "Public remarks",
+      "topic": "Cuba",
+      "summary": "Public remarks about Cuba negotiations.",
+      "status": "Source-linked factual assertions reviewed; disputed claims remain unverified. This is not a complete transcript or full daily count.",
+      "sources": [
+        {
+          "label": "TrumpAlert archived Truth Social posts, Dec 28–29",
+          "url": "https://www.trumpalert.app/latest-trump-truth-social-posts"
+        },
+        {
+          "label": "Associated Press, Dec 29, reporting both sides",
+          "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895"
+        },
+        {
+          "label": "Washington Post / SSRS Dec 28 poll, question wording and topline",
+          "url": "https://www.washingtonpost.com/documents/33a0cf5c-fa84-4205-a2ab-7fd89bcce6e3.pdf?itid=lk_inline_manual_2#page=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-cuba-public-remarks-review",
+      "date": "2026-12-28",
+      "channel": "Truth Social / press conference",
+      "topic": "Cuba",
+      "summary": "Public statements announcing and justifying the military operation in Cuba and claiming widespread American support.",
+      "status": "Source-linked claims reviewed; threat assessment and comprehensive success remain unverified.",
+      "sources": [
+        {
+          "label": "Roll Call Factbase archive of Trump public social posts",
+          "url": "https://rollcall.com/factbase/trump/topic/social"
+        },
+        {
+          "label": "White House statement, Dec 29, quoting Dec 28 remarks",
+          "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/"
+        },
+        {
+          "label": "Reuters independent reporting on intelligence and threat assessment, Dec 29",
+          "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/"
+        },
+        {
+          "label": "Dated independent archive of Dec 28 Truth Social post",
+          "url": "https://www.trumpstruth.org/?cursor=eyJzdGF0dXNfY3JlYXRlZF9hdCI6IjIwMjYtMTItMjkgMDE6MjM6MzgiLCJfcG9pbnRzVG9OZXh0SXRlbXMiOnRydWV9&per_page=10&sort=desc"
+        },
+        {
+          "label": "Washington Post / SSRS Dec 28 poll, question wording and topline",
+          "url": "https://www.washingtonpost.com/documents/33a0cf5c-fa84-4205-a2ab-7fd89bcce6e3.pdf?itid=lk_inline_manual_2#page=1"
+        }
+      ]
+    },
     {
       "id": "2026-12-25-captured-event-21",
       "date": "2026-12-25",
