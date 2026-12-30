@@ -1,3 +1,30 @@
+# AdSense preparation update — December 30, 2026 (Central time)
+
+**Application is not yet recommended.** Preparation approved; paid ads, account submission, production indexing and rights clearance are not represented as approved.
+
+## Current verified evidence
+
+- Repository snapshot: 35697e67e0bdbfceda7e81ee08224ace9c809138; backup branch: backup/adsense-preparation-2026-12-30-35697e67, verified at the same commit.
+- Public custom domain https://thereporters.com/ loaded the homepage, headline feed, Originals rail, Data Center and Accountability links in Chromium. The live homepage still declares noindex,nofollow and has no canonical link. No AdSense script was observed in its DOM. Repository _headers also applies noindex globally.
+- 60 distinct archived editorial article files (excluding archive and features landing pages); all 60 are linked from the archive and include the editorial standards link and noindex metadata. 39 have approximately 800+ words and 12 under 400 based on article/main text including headings, labels and sources; this is an editorial review heuristic, not a Google threshold. Longer does not mean verified or compliant.
+- Three pages with no external HTTP(S) link in article/main: congressional-stock-trading-privilege.html, full-time-work-affordability.html, rural-emergency-hospitals.html. This is a link-presence check, not a finding that the claims are false.
+- 12 have no Article/NewsArticle schema; 25 lack an inline image in article/main (not necessarily missing archive thumbnails); 35 still contain test-host metadata image URLs. Human sitemap approval list remains empty.
+- 10 standalone category routes and the offline sitemap generator exist. No published production sitemap exists in this snapshot; robots.txt permits crawling but contains no sitemap directive. Keep noindex until domain-specific indexing rules and eligible pages are approved.
+- First preparation change: complete homepage and ten category footers with direct Terms, Copyright and Advertising links, preserving the existing design, data and editorial workflows.
+
+## Next acceptance gates (not complete)
+
+1. Original editorial review: prioritize the 3 source-link gaps and 12 shorter pages; verify every consequential claim, timestamp, citation, image provenance and editorial review approval. Keep live originals available; do not mark any article as human-approved without the owner/designated editor. Review metadata host and canonical URLs.
+2. Commercial rights: complete the publisher-rights register, including feed intermediaries, excerpts, images and market data. Retain sources; distinguish permitted, conditional, restricted and unresolved uses. Resolve issues before monetization; linkback alone is not permission.
+3. Crawl/index readiness: prepare per-host separation of development noindex and reviewed production routes, validate sitemap output against the route list and approved articles, and confirm both hosts and redirects. Do not enable indexing or submit sitemap without launch approval and resolved release gates.
+4. Privacy and consent: confirm operator, actual host analytics/data flows, retention, regional notices and certified CMP configuration. Existing policy describes planned ads; update only based on real configuration. Test consent, refusal and withdrawal before any ad requests.
+5. Ad placement: start with a positive allowlist of individually reviewed Originals, not automatic sitewide monetization. Keep RSS aggregation, search, empty/utility pages and opening cover ad-free pending separate review. Preserve layout placeholders; do not insert a fabricated publisher ID or ads.txt.
+6. Account/application: verify site ownership with the actual AdSense account only after the above gates; obtain genuine ads.txt record and use Google's account-specific instructions. Google approval cannot be guaranteed. No minimum traffic or article quota is asserted.
+
+Google references: https://support.google.com/adsense/answer/9724 ; https://support.google.com/adsense/answer/7299563 ; https://support.google.com/publisherpolicies/answer/11190248 ; https://support.google.com/adsense/answer/13554116 .
+
+---
+
 # AdSense readiness — pre-launch audit, December 17, 2026 (Central time)
 
 **Status: audit completed; application and monetization authorization remain on hold.** This is an internal project decision checklist, not Google approval, a legal opinion or an assertion of rights clearance. No news publisher, feed, headline, article, image, or data series was removed. No advertising code, account identifiers, consent vendor scripts or ads.txt entries were installed; test-site noindex remains.
