@@ -1,0 +1,5948 @@
+{
+  "schemaVersion": 1,
+  "updatedOn": "2026-12-30",
+  "period": {
+    "start": "2025-01-01",
+    "end": "2026-12-30"
+  },
+  "purpose": "Date-indexed historical audit backlog; not a count of all public events or a measure of complete coverage. No-records does not mean no falsehoods. Claim records can be updated independently, so recalculate counts from trump-accountability.json on every run.",
+  "sourceDiscovery": [
+    "American Presidency Project public papers and dated statements",
+    "GovInfo Daily Compilation of Presidential Documents",
+    "Roll Call Factbase speech, interview, gaggle and social archives",
+    "Official White House remarks and videos",
+    "Dated Truth Social originals and archive copies",
+    "Independent reporting, fact checks and primary statistics"
+  ],
+  "completionCriteria": "For each date inventory all discoverable attributable events and posts; review available full text and Q&A against primary evidence; record accessible channels, source gaps and unresolved claims; mark source inventory complete only for the defined accessible corpus and separately record missing sources. Never label a date fully researched simply because some claims are rated.",
+  "days": [
+    {
+      "date": "2025-01-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 12,
+      "flaggedRecords": 11,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-01-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 7,
+      "flaggedRecords": 6,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented",
+      "auditedEvents": [
+        {
+          "channel": "Washington victory rally",
+          "statementUrl": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-washington-january-19-2025",
+          "evidenceUrl": "https://www.wral.com/archive/21816196/",
+          "scope": "Claim extraction from contemporaneous fact-check; event not certified exhaustively reviewed."
+        }
+      ]
+    },
+    {
+      "date": "2025-01-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 22,
+      "flaggedRecords": 19,
+      "unverifiedRecords": 3,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-01-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-01-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 10,
+      "flaggedRecords": 9,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented",
+      "auditedEvents": [
+        {
+          "channel": "Fox News Hannity interview",
+          "statementUrl": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-sean-hannity-fox-news-january-22-2025",
+          "evidenceUrl": "https://www.wral.com/archive/21823181/",
+          "scope": "Claim extraction from contemporaneous fact-check; event not certified exhaustively reviewed."
+        }
+      ]
+    },
+    {
+      "date": "2025-01-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 5,
+      "flaggedRecords": 5,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-01-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-01-31",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 3,
+      "flaggedRecords": 3,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-02-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-02-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 12,
+      "flaggedRecords": 12,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-02-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 16,
+      "flaggedRecords": 14,
+      "unverifiedRecords": 2,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-02-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-02-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 14,
+      "flaggedRecords": 12,
+      "unverifiedRecords": 2,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-03-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 8,
+      "flaggedRecords": 6,
+      "unverifiedRecords": 2,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-03-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-03-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 11,
+      "flaggedRecords": 9,
+      "unverifiedRecords": 2,
+      "recordCoverage": "represented",
+      "auditedEvents": [
+        {
+          "channel": "Oval Office press exchange",
+          "statementUrl": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-defense-hegseth-oval-office-march-21-2025",
+          "evidenceUrl": "https://www.wral.com/archive/21921985/",
+          "scope": "Claim extraction from contemporaneous fact-check; event not certified exhaustively reviewed."
+        }
+      ]
+    },
+    {
+      "date": "2025-03-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-03-31",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 4,
+      "flaggedRecords": 4,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-04-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-04-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 9,
+      "flaggedRecords": 8,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-04-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-04-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-04-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 3,
+      "flaggedRecords": 3,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-04-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 3,
+      "flaggedRecords": 3,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-04-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-04-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 10,
+      "flaggedRecords": 8,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-04-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-05-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 10,
+      "flaggedRecords": 7,
+      "unverifiedRecords": 2,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-05-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-05-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-05-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-05-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-05-31",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 7,
+      "flaggedRecords": 6,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-06-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-06-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-06-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-06-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 4,
+      "flaggedRecords": 3,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-06-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-06-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 11,
+      "flaggedRecords": 10,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-07-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 3,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-07-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-07-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-07-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 4,
+      "flaggedRecords": 4,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented",
+      "auditedEvents": [
+        {
+          "channel": "Republican congressional dinner",
+          "statementUrl": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-reception-gop-congressmembers-white-house-july-22-2025/",
+          "evidenceUrl": "https://kesq.com/news/national-politics/cnn-us-politics/2025/07/23/fact-check-five-false-claims-trump-made-about-inflation-last-night/",
+          "scope": "Claim extraction from contemporaneous fact-check; event not certified exhaustively reviewed."
+        }
+      ]
+    },
+    {
+      "date": "2025-07-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-07-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-07-31",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-08-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-08-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 3,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-08-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 4,
+      "flaggedRecords": 3,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-08-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 4,
+      "flaggedRecords": 4,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-08-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 5,
+      "flaggedRecords": 5,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-08-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-08-31",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 9,
+      "flaggedRecords": 8,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented",
+      "auditedEvents": [
+        {
+          "channel": "UK press conference with Keir Starmer",
+          "statementUrl": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-keir-starmer-united-kingdom-september-18-2025/",
+          "evidenceUrl": "https://kesq.com/news/national-politics/cnn-us-politics/2025/09/18/fact-check-trump-repeats-numerous-debunked-claims-at-uk-news-conference-with-starmer-2/",
+          "scope": "Claim extraction from contemporaneous fact-check; event not certified exhaustively reviewed."
+        }
+      ]
+    },
+    {
+      "date": "2025-09-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 6,
+      "flaggedRecords": 6,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-09-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 16,
+      "flaggedRecords": 14,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-09-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-09-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 11,
+      "flaggedRecords": 10,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-10-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 9,
+      "flaggedRecords": 9,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-10-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-10-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-10-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-10-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-10-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 10,
+      "flaggedRecords": 9,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-10-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-10-31",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 13,
+      "flaggedRecords": 11,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-11-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-11-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-11-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-11-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 13,
+      "flaggedRecords": 13,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-12-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 9,
+      "flaggedRecords": 6,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-12-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 19,
+      "flaggedRecords": 15,
+      "unverifiedRecords": 2,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2025-12-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2025-12-31",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 14,
+      "flaggedRecords": 13,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented",
+      "auditedEvents": [
+        {
+          "channel": "House Republican retreat",
+          "statementUrl": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm",
+          "evidenceUrl": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/",
+          "scope": "Claim extraction from contemporaneous fact-check; event not certified exhaustively reviewed."
+        }
+      ]
+    },
+    {
+      "date": "2026-01-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-01-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 9,
+      "flaggedRecords": 9,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented",
+      "auditedEvents": [
+        {
+          "channel": "Detroit Economic Club speech",
+          "statementUrl": "https://www.presidency.ucsb.edu/documents/remarks-the-detroit-economic-club-detroit-michigan-1",
+          "evidenceUrl": "https://ktvz.com/politics/cnn-us-politics/2026/01/13/fact-check-trump-litters-detroit-economic-speech-with-numerous-false-claims-about-economy/",
+          "scope": "Claim extraction from contemporaneous fact-check; event not certified exhaustively reviewed."
+        }
+      ]
+    },
+    {
+      "date": "2026-01-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 18,
+      "flaggedRecords": 16,
+      "unverifiedRecords": 2,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-01-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 17,
+      "flaggedRecords": 16,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-01-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-01-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 9,
+      "flaggedRecords": 9,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented",
+      "auditedEvents": [
+        {
+          "channel": "Wall Street Journal opinion article",
+          "statementUrl": "https://rollcall.com/factbase/trump/transcript/donald-trump-op-ed-wall-street-journal-tariffs-january-30-2026/",
+          "evidenceUrl": "https://ktvz.com/politics/cnn-us-politics/2026/02/03/fact-check-trumps-wsj-op-ed-was-littered-with-false-and-misleading-claims/",
+          "scope": "Claim extraction from contemporaneous fact-check; event not certified exhaustively reviewed."
+        }
+      ]
+    },
+    {
+      "date": "2026-01-31",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 15,
+      "flaggedRecords": 13,
+      "unverifiedRecords": 2,
+      "recordCoverage": "represented",
+      "auditedEvents": [
+        {
+          "channel": "NBC Tom Llamas interview",
+          "statementUrl": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426",
+          "evidenceUrl": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/",
+          "scope": "Claim extraction from contemporaneous fact-check; event not certified exhaustively reviewed."
+        }
+      ]
+    },
+    {
+      "date": "2026-02-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented",
+      "auditedEvents": [
+        {
+          "channel": "Truth Social",
+          "statementUrl": "https://globalnews.ca/news/11660212/trump-gordie-howe-bridge/",
+          "evidenceUrl": "https://ktvz.com/politics/cnn-us-politics/2026/02/10/fact-check-what-trump-got-wrong-and-left-out-while-threatening-to-block-the-new-us-canada-bridge/",
+          "scope": "Claim extraction from contemporaneous fact-check; event not certified exhaustively reviewed."
+        }
+      ]
+    },
+    {
+      "date": "2026-02-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 19,
+      "flaggedRecords": 14,
+      "unverifiedRecords": 3,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-02-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-02-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-03-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-03-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 5,
+      "flaggedRecords": 5,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-03-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-03-31",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-04-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 9,
+      "flaggedRecords": 8,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-04-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-04-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-05-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 4,
+      "flaggedRecords": 3,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-05-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 9,
+      "flaggedRecords": 9,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-05-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 6,
+      "flaggedRecords": 6,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-05-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 7,
+      "flaggedRecords": 6,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-05-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-05-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-05-31",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 15,
+      "flaggedRecords": 13,
+      "unverifiedRecords": 2,
+      "recordCoverage": "represented",
+      "auditedEvents": [
+        {
+          "channel": "New York Post Pod Force One interview",
+          "statementUrl": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/",
+          "evidenceUrl": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/",
+          "scope": "Claim extraction from contemporaneous fact-check; event not certified exhaustively reviewed."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-06-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 10,
+      "flaggedRecords": 8,
+      "unverifiedRecords": 2,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-06-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-06-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 5,
+      "flaggedRecords": 4,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-07-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 5,
+      "flaggedRecords": 4,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-07-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 5,
+      "flaggedRecords": 3,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-07-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented",
+      "auditedEvents": [
+        {
+          "channel": "Michigan economic speech",
+          "statementUrl": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-discusses-american-manufacturing-at-the-gm-proving-grounds-72726",
+          "evidenceUrl": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/07/27/fact-check-trump-is-approaching-10-years-of-telling-his-michigan-man-of-the-year-lie/",
+          "scope": "Claim extraction from contemporaneous fact-check; event not certified exhaustively reviewed."
+        }
+      ]
+    },
+    {
+      "date": "2026-07-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-07-31",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-08-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 7,
+      "flaggedRecords": 7,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-08-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 6,
+      "flaggedRecords": 4,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-08-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-08-31",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 8,
+      "flaggedRecords": 6,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-09-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 3,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-09-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-09-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-10-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 4,
+      "flaggedRecords": 3,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-10-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 4,
+      "flaggedRecords": 3,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-10-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-10-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-10-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 3,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-10-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-10-31",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-11-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 19,
+      "flaggedRecords": 18,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-11-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-11-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-11-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-03",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-06",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-07",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-08",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 3,
+      "flaggedRecords": 2,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-12-09",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-11",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-12",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-14",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-15",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 4,
+      "flaggedRecords": 4,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-12-16",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-17",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-18",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-19",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-20",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-21",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-22",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-23",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 1,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-12-24",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-25",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 8,
+      "flaggedRecords": 5,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-12-26",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-27",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 0,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "no-records"
+    },
+    {
+      "date": "2026-12-28",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 15,
+      "flaggedRecords": 9,
+      "unverifiedRecords": 5,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-12-29",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 1,
+      "unverifiedRecords": 1,
+      "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-12-30",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented"
+    }
+  ]
+}

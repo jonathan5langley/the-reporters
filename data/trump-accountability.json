@@ -3,12 +3,12 @@
   "publisher": "The Reporters",
   "research": "The Reporters Data Center",
   "updatedOn": "2026-12-30",
-  "coverage": "Selected source-linked evidence from 2017–2026, including historical backfill and recent public statements. The Lie-O-Meter defaults to January 1, 2025 through the current date and has reviewed occurrences in every calendar month of 2025 and 2026; actual earliest and latest claim dates are stated separately from the selected window. Monthly coverage is not continuous coverage or a census; large numbers of statements remain unreviewed. This is not a representative estimate of accuracy. The Reporters research counts reviewed occurrences, not unique allegations. Distinct repeated utterances are counted once per reviewed event. Timing overlaps include comparison cases, preplanned events and announcements before scrutiny; timing alone does not establish motive or media diversion. Hourly checks do not guarantee complete or live transcription.",
+  "coverage": "Selected source-linked evidence from 2017–2026, including historical backfill and recent public statements. The Lie-O-Meter defaults to January 1, 2025 through the current date and has reviewed occurrences in every calendar month of 2025 and 2026; actual earliest and latest claim dates are stated separately from the selected window. Monthly coverage is not continuous coverage or a census; large numbers of statements remain unreviewed. This is not a representative estimate of accuracy. The Reporters research counts reviewed occurrences, not unique allegations. Distinct repeated utterances are counted once per reviewed event. Timing overlaps include comparison cases, preplanned events and announcements before scrutiny; timing alone does not establish motive or media diversion. Hourly checks do not guarantee complete or live transcription. Historical audit tracks distinct calendar days containing reviewed claims, not continuous coverage. 110 of 729 dates contain reviewed claim records as of December 30, 2026; no inference about other days is permitted.",
   "monitoring": {
     "lastChecked": "2026-12-30",
-    "scope": "Deep event-level audit of the December 28 press conference and accessible social statements, December 29 Cuba remarks and November 6 CBS interview. Source gaps remain, including untranscribed December 26 video and other unreviewed posts, speeches and interviews.",
-    "lastCheckedAt": "2026-12-30T17:24:51.636Z",
-    "lastRunStatus": "Added 23 individual claim occurrences and reassessed two existing claims using the full remarks and independent evidence. Coverage remains selective, not a census."
+    "scope": "Historical backfill across 12 previously unrepresented public events in 2025 and 2026; 110 distinct dates with reviewed claims out of 729 calendar days since Jan 1, 2025. Dates without claim records have not been certified as reviewed or claim-free. Event coverage remains partial.",
+    "lastCheckedAt": "2026-12-30T17:31:30.503Z",
+    "lastRunStatus": "Historical event audit added 107 claim occurrences, with original statement links and contemporaneous fact-check evidence. No current-hour comprehensive review is claimed in this historical pass."
   },
   "claims": [
     {
@@ -2481,6 +2481,48 @@
       "reviewedOn": "2026-12-26"
     },
     {
+      "id": "2026-07-27-michigan-award-press-confirmed-event-audit",
+      "date": "2026-07-27",
+      "channel": "Michigan economic speech",
+      "topic": "History",
+      "claim": "The press eventually confirmed the purported award was real.",
+      "verdict": "false",
+      "analysis": "Contemporary and retrospective reporting continued to reject the claim; a distinct award was created in 2023.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-discusses-american-manufacturing-at-the-gm-proving-grounds-72726"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/07/27/fact-check-trump-is-approaching-10-years-of-telling-his-michigan-man-of-the-year-lie/"
+        }
+      ],
+      "claimKey": "michigan-award-press-confirmed",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-07-27-michigan-man-of-year-event-audit",
+      "date": "2026-07-27",
+      "channel": "Michigan economic speech",
+      "topic": "History",
+      "claim": "Michigan named him Man of the Year decades before entering politics.",
+      "verdict": "false",
+      "analysis": "No such state award exists; the plausible 2013 event organizer explicitly denied giving it.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-discusses-american-manufacturing-at-the-gm-proving-grounds-72726"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/07/27/fact-check-trump-is-approaching-10-years-of-telling-his-michigan-man-of-the-year-lie/"
+        }
+      ],
+      "claimKey": "michigan-man-of-year",
+      "reviewedOn": "2026-12-30"
+    },
+    {
       "id": "2026-07-16-china-voter-files",
       "date": "2026-07-16",
       "channel": "Televised address",
@@ -3106,6 +3148,356 @@
       ],
       "claimKey": "california-primary-rigged",
       "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-06-02-2020-election-stolen-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Elections",
+      "claim": "He won three elections and Biden's 2020 victory was rigged.",
+      "verdict": "false",
+      "analysis": "Certified 2020 results show Biden won 306 electoral votes and a popular-vote lead.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "2020-election-stolen",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-06-02-2024-rig-attempt-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Elections",
+      "claim": "Many areas rigged the 2024 presidential election against him.",
+      "verdict": "unverified",
+      "analysis": "No supporting evidence accompanied the allegation.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "2024-rig-attempt",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-06-02-25m-immigrants-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Immigration",
+      "claim": "25 million people crossed into America under Biden.",
+      "verdict": "repeated_false",
+      "analysis": "CBP encounter counts and evader estimates contradict that total.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "25m-immigrants",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2025-09-30",
+      "priorCorrectionSources": [
+        {
+          "label": "Previously published correction (by stated correction date)",
+          "url": "https://kvia.com/politics/cnn-us-politics/2025/09/30/fact-check-trump-makes-numerous-false-claims-to-generals-and-admirals-some-about-the-military/"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-02-california-ballot-party-discrimination-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Elections",
+      "claim": "Republicans often received no California ballot while others received multiple ballots.",
+      "verdict": "false",
+      "analysis": "Active registered voters receive mail ballots regardless of party; administrative errors do not show a discriminatory policy.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "california-ballot-party-discrimination",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-06-02-california-ballots-38m-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Elections",
+      "claim": "California mails 38 million ballots.",
+      "verdict": "repeated_false",
+      "analysis": "California had about 23.2 million registered voters before the June primary.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "california-ballots-38m",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2026-05-23",
+      "priorCorrectionSources": [
+        {
+          "label": "Previously published correction (by stated correction date)",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/05/23/fact-check-28-separate-false-claims-trump-made-this-week/"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-02-democrats-only-win-cheating-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Elections",
+      "claim": "Democrats cannot win without cheating.",
+      "verdict": "repeated_false",
+      "analysis": "Certified elections have regularly been won legitimately by both parties.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "democrats-only-win-cheating",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2026-05-23",
+      "priorCorrectionSources": [
+        {
+          "label": "Previously published correction (by stated correction date)",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/05/23/fact-check-28-separate-false-claims-trump-made-this-week/"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-02-harris-never-border-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Immigration",
+      "claim": "Harris never visited the southern border as vice president.",
+      "verdict": "repeated_false",
+      "analysis": "She visited in 2021 and 2024.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "harris-never-border",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2026-05-23",
+      "priorCorrectionSources": [
+        {
+          "label": "Previously published correction (by stated correction date)",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/05/23/fact-check-28-separate-false-claims-trump-made-this-week/"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-02-immigration-murderers-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Immigration",
+      "claim": "11,888 murderers were allowed into the country under Democrats.",
+      "verdict": "misleading",
+      "analysis": "The dataset spans multiple administrations and convictions often occurred after entry; it includes people in custody.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "immigration-murderers",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-06-02-immigration-prisons-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Immigration",
+      "claim": "Foreign countries emptied their entire prison populations into America.",
+      "verdict": "unverified",
+      "analysis": "No credible evidence substantiates a systematic program.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "immigration-prisons",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-06-02-immigration-zero-entry-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Immigration",
+      "claim": "No one entered illegally over eleven months.",
+      "verdict": "false",
+      "analysis": "Published official statements acknowledge crossings evading apprehension, distinct from zero releases.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "immigration-zero-entry",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-06-02-investment-18t-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Economy",
+      "claim": "He secured $18 trillion in investment in just eleven months.",
+      "verdict": "repeated_false",
+      "analysis": "Even the broader White House announcement tally was only $10.6 trillion by June.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "investment-18t",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2025-12-02",
+      "priorCorrectionSources": [
+        {
+          "label": "Previously published correction (by stated correction date)",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/12/02/fact-check-trump-delivers-long-list-of-false-claims-at-cabinet-meeting/"
+        }
+      ]
+    },
+    {
+      "id": "2026-06-02-iowa-gas-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Economy",
+      "claim": "Iowa gasoline was $1.85 before the Iran war.",
+      "verdict": "misleading",
+      "analysis": "Regular gas averaged $2.57 during his January visit; a niche ethanol blend was cheaper, but he did not identify that product.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "iowa-gas",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-06-02-mail-vote-only-us-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Elections",
+      "claim": "No country other than the US allows postal voting.",
+      "verdict": "false",
+      "analysis": "Many countries allow it, including Australia and Canada.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "mail-vote-only-us",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-06-02-mcconnell-was-losing-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Elections",
+      "claim": "McConnell had been losing badly in his 2020 Senate race before Trump's endorsement.",
+      "verdict": "false",
+      "analysis": "Public polling showed one one-point deficit, not a substantial deficit; McConnell won by nearly 20 points.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "mcconnell-was-losing",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-06-02-record-inflation-event-audit",
+      "date": "2026-06-02",
+      "channel": "New York Post Pod Force One interview",
+      "topic": "Economy",
+      "claim": "He inherited peak historic inflation and brought it well down.",
+      "verdict": "false",
+      "analysis": "The January 2025 rate was 3%, while April 2026 was 3.8%.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-miranda-devine-pod-force-one-june-2-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/06/03/fact-check-the-many-lies-trump-told-the-new-york-post/"
+        }
+      ],
+      "claimKey": "record-inflation",
+      "reviewedOn": "2026-12-30"
     },
     {
       "id": "2026-05-27-budget-fraud-research-fraud",
@@ -4683,6 +5075,577 @@
       "reviewedOn": "2026-12-26"
     },
     {
+      "id": "2026-02-09-gordie-howe-ownership-event-audit",
+      "date": "2026-02-09",
+      "channel": "Truth Social",
+      "topic": "Trade",
+      "claim": "The US ought to have half the bridge, implying it did not already.",
+      "verdict": "misleading",
+      "analysis": "Ownership is already evenly divided between Michigan and Canada.",
+      "sources": [
+        {
+          "label": "Independent contemporaneous reporting of social post",
+          "url": "https://globalnews.ca/news/11660212/trump-gordie-howe-bridge/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/10/fact-check-what-trump-got-wrong-and-left-out-while-threatening-to-block-the-new-us-canada-bridge/"
+        },
+        {
+          "label": "Official project history",
+          "url": "https://gordiehoweinternationalbridge.com/project/our-story/"
+        }
+      ],
+      "claimKey": "gordie-howe-ownership",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-02-09-gordie-howe-us-materials-event-audit",
+      "date": "2026-02-09",
+      "channel": "Truth Social",
+      "topic": "Trade",
+      "claim": "The bridge was built with virtually no American content and no US steel.",
+      "verdict": "false",
+      "analysis": "Canadian and Michigan officials documented US steel, materials and workers on the US portion.",
+      "sources": [
+        {
+          "label": "Independent contemporaneous reporting of social post",
+          "url": "https://globalnews.ca/news/11660212/trump-gordie-howe-bridge/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/10/fact-check-what-trump-got-wrong-and-left-out-while-threatening-to-block-the-new-us-canada-bridge/"
+        }
+      ],
+      "claimKey": "gordie-howe-us-materials",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-02-04-2020-election-stolen-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Elections",
+      "claim": "He had won three presidential elections.",
+      "verdict": "false",
+      "analysis": "He won 2016 and 2024 and lost 2020.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "2020-election-stolen",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-02-04-25m-immigrants-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Immigration",
+      "claim": "Biden admitted 25 million people.",
+      "verdict": "repeated_false",
+      "analysis": "Documented encounters and estimated evaders fall far below the total.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "25m-immigrants",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2025-09-30",
+      "priorCorrectionSources": [
+        {
+          "label": "Previously published correction (by stated correction date)",
+          "url": "https://kvia.com/politics/cnn-us-politics/2025/09/30/fact-check-trump-makes-numerous-false-claims-to-generals-and-admirals-some-about-the-military/"
+        }
+      ]
+    },
+    {
+      "id": "2026-02-04-drug-boat-lives-saved-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Drug policy",
+      "claim": "Each intercepted alleged drug boat saved 25,000 American lives.",
+      "verdict": "false",
+      "analysis": "The numerical claim has no credible relationship to total annual overdose deaths or actual prevented deaths; experts reject the estimate.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "drug-boat-lives-saved",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-02-04-fulton-2020-fraud-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Elections",
+      "claim": "Cheating occurred in Fulton County's 2020 presidential election.",
+      "verdict": "false",
+      "analysis": "Repeated reviews and election officials refuted the fraud allegations.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "fulton-2020-fraud",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-02-04-gas-most-states-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Economy",
+      "claim": "Gasoline the preceding week was $1.99 per gallon as a broad description.",
+      "verdict": "misleading",
+      "analysis": "The national average was at least $2.86, with fewer than 35 tracked stations below $2 on any day.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "gas-most-states",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-02-04-immigration-murderers-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Immigration",
+      "claim": "Biden admitted 11,888 convicted murderers.",
+      "verdict": "misleading",
+      "analysis": "The underlying non-detained docket spans decades, includes people in custody and does not identify a Biden-era entry cohort.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "immigration-murderers",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-02-04-immigration-prisons-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Immigration",
+      "claim": "Countries emptied their jails into the US.",
+      "verdict": "unverified",
+      "analysis": "No substantiation exists despite repeated requests and independent investigation.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "immigration-prisons",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-02-04-inflation-1-2-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Economy",
+      "claim": "Inflation averaged 1.2% over the preceding three months.",
+      "verdict": "false",
+      "analysis": "Published annual rates were 2.7% in November and December, and 3% in September; October was unavailable.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "inflation-1-2",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-02-04-investment-18t-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Economy",
+      "claim": "There was $18 trillion being invested in America.",
+      "verdict": "repeated_false",
+      "analysis": "The White House announcement total was $9.6 trillion, not actual investment.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "investment-18t",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2025-12-02",
+      "priorCorrectionSources": [
+        {
+          "label": "Previously published correction (by stated correction date)",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/12/02/fact-check-trump-delivers-long-list-of-false-claims-at-cabinet-meeting/"
+        }
+      ]
+    },
+    {
+      "id": "2026-02-04-nationalize-vote-denial-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Elections",
+      "claim": "He had not said he wanted to nationalize voting.",
+      "verdict": "false",
+      "analysis": "In an earlier recorded interview that week he explicitly advocated nationalizing voting.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "nationalize-vote-denial",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-02-04-prices-plummeting-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Economy",
+      "claim": "Very few product prices had failed to fall.",
+      "verdict": "false",
+      "analysis": "BLS data show more products increased than decreased; overall CPI rose.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "prices-plummeting",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-02-04-record-inflation-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Economy",
+      "claim": "He inherited history's worst inflation.",
+      "verdict": "false",
+      "analysis": "The January 2025 rate was 3%; inflation had already declined substantially.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "record-inflation",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-02-04-russian-election-interference-hoax-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Elections",
+      "claim": "Russian electoral interference was a hoax.",
+      "verdict": "false",
+      "analysis": "The Mueller investigation established Russian interference in 2016; that is distinct from whether conspiracy charges were substantiated.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "russian-election-interference-hoax",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-02-04-tariff-payers-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Trade",
+      "claim": "China was paying US tariffs.",
+      "verdict": "false",
+      "analysis": "Importers in America remit those duties.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "tariff-payers",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-02-04-urban-election-corruption-event-audit",
+      "date": "2026-02-04",
+      "channel": "NBC Tom Llamas interview",
+      "topic": "Elections",
+      "claim": "Elections in Detroit, Philadelphia and Atlanta were extremely corrupt.",
+      "verdict": "unverified",
+      "analysis": "No evidence substantiates the broad allegation.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.democrats.senate.gov/newsroom/trump-transcripts/transcript-president-trump-speaks-with-tom-llamas-of-nbc-news-2426"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/05/fact-check-the-trump-lies-an-nbc-anchor-let-slide/"
+        }
+      ],
+      "claimKey": "urban-election-corruption",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-30-eight-wars-event-audit",
+      "date": "2026-01-30",
+      "channel": "Wall Street Journal opinion article",
+      "topic": "Foreign policy",
+      "claim": "He ended eight wars in nine months.",
+      "verdict": "misleading",
+      "analysis": "Some listed disputes were not wars and several conflicts continued or resumed.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-op-ed-wall-street-journal-tariffs-january-30-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/03/fact-check-trumps-wsj-op-ed-was-littered-with-false-and-misleading-claims/"
+        }
+      ],
+      "claimKey": "eight-wars",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-30-factory-construction-event-audit",
+      "date": "2026-01-30",
+      "channel": "Wall Street Journal opinion article",
+      "topic": "Economy",
+      "claim": "The increase in factory construction since 2022 showed the success of 2025 tariffs.",
+      "verdict": "misleading",
+      "analysis": "The surge occurred chiefly in 2023 under Biden; first-ten-month 2025 spending fell roughly 5%.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-op-ed-wall-street-journal-tariffs-january-30-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/03/fact-check-trumps-wsj-op-ed-was-littered-with-false-and-misleading-claims/"
+        }
+      ],
+      "claimKey": "factory-construction",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-30-federal-deficit-27-event-audit",
+      "date": "2026-01-30",
+      "channel": "Wall Street Journal opinion article",
+      "topic": "Budget",
+      "claim": "The annual federal budget deficit was cut by 27%.",
+      "verdict": "misleading",
+      "analysis": "The result uses selected February–November months affected by temporary payment shifts. The conventional fiscal-year comparison was a 2.3% decline.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-op-ed-wall-street-journal-tariffs-january-30-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/03/fact-check-trumps-wsj-op-ed-was-littered-with-false-and-misleading-claims/"
+        }
+      ],
+      "claimKey": "federal-deficit-27",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-30-gdpnow-above-five-event-audit",
+      "date": "2026-01-30",
+      "channel": "Wall Street Journal opinion article",
+      "topic": "Economy",
+      "claim": "The latest Atlanta Fed estimate put fourth-quarter growth above 5%.",
+      "verdict": "false",
+      "analysis": "By publication the estimate had been cut to 4.2% on January 26.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-op-ed-wall-street-journal-tariffs-january-30-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/03/fact-check-trumps-wsj-op-ed-was-littered-with-false-and-misleading-claims/"
+        }
+      ],
+      "claimKey": "gdpnow-above-five",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-30-inflation-causes-event-audit",
+      "date": "2026-01-30",
+      "channel": "Wall Street Journal opinion article",
+      "topic": "Economy",
+      "claim": "Biden spending and green policies alone caused the inflation peak.",
+      "verdict": "misleading",
+      "analysis": "Pandemic supply shocks, demand stimulus across both administrations and the Ukraine war contributed.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-op-ed-wall-street-journal-tariffs-january-30-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/03/fact-check-trumps-wsj-op-ed-was-littered-with-false-and-misleading-claims/"
+        }
+      ],
+      "claimKey": "inflation-causes",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-30-inflation-stopped-2025-event-audit",
+      "date": "2026-01-30",
+      "channel": "Wall Street Journal opinion article",
+      "topic": "Economy",
+      "claim": "The economy had virtually no inflation.",
+      "verdict": "misleading",
+      "analysis": "December CPI was 2.7% annually, slightly below January's 3%.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-op-ed-wall-street-journal-tariffs-january-30-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/03/fact-check-trumps-wsj-op-ed-was-littered-with-false-and-misleading-claims/"
+        }
+      ],
+      "claimKey": "inflation-stopped-2025",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-30-investment-18t-event-audit",
+      "date": "2026-01-30",
+      "channel": "Wall Street Journal opinion article",
+      "topic": "Economy",
+      "claim": "More than $18 trillion in new investment commitments had been secured.",
+      "verdict": "repeated_false",
+      "analysis": "The White House announced $9.6 trillion under a wider, inflated definition.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-op-ed-wall-street-journal-tariffs-january-30-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/03/fact-check-trumps-wsj-op-ed-was-littered-with-false-and-misleading-claims/"
+        }
+      ],
+      "claimKey": "investment-18t",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2025-12-02",
+      "priorCorrectionSources": [
+        {
+          "label": "Previously published correction (by stated correction date)",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/12/02/fact-check-trump-delivers-long-list-of-false-claims-at-cabinet-meeting/"
+        }
+      ]
+    },
+    {
+      "id": "2026-01-30-middle-class-real-wealth-33k-event-audit",
+      "date": "2026-01-30",
+      "channel": "Wall Street Journal opinion article",
+      "topic": "Economy",
+      "claim": "Middle-class real wealth fell $33,000 under Biden.",
+      "verdict": "false",
+      "analysis": "Federal Reserve distributional data show middle-class aggregate real wealth increased over the full Biden term; spending costs are not wealth.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-op-ed-wall-street-journal-tariffs-january-30-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/03/fact-check-trumps-wsj-op-ed-was-littered-with-false-and-misleading-claims/"
+        }
+      ],
+      "claimKey": "middle-class-real-wealth-33k",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-30-trade-deficit-77-event-audit",
+      "date": "2026-01-30",
+      "channel": "Wall Street Journal opinion article",
+      "topic": "Trade",
+      "claim": "The monthly trade deficit had been slashed 77%.",
+      "verdict": "misleading",
+      "analysis": "It fell temporarily to $29.2B in October but rose to $56.8B in November; the year-to-date deficit was up.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-op-ed-wall-street-journal-tariffs-january-30-2026/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/02/03/fact-check-trumps-wsj-op-ed-was-littered-with-false-and-misleading-claims/"
+        }
+      ],
+      "claimKey": "trade-deficit-77",
+      "reviewedOn": "2026-12-30"
+    },
+    {
       "id": "2026-01-21-2020-election-stolen",
       "date": "2026-01-21",
       "channel": "World Economic Forum address",
@@ -5548,6 +6511,209 @@
       ]
     },
     {
+      "id": "2026-01-13-drug-price-cut-over-100-event-audit",
+      "date": "2026-01-13",
+      "channel": "Detroit Economic Club speech",
+      "topic": "Health",
+      "claim": "Prescription drug price reductions would be hundreds or thousands of percent.",
+      "verdict": "false",
+      "analysis": "As a percentage change from the original price this is mathematically impossible absent negative prices.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-detroit-economic-club-detroit-michigan-1"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/13/fact-check-trump-litters-detroit-economic-speech-with-numerous-false-claims-about-economy/"
+        }
+      ],
+      "claimKey": "drug-price-cut-over-100",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-13-gas-most-states-event-audit",
+      "date": "2026-01-13",
+      "channel": "Detroit Economic Club speech",
+      "topic": "Economy",
+      "claim": "Several states had gasoline averaging less than $2 a gallon.",
+      "verdict": "false",
+      "analysis": "The lowest state average was about $2.23; only a small fraction of stations had sub-$2 fuel.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-detroit-economic-club-detroit-michigan-1"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/13/fact-check-trump-litters-detroit-economic-speech-with-numerous-false-claims-about-economy/"
+        }
+      ],
+      "claimKey": "gas-most-states",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-13-grocery-prices-falling-event-audit",
+      "date": "2026-01-13",
+      "channel": "Detroit Economic Club speech",
+      "topic": "Economy",
+      "claim": "Groceries were starting to fall rapidly in price.",
+      "verdict": "false",
+      "analysis": "The December monthly increase of 0.7% was the fastest in over three years.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-detroit-economic-club-detroit-michigan-1"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/13/fact-check-trump-litters-detroit-economic-speech-with-numerous-false-claims-about-economy/"
+        }
+      ],
+      "claimKey": "grocery-prices-falling",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-13-inflation-stopped-2025-event-audit",
+      "date": "2026-01-13",
+      "channel": "Detroit Economic Club speech",
+      "topic": "Economy",
+      "claim": "Inflation had stopped.",
+      "verdict": "repeated_false",
+      "analysis": "December 2025 CPI rose 2.7% year over year and 0.3% from November.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-detroit-economic-club-detroit-michigan-1"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/13/fact-check-trump-litters-detroit-economic-speech-with-numerous-false-claims-about-economy/"
+        }
+      ],
+      "claimKey": "inflation-stopped-2025",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2025-06-23",
+      "priorCorrectionSources": [
+        {
+          "label": "Previously published correction (by stated correction date)",
+          "url": "https://www.factcheck.org/2025/06/trump-exaggerates-tariff-revenue-2/"
+        }
+      ]
+    },
+    {
+      "id": "2026-01-13-investment-18t-event-audit",
+      "date": "2026-01-13",
+      "channel": "Detroit Economic Club speech",
+      "topic": "Economy",
+      "claim": "The administration had attracted $18 trillion in investment.",
+      "verdict": "repeated_false",
+      "analysis": "The White House cited $9.6 trillion of announcements, itself broader than realized investments.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-detroit-economic-club-detroit-michigan-1"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/13/fact-check-trump-litters-detroit-economic-speech-with-numerous-false-claims-about-economy/"
+        }
+      ],
+      "claimKey": "investment-18t",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2025-12-02",
+      "priorCorrectionSources": [
+        {
+          "label": "Previously published correction (by stated correction date)",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/12/02/fact-check-trump-delivers-long-list-of-false-claims-at-cabinet-meeting/"
+        }
+      ]
+    },
+    {
+      "id": "2026-01-13-prices-plummeting-event-audit",
+      "date": "2026-01-13",
+      "channel": "Detroit Economic Club speech",
+      "topic": "Economy",
+      "claim": "Overall prices had fallen during his second term.",
+      "verdict": "false",
+      "analysis": "Seasonally adjusted CPI was about 2.2% higher in December than in January 2025.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-detroit-economic-club-detroit-michigan-1"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/13/fact-check-trump-litters-detroit-economic-speech-with-numerous-false-claims-about-economy/"
+        }
+      ],
+      "claimKey": "prices-plummeting",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-13-record-economic-growth-event-audit",
+      "date": "2026-01-13",
+      "channel": "Detroit Economic Club speech",
+      "topic": "Economy",
+      "claim": "The US was experiencing the highest growth ever.",
+      "verdict": "false",
+      "analysis": "The most recent real annualized quarterly GDP growth was 4.3%, surpassed in 2023 and the pandemic recovery.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-detroit-economic-club-detroit-michigan-1"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/13/fact-check-trump-litters-detroit-economic-speech-with-numerous-false-claims-about-economy/"
+        }
+      ],
+      "claimKey": "record-economic-growth",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-13-record-inflation-event-audit",
+      "date": "2026-01-13",
+      "channel": "Detroit Economic Club speech",
+      "topic": "Economy",
+      "claim": "Biden had the worst inflation in the country's history.",
+      "verdict": "false",
+      "analysis": "The 2022 peak was 9.1%, versus the 1920 record of 23.7%.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-detroit-economic-club-detroit-michigan-1"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/13/fact-check-trump-litters-detroit-economic-speech-with-numerous-false-claims-about-economy/"
+        }
+      ],
+      "claimKey": "record-inflation",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-13-tariff-payers-event-audit",
+      "date": "2026-01-13",
+      "channel": "Detroit Economic Club speech",
+      "topic": "Trade",
+      "claim": "China was one of America's biggest taxpayers through tariffs.",
+      "verdict": "false",
+      "analysis": "US importers remit the duties, even if foreign suppliers sometimes absorb some economic cost.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-detroit-economic-club-detroit-michigan-1"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/13/fact-check-trump-litters-detroit-economic-speech-with-numerous-false-claims-about-economy/"
+        }
+      ],
+      "claimKey": "tariff-payers",
+      "reviewedOn": "2026-12-30"
+    },
+    {
       "id": "2026-01-07-tariffs-fund-all-research-tariff7",
       "date": "2026-01-07",
       "channel": "Truth Social",
@@ -5567,6 +6733,307 @@
       ],
       "claimKey": "tariffs-fund-all",
       "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-01-06-2020-election-stolen-event-audit",
+      "date": "2026-01-06",
+      "channel": "House Republican retreat",
+      "topic": "Elections",
+      "claim": "The 2020 election was rigged.",
+      "verdict": "false",
+      "analysis": "The certified election results give Biden the victory; no substantiated outcome-changing fraud.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/"
+        }
+      ],
+      "claimKey": "2020-election-stolen",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-06-biden-2024-poll-lead-25-event-audit",
+      "date": "2026-01-06",
+      "channel": "House Republican retreat",
+      "topic": "Elections",
+      "claim": "Trump was 30 points ahead of Biden when Biden withdrew in 2024.",
+      "verdict": "false",
+      "analysis": "National polls generally showed single-digit leads, not a 30-point advantage.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/"
+        }
+      ],
+      "claimKey": "biden-2024-poll-lead-25",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-06-carter-commission-mail-ban-event-audit",
+      "date": "2026-01-06",
+      "channel": "House Republican retreat",
+      "topic": "Elections",
+      "claim": "The Carter election commission recommended against mail voting entirely.",
+      "verdict": "false",
+      "analysis": "Its report discussed risks but also safeguards, recommendations and further research.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/"
+        }
+      ],
+      "claimKey": "carter-commission-mail-ban",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-06-dc-no-homicides-event-audit",
+      "date": "2026-01-06",
+      "channel": "House Republican retreat",
+      "topic": "Crime",
+      "claim": "Washington, DC had experienced no murders for seven months apart from one acknowledged case.",
+      "verdict": "false",
+      "analysis": "Local police records document numerous additional homicides during that period.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/"
+        }
+      ],
+      "claimKey": "dc-no-homicides",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-06-dc-safest-city-event-audit",
+      "date": "2026-01-06",
+      "channel": "House Republican retreat",
+      "topic": "Crime",
+      "claim": "Washington, DC had become America's safest city.",
+      "verdict": "false",
+      "analysis": "Available police data and cross-city comparisons refute the superlative.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/"
+        }
+      ],
+      "claimKey": "dc-safest-city",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-06-drug-price-cut-over-100-event-audit",
+      "date": "2026-01-06",
+      "channel": "House Republican retreat",
+      "topic": "Health",
+      "claim": "Prescription prices were being cut by thousands of percent.",
+      "verdict": "false",
+      "analysis": "A reduction larger than 100% would require negative prices; the asserted percentage is mathematically impossible.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/"
+        }
+      ],
+      "claimKey": "drug-price-cut-over-100",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-06-immigration-prisons-event-audit",
+      "date": "2026-01-06",
+      "channel": "House Republican retreat",
+      "topic": "Immigration",
+      "claim": "Prisons in Congo were emptied into the US.",
+      "verdict": "unverified",
+      "analysis": "The governments denied it and independent experts found no supporting evidence.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/"
+        }
+      ],
+      "claimKey": "immigration-prisons",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-06-investment-18t-event-audit",
+      "date": "2026-01-06",
+      "channel": "House Republican retreat",
+      "topic": "Economy",
+      "claim": "There was $18 trillion being invested in the US.",
+      "verdict": "repeated_false",
+      "analysis": "Even the administration's own much broader investment announcement tally was substantially below $18 trillion.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/"
+        }
+      ],
+      "claimKey": "investment-18t",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2025-12-02",
+      "priorCorrectionSources": [
+        {
+          "label": "Previously published correction (by stated correction date)",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/12/02/fact-check-trump-delivers-long-list-of-false-claims-at-cabinet-meeting/"
+        }
+      ]
+    },
+    {
+      "id": "2026-01-06-jan6-report-peaceful-omitted-event-audit",
+      "date": "2026-01-06",
+      "channel": "House Republican retreat",
+      "topic": "Justice",
+      "claim": "The January 6 committee omitted his call to demonstrate peacefully and patriotically.",
+      "verdict": "false",
+      "analysis": "The committee's final report explicitly discussed those words and the surrounding speech.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/"
+        }
+      ],
+      "claimKey": "jan6-report-peaceful-omitted",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-06-mail-vote-only-us-event-audit",
+      "date": "2026-01-06",
+      "channel": "House Republican retreat",
+      "topic": "Elections",
+      "claim": "The US is essentially the only country permitting postal voting.",
+      "verdict": "false",
+      "analysis": "Canada, the UK and several other countries permit postal ballots.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/"
+        }
+      ],
+      "claimKey": "mail-vote-only-us",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-06-minnesota-election-won-event-audit",
+      "date": "2026-01-06",
+      "channel": "House Republican retreat",
+      "topic": "Elections",
+      "claim": "He won Minnesota in a presidential election.",
+      "verdict": "false",
+      "analysis": "He lost Minnesota in each of 2016, 2020 and 2024.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/"
+        }
+      ],
+      "claimKey": "minnesota-election-won",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-06-pelosi-tape-guard-event-audit",
+      "date": "2026-01-06",
+      "channel": "House Republican retreat",
+      "topic": "Justice",
+      "claim": "Pelosi's daughter recorded Pelosi admitting rejection of National Guard support.",
+      "verdict": "false",
+      "analysis": "The public footage contains no such admission.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/"
+        }
+      ],
+      "claimKey": "pelosi-tape-guard",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-06-record-inflation-event-audit",
+      "date": "2026-01-06",
+      "channel": "House Republican retreat",
+      "topic": "Economy",
+      "claim": "He inherited record US inflation.",
+      "verdict": "false",
+      "analysis": "January 2025 annual CPI inflation was 3%; historical rates were much higher.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/"
+        }
+      ],
+      "claimKey": "record-inflation",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-01-06-tom-rice-primary-margin-event-audit",
+      "date": "2026-01-06",
+      "channel": "House Republican retreat",
+      "topic": "Elections",
+      "claim": "Tom Rice was defeated by 48 points in the Republican primary.",
+      "verdict": "false",
+      "analysis": "The official margin was about 26.5 points.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600006/html/DCPD-202600006.htm"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://ktvz.com/politics/cnn-us-politics/2026/01/06/fact-check-trump-makes-false-claims-about-crime-january-6-and-the-economy-in-gop-speech/"
+        }
+      ],
+      "claimKey": "tom-rice-primary-margin",
+      "reviewedOn": "2026-12-30"
     },
     {
       "id": "2025-12-17-25m-immigrants",
@@ -8383,6 +9850,209 @@
       "reviewedOn": "2026-12-26"
     },
     {
+      "id": "2025-09-18-2020-election-stolen-event-audit",
+      "date": "2025-09-18",
+      "channel": "UK press conference with Keir Starmer",
+      "topic": "Elections",
+      "claim": "He won the 2020 election by a large margin.",
+      "verdict": "false",
+      "analysis": "Biden won the certified vote and Electoral College.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-keir-starmer-united-kingdom-september-18-2025/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/09/18/fact-check-trump-repeats-numerous-debunked-claims-at-uk-news-conference-with-starmer-2/"
+        }
+      ],
+      "claimKey": "2020-election-stolen",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-09-18-25m-immigrants-event-audit",
+      "date": "2025-09-18",
+      "channel": "UK press conference with Keir Starmer",
+      "topic": "Immigration",
+      "claim": "About 25 million entered the US under Biden.",
+      "verdict": "false",
+      "analysis": "Government encounters and estimates of evaders are nowhere near that total.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-keir-starmer-united-kingdom-september-18-2025/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/09/18/fact-check-trump-repeats-numerous-debunked-claims-at-uk-news-conference-with-starmer-2/"
+        }
+      ],
+      "claimKey": "25m-immigrants",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-09-18-immigration-prisons-event-audit",
+      "date": "2025-09-18",
+      "channel": "UK press conference with Keir Starmer",
+      "topic": "Immigration",
+      "claim": "Foreign countries emptied prisons into America.",
+      "verdict": "unverified",
+      "analysis": "No corroborating evidence was supplied; independent experts and the named governments dispute it.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-keir-starmer-united-kingdom-september-18-2025/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/09/18/fact-check-trump-repeats-numerous-debunked-claims-at-uk-news-conference-with-starmer-2/"
+        }
+      ],
+      "claimKey": "immigration-prisons",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-09-18-inflation-stopped-2025-event-audit",
+      "date": "2025-09-18",
+      "channel": "UK press conference with Keir Starmer",
+      "topic": "Economy",
+      "claim": "Inflation and price increases had been solved.",
+      "verdict": "repeated_false",
+      "analysis": "Annual CPI rose from 2.7% in July to 2.9% in August.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-keir-starmer-united-kingdom-september-18-2025/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/09/18/fact-check-trump-repeats-numerous-debunked-claims-at-uk-news-conference-with-starmer-2/"
+        }
+      ],
+      "claimKey": "inflation-stopped-2025",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2025-06-23",
+      "priorCorrectionSources": [
+        {
+          "label": "Previously published correction (by stated correction date)",
+          "url": "https://www.factcheck.org/2025/06/trump-exaggerates-tariff-revenue-2/"
+        }
+      ]
+    },
+    {
+      "id": "2025-09-18-jan6-records-destroyed-event-audit",
+      "date": "2025-09-18",
+      "channel": "UK press conference with Keir Starmer",
+      "topic": "Justice",
+      "claim": "The House January 6 committee destroyed all information it collected.",
+      "verdict": "repeated_false",
+      "analysis": "The committee published a report and testimony and preserved extensive evidence.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-keir-starmer-united-kingdom-september-18-2025/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/09/18/fact-check-trump-repeats-numerous-debunked-claims-at-uk-news-conference-with-starmer-2/"
+        }
+      ],
+      "claimKey": "jan6-records-destroyed",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2025-01-20",
+      "priorCorrectionSources": [
+        {
+          "label": "Previously published correction (by stated correction date)",
+          "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2025/01/20/fact-check-the-second-inaugural-address-of-donald-trump-2/"
+        }
+      ]
+    },
+    {
+      "id": "2025-09-18-pelosi-tape-guard-event-audit",
+      "date": "2025-09-18",
+      "channel": "UK press conference with Keir Starmer",
+      "topic": "Justice",
+      "claim": "It had been established that Pelosi rejected an offer of National Guard support.",
+      "verdict": "false",
+      "analysis": "No such proof exists; the speaker did not command the DC National Guard.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-keir-starmer-united-kingdom-september-18-2025/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/09/18/fact-check-trump-repeats-numerous-debunked-claims-at-uk-news-conference-with-starmer-2/"
+        }
+      ],
+      "claimKey": "pelosi-tape-guard",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-09-18-record-inflation-event-audit",
+      "date": "2025-09-18",
+      "channel": "UK press conference with Keir Starmer",
+      "topic": "Economy",
+      "claim": "He inherited the highest inflation in American history.",
+      "verdict": "false",
+      "analysis": "January 2025 inflation was 3%, far below historical peaks.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-keir-starmer-united-kingdom-september-18-2025/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/09/18/fact-check-trump-repeats-numerous-debunked-claims-at-uk-news-conference-with-starmer-2/"
+        }
+      ],
+      "claimKey": "record-inflation",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-09-18-tariff-payers-event-audit",
+      "date": "2025-09-18",
+      "channel": "UK press conference with Keir Starmer",
+      "topic": "Trade",
+      "claim": "China was paying a very large tariff to the United States.",
+      "verdict": "false",
+      "analysis": "US importers remit tariffs, not the Chinese government.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-keir-starmer-united-kingdom-september-18-2025/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/09/18/fact-check-trump-repeats-numerous-debunked-claims-at-uk-news-conference-with-starmer-2/"
+        }
+      ],
+      "claimKey": "tariff-payers",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-09-18-ukraine-350b-event-audit",
+      "date": "2025-09-18",
+      "channel": "UK press conference with Keir Starmer",
+      "topic": "Foreign aid",
+      "claim": "The US had spent $350 billion on the war in Ukraine.",
+      "verdict": "false",
+      "analysis": "Official appropriations for the wider response were about $187 billion through June, with $94 billion disbursed.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-keir-starmer-united-kingdom-september-18-2025/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/09/18/fact-check-trump-repeats-numerous-debunked-claims-at-uk-news-conference-with-starmer-2/"
+        }
+      ],
+      "claimKey": "ukraine-350b",
+      "reviewedOn": "2026-12-30"
+    },
+    {
       "id": "2025-08-26-california-water-to-la",
       "date": "2025-08-26",
       "channel": "Cabinet meeting",
@@ -8854,6 +10524,90 @@
       ],
       "claimKey": "eu-zero-tariffs-all",
       "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-07-22-core-inflation-under-two-event-audit",
+      "date": "2025-07-22",
+      "channel": "Republican congressional dinner",
+      "topic": "Economy",
+      "claim": "Core inflation was below 2%.",
+      "verdict": "false",
+      "analysis": "Latest core CPI was 2.9% annually; core PCE and PPI also exceeded 2%.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-reception-gop-congressmembers-white-house-july-22-2025/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/07/23/fact-check-five-false-claims-trump-made-about-inflation-last-night/"
+        }
+      ],
+      "claimKey": "core-inflation-under-two",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-07-22-gas-most-states-event-audit",
+      "date": "2025-07-22",
+      "channel": "Republican congressional dinner",
+      "topic": "Economy",
+      "claim": "Gasoline was selling for $1.99 in five states that day.",
+      "verdict": "false",
+      "analysis": "GasBuddy found no tracked station at that price before special discounts; the lowest state average was $2.71.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-reception-gop-congressmembers-white-house-july-22-2025/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/07/23/fact-check-five-false-claims-trump-made-about-inflation-last-night/"
+        }
+      ],
+      "claimKey": "gas-most-states",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-07-22-grocery-prices-falling-event-audit",
+      "date": "2025-07-22",
+      "channel": "Republican congressional dinner",
+      "topic": "Economy",
+      "claim": "Grocery prices had decreased during his term.",
+      "verdict": "false",
+      "analysis": "June BLS food-at-home prices remained about 0.6% above January and 2.4% above a year earlier.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-reception-gop-congressmembers-white-house-july-22-2025/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/07/23/fact-check-five-false-claims-trump-made-about-inflation-last-night/"
+        }
+      ],
+      "claimKey": "grocery-prices-falling",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-07-22-prices-plummeting-event-audit",
+      "date": "2025-07-22",
+      "channel": "Republican congressional dinner",
+      "topic": "Economy",
+      "claim": "All prices were down.",
+      "verdict": "false",
+      "analysis": "The June CPI was about 1.5% above January, with many individual categories increasing.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-reception-gop-congressmembers-white-house-july-22-2025/"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2025/07/23/fact-check-five-false-claims-trump-made-about-inflation-last-night/"
+        }
+      ],
+      "claimKey": "prices-plummeting",
+      "reviewedOn": "2026-12-30"
     },
     {
       "id": "2025-07-14-gas-50-year-low",
@@ -10716,6 +12470,244 @@
       ]
     },
     {
+      "id": "2025-03-21-2024-vote-total-event-audit",
+      "date": "2025-03-21",
+      "channel": "Oval Office press exchange",
+      "topic": "Elections",
+      "claim": "Trump received substantially more than 80 million votes in 2024.",
+      "verdict": "repeated_false",
+      "analysis": "Certified results give him about 77.3 million.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-defense-hegseth-oval-office-march-21-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21921985/"
+        }
+      ],
+      "claimKey": "2024-vote-total",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2025-02-22",
+      "priorCorrectionSources": [
+        {
+          "label": "Previously published correction (by stated correction date)",
+          "url": "https://kvia.com/politics/cnn-us-politics/2025/02/22/fact-check-trump-lies-at-cpac-about-the-2024-election-he-won/"
+        }
+      ]
+    },
+    {
+      "id": "2025-03-21-21m-immigrants-event-audit",
+      "date": "2025-03-21",
+      "channel": "Oval Office press exchange",
+      "topic": "Immigration",
+      "claim": "Twenty-one million migrants entered under Biden, excluding undetected crossings.",
+      "verdict": "false",
+      "analysis": "Nationwide encounters were under 11 million and include repeat attempts and people expelled.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-defense-hegseth-oval-office-march-21-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21921985/"
+        }
+      ],
+      "claimKey": "21m-immigrants",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-21-canada-dairy-tariffs-event-audit",
+      "date": "2025-03-21",
+      "channel": "Oval Office press exchange",
+      "topic": "Trade",
+      "claim": "Canada's roughly 270% dairy tariffs were presented as an ordinary barrier faced by American exports.",
+      "verdict": "misleading",
+      "analysis": "The high rates apply above agreed quotas that US exports had not reached.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-defense-hegseth-oval-office-march-21-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21921985/"
+        }
+      ],
+      "claimKey": "canada-dairy-tariffs",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-21-canada-trade-deficit-200b-event-audit",
+      "date": "2025-03-21",
+      "channel": "Oval Office press exchange",
+      "topic": "Trade",
+      "claim": "The United States subsidizes Canada by $200 billion annually.",
+      "verdict": "false",
+      "analysis": "The 2024 goods and services trade deficit was $35.7 billion, and trade deficits are not subsidies.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-defense-hegseth-oval-office-march-21-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21921985/"
+        }
+      ],
+      "claimKey": "canada-trade-deficit-200b",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-21-china-trade-deficit-1t-event-audit",
+      "date": "2025-03-21",
+      "channel": "Oval Office press exchange",
+      "topic": "Trade",
+      "claim": "The US trade deficit with China was at least $1 trillion.",
+      "verdict": "false",
+      "analysis": "2024 federal figures put the goods and services deficit at $263.3 billion.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-defense-hegseth-oval-office-march-21-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21921985/"
+        }
+      ],
+      "claimKey": "china-trade-deficit-1t",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-21-fentanyl-deaths-300k-event-audit",
+      "date": "2025-03-21",
+      "channel": "Oval Office press exchange",
+      "topic": "Health",
+      "claim": "Annual fentanyl deaths were closer to 300,000.",
+      "verdict": "false",
+      "analysis": "CDC estimated about 52,385 synthetic-opioid deaths in the latest available 12 months; even its peak was below 80,000.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-defense-hegseth-oval-office-march-21-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21921985/"
+        }
+      ],
+      "claimKey": "fentanyl-deaths-300k",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-21-honda-new-indiana-factory-event-audit",
+      "date": "2025-03-21",
+      "channel": "Oval Office press exchange",
+      "topic": "Economy",
+      "claim": "Honda had just announced a new factory in Indiana.",
+      "verdict": "false",
+      "analysis": "Honda explicitly denied making a new-plant announcement; reporting concerned production at an existing facility.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-defense-hegseth-oval-office-march-21-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21921985/"
+        }
+      ],
+      "claimKey": "honda-new-indiana-factory",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-21-immigration-prisons-event-audit",
+      "date": "2025-03-21",
+      "channel": "Oval Office press exchange",
+      "topic": "Immigration",
+      "claim": "Many migrants came from prisons and mental institutions, including in Congo.",
+      "verdict": "unverified",
+      "analysis": "Independent experts and the named governments found no evidence supporting a systematic program.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-defense-hegseth-oval-office-march-21-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21921985/"
+        }
+      ],
+      "claimKey": "immigration-prisons",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-21-nato-existence-trump-event-audit",
+      "date": "2025-03-21",
+      "channel": "Oval Office press exchange",
+      "topic": "Foreign policy",
+      "claim": "NATO would have ceased to exist without Trump's first term.",
+      "verdict": "unverified",
+      "analysis": "Experts find no evidence of impending dissolution; the counterfactual cannot be established.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-defense-hegseth-oval-office-march-21-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21921985/"
+        }
+      ],
+      "claimKey": "nato-existence-trump",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-21-nato-unpaid-bills-event-audit",
+      "date": "2025-03-21",
+      "channel": "Oval Office press exchange",
+      "topic": "Foreign policy",
+      "claim": "NATO allies had failed to pay their bills.",
+      "verdict": "misleading",
+      "analysis": "The national defense spending target is a guideline, not dues owed to the US.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-defense-hegseth-oval-office-march-21-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21921985/"
+        }
+      ],
+      "claimKey": "nato-unpaid-bills",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-03-21-ukraine-350b-event-audit",
+      "date": "2025-03-21",
+      "channel": "Oval Office press exchange",
+      "topic": "Foreign aid",
+      "claim": "US assistance to Ukraine was $350 billion.",
+      "verdict": "false",
+      "analysis": "The far broader official response appropriations were about $183 billion through December 2024.",
+      "sources": [
+        {
+          "label": "Dated original statement transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-defense-hegseth-oval-office-march-21-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21921985/"
+        }
+      ],
+      "claimKey": "ukraine-350b",
+      "reviewedOn": "2026-12-30"
+    },
+    {
       "id": "2025-03-17-autopen-invalid-pardons-research-auto",
       "date": "2025-03-17",
       "channel": "Truth Social",
@@ -12115,6 +14107,216 @@
       ]
     },
     {
+      "id": "2025-01-22-2020-election-stolen-event-audit",
+      "date": "2025-01-22",
+      "channel": "Fox News Hannity interview",
+      "topic": "Elections",
+      "claim": "The 2020 election was rigged.",
+      "verdict": "false",
+      "analysis": "Certified results and subsequent reviews establish Biden's legitimate victory.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-sean-hannity-fox-news-january-22-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21823181/"
+        }
+      ],
+      "claimKey": "2020-election-stolen",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-22-2020-vote-count-understated-event-audit",
+      "date": "2025-01-22",
+      "channel": "Fox News Hannity interview",
+      "topic": "Elections",
+      "claim": "The official estimate of his 2020 vote total was not accurate.",
+      "verdict": "false",
+      "analysis": "Certified totals establish about 74.2 million votes.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-sean-hannity-fox-news-january-22-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21823181/"
+        }
+      ],
+      "claimKey": "2020-vote-count-understated",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-22-21m-immigrants-event-audit",
+      "date": "2025-01-22",
+      "channel": "Fox News Hannity interview",
+      "topic": "Immigration",
+      "claim": "Twenty-one million migrants entered under Biden.",
+      "verdict": "false",
+      "analysis": "Under 11 million encounters, including repeat encounters and expulsions, plus estimated evaders are well below 21 million.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-sean-hannity-fox-news-january-22-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21823181/"
+        }
+      ],
+      "claimKey": "21m-immigrants",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-22-democrats-only-win-cheating-event-audit",
+      "date": "2025-01-22",
+      "channel": "Fox News Hannity interview",
+      "topic": "Elections",
+      "claim": "Democrats win through election cheating.",
+      "verdict": "false",
+      "analysis": "Both parties have won legitimately, including the certified 2020 and 2024 presidential elections.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-sean-hannity-fox-news-january-22-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21823181/"
+        }
+      ],
+      "claimKey": "democrats-only-win-cheating",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-22-immigration-prisons-event-audit",
+      "date": "2025-01-22",
+      "channel": "Fox News Hannity interview",
+      "topic": "Immigration",
+      "claim": "Governments around the world emptied prisons into the United States.",
+      "verdict": "unverified",
+      "analysis": "Independent experts found no evidence of a systematic prison-emptying program.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-sean-hannity-fox-news-january-22-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21823181/"
+        }
+      ],
+      "claimKey": "immigration-prisons",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-22-jan6-records-destroyed-event-audit",
+      "date": "2025-01-22",
+      "channel": "Fox News Hannity interview",
+      "topic": "Justice",
+      "claim": "The House January 6 committee destroyed all its records.",
+      "verdict": "false",
+      "analysis": "A lengthy public report, testimony transcripts and extensive archival records remain.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-sean-hannity-fox-news-january-22-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21823181/"
+        }
+      ],
+      "claimKey": "jan6-records-destroyed",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-22-largest-tax-cuts-event-audit",
+      "date": "2025-01-22",
+      "channel": "Fox News Hannity interview",
+      "topic": "Taxation",
+      "claim": "His first-term tax law was the largest tax cut in history.",
+      "verdict": "false",
+      "analysis": "Earlier cuts were larger relative to GDP and in inflation-adjusted terms.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-sean-hannity-fox-news-january-22-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21823181/"
+        }
+      ],
+      "claimKey": "largest-tax-cuts",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-22-pelosi-tape-guard-event-audit",
+      "date": "2025-01-22",
+      "channel": "Fox News Hannity interview",
+      "topic": "Justice",
+      "claim": "Pelosi was recorded admitting she rejected his offer of National Guard support.",
+      "verdict": "false",
+      "analysis": "The recording shows general frustration with security preparations, not the asserted admission.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-sean-hannity-fox-news-january-22-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21823181/"
+        }
+      ],
+      "claimKey": "pelosi-tape-guard",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-22-schiff-zelensky-tape-event-audit",
+      "date": "2025-01-22",
+      "channel": "Fox News Hannity interview",
+      "topic": "Justice",
+      "claim": "A subsequently discovered tape disproved Schiff's portrayal of Trump's call with Zelensky.",
+      "verdict": "false",
+      "analysis": "The rough written transcript was released before Schiff's remarks; no such subsequent tape was publicly produced.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-sean-hannity-fox-news-january-22-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21823181/"
+        }
+      ],
+      "claimKey": "schiff-zelensky-tape",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-22-youth-vote-36-event-audit",
+      "date": "2025-01-22",
+      "channel": "Fox News Hannity interview",
+      "topic": "Elections",
+      "claim": "He won the youth vote by 36 points.",
+      "verdict": "false",
+      "analysis": "Exit polls and AP VoteCast indicate Harris won young voters overall.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-sean-hannity-fox-news-january-22-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21823181/"
+        }
+      ],
+      "claimKey": "youth-vote-36",
+      "reviewedOn": "2026-12-30"
+    },
+    {
       "id": "2025-01-21-investment-3t",
       "date": "2025-01-21",
       "channel": "Press conference",
@@ -12633,6 +14835,153 @@
       ],
       "claimKey": "youth-vote-36",
       "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2025-01-19-2020-election-stolen-event-audit",
+      "date": "2025-01-19",
+      "channel": "Washington victory rally",
+      "topic": "Elections",
+      "claim": "The 2020 presidential election was rigged.",
+      "verdict": "false",
+      "analysis": "Certified results and reviews establish Biden's victory; no evidence of outcome-changing fraud.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-washington-january-19-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21816196/"
+        }
+      ],
+      "claimKey": "2020-election-stolen",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-19-border-lowest-leaving-office-event-audit",
+      "date": "2025-01-19",
+      "channel": "Washington victory rally",
+      "topic": "Immigration",
+      "claim": "The chart showed a historic low at the time he left office.",
+      "verdict": "false",
+      "analysis": "The plotted low was April 2020 during pandemic restrictions; encounters subsequently increased before January 2021.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-washington-january-19-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21816196/"
+        }
+      ],
+      "claimKey": "border-lowest-leaving-office",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-19-florida-margin-record-event-audit",
+      "date": "2025-01-19",
+      "channel": "Washington victory rally",
+      "topic": "Elections",
+      "claim": "Florida's 2024 presidential margin of about 13 points was unprecedented.",
+      "verdict": "false",
+      "analysis": "Several earlier candidates exceeded that margin, including Nixon in 1972 by about 44 points.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-washington-january-19-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21816196/"
+        }
+      ],
+      "claimKey": "florida-margin-record",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-19-immigration-prisons-event-audit",
+      "date": "2025-01-19",
+      "channel": "Washington victory rally",
+      "topic": "Immigration",
+      "claim": "Foreign governments emptied prisons into the US, including Congo and Venezuela.",
+      "verdict": "unverified",
+      "analysis": "Experts and governments dispute the allegation; no substantiation was produced.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-washington-january-19-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21816196/"
+        }
+      ],
+      "claimKey": "immigration-prisons",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-19-iran-funding-cessation-event-audit",
+      "date": "2025-01-19",
+      "channel": "Washington victory rally",
+      "topic": "Foreign policy",
+      "claim": "Iran stopped funding Hezbollah and Hamas during his first term.",
+      "verdict": "false",
+      "analysis": "Funding declined but continued, as his own administration reported in 2020.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-washington-january-19-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21816196/"
+        }
+      ],
+      "claimKey": "iran-funding-cessation",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-19-military-entire-rebuilt-event-audit",
+      "date": "2025-01-19",
+      "channel": "Washington victory rally",
+      "topic": "Defense",
+      "claim": "His first term rebuilt the entire US military's equipment inventory.",
+      "verdict": "false",
+      "analysis": "Defense-budget experts note most equipment predates his first term and acquisitions take years.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-washington-january-19-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21816196/"
+        }
+      ],
+      "claimKey": "military-entire-rebuilt",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2025-01-19-youth-vote-36-event-audit",
+      "date": "2025-01-19",
+      "channel": "Washington victory rally",
+      "topic": "Elections",
+      "claim": "He won young voters by 36 points in 2024.",
+      "verdict": "false",
+      "analysis": "Independent exit polls show Harris ahead among young age groups, notwithstanding Trump's gains.",
+      "sources": [
+        {
+          "label": "Dated original statement or transcript",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-political-rally-washington-january-19-2025"
+        },
+        {
+          "label": "Contemporaneous CNN fact check (dated statements and evidence)",
+          "url": "https://www.wral.com/archive/21816196/"
+        }
+      ],
+      "claimKey": "youth-vote-36",
+      "reviewedOn": "2026-12-30"
     },
     {
       "id": "2025-01-07-border-wall-571-miles",
