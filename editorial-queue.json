@@ -3175,8 +3175,8 @@
     "notes": "15 original manuscripts completed, sources linked, publisher word-count, markup, metadata and source-host safeguards passed locally. Actual binaries also validated."
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 19,
+    "status": "nonselected_hour",
+    "hour": 20,
     "published_today": 2,
     "hours": [
       7,
@@ -3188,10 +3188,8 @@
       21,
       23
     ],
-    "reserve_ready": 14,
-    "slug": "streaming-bundles-cable",
-    "commit": "695134783fa39cf552d3f07a1155923f2052dc19",
-    "checked_at": "2026-12-30T01:11:36.910689+00:00",
+    "reserve_ready": 13,
+    "checked_at": "2026-12-30T02:08:43.712220+00:00",
     "local_date": "2026-12-29"
   },
   "last_image_check": {
