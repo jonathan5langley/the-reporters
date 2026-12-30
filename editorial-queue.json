@@ -2824,12 +2824,43 @@
     {
       "slug": "wnba-revenue-and-labor",
       "category": "Sports",
-      "stage": "queued",
-      "sources": [],
+      "stage": "sources_verified",
+      "sources": [
+        {
+          "url": "https://www.wnba.com/news/wnba-wnbpa-tentative-cba-deal-2026",
+          "date": "2026-03-20",
+          "claim": "Joint announcement: 2026 team cap $7 million versus $1.5 million in 2025; future compensation projections conditional on revenue."
+        },
+        {
+          "url": "https://www.wnba.com/news/board-of-governors-ratifies-cba-terms-2026",
+          "date": "2026-03-24",
+          "claim": "Board ratified seven-year agreement terms through 2032."
+        },
+        {
+          "url": "https://www.nbcsports.com/wnba/news/wnba-and-players-union-complete-long-form-cba-2-months-after-reaching-transformative-deal",
+          "date": "2026-05-23",
+          "claim": "AP confirms long-form agreement completed in May."
+        },
+        {
+          "url": "https://www.reuters.com/sports/cathy-engelbert-says-wnba-just-scratching-surface-exit-interview--flm-2026-12-29/",
+          "date": "2026-12-29",
+          "claim": "Outgoing commissioner discussed revenue growth and future cap expectations; expectations are not realized results."
+        }
+      ],
       "draft_path": "drafts/wnba-revenue-and-labor.html",
       "completed_commits": [],
       "angle": "WNBA media revenue and player labor arrangements; verify operative collective agreement and actual league disclosures.",
-      "added": "2026-12-22"
+      "added": "2026-12-22",
+      "verified": "2026-12-30",
+      "title": "The WNBA Has a New Paycheck. Now Comes the Accounting.",
+      "dek": "A revenue-linked labor agreement changes the stakes of growth, but the definition of revenue matters as much as the headline salary.",
+      "author": "James Callahan",
+      "role": "Sports Analyst",
+      "series": "Follow the Money",
+      "fact_check": {
+        "review": "Primary joint release and ratification checked against AP completion report and December Reuters coverage. Distinguish cap, individual pay, gross revenue and projections.",
+        "limitation": "Do not infer audited profit or actual revenue share from headline cap; full accounting not established."
+      }
     },
     {
       "slug": "mlb-payroll-playoffs",
@@ -3214,27 +3245,14 @@
     }
   },
   "last_preparation_check": {
-    "date": "2026-12-29",
-    "stage": "manuscript_ready",
+    "date": "2026-12-30",
+    "stage": "sources_verified",
     "slugs": [
-      "retirement-affordability",
-      "streaming-bundles-cable",
-      "american-vacation-costs",
-      "hollywood-original-movies",
-      "business-of-living-longer",
-      "television-sitcom-evolution",
-      "american-dream-luxury",
-      "moviegoing-affordability",
-      "psychology-of-decluttering",
-      "american-movie-star",
-      "repairability-consumer-costs",
-      "fiscal-tax-expenditures-sunset",
-      "local-news-coverage-democracy",
-      "electricity-rate-fixed-charges",
-      "nursing-home-staffing-enforcement"
+      "wnba-revenue-and-labor"
     ],
-    "ready_count": 15,
-    "notes": "15 original manuscripts completed, sources linked, publisher word-count, markup, metadata and source-host safeguards passed locally. Actual binaries also validated."
+    "ready_count": 9,
+    "ready_added": [],
+    "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
     "status": "nonselected_hour",
