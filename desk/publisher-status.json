@@ -555,8 +555,8 @@
     }
   },
   "last_run": {
-    "status": "deployment_verified",
-    "hour": 16,
+    "status": "nonselected_hour",
+    "hour": 17,
     "published_today": 4,
     "hours": [
       6,
@@ -568,10 +568,8 @@
       20,
       22
     ],
-    "reserve_ready": 9,
-    "slug": "american-dream-luxury",
-    "commit": "3ff8f49ce5876d07d314e5c9654daa29dac8089b",
-    "checked_at": "2026-12-30T22:50:50.188019+00:00",
+    "reserve_ready": 8,
+    "checked_at": "2026-12-30T23:45:05.348773+00:00",
     "local_date": "2026-12-30"
   }
 }
