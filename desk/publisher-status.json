@@ -531,8 +531,8 @@
     }
   },
   "last_run": {
-    "status": "deployment_verified",
-    "hour": 11,
+    "status": "nonselected_hour",
+    "hour": 12,
     "published_today": 2,
     "hours": [
       6,
@@ -544,10 +544,8 @@
       20,
       22
     ],
-    "reserve_ready": 11,
-    "slug": "business-of-living-longer",
-    "commit": "4b864b379a9c9b4394177b852200b886b7086d3c",
-    "checked_at": "2026-12-30T17:53:02.648505+00:00",
+    "reserve_ready": 10,
+    "checked_at": "2026-12-30T18:59:26.240458+00:00",
     "local_date": "2026-12-30"
   }
 }
