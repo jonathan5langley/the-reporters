@@ -276,7 +276,9 @@ function shortHeadline(title){
   [/^(?:U\.S\.\s+|US\s+)?lawmakers warn Trump (?:not to attack Cuba|against military action in Cuba)\b/i,"Lawmakers Warn Trump Against Cuba Attack"],
   [/^Lawmakers recoil from potential war with Cuba, as Trump intensifies threats\b/i,"Lawmakers Oppose Potential Cuba War"],
   [/^Democrats lay groundwork for investigating Trump from every angle\b/i,"Democrats Prepare To Investigate Trump"],
-  [/^Trump announces plan to ban money transfers from US to Somalia\b/i,"Trump Plans U.S.-Somalia Money Transfer Ban"]
+  [/^Trump announces plan to ban money transfers from US to Somalia\b/i,"Trump Plans U.S.-Somalia Money Transfer Ban"],
+  [/^Trump signs sweeping bipartisan health package into law\b/i,"Trump Signs Bipartisan Health Package"],
+  [/^U\.S\. flu cases on the rise amid holiday gatherings\b/i,"U.S. Flu Cases Are Rising"]
  ];
  for(const [pattern,headline] of rewrites)if(pattern.test(full)&&count(headline)<=6)return headline;
  // A complete, stand-alone opening clause may be used when the rest is
@@ -450,11 +452,13 @@ function urgentContinuation(a,event){
  const actorRE=new RegExp("(?:^|\\W)"+actorPattern+"(?=\\W|$)","i");
  // Match a literal description of the already-confirmed event, in the
  // direction established by the anchor. A country name alone is insufficient.
- const action=event.key.startsWith("invasion:")?"(?:invasion|invad(?:es|ed))":event.key.startsWith("war:")?"(?:declaration of war|declares? war|declared war)":"(?:air\\s*strikes?|strikes?|military attack(?:s)?|attack(?:s|ed)?|struck|bomb(?:s|ed|ing)?)";
+ const action=event.key.startsWith("invasion:")?"(?:invasion|invad(?:es|ed))":event.key.startsWith("war:")?"(?:declaration of war|declares? war|declared war)":"(?:air\\s*strikes?|strikes?|military (?:attacks?|strikes?)|attack(?:s|ed)?|struck|bomb(?:s|ed|ing)?)";
  const phrase=new RegExp("(?:"+actorPattern+")\\s+(?:(?:military|forces|has|have|launched|conducted|precision|naval|a|new)\\s+){0,5}"+action+"\\s+(?:(?:on|against|in|of|at)\\s+)?"+country+"(?=\\W|$)","i");
+ // Publishers also use possessive country-first forms in follow-up reporting.
+ const countryFirst=new RegExp("(?:"+actorPattern+")(?:[’']s)?\\s+"+country+"\\s+(?:military\\s+)?"+action+"(?=\\W|$)","i");
  const actual=new RegExp("\\b(?:after|following|since|condemn(?:s|ed|ation)?|denounc(?:es|ed)|criticiz(?:es|ed)|criticis(?:es|ed)|defend(?:s|ed)|justif(?:ies|ied)|react(?:s|ed|ion)?|aftermath|respond(?:s|ed)|response|retaliat(?:es|ed|ion)|disrupt(?:s|ed)|sever(?:s|ed)|live updates|brief(?:s|ed|ing))\\b","i");
  if(!targetRE.test(h)||!actorRE.test(h+" "+s)||!actual.test(h))return false;
- if(!phrase.test(h+" "+s))return false;
+ if(!phrase.test(h+" "+s)&&!countryFirst.test(h+" "+s))return false;
  // A prospective, denied or hypothetical first strike is not follow-up
  // reporting even when the title mentions the same countries.
  if(/\b(?:potential|possible|hypothetical|planned|proposed|threatened)\s+(?:(?:U\.S\.|US|American|military)\s+){0,3}(?:air\s*strikes?|strikes?|attacks?|invasion)\b|\b(?:could|might|may|would)\s+(?:still\s+)?(?:launch|attack|strike|invade)\b|\b(?:denies|denied)\s+(?:that\s+)?(?:the\s+)?(?:U\.S\.|US|Trump)\s+(?:attacked|struck|launched)\b/i.test(h))return false;
@@ -504,17 +508,49 @@ function selectDominantHeadline(pool,now,history=[]){
  const domestic=bestIn("domestic"),exception=bestIn("exception");
  return exception&&(!domestic||exception.score>=domestic.score+25)?exception:domestic;
 }
+const HEADLINE_MAX_AGE=24*3600000,HEADLINE_CACHE_KEY="reporters-dominant-v1";
+function headlinePool(rows,now){
+ return rows.filter(a=>a&&["U.S. News","Politics","Business","International","Health","Technology","Top Stories"].includes(a.category)&&time(a)>now-HEADLINE_MAX_AGE&&time(a)<=now+300000&&!homepagePenalty(a)&&a.title&&a.source&&safeExternalURL(a.link)&&!/\b(sponsored|gift guide|horoscope|quiz|how to watch|shopping deals)\b/i.test(a.title));
+}
+function selectHeadlineWithFallback(rows,now,history=[],cached=null){
+ const pool=headlinePool(rows,now);
+ const primary=selectDominantHeadline(pool,now,history);
+ if(primary)return {...primary,headline:primary.headline||shortHeadline(primary.a.title)||primary.a.title,mode:"primary"};
+ // Do not let the short-title gate hide substantive domestic news. Preserve
+ // the publisher's complete wording if a faithful rewrite is unavailable.
+ const fallback=pool.filter(a=>dominantGeography(a)==="domestic"&&Number.isFinite(dominantNewsImpact(a))&&!/^(?:watch|video|live updates|live:|first thing|newsletter|analysis|opinion|fact check)\b/i.test(a.title)&&!/\/(?:video|videos|opinion|commentisfree)\//i.test(a.link));
+ const rank=a=>dominantNewsImpact(a)+0.35*leadScore(a)+Math.max(0,24-(now-time(a))/3600000)*1.6;
+ fallback.sort((a,b)=>rank(b)-rank(a)||time(b)-time(a));
+ if(fallback.length){const a=fallback[0];return {a,headline:shortHeadline(a.title)||a.title,mode:"substantive-fallback"};}
+ // A failed/partial fetch may reuse only an ordinary recent verified selection.
+ // Breaking-event continuity must be re-established by current corroboration.
+ if(cached&&cached.a&&headlinePool([cached.a],now).length&&dominantGeography(cached.a)==="domestic"&&Number.isFinite(dominantNewsImpact(cached.a))){
+  return {a:cached.a,headline:shortHeadline(cached.a.title)||cached.a.title,mode:"cached"};
+ }
+ return null;
+}
+function loadDominantCache(){try{return JSON.parse(localStorage.getItem(HEADLINE_CACHE_KEY)||"null");}catch{return null;}}
+function saveDominantCache(best){try{if(best&&!best.urgent&&best.mode!=="cached")localStorage.setItem(HEADLINE_CACHE_KEY,JSON.stringify({a:best.a}));}catch{}}
 function renderDominantHeadline(show){
  const el=document.querySelector("#dominant-headline");if(!el)return;
- el.hidden=true;featuredStory=null;featuredUrgent=false;if(!show)return;
- const now=Date.now(),pool=all.filter(a=>["U.S. News","Politics","Business","International","Health","Technology","Top Stories"].includes(a.category)&&time(a)>now-24*3600000&&time(a)<=now+300000&&!homepagePenalty(a)&&a.title&&a.source&&["http:","https:"].some(p=>String(a.link||"").startsWith(p+"//"))&&!/\b(sponsored|gift guide|horoscope|quiz|how to watch|shopping deals)\b/i.test(a.title));
- const best=selectDominantHeadline(pool,now,[...headlineEvidence,...all.filter(a=>time(a)<=now-24*3600000&&time(a)>now-ONGOING_HOURS*3600000)]);
- if(!best)return;
- const link=document.querySelector("#dominant-link");link.href=best.a.link;link.textContent=best.headline||shortHeadline(best.a.title);link.title=best.a.title;featuredStory=best.a;featuredUrgent=!!best.urgent;
- document.querySelector("#dominant-source").textContent=best.a.source;
+ featuredStory=null;featuredUrgent=false;
+ if(!show){el.hidden=true;return;}
+ const now=Date.now(),link=document.querySelector("#dominant-link"),source=document.querySelector("#dominant-source");
+ let best=null;
+ try{best=selectHeadlineWithFallback(all,now,[...headlineEvidence,...all.filter(a=>time(a)<=now-HEADLINE_MAX_AGE&&time(a)>now-ONGOING_HOURS*3600000)],loadDominantCache());}catch(e){console.warn("Headline selection unavailable",e);}
+ if(best){
+  link.href=best.a.link;link.textContent=best.headline;link.title=best.a.title;
+  featuredStory=best.a;featuredUrgent=!!best.urgent;
+  source.textContent=best.a.source+(best.mode==="cached"?" · Last available report · "+fmt(best.a.published):"");
+  el.dataset.headlineState=best.mode;saveDominantCache(best);
+ }else{
+  link.href="/category/us-news/";link.textContent="Latest News Updates Temporarily Unavailable";link.title="Browse U.S. news";
+  source.textContent="No eligible fresh headline is available";
+  el.dataset.headlineState="unavailable";
+ }
  el.hidden=false;
  fitDominantHeadline();
- return best.a;
+ return featuredStory;
 }
 
 let lastNewsRender=0;
@@ -599,7 +635,7 @@ async function refreshOpenHomepage(){
  lastFeedSnapshot=d.updated_at||"";headlineEvidence=readHeadlineEvidence(d);
  all=d.articles.map(a=>{let category=a.category==="World"?"International":a.category;const h=a.title||"";if(["U.S. News","Politics","Top Stories","International"].includes(category)){if(/\b(NFL|NBA|MLB|NHL|Premier League|Champions League|college football|Super Bowl)\b/i.test(h))category="Sports";else if(/\b(British (?:PM|prime minister|government|parliament)|UK (?:PM|prime minister|government|parliament)|Keir Starmer|Downing Street|Canadian prime minister|French president|German chancellor|Australian prime minister)\b/i.test(h)&&!/\b(U\.S\. Congress|US Congress|White House)\b/i.test(h))category="International";}return {...a,category,link:safeExternalURL(a.link),image:safeExternalURL(a.image)};});
  if(d.updated_at)document.querySelector("#updated").textContent="UPDATED "+fmt(d.updated_at).toUpperCase();lastFeedCheck=Date.now();if(active==="All"&&!document.querySelector("#search").value){render();updateTicker();}renderLocalNews();
- }catch(e){}finally{feedRefreshing=false;}
+ }catch(e){}finally{feedRefreshing=false;if(active==="All"&&!document.querySelector("#search").value&&Date.now()-lastNewsRender>=15*60000){render();updateTicker();}}
 }
 setInterval(refreshOpenHomepage,60000);
 document.addEventListener("visibilitychange",refreshOpenHomepage);
