@@ -481,19 +481,20 @@
       "verified_at": "2026-12-30T01:11:36.494743+00:00"
     },
     "american-vacation-costs": {
-      "state": "published",
+      "state": "deployment_verified",
       "path": "original/american-vacation-costs.html",
       "commit_sha": "c6ef0dceedd1f3d34fcd126ff92a513aa7656f68",
       "published_local_date": "2026-12-29",
       "local_hour": 23,
       "article_url": "https://the-reporters.pages.dev/original/american-vacation-costs.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/american-vacation-costs.webp",
-      "verification": "Live deployment pending",
-      "backup_branch": "backup/main-originals-20261229-american-vacation-costs-8bab2d9d"
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+      "backup_branch": "backup/main-originals-20261229-american-vacation-costs-8bab2d9d",
+      "verified_at": "2026-12-30T05:05:48.447117+00:00"
     }
   },
   "last_run": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 23,
     "published_today": 3,
     "hours": [
@@ -509,7 +510,7 @@
     "reserve_ready": 13,
     "slug": "american-vacation-costs",
     "commit": "c6ef0dceedd1f3d34fcd126ff92a513aa7656f68",
-    "checked_at": "2026-12-30T05:05:15.165495+00:00",
+    "checked_at": "2026-12-30T05:05:48.745074+00:00",
     "local_date": "2026-12-29"
   }
 }

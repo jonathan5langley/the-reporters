@@ -1991,7 +1991,7 @@
     {
       "slug": "american-vacation-costs",
       "category": "Lifestyle",
-      "stage": "published",
+      "stage": "deployment_verified",
       "title": "The Vacation America Can't Always Afford",
       "angle": "Travel affordability, paid vacation access and time away from work; use BLS benefits and consumer prices, travel survey methodology, airline/hotel evidence; avoid claiming travel participation declined unless data establish it.",
       "sources": [
@@ -2036,15 +2036,16 @@
       },
       "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/american-vacation-costs.html",
         "commit_sha": "c6ef0dceedd1f3d34fcd126ff92a513aa7656f68",
         "published_local_date": "2026-12-29",
         "local_hour": 23,
         "article_url": "https://the-reporters.pages.dev/original/american-vacation-costs.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/american-vacation-costs.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261229-american-vacation-costs-8bab2d9d"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261229-american-vacation-costs-8bab2d9d",
+        "verified_at": "2026-12-30T05:05:48.447117+00:00"
       }
     },
     {
@@ -3186,7 +3187,7 @@
     "notes": "15 original manuscripts completed, sources linked, publisher word-count, markup, metadata and source-host safeguards passed locally. Actual binaries also validated."
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 23,
     "published_today": 3,
     "hours": [
@@ -3202,7 +3203,7 @@
     "reserve_ready": 13,
     "slug": "american-vacation-costs",
     "commit": "c6ef0dceedd1f3d34fcd126ff92a513aa7656f68",
-    "checked_at": "2026-12-30T05:05:15.165495+00:00",
+    "checked_at": "2026-12-30T05:05:48.745074+00:00",
     "local_date": "2026-12-29"
   },
   "last_image_check": {
