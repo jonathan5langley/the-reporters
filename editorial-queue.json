@@ -1931,7 +1931,7 @@
     {
       "slug": "streaming-bundles-cable",
       "category": "Entertainment",
-      "stage": "published",
+      "stage": "deployment_verified",
       "title": "The Streaming Revolution That Became Cable Television",
       "angle": "Compare streaming bundles, pricing, ads, fragmentation and churn; use verified dated platform price pages, corporate filings and independent viewing or consumer data. Distinguish service fees from household spending.",
       "sources": [
@@ -1976,15 +1976,16 @@
       },
       "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/streaming-bundles-cable.html",
         "commit_sha": "695134783fa39cf552d3f07a1155923f2052dc19",
         "published_local_date": "2026-12-29",
         "local_hour": 19,
         "article_url": "https://the-reporters.pages.dev/original/streaming-bundles-cable.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/streaming-bundles-cable.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261229-streaming-bundles-cable-18a92652"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261229-streaming-bundles-cable-18a92652",
+        "verified_at": "2026-12-30T01:11:36.494743+00:00"
       }
     },
     {
@@ -3174,7 +3175,7 @@
     "notes": "15 original manuscripts completed, sources linked, publisher word-count, markup, metadata and source-host safeguards passed locally. Actual binaries also validated."
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 19,
     "published_today": 2,
     "hours": [
@@ -3190,7 +3191,7 @@
     "reserve_ready": 14,
     "slug": "streaming-bundles-cable",
     "commit": "695134783fa39cf552d3f07a1155923f2052dc19",
-    "checked_at": "2026-12-30T01:11:03.543606+00:00",
+    "checked_at": "2026-12-30T01:11:36.910689+00:00",
     "local_date": "2026-12-29"
   },
   "last_image_check": {

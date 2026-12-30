@@ -469,19 +469,20 @@
       "verified_at": "2026-12-29T23:46:17.564038+00:00"
     },
     "streaming-bundles-cable": {
-      "state": "published",
+      "state": "deployment_verified",
       "path": "original/streaming-bundles-cable.html",
       "commit_sha": "695134783fa39cf552d3f07a1155923f2052dc19",
       "published_local_date": "2026-12-29",
       "local_hour": 19,
       "article_url": "https://the-reporters.pages.dev/original/streaming-bundles-cable.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/streaming-bundles-cable.webp",
-      "verification": "Live deployment pending",
-      "backup_branch": "backup/main-originals-20261229-streaming-bundles-cable-18a92652"
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+      "backup_branch": "backup/main-originals-20261229-streaming-bundles-cable-18a92652",
+      "verified_at": "2026-12-30T01:11:36.494743+00:00"
     }
   },
   "last_run": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 19,
     "published_today": 2,
     "hours": [
@@ -497,7 +498,7 @@
     "reserve_ready": 14,
     "slug": "streaming-bundles-cable",
     "commit": "695134783fa39cf552d3f07a1155923f2052dc19",
-    "checked_at": "2026-12-30T01:11:03.543606+00:00",
+    "checked_at": "2026-12-30T01:11:36.910689+00:00",
     "local_date": "2026-12-29"
   }
 }
