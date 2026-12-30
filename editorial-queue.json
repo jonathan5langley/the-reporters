@@ -1931,7 +1931,7 @@
     {
       "slug": "streaming-bundles-cable",
       "category": "Entertainment",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "title": "The Streaming Revolution That Became Cable Television",
       "angle": "Compare streaming bundles, pricing, ads, fragmentation and churn; use verified dated platform price pages, corporate filings and independent viewing or consumer data. Distinguish service fees from household spending.",
       "sources": [
@@ -1974,7 +1974,18 @@
         "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
         "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
       },
-      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
+      "publication": {
+        "state": "published",
+        "path": "original/streaming-bundles-cable.html",
+        "commit_sha": "695134783fa39cf552d3f07a1155923f2052dc19",
+        "published_local_date": "2026-12-29",
+        "local_hour": 19,
+        "article_url": "https://the-reporters.pages.dev/original/streaming-bundles-cable.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/streaming-bundles-cable.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261229-streaming-bundles-cable-18a92652"
+      }
     },
     {
       "slug": "american-vacation-costs",
@@ -3033,7 +3044,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 1
+      "published_count_observed": 2
     }
   },
   "last_check": {
@@ -3127,7 +3138,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 14,
+    "reserve_ready_count": 13,
     "reserve_verified_as_of": "2026-12-29",
     "queued_subjects": 10,
     "editorial_balance": {
@@ -3163,9 +3174,9 @@
     "notes": "15 original manuscripts completed, sources linked, publisher word-count, markup, metadata and source-host safeguards passed locally. Actual binaries also validated."
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 17,
-    "published_today": 1,
+    "status": "published",
+    "hour": 19,
+    "published_today": 2,
     "hours": [
       7,
       9,
@@ -3176,10 +3187,10 @@
       21,
       23
     ],
-    "reserve_ready": 15,
-    "slug": "retirement-affordability",
-    "commit": "f07c031b67f70d292a9d0807981e8dc011539412",
-    "checked_at": "2026-12-29T23:46:17.862006+00:00",
+    "reserve_ready": 14,
+    "slug": "streaming-bundles-cable",
+    "commit": "695134783fa39cf552d3f07a1155923f2052dc19",
+    "checked_at": "2026-12-30T01:11:03.543606+00:00",
     "local_date": "2026-12-29"
   },
   "last_image_check": {
