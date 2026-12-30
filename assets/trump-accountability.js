@@ -1,7 +1,8 @@
 (() => {
 'use strict';
 const full=document.getElementById('trump-accountability'), mini=document.getElementById('trump-meters-politics');
-if(!full&&!mini)return;
+const mast=document.getElementById('masthead-lieometer');
+if(!full&&!mini&&!mast)return;
 const E=(tag,text,cls)=>{const node=document.createElement(tag);if(text!==null&&text!==undefined)node.textContent=String(text);if(cls)node.className=cls;return node;};
 const add=(node,...children)=>{children.forEach(child=>{if(child)node.append(child)});return node;};
 const A=(label,href,ext=false)=>{const a=E('a',label,'rt-link');a.href=href;if(ext){a.target='_blank';a.rel='noopener noreferrer'}return a;};
@@ -50,6 +51,20 @@ let data,period='all',claimPeriod=DEFAULT_CLAIM_PERIOD,topic='all',verdict='all'
 const today=()=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(x=>[x.type,x.value]));return p.year+'-'+p.month+'-'+p.day};
 const asof=()=>data.updatedOn>today()?data.updatedOn:today();
 function lastCheck(){const t=Date.parse(data.monitoring?.lastCheckedAt),stamp=Number.isFinite(t)?new Date(t).toLocaleString('en-US',{timeZone:'UTC',month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'})+' UTC':date(data.monitoring?.lastChecked||data.updatedOn);return 'Evidence checked '+stamp+'. '+(Number.isFinite(t)&&Date.now()-t>3*3600000?'Latest check is older than three hours. ':'')+'Source publication and verification can lag.'}
+function renderMast(){
+ if(!mast||!data)return;
+ const s=stats(periodFilter(data.claims,DEFAULT_CLAIM_PERIOD,asof())),count=s.n?String(s.falseN+s.misleading):'—';
+ mast.querySelector('.ml-count').textContent=count;
+ mast.querySelector('.ml-count').style.fontSize=Math.min(18,49/count.length)+'px';
+ mast.querySelector('.ml-ring').style.background=s.n?'conic-gradient(#b72038 0 '+pct(s.falseN,s.n)+'%,#e5a22e '+pct(s.falseN,s.n)+'% '+pct(s.falseN+s.misleading,s.n)+'%,#288458 '+pct(s.falseN+s.misleading,s.n)+'% 100%)':'#e2e5ea';
+ mast.querySelector('.ml-false').textContent=s.falseN;
+ mast.querySelector('.ml-misleading').textContent=s.misleading;
+ mast.querySelector('.ml-true').textContent=s.accurate;
+ mast.querySelector('.ml-period').textContent='Jan 1, 2025 – '+date(asof());
+ mast.setAttribute('aria-label','Trump Lie-O-Meter: '+count+' false or misleading of '+s.n+' reviewed rated claims. Selected evidence; not a census. '+lastCheck()+' View supporting evidence.');
+ mast.title='Selected reviewed claims only. '+lastCheck();
+ mast.hidden=false;
+}
 function renderMini(){if(!mini||mini.hidden||!data)return;const reviewed=periodFilter(data.claims,DEFAULT_CLAIM_PERIOD,asof());const s=stats(reviewed),d=divSummary(data.diversions);const left=add(E('article',null,'rt-card'),miniTiming(d),add(E('div',null,'rt-main'),brand(),E('h3','Trump Distractometer'),E('p',d.same+' same-day · '+d.after+' after · '+d.before+' before'),note(d.scored?'Average of '+d.scored+' scored episodes':'Timing documented; media shift not scored'),A('Explore timeline →','/accountability/#trump-distractometer')));const right=add(E('article',null,'rt-card'),ring(s),add(E('div',null,'rt-main'),brand(),E('h3','Trump Lie-O-Meter'),rangeLabel(reviewed,DEFAULT_CLAIM_PERIOD,asof()),E('p',s.falseN+' false · '+s.misleading+' misleading'),note(s.n+' rated claims in selected evidence; not a representative sample'),A('Explore evidence →','/accountability/#trump-lieometer')));mini.replaceChildren(add(E('div',null,'rt-grid'),left,right),note(lastCheck()))}
 function dailyStats(rows,day){return stats(rows.filter(c=>c.date===day))}
 function dailyPanel(rows,day){
@@ -76,9 +91,9 @@ function renderFull(){if(!full||!data)return;
  full.replaceChildren(title,add(E('div',null,'rt-grid'),diversion,lie),add(E('div',null,'rt-grid'),timeline,claimCard),add(E('div',null,'rt-grid'),statementCard,chart),methodology)
 }
 let inFlight=false,loaded=false,renderedDay='';
-async function load(){if(inFlight)return;inFlight=true;try{const response=await fetch('/data/trump-accountability.json',{cache:'no-cache'});if(!response.ok)throw Error('HTTP '+response.status);let d=await response.json();if(d.schemaVersion!==1||d.publisher!=='The Reporters'||!validDate(d.updatedOn)||!d.monitoring||!d.methodology)throw Error('Invalid research manifest');d.claims=unique(d.claims,validClaim);d.diversions=unique(d.diversions,validCase);d.statements=unique(d.statements,validStatement);const unchanged=data&&JSON.stringify(data)===JSON.stringify(d);data=d;loaded=true;if(!unchanged||renderedDay!==today()){renderedDay=today();renderFull();renderMini()}}catch(e){if(!loaded){const msg='Research data temporarily unavailable. No unsupported values are displayed.';[full,mini].filter(Boolean).forEach(n=>n.replaceChildren(brand(),note(msg)))}else{[full,mini].filter(Boolean).forEach(n=>{if(!n.querySelector('.rt-refresh-error'))n.append(E('p','Latest refresh failed. Retaining last verified records.','rt-note rt-refresh-error'))})}}finally{inFlight=false}}
+async function load(){if(inFlight)return;inFlight=true;try{const response=await fetch('/data/trump-accountability.json',{cache:'no-cache'});if(!response.ok)throw Error('HTTP '+response.status);let d=await response.json();if(d.schemaVersion!==1||d.publisher!=='The Reporters'||!validDate(d.updatedOn)||!d.monitoring||!d.methodology)throw Error('Invalid research manifest');d.claims=unique(d.claims,validClaim);d.diversions=unique(d.diversions,validCase);d.statements=unique(d.statements,validStatement);const unchanged=data&&JSON.stringify(data)===JSON.stringify(d);data=d;loaded=true;if(!unchanged||renderedDay!==today()){renderedDay=today();renderFull();renderMini();renderMast()}}catch(e){if(!loaded){const msg='Research data temporarily unavailable. No unsupported values are displayed.';[full,mini].filter(Boolean).forEach(n=>n.replaceChildren(brand(),note(msg)))}else{if(mast&&!mast.hidden)mast.title='Latest refresh failed. Retaining last verified records. '+lastCheck();[full,mini].filter(Boolean).forEach(n=>{if(!n.querySelector('.rt-refresh-error'))n.append(E('p','Latest refresh failed. Retaining last verified records.','rt-note rt-refresh-error'))})}}finally{inFlight=false}}
 function sync(){if(!mini)return;const heading=document.getElementById('section-title');const active=heading?.textContent.trim()==='Politics'||(!heading&&document.documentElement.dataset.pageCategory==='Politics');if(mini.hidden===!active)return;mini.hidden=!active;if(active){if(data)renderMini();else load()}}
 if(mini){const h=document.getElementById('section-title');if(h)new MutationObserver(sync).observe(h,{childList:true,characterData:true,subtree:true});sync()}
-if(full||mini&&!mini.hidden)load();
-setInterval(()=>{if(!document.hidden&&(full||mini&&!mini.hidden))load()},300000);
+if(full||mast||mini&&!mini.hidden)load();
+setInterval(()=>{if(!document.hidden&&(full||mast||mini&&!mini.hidden))load()},300000);
 })();
