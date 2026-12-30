@@ -6,9 +6,9 @@
   "coverage": "Selected source-linked evidence from 2017–2026, including historical backfill and recent public statements. The Lie-O-Meter defaults to January 1, 2025 through the current date and has reviewed occurrences in every calendar month of 2025 and 2026; actual earliest and latest claim dates are stated separately from the selected window. Monthly coverage is not continuous coverage or a census; large numbers of statements remain unreviewed. This is not a representative estimate of accuracy. The Reporters research counts reviewed occurrences, not unique allegations. Distinct repeated utterances are counted once per reviewed event. Timing overlaps include comparison cases, preplanned events and announcements before scrutiny; timing alone does not establish motive or media diversion. Hourly checks do not guarantee complete or live transcription.",
   "monitoring": {
     "lastChecked": "2026-12-30",
-    "scope": "Latest review focused on Cuba and Russia/Ukraine, including dated social posts, public remarks, reporting and independent corroboration. Not a complete review of all channels or all current statements. Collection is subject to source access; no continuous audio monitoring is claimed.",
-    "lastCheckedAt": "2026-12-30T17:04:52.131Z",
-    "lastRunStatus": "Reviewed accessible Dec 28–30 Cuba and Russia/Ukraine reporting, White House remarks, archived social statements, independent intelligence reporting and polling; added seven claim occurrences (one false, three true/mostly true, three unverified). Full channel coverage is not established."
+    "scope": "Deep event-level audit of the December 28 press conference and accessible social statements, December 29 Cuba remarks and November 6 CBS interview. Source gaps remain, including untranscribed December 26 video and other unreviewed posts, speeches and interviews.",
+    "lastCheckedAt": "2026-12-30T17:24:51.636Z",
+    "lastRunStatus": "Added 23 individual claim occurrences and reassessed two existing claims using the full remarks and independent evidence. Coverage remains selective, not a census."
   },
   "claims": [
     {
@@ -83,13 +83,38 @@
       "reviewedOn": "2026-12-30"
     },
     {
+      "id": "2026-12-29-cuba-direct-threat-incisive",
+      "date": "2026-12-29",
+      "channel": "Public remarks",
+      "topic": "Cuba",
+      "claim": "Cuba presented a direct threat justifying the operation.",
+      "verdict": "misleading",
+      "analysis": "He reiterated the threat characterization while acknowledging older technology. Independent intelligence reporting said the foreign intelligence underlying the claim had not been corroborated by US intelligence. The categorical presentation is stronger than the available evidence; potential threats cannot be excluded.",
+      "sources": [
+        {
+          "label": "Associated Press, December 29",
+          "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895"
+        },
+        {
+          "label": "Reuters independent intelligence reporting, December 29",
+          "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/"
+        },
+        {
+          "label": "Reuters interviews with lawmakers and experts, December 28",
+          "url": "https://www.reuters.com/legal/government/us-lawmakers-experts-question-trumps-claim-deadly-threat-cuba-2026-12-28/"
+        }
+      ],
+      "claimKey": "cuba-direct-threat",
+      "reviewedOn": "2026-12-30"
+    },
+    {
       "id": "2026-12-28-cuba-all-offensive-capability-eliminated",
       "date": "2026-12-28",
       "channel": "Truth Social",
       "topic": "Cuba",
       "claim": "The US operation eliminated all of Cuba's offensive weapons involved in the buildup.",
-      "verdict": "unverified",
-      "analysis": "The administration asserted complete success. The contemporaneous reporting confirms the announcement, not a comprehensive and independently verified assessment of all relevant Cuban capabilities. Await independent evidence.",
+      "verdict": "misleading",
+      "analysis": "The social post portrayed the destruction as complete. In the subsequent public remarks Trump acknowledged that he could not be certain all relevant equipment had been destroyed and that additional capability might remain. Independent corroboration of total elimination is absent. The unqualified public claim omits that material uncertainty; it does not establish that nothing was destroyed.",
       "sources": [
         {
           "label": "Roll Call Factbase archive of Trump public social posts",
@@ -102,6 +127,46 @@
         {
           "label": "Reuters independent reporting on intelligence and threat assessment, Dec 29",
           "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/"
+        },
+        {
+          "label": "December 28 press conference transcript (Rev)",
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+        },
+        {
+          "label": "Associated Press, December 29",
+          "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895"
+        }
+      ],
+      "claimKey": "cuba-all-offensive-capability-eliminated",
+      "reviewedOn": "2026-12-30",
+      "correctionHistory": [
+        {
+          "date": "2026-12-30",
+          "previousVerdict": "unverified",
+          "reason": "Reassessment against the full subsequent public remarks and independent evidence."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-cuba-all-offensive-capability-eliminated-incisive",
+      "date": "2026-12-28",
+      "channel": "Press conference",
+      "topic": "Cuba",
+      "claim": "The operation had destroyed all relevant Cuban offensive capability.",
+      "verdict": "misleading",
+      "analysis": "In the same press conference Trump acknowledged the possibility of additional equipment and the limits of his knowledge. Treat this as the separate press-conference occurrence of the categorical assertion; repetition within the conference is not counted again.",
+      "sources": [
+        {
+          "label": "December 28 press conference transcript (Rev)",
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+        },
+        {
+          "label": "Reuters independent intelligence reporting, December 29",
+          "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/"
+        },
+        {
+          "label": "Associated Press, December 29",
+          "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895"
         }
       ],
       "claimKey": "cuba-all-offensive-capability-eliminated",
@@ -113,8 +178,8 @@
       "channel": "Press conference",
       "topic": "Cuba",
       "claim": "Cuba posed a direct, rather than merely theoretical, threat to the United States.",
-      "verdict": "unverified",
-      "analysis": "Reuters reports that US intelligence had not corroborated the original foreign intelligence report, and experts and lawmakers questioned the asserted danger. The White House maintains its threat assessment. The available public record does not establish the direct threat as claimed, but does not prove absence of any potential threat. Keep pending independent corroboration; do not count as false or misleading solely on this basis.",
+      "verdict": "misleading",
+      "analysis": "The categorical characterization implies an established direct danger. In the same press conference, Trump acknowledged no indication in the referenced statement of an intended attack. Reuters reports that US intelligence had not corroborated the originating report; independent experts questioned the claimed danger. The public evidence does not establish that there was no conceivable threat, but his certainty materially exceeds it.",
       "sources": [
         {
           "label": "White House statement, Dec 29, quoting Dec 28 remarks",
@@ -127,9 +192,120 @@
         {
           "label": "CBS News live coverage and administration response",
           "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+        },
+        {
+          "label": "December 28 press conference transcript (Rev)",
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+        },
+        {
+          "label": "Reuters interviews with lawmakers and experts, December 28",
+          "url": "https://www.reuters.com/legal/government/us-lawmakers-experts-question-trumps-claim-deadly-threat-cuba-2026-12-28/"
+        },
+        {
+          "label": "Associated Press, December 29",
+          "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895"
         }
       ],
       "claimKey": "cuba-direct-threat",
+      "reviewedOn": "2026-12-30",
+      "correctionHistory": [
+        {
+          "date": "2026-12-30",
+          "previousVerdict": "unverified",
+          "reason": "Reassessment against the full subsequent public remarks and independent evidence."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-cuba-funded-us-protests-incisive",
+      "date": "2026-12-28",
+      "channel": "Press conference",
+      "topic": "Cuba",
+      "claim": "Cuba funded protests in Minnesota and Black Lives Matter.",
+      "verdict": "unverified",
+      "analysis": "Reuters found no substantiation for the allegation, reported denials from civil rights groups and sought an administration response. Absence of corroboration is not proof the allegation is false; excluded from the rated total pending evidence.",
+      "sources": [
+        {
+          "label": "December 28 press conference transcript (Rev)",
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+        },
+        {
+          "label": "Reuters investigation of protest-funding allegation, December 29",
+          "url": "https://www.reuters.com/legal/government/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-2026-12-29/"
+        }
+      ],
+      "claimKey": "cuba-funded-us-protests",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-28-cuba-rubio-previous-night-talks-incisive",
+      "date": "2026-12-28",
+      "channel": "Press conference",
+      "topic": "Cuba",
+      "claim": "Rubio spoke with Cuban officials the previous night.",
+      "verdict": "unverified",
+      "analysis": "Accounts of contacts conflict and reporting on a subsequent phone call does not establish the earlier one. No independently confirmed record of that specific conversation was found.",
+      "sources": [
+        {
+          "label": "December 28 press conference transcript (Rev)",
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+        },
+        {
+          "label": "Associated Press, December 29",
+          "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895"
+        }
+      ],
+      "claimKey": "cuba-rubio-previous-night-talks",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-28-cuba-russia-china-gone-incisive",
+      "date": "2026-12-28",
+      "channel": "Press conference",
+      "topic": "Cuba",
+      "claim": "Russia and China were gone from Cuba.",
+      "verdict": "false",
+      "analysis": "Independent reporting and the State Department's 2026 report document continuing Russian and Chinese intelligence activity in Cuba, contradicting the categorical claim that both were gone.",
+      "sources": [
+        {
+          "label": "December 28 press conference transcript (Rev)",
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+        },
+        {
+          "label": "Reuters independent intelligence reporting, December 29",
+          "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/"
+        },
+        {
+          "label": "US State Department Cuba report, July 2026",
+          "url": "https://www.state.gov/wp-content/uploads/2026/07/Cuba-Report.pdf#page=90"
+        }
+      ],
+      "claimKey": "cuba-russia-china-gone",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-28-cuba-sophisticated-capability-incisive",
+      "date": "2026-12-28",
+      "channel": "Press conference",
+      "topic": "Cuba",
+      "claim": "Cuba had highly sophisticated offensive capabilities supporting the claimed threat.",
+      "verdict": "misleading",
+      "analysis": "The publicly supplied evidence did not establish the claimed technological sophistication; independent analysts questioned the assessment and Trump subsequently acknowledged older technology while asserting other evidence existed. Classified information cannot be independently assessed. The categorical characterization overstates the public record.",
+      "sources": [
+        {
+          "label": "December 28 press conference transcript (Rev)",
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+        },
+        {
+          "label": "Associated Press, December 29",
+          "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895"
+        },
+        {
+          "label": "Reuters interviews with lawmakers and experts, December 28",
+          "url": "https://www.reuters.com/legal/government/us-lawmakers-experts-question-trumps-claim-deadly-threat-cuba-2026-12-28/"
+        }
+      ],
+      "claimKey": "cuba-sophisticated-capability",
       "reviewedOn": "2026-12-30"
     },
     {
@@ -181,6 +357,147 @@
       ],
       "claimKey": "cuba-us-operation-occurred",
       "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-28-florida-all-large-margins-incisive",
+      "date": "2026-12-28",
+      "channel": "Press conference",
+      "topic": "Elections",
+      "claim": "Trump won Florida by a large margin in each of his three presidential elections.",
+      "verdict": "misleading",
+      "analysis": "Certified margins were approximately 1.2 percentage points in 2016, 3.4 in 2020 and 13.1 in 2024. The sweeping description obscures the close first contest.",
+      "sources": [
+        {
+          "label": "December 28 press conference transcript (Rev)",
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+        },
+        {
+          "label": "Federal Election Commission 2016 certified results",
+          "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf"
+        },
+        {
+          "label": "Federal Election Commission 2020 certified results",
+          "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf"
+        },
+        {
+          "label": "Florida official 2024 results",
+          "url": "https://results.elections.myflorida.com/SummaryRpt.asp?ElectionDate=11%2F5%2F2024&Race=FED"
+        }
+      ],
+      "claimKey": "florida-all-large-margins",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-28-florida-all-vote-records-incisive",
+      "date": "2026-12-28",
+      "channel": "Press conference",
+      "topic": "Elections",
+      "claim": "In each presidential election Trump received more votes in Florida than any candidate for any office there had received.",
+      "verdict": "false",
+      "analysis": "Florida's 2016 certified results show Trump received 4,617,886 votes, fewer than Senate candidate Marco Rubio's 4,835,191 that same year. Thus the claim covering all three contests fails even if subsequent totals set records.",
+      "sources": [
+        {
+          "label": "December 28 press conference transcript (Rev)",
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+        },
+        {
+          "label": "Federal Election Commission 2016 certified results",
+          "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf"
+        }
+      ],
+      "claimKey": "florida-all-vote-records",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-28-ocean-drug-share-incisive",
+      "date": "2026-12-28",
+      "channel": "Press conference",
+      "topic": "Drug policy",
+      "claim": "About 54–55% of drugs previously entered by sea.",
+      "verdict": "unverified",
+      "analysis": "The available data concern detected or seized material and do not measure total illicit flows across routes. The claimed share lacks an established denominator.",
+      "sources": [
+        {
+          "label": "December 28 press conference transcript (Rev)",
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+        },
+        {
+          "label": "FactCheck.org review of ocean drug-flow claims",
+          "url": "https://www.factcheck.org/2026/06/trump-makes-unsupported-claims-about-drug-flows/"
+        }
+      ],
+      "claimKey": "ocean-drug-share",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-28-ocean-drugs-incisive",
+      "date": "2026-12-28",
+      "channel": "Press conference",
+      "topic": "Drug policy",
+      "claim": "Drug traffic arriving by sea had fallen 97%.",
+      "verdict": "unverified",
+      "analysis": "Published seizure totals do not estimate undetected shipments; the administration has not established a reliable total-flow denominator. Independent fact-checkers describe the percentage as unsupported. No false rating merely for lack of evidence.",
+      "sources": [
+        {
+          "label": "December 28 press conference transcript (Rev)",
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+        },
+        {
+          "label": "FactCheck.org review of ocean drug-flow claims",
+          "url": "https://www.factcheck.org/2026/06/trump-makes-unsupported-claims-about-drug-flows/"
+        }
+      ],
+      "claimKey": "ocean-drugs",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-28-oil-flow-prewar-incisive",
+      "date": "2026-12-28",
+      "channel": "Press conference",
+      "topic": "Energy",
+      "claim": "Oil was flowing in greater quantities than before the Iran war.",
+      "verdict": "unverified",
+      "analysis": "The December EIA outlook notes constraints on shipments; forecast estimates do not establish the precise prewar versus current comparison on the date of this statement. No verified daily aggregate supporting this claim was found.",
+      "sources": [
+        {
+          "label": "December 28 press conference transcript (Rev)",
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+        },
+        {
+          "label": "EIA December Short-Term Energy Outlook",
+          "url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf"
+        }
+      ],
+      "claimKey": "oil-flow-prewar",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-12-28-ukraine-350b-incisive",
+      "date": "2026-12-28",
+      "channel": "Press conference",
+      "topic": "Foreign aid",
+      "claim": "Biden provided Ukraine $350 billion in cash and equipment.",
+      "verdict": "repeated_false",
+      "analysis": "The broader congressional appropriations for the Ukraine response, which include US operations and replenishment rather than direct Ukrainian aid, fall well short of this number. This is a separate occurrence of a previously corrected assertion.",
+      "sources": [
+        {
+          "label": "December 28 press conference transcript (Rev)",
+          "url": "https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes"
+        },
+        {
+          "label": "FactCheck.org Ukraine aid and spending review, March 2026",
+          "url": "https://www.factcheck.org/2026/03/trump-links-bidens-ukraine-aid-to-pentagons-iran-war-funding-request/"
+        }
+      ],
+      "claimKey": "ukraine-350b",
+      "reviewedOn": "2026-12-30",
+      "priorCorrectionDate": "2025-02-22",
+      "priorCorrectionSources": [
+        {
+          "label": "Earlier CNN fact check",
+          "url": "https://kvia.com/politics/cnn-us-politics/2025/02/22/fact-check-trump-lies-at-cpac-about-the-2024-election-he-won/"
+        }
+      ]
     },
     {
       "id": "2026-12-25-congress-won-three-times",
@@ -706,6 +1023,69 @@
       "reviewedOn": "2026-12-26"
     },
     {
+      "id": "2026-11-06-biden-25m-illegal-entries-incisive",
+      "date": "2026-11-06",
+      "channel": "CBS 60 Minutes interview",
+      "topic": "Immigration",
+      "claim": "Twenty-five million people entered the United States illegally under Biden.",
+      "verdict": "false",
+      "analysis": "Government encounter data are far below the asserted figure, include repeat encounters and are not equivalent to numbers successfully entering. The fact check found no support for 25 million and compared the claim to documented entry estimates.",
+      "sources": [
+        {
+          "label": "CBS interview recorded November 6, aired November 8 (Factbase transcript)",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-ross-douthat-cbs-news-60-minutes-november-8-2026/"
+        },
+        {
+          "label": "FactCheck.org full post-election interview fact check",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        }
+      ],
+      "claimKey": "biden-25m-illegal-entries",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-11-06-biden-murderers-ice-list-incisive",
+      "date": "2026-11-06",
+      "channel": "CBS 60 Minutes interview",
+      "topic": "Immigration",
+      "claim": "11,888 convicted murderers entered the United States during Biden's term.",
+      "verdict": "misleading",
+      "analysis": "The cited ICE non-detained docket is not an entry cohort: it includes people from multiple administrations, including some in other custody and some who entered lawfully. It does not establish that they entered under Biden.",
+      "sources": [
+        {
+          "label": "CBS interview recorded November 6, aired November 8 (Factbase transcript)",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-ross-douthat-cbs-news-60-minutes-november-8-2026/"
+        },
+        {
+          "label": "FactCheck.org full post-election interview fact check",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        }
+      ],
+      "claimKey": "biden-murderers-ice-list",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-11-06-dc-crime-89-incisive",
+      "date": "2026-11-06",
+      "channel": "CBS 60 Minutes interview",
+      "topic": "Crime",
+      "claim": "Crime in Washington, DC had fallen 89%.",
+      "verdict": "misleading",
+      "analysis": "The interview did not specify a consistent crime measure or baseline. The police data reviewed by FactCheck.org show declines substantially smaller than the blanket 89% figure for broad crime measures.",
+      "sources": [
+        {
+          "label": "CBS interview recorded November 6, aired November 8 (Factbase transcript)",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-ross-douthat-cbs-news-60-minutes-november-8-2026/"
+        },
+        {
+          "label": "FactCheck.org full post-election interview fact check",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        }
+      ],
+      "claimKey": "dc-crime-89",
+      "reviewedOn": "2026-12-30"
+    },
+    {
       "id": "2026-11-06-dc-no-homicides",
       "date": "2026-11-06",
       "channel": "Television interview",
@@ -725,6 +1105,48 @@
       ],
       "claimKey": "dc-no-homicides",
       "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-11-06-deport-all-far-right-incisive",
+      "date": "2026-11-06",
+      "channel": "CBS 60 Minutes interview",
+      "topic": "Immigration",
+      "claim": "Deporting all undocumented immigrants was only a position of the far right, rather than his own.",
+      "verdict": "misleading",
+      "analysis": "Trump previously publicly endorsed removing all undocumented immigrants; the interview's distancing omits his own documented policy statements.",
+      "sources": [
+        {
+          "label": "CBS interview recorded November 6, aired November 8 (Factbase transcript)",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-ross-douthat-cbs-news-60-minutes-november-8-2026/"
+        },
+        {
+          "label": "FactCheck.org full post-election interview fact check",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        }
+      ],
+      "claimKey": "deport-all-far-right",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-11-06-foreign-prisons-emptied-incisive",
+      "date": "2026-11-06",
+      "channel": "CBS 60 Minutes interview",
+      "topic": "Immigration",
+      "claim": "Foreign countries had emptied prisons and mental institutions into the United States.",
+      "verdict": "unverified",
+      "analysis": "The independent evidence review did not substantiate a systematic policy of foreign governments sending such populations. The claim remains outside the rated denominator absent specific corroboration.",
+      "sources": [
+        {
+          "label": "CBS interview recorded November 6, aired November 8 (Factbase transcript)",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-ross-douthat-cbs-news-60-minutes-november-8-2026/"
+        },
+        {
+          "label": "FactCheck.org full post-election interview fact check",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        }
+      ],
+      "claimKey": "foreign-prisons-emptied",
+      "reviewedOn": "2026-12-30"
     },
     {
       "id": "2026-11-06-gas-lower-than-predecessors",
@@ -754,6 +1176,27 @@
       ],
       "claimKey": "gas-lower-than-predecessors",
       "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-11-06-husted-poll-15-behind-incisive",
+      "date": "2026-11-06",
+      "channel": "CBS 60 Minutes interview",
+      "topic": "Elections",
+      "claim": "Ohio Senate candidate Jon Husted had been trailing by 15 points in polls.",
+      "verdict": "false",
+      "analysis": "The polling evidence reviewed by FactCheck.org showed the largest observed deficits in the roughly five-to-eight-point range, not 15. This concerns polling, separate from the actual election margin.",
+      "sources": [
+        {
+          "label": "CBS interview recorded November 6, aired November 8 (Factbase transcript)",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-ross-douthat-cbs-news-60-minutes-november-8-2026/"
+        },
+        {
+          "label": "FactCheck.org full post-election interview fact check",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        }
+      ],
+      "claimKey": "husted-poll-15-behind",
+      "reviewedOn": "2026-12-30"
     },
     {
       "id": "2026-11-06-iowa-gas",
@@ -831,6 +1274,27 @@
       "reviewedOn": "2026-12-26"
     },
     {
+      "id": "2026-11-06-presidential-business-conflicts-incisive",
+      "date": "2026-11-06",
+      "channel": "CBS 60 Minutes interview",
+      "topic": "Ethics",
+      "claim": "Other presidents had comparable private business financial conflicts while in office.",
+      "verdict": "misleading",
+      "analysis": "The fact check documents the customary practice of modern presidents separating themselves from private business holdings or using independent management. The blanket equivalence ignores that distinction.",
+      "sources": [
+        {
+          "label": "CBS interview recorded November 6, aired November 8 (Factbase transcript)",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-ross-douthat-cbs-news-60-minutes-november-8-2026/"
+        },
+        {
+          "label": "FactCheck.org full post-election interview fact check",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        }
+      ],
+      "claimKey": "presidential-business-conflicts",
+      "reviewedOn": "2026-12-30"
+    },
+    {
       "id": "2026-11-06-presidential-salary",
       "date": "2026-11-06",
       "channel": "Television interview",
@@ -854,6 +1318,48 @@
       ],
       "claimKey": "presidential-salary",
       "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-11-06-previous-presidents-401k-incisive",
+      "date": "2026-11-06",
+      "channel": "CBS 60 Minutes interview",
+      "topic": "Economy",
+      "claim": "Retirement investment performance under previous presidents was disastrous.",
+      "verdict": "misleading",
+      "analysis": "The underlying broad stock market total-return performance during the Obama and Biden presidencies was positive at double-digit annualized rates cited in the review. Individual retirement accounts vary, but the generalized picture is materially distorted.",
+      "sources": [
+        {
+          "label": "CBS interview recorded November 6, aired November 8 (Factbase transcript)",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-ross-douthat-cbs-news-60-minutes-november-8-2026/"
+        },
+        {
+          "label": "FactCheck.org full post-election interview fact check",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        }
+      ],
+      "claimKey": "previous-presidents-401k",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-11-06-record-job-creation-incisive",
+      "date": "2026-11-06",
+      "channel": "CBS 60 Minutes interview",
+      "topic": "Economy",
+      "claim": "His administration was creating jobs at a record rate.",
+      "verdict": "false",
+      "analysis": "The BLS figures summarized by FactCheck.org show roughly 1.025 million jobs added in the first 21 months, versus roughly 2.613 million in the comparable preceding period. A record employment level is not record job growth.",
+      "sources": [
+        {
+          "label": "CBS interview recorded November 6, aired November 8 (Factbase transcript)",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-ross-douthat-cbs-news-60-minutes-november-8-2026/"
+        },
+        {
+          "label": "FactCheck.org full post-election interview fact check",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        }
+      ],
+      "claimKey": "record-job-creation",
+      "reviewedOn": "2026-12-30"
     },
     {
       "id": "2026-11-06-russia-diesel-sanctions",
@@ -900,6 +1406,48 @@
       ],
       "claimKey": "stock-drop-election",
       "reviewedOn": "2026-12-26"
+    },
+    {
+      "id": "2026-11-06-wealth-stock-market-incisive",
+      "date": "2026-11-06",
+      "channel": "CBS 60 Minutes interview",
+      "topic": "Personal finances",
+      "claim": "The stock market was the main explanation for the recent increase in Trump's personal wealth.",
+      "verdict": "misleading",
+      "analysis": "FactCheck.org's review of disclosures found substantial crypto-related earnings, about $1.4 billion of the roughly $2.2 billion in documented income it examined. Income and changes in net worth are distinct; the stock-market explanation omits a major documented component.",
+      "sources": [
+        {
+          "label": "CBS interview recorded November 6, aired November 8 (Factbase transcript)",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-ross-douthat-cbs-news-60-minutes-november-8-2026/"
+        },
+        {
+          "label": "FactCheck.org full post-election interview fact check",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        }
+      ],
+      "claimKey": "wealth-stock-market",
+      "reviewedOn": "2026-12-30"
+    },
+    {
+      "id": "2026-11-06-zero-border-crossings-incisive",
+      "date": "2026-11-06",
+      "channel": "CBS 60 Minutes interview",
+      "topic": "Immigration",
+      "claim": "There had been no illegal border crossings for 17 months.",
+      "verdict": "false",
+      "analysis": "Official encounter and apprehension records show crossings during the period; detected unauthorized entries also continued. Lower numbers or changes in release policy do not mean zero crossings.",
+      "sources": [
+        {
+          "label": "CBS interview recorded November 6, aired November 8 (Factbase transcript)",
+          "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-interview-ross-douthat-cbs-news-60-minutes-november-8-2026/"
+        },
+        {
+          "label": "FactCheck.org full post-election interview fact check",
+          "url": "https://www.factcheck.org/2026/11/factchecking-trumps-post-election-60-minutes-interview/"
+        }
+      ],
+      "claimKey": "zero-border-crossings",
+      "reviewedOn": "2026-12-30"
     },
     {
       "id": "2026-11-01-auto-plants-none-49-years",
@@ -12963,6 +13511,38 @@
   ],
   "statements": [
     {
+      "id": "2026-12-28-cuba-france-no-connection-incisive",
+      "date": "2026-12-28",
+      "channel": "Truth Social",
+      "topic": "Cuba",
+      "summary": "Trump dismissed French involvement with Cuba; France's foreign ministry records longstanding bilateral relations. The statement is principally a judgment about French involvement, so not counted as a falsehood.",
+      "status": "Contextual rhetoric; no factual verdict assigned.",
+      "sources": [
+        {
+          "label": "Contemporaneous report of Trump post",
+          "url": "https://meduza.io/en/news/2026/12/28/trump-says-u-s-strikes-on-cuba-are-none-of-france-s-business-and-reminds-french-president-macron-of-washington-s-help-with-ukraine"
+        },
+        {
+          "label": "French foreign ministry bilateral relations record",
+          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/cuba/politique-et-economie"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-chip-export-bill-reversal",
+      "date": "2026-12-27",
+      "channel": "Public statement",
+      "topic": "Trade",
+      "summary": "Trump reversed his stated position on signing legislation restricting chip exports.",
+      "status": "Policy position and reversal captured separately; no factual verdict assigned.",
+      "sources": [
+        {
+          "label": "Politico contemporaneous reporting",
+          "url": "https://www.politico.com/news/2026/12/27/trump-now-says-he-will-not-sign-bill-restricting-chip-exports-01228192"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-russia-social-statement",
       "date": "2026-12-30",
       "channel": "Truth Social",
@@ -16045,7 +16625,7 @@
       "repeated_false",
       "unverified"
     ],
-    "assessment": "Rate factual claims against primary records and contemporaneous context; unverified, predictions, commitments, opinions and nonfactual rhetoric are excluded from accuracy denominator. Repeated falsehood requires distinct documented utterances and documented earlier correction; no inference of knowledge or intent. Counts are of reviewed claim occurrences, not all statements; selected research cannot produce population-wide accuracy.",
+    "assessment": "Rate factual claims against primary records and contemporaneous context; unverified, predictions, commitments, opinions and nonfactual rhetoric are excluded from accuracy denominator. Repeated falsehood requires distinct documented utterances and documented earlier correction; no inference of knowledge or intent. Counts are of reviewed claim occurrences, not all statements; selected research cannot produce population-wide accuracy. Split compound statements into independently testable assertions; count distinct events, not rhetorical repetitions within one event. Evaluate materially misleading certainty or omissions using affirmative evidence, not merely lack of corroboration. Preserve documented verdict revisions.",
     "diversion": "Document date-ordered political-pressure events and distinct new announcements, including events before the pressure event; consider existing policy and reporter prompts. Never infer motive from timing. Score only when evidence supports all five components and quantified coverage change with a defined outlet panel and comparison baseline.",
     "weights": {
       "proximity": 25,
