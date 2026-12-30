@@ -3213,8 +3213,8 @@
     "notes": "15 original manuscripts completed, sources linked, publisher word-count, markup, metadata and source-host safeguards passed locally. Actual binaries also validated."
   },
   "last_publisher_check": {
-    "status": "already_published_this_hour",
-    "hour": 8,
+    "status": "nonselected_hour",
+    "hour": 9,
     "published_today": 1,
     "hours": [
       6,
@@ -3227,7 +3227,7 @@
       22
     ],
     "reserve_ready": 11,
-    "checked_at": "2026-12-30T14:59:22.002943+00:00",
+    "checked_at": "2026-12-30T15:57:13.393690+00:00",
     "local_date": "2026-12-30"
   },
   "last_image_check": {
