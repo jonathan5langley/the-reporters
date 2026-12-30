@@ -301,7 +301,7 @@ function shortHeadline(title){
   [/^U\.S\. flu cases on the rise amid holiday gatherings\b/i,"U.S. Flu Cases Are Rising"],
   [/^Google[’']s Gemini AI code breach is being investigated by the FBI\b/i,"FBI Investigates Gemini AI Breach"],
   [/^Trump says U\.S\. is having ["“]extremely good talks["”] with Cuba\b/i,"Trump: U.S.-Cuba Talks Going Well"],
-  [/^Reckitt to pay up to \$425 million to settle over 15,000 U\.S\. baby formula claims\b/i,"Reckitt To Settle Formula Claims"],
+  [/^Reckitt to pay up to \$425 million to settle over 15,000 U\.S\. baby formula claims\b/i,"Reckitt To Settle Baby Formula Claims"],
   [/^Monster storm brings torrential rain, blizzard to West Coast\b/i,"Major Storm Hits West Coast"]
  ];
  for(const [pattern,headline] of rewrites)if(pattern.test(full)&&count(headline)<=6)return headline;
@@ -365,8 +365,9 @@ function dominantNewsImpact(a){
  const materialEconomy=/\b(?:inflation|unemployment|jobs report|GDP|consumer prices|interest rates|Federal Reserve|economic growth|tariffs?|stock futures|markets?|stocks?)\b/i.test(h)&&/\b(?:surges?|falls?|rises?|drops?|plunges?|tumbles?|cuts?|raises?|slows?|accelerates?|jumps?|contracts?|expands?|hits?|imposes?|announce(?:s|d)?)\b/i.test(h);
  const verifiedInvestigation=/\b(?:code breach|cyberattack|data breach|fraud|corruption|criminal case)\b/i.test(h)&&/\b(?:FBI|DOJ|federal prosecutors)\b/i.test(h)&&/\b(?:investigates?|investigated|investigation)\b/i.test(h);
  const disruptiveWeather=/\b(?:major|massive|monster|powerful|severe|winter)\s+storm\b/i.test(h)&&/\b(?:hits?|brings?|bears down|blizzard|flooding|evacuation|torrential rain)\b/i.test(h);
+ const majorSettlement=/\b(?:to pay|agrees? to pay|will pay|settles?|settlement)\b/i.test(h)&&/\b(?:million|billion)\b/i.test(h)&&/\b(?:claims?|lawsuits?|fraud|baby formula|consumer protection|antitrust)\b/i.test(h);
  const directNational=institution&&governmentAction&&policyObject;
- if(!directNational&&!crisis&&!consequentialLegal&&!materialEconomy&&!publicHealth&&!verifiedInvestigation&&!disruptiveWeather)return -Infinity;
+ if(!directNational&&!crisis&&!consequentialLegal&&!materialEconomy&&!publicHealth&&!verifiedInvestigation&&!disruptiveWeather&&!majorSettlement)return -Infinity;
  // Prefer confirmed developments, consequential decisions and fresh reporting
  // ahead of warnings, proposals or hypothetical commentary.
  let n=geo==="domestic"?55:45;
@@ -377,6 +378,7 @@ function dominantNewsImpact(a){
  if(publicHealth)n+=42;
  if(verifiedInvestigation)n+=42;
  if(disruptiveWeather)n+=45;
+ if(majorSettlement)n+=44;
  if(/\b(?:signs into law|become law|passes|orders|rules|approves|indicted|convicted|resigns|declares|launches|deploys|imposes|bans)\b/i.test(h))n+=18;
  if(/\b(?:warns?|threatens?|plans?|potential|possible|could|might|may|would|preparing|groundwork)\b/i.test(h))n-=17;
  if(/\b(?:if|what history says|prediction|theory|forecast|explainer|preview|recap|local)\b/i.test(h))n-=26;
@@ -563,6 +565,89 @@ function selectHeadlineWithFallback(rows,now,history=[],cached=null){
  }
  return null;
 }
+// Hourly shared rotation, with local continuity so a returning reader never
+// gets the same ordinary event in consecutive editions if alternatives exist.
+const HEADLINE_ROTATION_MS=60*60000,HEADLINE_ROTATION_KEY="reporters-headline-rotation-v1";
+const headlineSlot=now=>Math.floor(now/HEADLINE_ROTATION_MS);
+let lastHeadlineSlot=-1,rotationMemory=null;
+function rotationRead(){try{return JSON.parse(localStorage.getItem(HEADLINE_ROTATION_KEY)||"null")||rotationMemory;}catch{return rotationMemory;}}
+function rotationWrite(best,now){
+ if(!best||best.mode==="cached")return;
+ rotationMemory={slot:headlineSlot(now),a:best.a,pinned:!!best.pinned};
+ try{localStorage.setItem(HEADLINE_ROTATION_KEY,JSON.stringify(rotationMemory));}catch{}
+}
+// Count reporting organizations, not article copies, category names, or
+// traffic. Coverage must concern the same specific event and be recent.
+function headlineCoverage(candidate,pool,now){
+ const a=candidate.a,event=urgentDirectEvent(a),sources=new Set(),recent=new Set(),direct=new Set(),copies=new Set();
+ for(const b of pool){
+  if(!freshFrontPage(b,now,4))continue;
+  const publisher=urgentSource(b);if(!publisher)continue;
+  const other=urgentDirectEvent(b);
+  const exactEvent=!!event&&!!other&&(event.key?event.key===other.key:other.kind===event.kind&&(b===a||sameStory(a,b)||bigStoryMatch(a,b)));
+  const same=b===a||sameStory(a,b)||bigStoryMatch(a,b)||exactEvent;
+  if(!same)continue;
+  // Long verbatim descriptions are likely syndicated copies even if the
+  // wrapper publisher omits a wire-service name.
+  const fingerprint=String(b.summary||"").toLowerCase().replace(/\s+/g," ").trim();
+  if(fingerprint.length>=100&&copies.has(fingerprint))continue;
+  if(fingerprint.length>=100)copies.add(fingerprint);
+  sources.add(publisher);
+  if(freshFrontPage(b,now,2))recent.add(publisher);
+  if(exactEvent&&!other.attributed)direct.add(publisher);
+ }
+ return {publishers:sources.size,recent:recent.size,direct:direct.size};
+}
+function isMajorHeadline(candidate,pool,now){
+ if(!candidate||!freshFrontPage(candidate.a,now,candidate.urgent?8:4))return false;
+ const coverage=headlineCoverage(candidate,pool,now);
+ // Fresh confirmed breaking news can interrupt a slot immediately. Continued
+ // prominence needs broad independent news coverage, not a sticky archive.
+ if(candidate.urgent&&freshFrontPage(candidate.a,now,1)&&coverage.publishers>=2&&coverage.direct>=1)return true;
+ return coverage.publishers>=3&&coverage.recent>=2&&(candidate.urgent||dominantNewsImpact(candidate.a)>=95);
+}
+function rotationRelated(a,b){return a.link===b.link||frontPageRelated(a,b);}
+function rotationCandidates(pool,now,history=[]){
+ for(const hours of [4,8,12,24]){
+  let remaining=pool.filter(a=>freshFrontPage(a,now,hours)&&
+   // Routine stock-market wraps are not a fresh major development.
+   !/^(?:stock market today|market update|stocks seesaw|update: .*equity futures)\b/i.test(a.title));
+  const choices=[];
+  while(remaining.length&&choices.length<3){
+   const pick=selectHeadlineWithFallback(remaining,now,history);
+   if(!pick)break;
+   choices.push(pick);
+   const next=remaining.filter(a=>!rotationRelated(a,pick.a));
+   if(next.length===remaining.length)break;
+   remaining=next;
+  }
+  // Never add stale alternatives solely to force a rotation.
+  if(choices.length)return choices;
+ }
+ return [];
+}
+function selectRotatingHeadline(rows,now,history=[],cached=null,state=null){
+ const pool=headlinePool(rows,now),slot=headlineSlot(now);
+ const urgent=selectUrgentHeadline(pool,now);
+ if(urgent&&isMajorHeadline(urgent,pool,now))return {...urgent,headline:urgent.headline||shortHeadline(urgent.a.title)||urgent.a.title,mode:"primary",pinned:true};
+ const choices=rotationCandidates(pool,now,history);
+ if(!choices.length)return selectHeadlineWithFallback(rows,now,history,cached);
+ // A broadly covered consequential story takes precedence over ordinary
+ // rotation. Recompute the independent-source evidence on every refresh.
+ const major=choices.find(c=>isMajorHeadline(c,pool,now));
+ if(major)return {...major,pinned:true};
+ if(state?.a&&state.slot===slot&&!state.pinned){
+  const current=choices.find(c=>c.a.link===state.a.link);
+  if(current)return current;
+ }
+ const starting=slot%choices.length;
+ const ordered=choices.slice(starting).concat(choices.slice(0,starting));
+ if(state?.a&&(state.slot!==slot||state.pinned)){
+  const different=ordered.find(c=>!rotationRelated(c.a,state.a));
+  if(different)return different;
+ }
+ return ordered[0];
+}
 function loadDominantCache(){try{return JSON.parse(localStorage.getItem(HEADLINE_CACHE_KEY)||"null");}catch{return null;}}
 function saveDominantCache(best){try{if(best&&!best.urgent&&best.mode!=="cached")localStorage.setItem(HEADLINE_CACHE_KEY,JSON.stringify({a:best.a}));}catch{}}
 function renderDominantHeadline(show){
@@ -571,16 +656,17 @@ function renderDominantHeadline(show){
  if(!show){el.hidden=true;return;}
  const now=Date.now(),link=document.querySelector("#dominant-link"),source=document.querySelector("#dominant-source");
  let best=null;
- try{best=selectHeadlineWithFallback(all,now,[...headlineEvidence,...all.filter(a=>time(a)<=now-HEADLINE_MAX_AGE&&time(a)>now-ONGOING_HOURS*3600000)],loadDominantCache());}catch(e){console.warn("Headline selection unavailable",e);}
+ lastHeadlineSlot=headlineSlot(now);
+ try{best=selectRotatingHeadline(all,now,[...headlineEvidence,...all.filter(a=>time(a)<=now-HEADLINE_MAX_AGE&&time(a)>now-ONGOING_HOURS*3600000)],loadDominantCache(),rotationRead());}catch(e){console.warn("Headline selection unavailable",e);}
  if(best){
   link.href=best.a.link;link.textContent=best.headline;link.title=best.a.title;
   featuredStory=best.a;featuredUrgent=!!best.urgent;
   source.textContent=best.a.source+" · "+(best.mode==="cached"?"Last available report · ":"")+new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date(time(best.a)));
-  el.dataset.headlineState=best.mode;saveDominantCache(best);
+  el.dataset.headlineState=best.mode;el.dataset.headlinePriority=best.pinned?"major":"rotation";saveDominantCache(best);rotationWrite(best,now);
  }else{
   link.href="/category/us-news/";link.textContent="Latest News Updates Temporarily Unavailable";link.title="Browse U.S. news";
   source.textContent="No eligible fresh headline is available";
-  el.dataset.headlineState="unavailable";
+  el.dataset.headlineState="unavailable";delete el.dataset.headlinePriority;
  }
  el.hidden=false;
  fitDominantHeadline();
@@ -665,11 +751,11 @@ async function refreshOpenHomepage(){
  if(Date.now()-lastFeedCheck<60000)return;
  feedRefreshing=true;lastFeedCheck=Date.now();
  try{const r=await fetch("data/articles.json",{cache:"no-cache"});if(!r.ok)return;const d=await r.json();if(!Array.isArray(d.articles)||!d.articles.length)return;
- if(d.updated_at&&d.updated_at===lastFeedSnapshot){if(Date.now()-lastNewsRender>=15*60000&&active==="All"&&!document.querySelector("#search").value){render();updateTicker();}else renderMorningBriefing();return;}
+ if(d.updated_at&&d.updated_at===lastFeedSnapshot){if((Date.now()-lastNewsRender>=15*60000||lastHeadlineSlot!==headlineSlot(Date.now()))&&active==="All"&&!document.querySelector("#search").value){render();updateTicker();}else renderMorningBriefing();return;}
  lastFeedSnapshot=d.updated_at||"";headlineEvidence=readHeadlineEvidence(d);
  all=d.articles.map(a=>{let category=a.category==="World"?"International":a.category;const h=a.title||"";if(["U.S. News","Politics","Top Stories","International"].includes(category)){if(/\b(NFL|NBA|MLB|NHL|Premier League|Champions League|college football|Super Bowl)\b/i.test(h))category="Sports";else if(/\b(British (?:PM|prime minister|government|parliament)|UK (?:PM|prime minister|government|parliament)|Keir Starmer|Downing Street|Canadian prime minister|French president|German chancellor|Australian prime minister)\b/i.test(h)&&!/\b(U\.S\. Congress|US Congress|White House)\b/i.test(h))category="International";}return {...a,category,link:safeExternalURL(a.link),image:safeExternalURL(a.image)};});
  if(d.updated_at)document.querySelector("#updated").textContent="UPDATED "+fmt(d.updated_at).toUpperCase();lastFeedCheck=Date.now();if(active==="All"&&!document.querySelector("#search").value){render();updateTicker();}renderLocalNews();
- }catch(e){}finally{feedRefreshing=false;if(active==="All"&&!document.querySelector("#search").value&&Date.now()-lastNewsRender>=15*60000){render();updateTicker();}}
+ }catch(e){}finally{feedRefreshing=false;if(active==="All"&&!document.querySelector("#search").value&&(Date.now()-lastNewsRender>=15*60000||lastHeadlineSlot!==headlineSlot(Date.now()))){render();updateTicker();}}
 }
 setInterval(refreshOpenHomepage,60000);
 document.addEventListener("visibilitychange",refreshOpenHomepage);

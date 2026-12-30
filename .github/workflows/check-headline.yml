@@ -26,3 +26,4 @@ jobs:
       - run: python scripts/test_publication_history.py
       - run: node tests/headline-urgency.test.cjs
       - run: node tests/headline-fallback.test.cjs data/articles.json --current-time
+      - run: node tests/headline-rotation.test.cjs data/articles.json
