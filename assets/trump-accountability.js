@@ -55,7 +55,7 @@ function renderMast(){
  if(!mast||!data)return;
  const s=stats(periodFilter(data.claims,DEFAULT_CLAIM_PERIOD,asof())),count=s.n?String(s.falseN+s.misleading):'—';
  mast.querySelector('.ml-count').textContent=count;
- mast.querySelector('.ml-count').style.fontSize=Math.min(18,49/count.length)+'px';
+ mast.querySelector('.ml-count').style.fontSize=Math.min(12,40/count.length)+'px';
  mast.querySelector('.ml-ring').style.background=s.n?'conic-gradient(#b72038 0 '+pct(s.falseN,s.n)+'%,#e5a22e '+pct(s.falseN,s.n)+'% '+pct(s.falseN+s.misleading,s.n)+'%,#288458 '+pct(s.falseN+s.misleading,s.n)+'% 100%)':'#e2e5ea';
  mast.querySelector('.ml-false').textContent=s.falseN;
  mast.querySelector('.ml-misleading').textContent=s.misleading;
