@@ -2051,7 +2051,7 @@
     {
       "slug": "hollywood-original-movies",
       "category": "Entertainment",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "title": "Why Hollywood Keeps Returning to Familiar Worlds",
       "angle": "Test the premise with dated film release/box-office samples; define original stories vs remakes, sequels and adaptations, document sample selection and studio risk economics; revise title if evidence does not support trend.",
       "sources": [
@@ -2094,7 +2094,18 @@
         "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
         "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
       },
-      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
+      "publication": {
+        "state": "published",
+        "path": "original/hollywood-original-movies.html",
+        "commit_sha": "13133a4d70e8c51e7304912f2d0d816ab130ee9b",
+        "published_local_date": "2026-12-30",
+        "local_hour": 8,
+        "article_url": "https://the-reporters.pages.dev/original/hollywood-original-movies.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/hollywood-original-movies.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261230-hollywood-original-movies-89aa9966"
+      }
     },
     {
       "slug": "american-third-places",
@@ -3071,7 +3082,7 @@
         22
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 0
+      "published_count_observed": 1
     }
   },
   "last_check": {
@@ -3165,7 +3176,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 12,
+    "reserve_ready_count": 11,
     "reserve_verified_as_of": "2026-12-30",
     "queued_subjects": 10,
     "editorial_balance": {
@@ -3201,9 +3212,9 @@
     "notes": "15 original manuscripts completed, sources linked, publisher word-count, markup, metadata and source-host safeguards passed locally. Actual binaries also validated."
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 7,
-    "published_today": 0,
+    "status": "published",
+    "hour": 8,
+    "published_today": 1,
     "hours": [
       6,
       8,
@@ -3215,7 +3226,9 @@
       22
     ],
     "reserve_ready": 12,
-    "checked_at": "2026-12-30T13:05:16.345196+00:00",
+    "slug": "hollywood-original-movies",
+    "commit": "13133a4d70e8c51e7304912f2d0d816ab130ee9b",
+    "checked_at": "2026-12-30T14:07:56.614993+00:00",
     "local_date": "2026-12-30"
   },
   "last_image_check": {

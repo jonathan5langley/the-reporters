@@ -504,12 +504,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261229-american-vacation-costs-8bab2d9d",
       "verified_at": "2026-12-30T05:05:48.447117+00:00"
+    },
+    "hollywood-original-movies": {
+      "state": "published",
+      "path": "original/hollywood-original-movies.html",
+      "commit_sha": "13133a4d70e8c51e7304912f2d0d816ab130ee9b",
+      "published_local_date": "2026-12-30",
+      "local_hour": 8,
+      "article_url": "https://the-reporters.pages.dev/original/hollywood-original-movies.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/hollywood-original-movies.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261230-hollywood-original-movies-89aa9966"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 7,
-    "published_today": 0,
+    "status": "published",
+    "hour": 8,
+    "published_today": 1,
     "hours": [
       6,
       8,
@@ -521,7 +532,9 @@
       22
     ],
     "reserve_ready": 12,
-    "checked_at": "2026-12-30T13:05:16.345196+00:00",
+    "slug": "hollywood-original-movies",
+    "commit": "13133a4d70e8c51e7304912f2d0d816ab130ee9b",
+    "checked_at": "2026-12-30T14:07:56.614993+00:00",
     "local_date": "2026-12-30"
   }
 }
