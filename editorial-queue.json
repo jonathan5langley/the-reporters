@@ -1991,7 +1991,7 @@
     {
       "slug": "american-vacation-costs",
       "category": "Lifestyle",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "title": "The Vacation America Can't Always Afford",
       "angle": "Travel affordability, paid vacation access and time away from work; use BLS benefits and consumer prices, travel survey methodology, airline/hotel evidence; avoid claiming travel participation declined unless data establish it.",
       "sources": [
@@ -2034,7 +2034,18 @@
         "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
         "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
       },
-      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
+      "publication": {
+        "state": "published",
+        "path": "original/american-vacation-costs.html",
+        "commit_sha": "c6ef0dceedd1f3d34fcd126ff92a513aa7656f68",
+        "published_local_date": "2026-12-29",
+        "local_hour": 23,
+        "article_url": "https://the-reporters.pages.dev/original/american-vacation-costs.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/american-vacation-costs.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261229-american-vacation-costs-8bab2d9d"
+      }
     },
     {
       "slug": "hollywood-original-movies",
@@ -3045,7 +3056,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 2
+      "published_count_observed": 3
     }
   },
   "last_check": {
@@ -3139,7 +3150,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 13,
+    "reserve_ready_count": 12,
     "reserve_verified_as_of": "2026-12-29",
     "queued_subjects": 10,
     "editorial_balance": {
@@ -3175,9 +3186,9 @@
     "notes": "15 original manuscripts completed, sources linked, publisher word-count, markup, metadata and source-host safeguards passed locally. Actual binaries also validated."
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 22,
-    "published_today": 2,
+    "status": "published",
+    "hour": 23,
+    "published_today": 3,
     "hours": [
       7,
       9,
@@ -3189,7 +3200,9 @@
       23
     ],
     "reserve_ready": 13,
-    "checked_at": "2026-12-30T04:00:52.907030+00:00",
+    "slug": "american-vacation-costs",
+    "commit": "c6ef0dceedd1f3d34fcd126ff92a513aa7656f68",
+    "checked_at": "2026-12-30T05:05:15.165495+00:00",
     "local_date": "2026-12-29"
   },
   "last_image_check": {

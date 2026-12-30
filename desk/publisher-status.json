@@ -479,12 +479,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261229-streaming-bundles-cable-18a92652",
       "verified_at": "2026-12-30T01:11:36.494743+00:00"
+    },
+    "american-vacation-costs": {
+      "state": "published",
+      "path": "original/american-vacation-costs.html",
+      "commit_sha": "c6ef0dceedd1f3d34fcd126ff92a513aa7656f68",
+      "published_local_date": "2026-12-29",
+      "local_hour": 23,
+      "article_url": "https://the-reporters.pages.dev/original/american-vacation-costs.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/american-vacation-costs.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261229-american-vacation-costs-8bab2d9d"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 22,
-    "published_today": 2,
+    "status": "published",
+    "hour": 23,
+    "published_today": 3,
     "hours": [
       7,
       9,
@@ -496,7 +507,9 @@
       23
     ],
     "reserve_ready": 13,
-    "checked_at": "2026-12-30T04:00:52.907030+00:00",
+    "slug": "american-vacation-costs",
+    "commit": "c6ef0dceedd1f3d34fcd126ff92a513aa7656f68",
+    "checked_at": "2026-12-30T05:05:15.165495+00:00",
     "local_date": "2026-12-29"
   }
 }
