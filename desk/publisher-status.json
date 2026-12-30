@@ -519,7 +519,7 @@
     }
   },
   "last_run": {
-    "status": "deployment_verified",
+    "status": "already_published_this_hour",
     "hour": 8,
     "published_today": 1,
     "hours": [
@@ -532,10 +532,8 @@
       20,
       22
     ],
-    "reserve_ready": 12,
-    "slug": "hollywood-original-movies",
-    "commit": "13133a4d70e8c51e7304912f2d0d816ab130ee9b",
-    "checked_at": "2026-12-30T14:08:40.987876+00:00",
+    "reserve_ready": 11,
+    "checked_at": "2026-12-30T14:59:22.002943+00:00",
     "local_date": "2026-12-30"
   }
 }
