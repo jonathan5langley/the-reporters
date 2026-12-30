@@ -542,19 +542,20 @@
       "verified_at": "2026-12-30T19:57:03.043756+00:00"
     },
     "american-dream-luxury": {
-      "state": "published",
+      "state": "deployment_verified",
       "path": "original/american-dream-luxury.html",
       "commit_sha": "3ff8f49ce5876d07d314e5c9654daa29dac8089b",
       "published_local_date": "2026-12-30",
       "local_hour": 16,
       "article_url": "https://the-reporters.pages.dev/original/american-dream-luxury.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/american-dream-luxury.webp",
-      "verification": "Live deployment pending",
-      "backup_branch": "backup/main-originals-20261230-american-dream-luxury-dabb9e19"
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+      "backup_branch": "backup/main-originals-20261230-american-dream-luxury-dabb9e19",
+      "verified_at": "2026-12-30T22:50:49.872126+00:00"
     }
   },
   "last_run": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 16,
     "published_today": 4,
     "hours": [
@@ -570,7 +571,7 @@
     "reserve_ready": 9,
     "slug": "american-dream-luxury",
     "commit": "3ff8f49ce5876d07d314e5c9654daa29dac8089b",
-    "checked_at": "2026-12-30T22:50:07.022401+00:00",
+    "checked_at": "2026-12-30T22:50:50.188019+00:00",
     "local_date": "2026-12-30"
   }
 }
