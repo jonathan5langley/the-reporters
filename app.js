@@ -572,7 +572,7 @@ const headlineSlot=now=>Math.floor(now/HEADLINE_ROTATION_MS);
 let lastHeadlineSlot=-1,rotationMemory=null;
 function rotationRead(){try{return JSON.parse(localStorage.getItem(HEADLINE_ROTATION_KEY)||"null")||rotationMemory;}catch{return rotationMemory;}}
 function rotationWrite(best,now){
- if(!best||best.mode==="cached")return;
+ if(!best||best.mode==="cached"||best.mode==="editorial")return;
  rotationMemory={slot:headlineSlot(now),a:best.a,pinned:!!best.pinned};
  try{localStorage.setItem(HEADLINE_ROTATION_KEY,JSON.stringify(rotationMemory));}catch{}
 }
@@ -630,6 +630,12 @@ function selectRotatingHeadline(rows,now,history=[],cached=null,state=null){
  const pool=headlinePool(rows,now),slot=headlineSlot(now);
  const urgent=selectUrgentHeadline(pool,now);
  if(urgent&&isMajorHeadline(urgent,pool,now))return {...urgent,headline:urgent.headline||shortHeadline(urgent.a.title)||urgent.a.title,mode:"primary",pinned:true};
+ // Time-limited editorial priority: source-linked commission report, not an allegation of personal wrongdoing.
+ const reportTime=Date.parse("2026-12-30T21:47:07Z"),reportExpiry=Date.parse("2026-12-31T00:47:07Z");
+ if(now>=reportTime&&now<reportExpiry){
+  const a={title:"New Mexico Epstein report exposes missed chances to investigate abuse",category:"U.S. News",source:"Reuters",published:"2026-12-30T21:47:07Z",link:"https://www.reuters.com/legal/government/new-mexico-epstein-report-exposes-missed-chances-investigate-abuse-2026-12-30/",summary:"New Mexico's truth commission documented missed investigative opportunities and questioned law enforcement's handling of reported abuse."};
+  return {a,headline:"Epstein Report Exposes Investigative Failures",mode:"editorial",pinned:true};
+ }
  const choices=rotationCandidates(pool,now,history);
  if(!choices.length)return selectHeadlineWithFallback(rows,now,history,cached);
  // A broadly covered consequential story takes precedence over ordinary
@@ -649,7 +655,7 @@ function selectRotatingHeadline(rows,now,history=[],cached=null,state=null){
  return ordered[0];
 }
 function loadDominantCache(){try{return JSON.parse(localStorage.getItem(HEADLINE_CACHE_KEY)||"null");}catch{return null;}}
-function saveDominantCache(best){try{if(best&&!best.urgent&&best.mode!=="cached")localStorage.setItem(HEADLINE_CACHE_KEY,JSON.stringify({a:best.a}));}catch{}}
+function saveDominantCache(best){try{if(best&&!best.urgent&&best.mode!=="cached"&&best.mode!=="editorial")localStorage.setItem(HEADLINE_CACHE_KEY,JSON.stringify({a:best.a}));}catch{}}
 function renderDominantHeadline(show){
  const el=document.querySelector("#dominant-headline");if(!el)return;
  featuredStory=null;featuredUrgent=false;
