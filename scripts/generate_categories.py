@@ -15,6 +15,7 @@ def render(source, slug, label):
     route = "/category/" + slug + "/"
     page = source.replace('<html lang="en">', '<html lang="en" data-page-category="' + label + '">', 1)
     page = page.replace('<head>', '<head><base href="/">', 1)
+    page = page.replace('<link rel="canonical" href="https://thereporters.com/">', '<link rel="canonical" href="https://thereporters.com' + route + '">')
     page = page.replace("The Reporters | The News. All in One Place.", title)
     page = page.replace("Discover news from multiple publishers, original analysis, public data and evidence-based accountability coverage.", description)
     schema = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": description, "publisher": {"@type": "Organization", "name": "The Reporters"}}

@@ -318,3 +318,76 @@ The feed configuration at [e045a6c](https://github.com/jonathan5langley/the-repo
 | The Guardian | [Guardian RSS help, October 18, 2008](https://www.theguardian.com/help/feeds). The accessible publisher help page describes feed use for personal, noncommercial purposes under its terms. Confirm current applicable terms and commercial permissions. | Explicit noncommercial limitation identified; paid-use basis not verified |
 
 Other entries remain under review, including intermediaries and underlying image owners. Do not represent these two findings as clearance of the remaining publishers. No requests for licensing have been sent, no fees agreed, no content removed. Before monetization resolve the specific rights and policy issues with the owner and qualified counsel; a general disclaimer is not a commercial license. Keep unresolved surfaces free of Google-served ads; Google reviews the entire site, so ad placement restrictions alone cannot guarantee acceptance.
+
+
+## Commercial terms review and current snapshot — December 30, 2026
+
+133 configured feeds, 756 article records, 741 with image URLs (49 observed hosts). Feed snapshot reported 2026-12-30T18:26:37.745483+00:00. Each unreviewed source and each image remains **unverified**; no commercial authorization inferred from a successful fetch. Actual configured feed names checked against this snapshot.
+
+| Source | Terms evidence | Decision |
+|---|---|---|
+| Associated Press | [Subscriber terms](https://www.ap.org/terms-and-conditions/) and [copyright compliance](https://www.ap.org/contact-us/copyright-compliance/) | Licensed scope matters; no AP or intermediary commercial permission verified. |
+| KFF Health News | [Syndication](https://kffhealthnews.org/syndication/) | Ad-supported editorial republication conditionally permitted; follow attribution, editing, excluded story and separate image permissions. Current implementation not certified. |
+| The Conversation | [US guidelines](https://theconversation.com/us/republishing-guidelines) | Conditional reuse; author/institution credit, linkback, no material changes absent approval, online counter; photo rights separate. |
+| Texas Tribune | [Republishing](https://www.texastribune.org/republishing-guidelines/) | Conditional reuse with credit, original links, canonical where applicable; photos/graphics only in context, check individual rights. |
+| CalMatters | [Republishing](https://calmatters.org/about/republish/) | Conditional reuse; no ads sold specifically against its stories, credit and editing rules, separate wire photo exclusions. |
+| States Newsroom / Florida Phoenix | [Republisher RSS](https://statesnewsroom.com/rss-feeds/) | Explicit republisher feed offer subject to guidelines. Verify exact Florida Phoenix endpoint, image provenance and terms. |
+| Fox News (not currently configured by name) | [RSS terms](https://www.foxnews.com/story/terms-of-use) | Published terms restrict RSS advertising and commercial use. Confirm current terms if added. |
+| BBC and Guardian | Earlier dated review above | Explicit restrictions previously identified; unresolved. |
+| CNN, NYT, NPR | Official pages not accessible to research lookup in this session | Unresolved; not cleared. |
+
+No publisher has been removed or contacted, no license purchased, and no conclusion about infringement or legal exceptions is made. Market-data redistribution terms remain unresolved. Escalate exceptions and commercial rights to owner/counsel before paid use.
+
+### Current technical image origins (not ownership or approval)
+
+| Host | Image URLs |
+|---|---:|
+| i.guim.co.uk | 71 |
+| ichef.bbci.co.uk | 54 |
+| thehill.com | 50 |
+| d2eehagpk5cl65.cloudfront.net | 34 |
+| cdn.apartmenttherapy.info | 32 |
+| media.zenfs.com | 31 |
+| scx1.b-cdn.net | 30 |
+| image.cnbcfm.com | 29 |
+| ic-cdn.flipboard.com | 28 |
+| www.aljazeera.com | 25 |
+| d3i6fh83elv35t.cloudfront.net | 20 |
+| techcrunch.com | 20 |
+| lifehacker.com | 19 |
+| npr.brightspotcdn.com | 18 |
+| i0.wp.com | 18 |
+| media.wired.com | 17 |
+| assets1.cbsnewsstatic.com | 16 |
+| static01.nyt.com | 14 |
+| sportshub.cbsistatic.com | 13 |
+| www.statnews.com | 13 |
+| i.insider.com | 12 |
+| imageio.forbes.com | 12 |
+| s.abcnews.com | 12 |
+| images-prod.gothamist.com | 12 |
+| s.yimg.com | 11 |
+| www.sciencedaily.com | 11 |
+| cdn.arstechnica.net | 11 |
+| www.hollywoodreporter.com | 10 |
+| variety.com | 10 |
+| images.mktw.net | 10 |
+| images.theconversation.com | 10 |
+| platform.theverge.com | 10 |
+| media.cntraveler.com | 8 |
+| assets3.cbsnewsstatic.com | 7 |
+| static.politico.com | 6 |
+| assets2.cbsnewsstatic.com | 5 |
+| img-cdn.inc.com | 5 |
+| e0.365dm.com | 4 |
+| s3.amazonaws.com | 4 |
+| images.fastcompany.com | 3 |
+| 247wallst.com | 3 |
+| cf-images.us-east-1.prod.boltdns.net | 3 |
+| e1.365dm.com | 2 |
+| g.foolcdn.com | 2 |
+| floridaphoenix.com | 2 |
+| e2.365dm.com | 1 |
+| images.euronews.com | 1 |
+| platform.eater.com | 1 |
+| s.w.org | 1 |
