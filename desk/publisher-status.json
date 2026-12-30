@@ -508,7 +508,7 @@
   },
   "last_run": {
     "status": "nonselected_hour",
-    "hour": 1,
+    "hour": 2,
     "published_today": 0,
     "hours": [
       6,
@@ -521,7 +521,7 @@
       22
     ],
     "reserve_ready": 12,
-    "checked_at": "2026-12-30T07:17:59.309006+00:00",
+    "checked_at": "2026-12-30T08:58:31.290304+00:00",
     "local_date": "2026-12-30"
   }
 }
