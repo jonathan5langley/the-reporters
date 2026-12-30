@@ -528,12 +528,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261230-business-of-living-longer-0a8ee519",
       "verified_at": "2026-12-30T17:53:02.323662+00:00"
+    },
+    "television-sitcom-evolution": {
+      "state": "published",
+      "path": "original/television-sitcom-evolution.html",
+      "commit_sha": "367c4f4ebf48c033e06acaa28e416bfe6ae4fd22",
+      "published_local_date": "2026-12-30",
+      "local_hour": 13,
+      "article_url": "https://the-reporters.pages.dev/original/television-sitcom-evolution.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/television-sitcom-evolution.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261230-television-sitcom-evolution-8729e86b"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
+    "status": "published",
     "hour": 13,
-    "published_today": 2,
+    "published_today": 3,
     "hours": [
       6,
       8,
@@ -545,7 +556,9 @@
       22
     ],
     "reserve_ready": 10,
-    "checked_at": "2026-12-30T19:25:37.507922+00:00",
+    "slug": "television-sitcom-evolution",
+    "commit": "367c4f4ebf48c033e06acaa28e416bfe6ae4fd22",
+    "checked_at": "2026-12-30T19:56:29.544796+00:00",
     "local_date": "2026-12-30"
   }
 }

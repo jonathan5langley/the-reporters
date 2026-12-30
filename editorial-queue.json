@@ -2314,7 +2314,7 @@
     {
       "slug": "television-sitcom-evolution",
       "category": "Entertainment",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "title": "Whatever Happened to the Twenty-Two-Minute Sitcom?",
       "angle": "Compare broadcast and streaming comedy formats, episode counts, commissioning, audience measurement and distribution economics; use documented series and independent industry sources; no unsupported sweeping conclusions.",
       "sources": [
@@ -2357,7 +2357,18 @@
         "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
         "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
       },
-      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
+      "publication": {
+        "state": "published",
+        "path": "original/television-sitcom-evolution.html",
+        "commit_sha": "367c4f4ebf48c033e06acaa28e416bfe6ae4fd22",
+        "published_local_date": "2026-12-30",
+        "local_hour": 13,
+        "article_url": "https://the-reporters.pages.dev/original/television-sitcom-evolution.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/television-sitcom-evolution.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261230-television-sitcom-evolution-8729e86b"
+      }
     },
     {
       "slug": "american-dream-luxury",
@@ -3095,7 +3106,7 @@
         22
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 2
+      "published_count_observed": 3
     }
   },
   "last_check": {
@@ -3189,7 +3200,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 10,
+    "reserve_ready_count": 9,
     "reserve_verified_as_of": "2026-12-30",
     "queued_subjects": 10,
     "editorial_balance": {
@@ -3225,9 +3236,9 @@
     "notes": "15 original manuscripts completed, sources linked, publisher word-count, markup, metadata and source-host safeguards passed locally. Actual binaries also validated."
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
+    "status": "published",
     "hour": 13,
-    "published_today": 2,
+    "published_today": 3,
     "hours": [
       6,
       8,
@@ -3239,7 +3250,9 @@
       22
     ],
     "reserve_ready": 10,
-    "checked_at": "2026-12-30T19:25:37.507922+00:00",
+    "slug": "television-sitcom-evolution",
+    "commit": "367c4f4ebf48c033e06acaa28e416bfe6ae4fd22",
+    "checked_at": "2026-12-30T19:56:29.544796+00:00",
     "local_date": "2026-12-30"
   },
   "last_image_check": {
