@@ -2722,7 +2722,7 @@
     {
       "slug": "fiscal-tax-expenditures-sunset",
       "category": "Opinion",
-      "stage": "published",
+      "stage": "deployment_verified",
       "sources": [
         {
           "url": "https://www.jct.gov/publications/2026/jcx-56-26/",
@@ -2770,15 +2770,16 @@
       },
       "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/fiscal-tax-expenditures-sunset.html",
         "commit_sha": "edba4137394e471800c767b73b9b6f6bffa2ad64",
         "published_local_date": "2026-12-31",
         "local_hour": 17,
         "article_url": "https://the-reporters.pages.dev/original/fiscal-tax-expenditures-sunset.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/fiscal-tax-expenditures-sunset.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261231-fiscal-tax-expenditures-sunset-938e71a6"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261231-fiscal-tax-expenditures-sunset-938e71a6",
+        "verified_at": "2026-12-31T23:44:22.294198+00:00"
       }
     },
     {
@@ -3338,7 +3339,7 @@
     "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 17,
     "published_today": 3,
     "hours": [
@@ -3352,7 +3353,7 @@
     "reserve_ready": 4,
     "slug": "fiscal-tax-expenditures-sunset",
     "commit": "edba4137394e471800c767b73b9b6f6bffa2ad64",
-    "checked_at": "2026-12-31T23:43:59.672719+00:00",
+    "checked_at": "2026-12-31T23:44:22.556030+00:00",
     "local_date": "2026-12-31"
   },
   "last_image_check": {
