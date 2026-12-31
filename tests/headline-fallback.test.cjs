@@ -38,14 +38,23 @@ for(const a of [report(long.title,25),report(long.title,-2),report(long.title,1,
 assert.equal(selectHeadlineWithFallback([],now,[],{a:report(long.title,25)}),null,"Expired cached headline rejected");
 lastFeedSnapshot=new Date(now).toISOString();
 all=[major];renderDominantHeadline(true);assert.equal(link.textContent,"Trump Signs Bipartisan Health Package");
-lastFeedSnapshot=new Date(now-91*60000).toISOString();renderDominantHeadline(true);assert.equal(panel.dataset.headlineState,"unavailable","Feed outage must clear headline");
+lastFeedSnapshot=new Date(now-91*60000).toISOString();renderDominantHeadline(true);assert.equal(panel.dataset.headlineState,"unavailable","Feed outage must clear headline");assert.equal(panel.hidden,true);assert.equal(link.textContent,"");
 lastFeedSnapshot=new Date(now).toISOString();
-all=[long];renderDominantHeadline(true);assert.equal(panel.hidden,false);assert.equal(link.textContent,"Browse The Latest U.S. News");assert.equal(panel.dataset.headlineState,"unavailable");
-all=[];renderDominantHeadline(true);assert.equal(panel.hidden,false);assert.equal(panel.dataset.headlineState,"unavailable");assert.ok(link.textContent);assert.equal(link.href,"/category/us-news/");
+all=[long];renderDominantHeadline(true);assert.equal(panel.hidden,false);assert.equal(link.textContent,long.title);assert.equal(panel.dataset.headlineState,"source-fallback");
+all=[];renderDominantHeadline(true);assert.equal(panel.hidden,true);assert.equal(panel.dataset.headlineState,"unavailable");assert.equal(link.textContent,"");
+const cuba=report("Cuban military increases Havana presence days after Trump ordered strikes",1.5,"Top Stories","https://apnews.com/article/cuba");
+const tariffs=report("Trump raises tariffs on Canadian cars and auto parts to 35%",.25,"U.S. News","https://abcnews.com/politics/tariffs");
+assert.equal(shortHeadline(cuba.title),"Cuba Increases Havana Military Presence");
+assert.equal(selectResilientHeadline([cuba,tariffs],now).headline,"Trump Sets Canadian Auto Tariffs: 35%");
+const newer=report("Trump Signs Bipartisan Health Package",.1);
+assert.equal(selectResilientHeadline([cuba,tariffs],now,{a:newer,slot:headlineSlot(now)}).headline,"Trump Sets Canadian Auto Tariffs: 35%","Fresh recovery must supersede an impossible watermark");
+assert.equal(selectResilientHeadline([old],now),null,"Never promote an expired article");
+assert.equal(selectResilientHeadline([market],now),null,"No ticker roundup in recovery");
+all=[cuba,tariffs];renderDominantHeadline(true);assert.equal(panel.hidden,false);assert.equal(link.textContent,"Trump Sets Canadian Auto Tariffs: 35%");
 renderDominantHeadline(false);assert.equal(panel.hidden,true,"Category/search hides homepage headline");
 if(input){
  const articles=input.articles.map(a=>({...a,category:a.category==="World"?"International":a.category,link:safeExternalURL(a.link)}));
- const best=selectHeadlineWithFallback(articles,now,input.headline_evidence||[]);
+ const best=selectResilientHeadline(articles,now);
  assert.ok(best?.headline,"Actual snapshot must provide a current eligible lead");
  console.log("Snapshot:",best.mode,best.headline,best.a.source,best.a.published);
 }
