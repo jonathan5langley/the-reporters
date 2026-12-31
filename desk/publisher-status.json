@@ -602,8 +602,8 @@
     }
   },
   "last_run": {
-    "status": "deployment_verified",
-    "hour": 11,
+    "status": "nonselected_hour",
+    "hour": 12,
     "published_today": 1,
     "hours": [
       11,
@@ -613,10 +613,8 @@
       21,
       23
     ],
-    "reserve_ready": 6,
-    "slug": "american-movie-star",
-    "commit": "db5a1ee9c40eb8c808722eea383657f9503b666c",
-    "checked_at": "2026-12-31T17:53:05.351578+00:00",
+    "reserve_ready": 5,
+    "checked_at": "2026-12-31T18:55:27.720201+00:00",
     "local_date": "2026-12-31"
   }
 }
