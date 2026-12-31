@@ -16,7 +16,13 @@ assert.ok(first&&!first.pinned);
 const state={slot:headlineSlot(now),a:first.a,pinned:false};
 assert.equal(selectRotatingHeadline(ordinary,now+10000,[],null,state).a,first.a,"Stable within each hourly edition");
 const next=selectRotatingHeadline(ordinary,now+HEADLINE_ROTATION_MS,[],null,state);
-assert.ok(next&&!rotationRelated(next.a,first.a),"Ordinary headline rotates to a different event");
+assert.ok(next&&time(next.a)>=time(first.a),"Rotation never goes backwards");
+const newer={...health,published:new Date(now-5*60000).toISOString()};
+const older={...courts,published:new Date(now-2*3600000).toISOString()};
+const watermark={slot:headlineSlot(now),a:newer,pinned:false};
+assert.equal(selectRotatingHeadline([older,newer],now,[],null,watermark).a,newer,"A stronger but older story must not return");
+assert.equal(selectRotatingHeadline([older],now,[],null,watermark),null,"Missing newer story cannot resurrect older one");
+assert.equal(selectRotatingHeadline([newer],now+4*3600000,[],null,watermark),null,"Expired headline disappears");
 assert.ok(selectRotatingHeadline([health],now+HEADLINE_ROTATION_MS,[],null,{slot:headlineSlot(now),a:health}).a===health,"Do not force ineligible alternatives");
 const old={...courts,published:new Date(now-25*3600000).toISOString()};
 assert.equal(selectRotatingHeadline([old,health],now).a,health,"Never choose expired story");
@@ -37,9 +43,10 @@ if(input){
  let prior=null;
  for(let i=0;i<3;i++){
   const t=now+i*HEADLINE_ROTATION_MS,pick=selectRotatingHeadline(articles,t,input.headline_evidence||[],null,prior);
-  assert.ok(pick?.headline,"Current snapshot must select a headline");
+  if(!pick){assert.ok(i>0,"Current snapshot must select a headline");continue;}
   assert.ok(validBannerHeadline(pick.headline),"Every selected headline must fit editorial length limit");
-  if(prior&&!pick.pinned&&rotationCandidates(headlinePool(articles,t),t).some(c=>!rotationRelated(c.a,prior.a)))assert.ok(!rotationRelated(pick.a,prior.a),"Snapshot must rotate distinct eligible stories");
+  assert.ok(freshFrontPage(pick.a,t,HEADLINE_MAX_AGE/3600000),"Snapshot headline cannot expire");
+  if(prior)assert.ok(time(pick.a)>=time(prior.a),"Snapshot cannot regress to earlier publication");
   console.log(new Date(t).toISOString(),pick.pinned?"major":"rotation",pick.headline,pick.a.source);
   prior={slot:headlineSlot(t),a:pick.a,pinned:!!pick.pinned};
  }
