@@ -3291,8 +3291,8 @@
     "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 22,
+    "status": "nonselected_hour",
+    "hour": 23,
     "published_today": 6,
     "hours": [
       6,
@@ -3304,10 +3304,8 @@
       20,
       22
     ],
-    "reserve_ready": 7,
-    "slug": "psychology-of-decluttering",
-    "commit": "7a90202c421d5ca619fca8672960ac9857e9e95f",
-    "checked_at": "2026-12-31T04:00:39.747794+00:00",
+    "reserve_ready": 6,
+    "checked_at": "2026-12-31T05:04:11.389381+00:00",
     "local_date": "2026-12-30"
   },
   "last_image_check": {
