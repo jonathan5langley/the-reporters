@@ -567,7 +567,7 @@
     }
   },
   "last_run": {
-    "status": "deployment_verified",
+    "status": "already_published_this_hour",
     "hour": 20,
     "published_today": 5,
     "hours": [
@@ -580,10 +580,8 @@
       20,
       22
     ],
-    "reserve_ready": 8,
-    "slug": "moviegoing-affordability",
-    "commit": "faf33029b297f868a8d2c98fca7932ed59f4250c",
-    "checked_at": "2026-12-31T02:07:45.466202+00:00",
+    "reserve_ready": 7,
+    "checked_at": "2026-12-31T02:59:00.263460+00:00",
     "local_date": "2026-12-30"
   }
 }
