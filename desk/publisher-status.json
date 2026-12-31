@@ -611,12 +611,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261231-nursing-home-staffing-enforcement-963c88fd",
       "verified_at": "2026-12-31T21:46:47.903708+00:00"
+    },
+    "fiscal-tax-expenditures-sunset": {
+      "state": "published",
+      "path": "original/fiscal-tax-expenditures-sunset.html",
+      "commit_sha": "edba4137394e471800c767b73b9b6f6bffa2ad64",
+      "published_local_date": "2026-12-31",
+      "local_hour": 17,
+      "article_url": "https://the-reporters.pages.dev/original/fiscal-tax-expenditures-sunset.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/fiscal-tax-expenditures-sunset.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261231-fiscal-tax-expenditures-sunset-938e71a6"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 16,
-    "published_today": 2,
+    "status": "published",
+    "hour": 17,
+    "published_today": 3,
     "hours": [
       11,
       15,
@@ -626,7 +637,9 @@
       23
     ],
     "reserve_ready": 4,
-    "checked_at": "2026-12-31T22:46:32.030211+00:00",
+    "slug": "fiscal-tax-expenditures-sunset",
+    "commit": "edba4137394e471800c767b73b9b6f6bffa2ad64",
+    "checked_at": "2026-12-31T23:43:59.672719+00:00",
     "local_date": "2026-12-31"
   }
 }
