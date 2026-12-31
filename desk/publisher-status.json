@@ -564,12 +564,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261230-moviegoing-affordability-8d5c2402",
       "verified_at": "2026-12-31T02:07:45.121496+00:00"
+    },
+    "psychology-of-decluttering": {
+      "state": "published",
+      "path": "original/psychology-of-decluttering.html",
+      "commit_sha": "7a90202c421d5ca619fca8672960ac9857e9e95f",
+      "published_local_date": "2026-12-30",
+      "local_hour": 22,
+      "article_url": "https://the-reporters.pages.dev/original/psychology-of-decluttering.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/psychology-of-decluttering.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261230-psychology-of-decluttering-76c88973"
     }
   },
   "last_run": {
-    "status": "already_published_this_hour",
-    "hour": 20,
-    "published_today": 5,
+    "status": "published",
+    "hour": 22,
+    "published_today": 6,
     "hours": [
       6,
       8,
@@ -581,7 +592,9 @@
       22
     ],
     "reserve_ready": 7,
-    "checked_at": "2026-12-31T02:59:00.263460+00:00",
+    "slug": "psychology-of-decluttering",
+    "commit": "7a90202c421d5ca619fca8672960ac9857e9e95f",
+    "checked_at": "2026-12-31T04:00:06.257364+00:00",
     "local_date": "2026-12-30"
   }
 }

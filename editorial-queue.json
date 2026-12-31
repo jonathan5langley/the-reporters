@@ -2494,7 +2494,7 @@
     {
       "slug": "psychology-of-decluttering",
       "category": "Lifestyle",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "title": "The Psychology of Decluttering",
       "angle": "Explore possessions, habits, decision fatigue and well-being; review reputable peer-reviewed evidence, distinguish ordinary clutter from clinical conditions, avoid overclaiming treatment benefits.",
       "sources": [
@@ -2537,7 +2537,18 @@
         "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
         "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
       },
-      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
+      "publication": {
+        "state": "published",
+        "path": "original/psychology-of-decluttering.html",
+        "commit_sha": "7a90202c421d5ca619fca8672960ac9857e9e95f",
+        "published_local_date": "2026-12-30",
+        "local_hour": 22,
+        "article_url": "https://the-reporters.pages.dev/original/psychology-of-decluttering.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/psychology-of-decluttering.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261230-psychology-of-decluttering-76c88973"
+      }
     },
     {
       "slug": "american-movie-star",
@@ -3162,7 +3173,7 @@
         22
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 5
+      "published_count_observed": 6
     }
   },
   "last_check": {
@@ -3256,7 +3267,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 7,
+    "reserve_ready_count": 6,
     "reserve_verified_as_of": "2026-12-30",
     "queued_subjects": 10,
     "editorial_balance": {
@@ -3279,9 +3290,9 @@
     "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
-    "status": "already_published_this_hour",
-    "hour": 20,
-    "published_today": 5,
+    "status": "published",
+    "hour": 22,
+    "published_today": 6,
     "hours": [
       6,
       8,
@@ -3293,7 +3304,9 @@
       22
     ],
     "reserve_ready": 7,
-    "checked_at": "2026-12-31T02:59:00.263460+00:00",
+    "slug": "psychology-of-decluttering",
+    "commit": "7a90202c421d5ca619fca8672960ac9857e9e95f",
+    "checked_at": "2026-12-31T04:00:06.257364+00:00",
     "local_date": "2026-12-30"
   },
   "last_image_check": {
