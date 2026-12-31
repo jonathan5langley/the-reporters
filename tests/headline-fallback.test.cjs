@@ -5,7 +5,7 @@ const input=process.argv[2]?JSON.parse(fs.readFileSync(process.argv[2])):null;
 let clock=input?(process.argv.includes("--current-time")?Date.now():Date.parse(input.updated_at)+60000):Date.parse("2026-12-30T04:00:00Z");
 const node=()=>({hidden:true,textContent:"",href:"",title:"",dataset:{},style:{},getBoundingClientRect:()=>({height:50})});
 const panel=node(),link=node(),label=node();panel.querySelector=()=>node();
-const context={document:{documentElement:{dataset:{}},querySelector:s=>({"#dominant-headline":panel,"#dominant-link":link,"#dominant-source":label}[s])},window:{addEventListener(){},matchMedia:()=>({matches:true})},URL,Intl,Date:class extends Date{static now(){return clock}},assert,console,input,panel,link,label,localStorage:{getItem(){return null;},setItem(){}}};
+const context={document:{documentElement:{dataset:{}},querySelector:s=>({"#dominant-headline":panel,"#dominant-link":link,"#dominant-source":label}[s])},window:{addEventListener(){},matchMedia:()=>({matches:true})},URL,Intl,getComputedStyle:()=>({fontSize:"34px",lineHeight:"36px"}),Date:class extends Date{static now(){return clock}},assert,console,input,panel,link,label,localStorage:{getItem(){return null;},setItem(){}}};
 vm.createContext(context);
 vm.runInContext(source+`
 let headlineEvidence=[];
@@ -15,10 +15,14 @@ const major=report("Trump signs sweeping bipartisan health package into law");
 assert.equal(selectHeadlineWithFallback([major],now).headline,"Trump Signs Bipartisan Health Package");
 const long=report("Congress approves a major new bill to improve rural healthcare access nationwide");
 assert.equal(selectDominantHeadline([long],now),null);
-assert.equal(selectHeadlineWithFallback([long],now).headline,long.title,"Verbatim fallback never invents or truncates facts");
-assert.equal(selectHeadlineWithFallback([],now,[],{a:long}).mode,"cached");
+assert.equal(selectHeadlineWithFallback([long],now),null,"Unshortenable source titles are ineligible");
+assert.equal(selectHeadlineWithFallback([],now,[],{a:long}),null,"Long cache rejected");
 const old=report("Trump signs sweeping bipartisan health package into law",15);
-assert.equal(selectHeadlineWithFallback([old,long],now).a,long,"A new substantive long headline beats an old short headline");
+assert.equal(selectHeadlineWithFallback([old,long],now).a,old,"A still-fresh short headline beats an unshortenable title");
+const market=report("S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus",.2,"Business","https://stocktwits.com/news/stock-market");
+const epstein=report("‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",.8,"U.S. News","https://theguardian.com/us-news/report");
+assert.equal(dominantNewsImpact(market),-Infinity);
+assert.equal(selectRotatingHeadline([market,epstein],now).headline,"Epstein Report Exposes Investigative Failures");
 const recap=report("A year of US protest in 2026, from ICE Out to No Kings – in pictures",0.1);
 assert.equal(frontPageNews(recap),false,"Year-end recap not a lead");
 assert.equal(frontPageNews(report("Catch up on the AP coverage of the strikes",0.1)),false,"Roundup not a lead");
@@ -29,7 +33,7 @@ for(const a of [report(long.title,25),report(long.title,-2),report(long.title,1,
  assert.equal(selectHeadlineWithFallback([a],now),null,a.title);
 }
 assert.equal(selectHeadlineWithFallback([],now,[],{a:report(long.title,25)}),null,"Expired cached headline rejected");
-all=[long];renderDominantHeadline(true);assert.equal(panel.hidden,false);assert.equal(link.textContent,long.title);assert.equal(panel.dataset.headlineState,"substantive-fallback");
+all=[long];renderDominantHeadline(true);assert.equal(panel.hidden,false);assert.equal(link.textContent,"Browse The Latest U.S. News");assert.equal(panel.dataset.headlineState,"unavailable");
 all=[];renderDominantHeadline(true);assert.equal(panel.hidden,false);assert.equal(panel.dataset.headlineState,"unavailable");assert.ok(link.textContent);assert.equal(link.href,"/category/us-news/");
 renderDominantHeadline(false);assert.equal(panel.hidden,true,"Category/search hides homepage headline");
 if(input){
