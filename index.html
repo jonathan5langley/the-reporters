@@ -214,11 +214,16 @@ html.news-loading .story-section,html.news-loading .sources,html.news-loading #n
 }
 </style><style>#originals-rail:not([hidden]){display:flex;flex-direction:column}#originals-rail .originals-rail-items{flex:1;display:flex;flex-direction:column}#originals-rail .originals-rail-item{flex:1;display:flex;flex-direction:column;justify-content:center}#originals-rail .originals-rail-more{margin-top:auto}</style><style>#nav .data-center-nav{background:#a51025;color:white;text-decoration:none;white-space:nowrap}@media(max-width:700px){#nav.sections-open .data-center-nav{display:block}}</style><meta name="robots" content="noindex,nofollow"><meta property="og:type" content="website"><meta property="og:site_name" content="The Reporters"><meta property="og:title" content="The Reporters | The News. All in One Place."><meta property="og:description" content="Discover news from multiple publishers, original analysis, public data and evidence-based accountability coverage."><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The Reporters | The News. All in One Place.","description":"Discover news from multiple publishers, original analysis, public data and evidence-based accountability coverage.","publisher":{"@type":"Organization","name":"The Reporters"}}</script><link rel="stylesheet" href="/assets/ad-placeholders.css?v=1"><link rel="stylesheet" href="/assets/masthead-editor.css?v=1"><link rel="stylesheet" href="/assets/american-performance-index.css?v=2"><script defer src="/assets/american-performance-index.js?v=2"></script><link rel="stylesheet" href="/assets/reporters-accountability-meters.css?v=20261226-3"><script defer src="/assets/reporters-research-credit.js?v=20261226-1"></script><script defer src="/assets/trump-accountability.js?v=masthead-20261230-fit"></script><link rel="canonical" href="https://thereporters.com/"><style>
 #home-masthead{position:relative}
-#masthead-lieometer[hidden]{display:none!important}
-#masthead-lieometer{position:absolute;right:0;top:50%;transform:translateY(-70%);width:138px;max-width:22%;display:flex;flex-direction:column;gap:2px;text-decoration:none;color:#082e55;font:8px/1.15 Arial,sans-serif;z-index:1}
-#masthead-lieometer:hover .ml-title{text-decoration:underline}
-#masthead-lieometer .ml-title{font:700 11px/1.15 Georgia,serif;white-space:nowrap}
-#masthead-lieometer .ml-period{font-size:7px;color:#a51025;white-space:nowrap}
+#masthead-lieometer[hidden],#masthead-trump-debt[hidden]{display:none!important}
+#masthead-lieometer,#masthead-trump-debt{position:absolute;top:50%;transform:translateY(-70%);width:138px;height:64px;max-width:22%;display:flex;flex-direction:column;justify-content:center;gap:2px;box-sizing:border-box;text-decoration:none;color:#082e55;font:8px/1.15 Arial,sans-serif;z-index:1}
+#masthead-lieometer{right:0}
+#masthead-trump-debt{left:0}
+#masthead-lieometer:hover .ml-title,#masthead-trump-debt:hover .md-title{text-decoration:underline}
+#masthead-lieometer:focus-visible,#masthead-trump-debt:focus-visible{outline:2px solid #082e55;outline-offset:3px}
+#masthead-lieometer .ml-title,#masthead-trump-debt .md-title{font:700 11px/1.15 Georgia,serif;white-space:nowrap}
+#masthead-lieometer .ml-period,#masthead-trump-debt .md-period{font-size:7px;color:#a51025;white-space:nowrap}
+#masthead-trump-debt .md-count{font:700 25px/1 Georgia,serif;color:#a51025;letter-spacing:-.035em;font-variant-numeric:tabular-nums;white-space:nowrap}
+#masthead-trump-debt .md-label{font-size:9px;line-height:1.15;color:#082e55;white-space:nowrap}
 #masthead-lieometer .ml-row{display:flex;align-items:center;gap:4px}
 #masthead-lieometer .ml-ring{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:#e2e5ea}
 #masthead-lieometer .ml-count{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:white;font:700 12px/1 Georgia,serif;color:#a51025;font-variant-numeric:tabular-nums;letter-spacing:-.05em}
@@ -228,30 +233,33 @@ html.news-loading .story-section,html.news-loading .sources,html.news-loading #n
 #masthead-lieometer .ml-legend b{margin-left:auto;font-variant-numeric:tabular-nums}
 #masthead-lieometer .ml-dot{width:5px;height:5px;border-radius:50%;flex:none}
 #masthead-lieometer .ml-evidence{display:none}
+@media(max-width:900px){
+ #home-masthead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5px 10px;padding-bottom:8px;justify-items:center}
+ #home-masthead:before,#home-masthead:after{display:none}
+ #home-masthead>.brand{grid-column:1/-1;grid-row:1;width:100%}
+ #home-masthead>.masthead-note{display:none}
+ #masthead-trump-debt,#masthead-lieometer{position:static;transform:none;grid-row:2;width:100%;max-width:180px;height:76px;min-width:0;padding:5px 7px;border:1px solid #e2e5e8;background:#fafbfc;gap:2px}
+ #masthead-trump-debt{grid-column:1;justify-self:end}
+ #masthead-lieometer{grid-column:2;justify-self:start}
+ #masthead-lieometer .ml-title,#masthead-trump-debt .md-title{font-size:11px;white-space:normal}
+ #masthead-lieometer .ml-period,#masthead-trump-debt .md-period{font-size:8px;white-space:normal}
+ #masthead-trump-debt .md-count{font-size:24px}
+ #masthead-lieometer .ml-row{gap:4px}
+ #masthead-lieometer .ml-legend{font-size:9px}
+ #masthead-lieometer .ml-legend span{padding:2px 0}
+}
 @media(max-width:700px){
- #home-masthead{flex-wrap:wrap;gap:5px;padding-bottom:8px}
- #home-masthead>.brand{width:100%}
- #masthead-lieometer{position:static;transform:none;display:grid;grid-template-columns:40px minmax(0,1fr) 105px;grid-template-rows:auto auto auto;column-gap:8px;row-gap:1px;align-items:center;max-width:100%;width:360px;margin:0 auto;padding:6px 8px;border-top:1px solid #e2e5e8;border-bottom:1px solid #e2e5e8;background:#fafbfc;color:#082e55;font-size:10px}
- #masthead-lieometer .ml-row{display:contents}
- #masthead-lieometer .ml-ring{grid-column:1;grid-row:1/4;width:40px;height:40px;align-self:center}
- #masthead-lieometer .ml-count{width:30px;height:30px}
- #masthead-lieometer .ml-title{grid-column:2;grid-row:1;font-size:13px;white-space:normal;align-self:end}
- #masthead-lieometer .ml-period{grid-column:2;grid-row:2;font-size:9px;white-space:normal}
- #masthead-lieometer .ml-evidence{grid-column:2;grid-row:3;display:block;font-size:9px;align-self:start}
- #masthead-lieometer .ml-legend{grid-column:3;grid-row:1/4;align-self:center}
- #masthead-lieometer .ml-legend span{padding:3px 0}
- #masthead-lieometer .ml-dot{width:6px;height:6px}
  #dominant-headline{padding:12px 0 14px;margin-bottom:6px}
  #dominant-headline h2{font-size:clamp(28px,7.2vw,38px);line-height:1.08;letter-spacing:-.025em;overflow-wrap:normal}
  #dominant-headline small{margin-top:9px}
 }
 @media(max-width:350px){
- #masthead-lieometer{grid-template-columns:36px minmax(0,1fr) 95px;column-gap:5px;padding-inline:5px}
- #masthead-lieometer .ml-ring{width:36px;height:36px}
- #masthead-lieometer .ml-count{width:27px;height:27px}
- #masthead-lieometer .ml-title{font-size:12px}
- #masthead-lieometer .ml-period,#masthead-lieometer .ml-evidence{font-size:8px}
- #masthead-lieometer .ml-legend{font-size:9px}
+ #home-masthead{gap:5px 6px}
+ #masthead-trump-debt,#masthead-lieometer{padding-inline:4px}
+ #masthead-lieometer .ml-ring{width:30px;height:30px}
+ #masthead-lieometer .ml-count{width:23px;height:23px}
+ #masthead-lieometer .ml-legend{font-size:8px}
+ #masthead-trump-debt .md-count{font-size:22px}
 }
 </style><meta name="google-site-verification" content="I-kgnFNHe6yJuSTRO6B6C14qOY5uvLF-dhLdY6s_LGA" />
 </head>
@@ -261,6 +269,12 @@ html.news-loading .story-section,html.news-loading .sources,html.news-loading #n
 <header class="masthead wrap" id="home-masthead">
   <a class="brand" href="#"><span class="brand-name">THE REPORTERS</span><span class="masthead-editor">Editor In Chief J. Langley</span><span class="tagline">THE NEWS. ALL IN ONE PLACE.</span></a>
   <div class="masthead-note">A clearer view of the stories shaping our world.</div>
+  <a id="masthead-trump-debt" href="/category/business/#trump-debt-watch" hidden aria-label="Debt added during Trump's two terms: view the Treasury-sourced comparison">
+    <span class="md-title">Trump’s Two-Term Debt</span>
+    <strong class="md-count">—</strong>
+    <span class="md-label">Gross federal debt added</span>
+    <span class="md-period"></span>
+  </a>
   <a id="masthead-lieometer" href="/accountability/#trump-lieometer" hidden aria-label="Trump Lie-O-Meter: reviewed claims and supporting evidence">
   <span class="ml-title">Trump Lie-O-Meter</span><span class="ml-period"></span><span class="ml-evidence">View evidence →</span>
   <span class="ml-row"><span class="ml-ring"><strong class="ml-count">—</strong></span>
@@ -473,4 +487,4 @@ function sync(){const show=t.textContent.trim()==="Business"&&!q.value;if(show&&
     note.insertAdjacentHTML("beforeend",H.sourceLinks(d));
   }).catch(()=>{/* Keep last verified embedded Health page values if the source file is unavailable. */});
 })();
-</script><script>(()=>{const p=document.getElementById("accountability-home"),side=document.getElementById("news-sidebar");if(!p||!side)return;const sync=()=>p.hidden=side.hidden||!document.getElementById("news-layout").classList.contains("with-sidebar");new MutationObserver(sync).observe(side,{attributes:true,attributeFilter:["hidden"]});new MutationObserver(sync).observe(document.getElementById("news-layout"),{attributes:true,attributeFilter:["class"]});sync()})();</script></body></html>
+</script><script>(()=>{const p=document.getElementById("accountability-home"),side=document.getElementById("news-sidebar");if(!p||!side)return;const sync=()=>p.hidden=side.hidden||!document.getElementById("news-layout").classList.contains("with-sidebar");new MutationObserver(sync).observe(side,{attributes:true,attributeFilter:["hidden"]});new MutationObserver(sync).observe(document.getElementById("news-layout"),{attributes:true,attributeFilter:["class"]});sync()})();</script><script>(()=>{const mast=document.getElementById("masthead-trump-debt"),source=document.querySelector("#trump-debt-watch .cw-body");if(!mast||!source)return;function syncDebt(){const count=source.querySelector("strong")?.textContent.trim(),period=source.querySelector("small:last-of-type")?.textContent.trim();if(!count||!/^\$[\d,.]+\s*[TBM]$/i.test(count)||!period){mast.hidden=true;return}mast.querySelector(".md-count").textContent=count;mast.querySelector(".md-period").textContent=period.split("·")[0].trim();mast.title="Combined increase in gross federal debt across Trump’s two terms · "+period+". Excludes intervening administration; timing is not proof of causation.";mast.setAttribute("aria-label","Trump’s two-term gross federal debt increase "+count+", "+period+". View Treasury-sourced details.");mast.hidden=false}new MutationObserver(syncDebt).observe(source,{subtree:true,characterData:true,childList:true});syncDebt()})();</script></body></html>
