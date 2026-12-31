@@ -2554,7 +2554,7 @@
     {
       "slug": "american-movie-star",
       "category": "Entertainment",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "title": "The Movie Star Is Not Dead. The Business Has Changed.",
       "angle": "Test shifts from star-led marketing to franchise/streaming brands with verifiable box-office and studio examples; distinguish the thesis from literal death or unsupported industry-wide claims.",
       "sources": [
@@ -2597,7 +2597,18 @@
         "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
         "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
       },
-      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
+      "publication": {
+        "state": "published",
+        "path": "original/american-movie-star.html",
+        "commit_sha": "db5a1ee9c40eb8c808722eea383657f9503b666c",
+        "published_local_date": "2026-12-31",
+        "local_hour": 11,
+        "article_url": "https://the-reporters.pages.dev/original/american-movie-star.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/american-movie-star.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261231-american-movie-star-172936f5"
+      }
     },
     {
       "slug": "manufacturing-subsidy-accountability",
@@ -3186,7 +3197,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 0
+      "published_count_observed": 1
     }
   },
   "last_check": {
@@ -3280,7 +3291,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 6,
+    "reserve_ready_count": 5,
     "reserve_verified_as_of": "2026-12-31",
     "queued_subjects": 10,
     "editorial_balance": {
@@ -3303,9 +3314,9 @@
     "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 10,
-    "published_today": 0,
+    "status": "published",
+    "hour": 11,
+    "published_today": 1,
     "hours": [
       11,
       15,
@@ -3315,7 +3326,9 @@
       23
     ],
     "reserve_ready": 6,
-    "checked_at": "2026-12-31T16:57:19.659126+00:00",
+    "slug": "american-movie-star",
+    "commit": "db5a1ee9c40eb8c808722eea383657f9503b666c",
+    "checked_at": "2026-12-31T17:52:40.474354+00:00",
     "local_date": "2026-12-31"
   },
   "last_image_check": {

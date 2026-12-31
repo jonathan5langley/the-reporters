@@ -587,12 +587,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261230-psychology-of-decluttering-76c88973",
       "verified_at": "2026-12-31T04:00:39.384281+00:00"
+    },
+    "american-movie-star": {
+      "state": "published",
+      "path": "original/american-movie-star.html",
+      "commit_sha": "db5a1ee9c40eb8c808722eea383657f9503b666c",
+      "published_local_date": "2026-12-31",
+      "local_hour": 11,
+      "article_url": "https://the-reporters.pages.dev/original/american-movie-star.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/american-movie-star.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261231-american-movie-star-172936f5"
     }
   },
   "last_run": {
-    "status": "nonselected_hour",
-    "hour": 10,
-    "published_today": 0,
+    "status": "published",
+    "hour": 11,
+    "published_today": 1,
     "hours": [
       11,
       15,
@@ -602,7 +613,9 @@
       23
     ],
     "reserve_ready": 6,
-    "checked_at": "2026-12-31T16:57:19.659126+00:00",
+    "slug": "american-movie-star",
+    "commit": "db5a1ee9c40eb8c808722eea383657f9503b666c",
+    "checked_at": "2026-12-31T17:52:40.474354+00:00",
     "local_date": "2026-12-31"
   }
 }
