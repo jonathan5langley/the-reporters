@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "annual": [
+    {
+      "end": "2016-09-30",
+      "filings": 781123,
+      "source": "https://www.uscourts.gov/data-news/judiciary-news/2017/10/18/bankruptcy-filings-decline-smallest-years"
+    },
+    {
+      "end": "2017-09-30",
+      "filings": 767721,
+      "source": "https://www.uscourts.gov/data-news/judiciary-news/2021/11/08/bankruptcy-filings-continue-fall-sharply"
+    },
+    {
+      "end": "2018-09-30",
+      "filings": 751272,
+      "source": "https://www.uscourts.gov/data-news/judiciary-news/2021/11/08/bankruptcy-filings-continue-fall-sharply"
+    },
+    {
+      "end": "2019-09-30",
+      "filings": 753764,
+      "source": "https://www.uscourts.gov/data-news/judiciary-news/2021/11/08/bankruptcy-filings-continue-fall-sharply"
+    },
+    {
+      "end": "2020-09-30",
+      "filings": 590170,
+      "source": "https://www.uscourts.gov/data-news/judiciary-news/2021/11/08/bankruptcy-filings-continue-fall-sharply"
+    },
+    {
+      "end": "2021-09-30",
+      "filings": 418400,
+      "source": "https://www.uscourts.gov/data-news/judiciary-news/2021/11/08/bankruptcy-filings-continue-fall-sharply"
+    },
+    {
+      "end": "2022-09-30",
+      "filings": 370685,
+      "source": "https://www.uscourts.gov/data-news/judiciary-news/2026/10/22/bankruptcy-filings-increase-114-percent"
+    },
+    {
+      "end": "2023-09-30",
+      "filings": 416607,
+      "source": "https://www.uscourts.gov/data-news/judiciary-news/2026/10/22/bankruptcy-filings-increase-114-percent"
+    },
+    {
+      "end": "2024-09-30",
+      "filings": 481350,
+      "source": "https://www.uscourts.gov/data-news/judiciary-news/2026/10/22/bankruptcy-filings-increase-114-percent"
+    },
+    {
+      "end": "2025-09-30",
+      "filings": 533337,
+      "source": "https://www.uscourts.gov/data-news/judiciary-news/2026/10/22/bankruptcy-filings-increase-114-percent"
+    },
+    {
+      "end": "2026-09-30",
+      "filings": 594057,
+      "source": "https://www.uscourts.gov/data-news/judiciary-news/2026/10/22/bankruptcy-filings-increase-114-percent"
+    }
+  ],
+  "latest": {
+    "end": "2026-09-30",
+    "filings": 594057,
+    "source": "https://www.uscourts.gov/data-news/judiciary-news/2026/10/22/bankruptcy-filings-increase-114-percent"
+  },
+  "assumptions": {
+    "primary_low": 0.18,
+    "primary_high": 0.26,
+    "expenses_contributed": 0.585,
+    "primary_source": "https://digitalcommons.mainelaw.maine.edu/mlr/vol67/iss1/2/",
+    "contributing_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6366487/",
+    "alternative_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5865642/"
+  }
+}
