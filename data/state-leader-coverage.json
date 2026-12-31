@@ -1,9 +1,9 @@
 {
-  "schema_version": 5,
+  "schema_version": 6,
   "observation_year": 2025,
   "checked": "2026-12-31",
   "scope": "50 states only; excludes DC and territories",
-  "method": "Research unique to The Reporters. Independently unverified editorial scenarios, allocating national modeled insurance-related mortality burdens by state exposure and age-adjusted healthcare-treatable death rates, then applying published plan affordability assumptions. Not a validated causal estimate; eligibility is not personal enrollment.",
+  "method": "Research unique to The Reporters; not independently verified. Conditional statewide allocation of the national modeled mortality burden if inadequate insurance is eliminated, using insured/uninsured exposure and healthcare-treatable mortality. Actual leadership plan effects are not established. Published benefits and access, cost and quality indicators are shown separately; no unsupported premium-based effectiveness discount.",
   "sources": {
     "census": "https://data.census.gov/table/ACSST1Y2025.S2701",
     "census_report": "https://www2.census.gov/library/publications/2026/demo/acsbr-027.pdf",
@@ -13,10 +13,14 @@
     "governors": "https://ballotpedia.org/Governor",
     "governors_primary": "https://www.nga.org/governors/",
     "state_plan_context": "https://www.ncsl.org/health/strategies-for-containing-costs-in-state-employee-health-plans",
-    "mortality_preprint": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358689v1.full.pdf",
+    "mortality_preprint": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358689v1.full.pdf#page=5",
     "age_population": "https://www.kff.org/state-health-policy-data/state-indicator/adults-19-64/",
     "cost_benchmark": "https://files.kff.org/attachment/Employer-Health-Benefits-Survey-2026-Annual-Survey-Summary-of-Findings.pdf",
-    "treatable_mortality": "https://www.commonwealthfund.org/sites/default/files/2025-06/Radley_2025_State_Scorecard_APPENDICES.pdf#page=21"
+    "treatable_mortality": "https://www.commonwealthfund.org/sites/default/files/2025-06/Radley_2025_State_Scorecard_APPENDICES.pdf#page=21",
+    "access_affordability": "https://www.commonwealthfund.org/sites/default/files/2025-06/Radley_2025_State_Scorecard_APPENDICES.pdf#page=8",
+    "cost_affordability": "https://www.commonwealthfund.org/sites/default/files/2025-06/Radley_2025_State_Scorecard_APPENDICES.pdf#page=9",
+    "care_quality": "https://www.commonwealthfund.org/sites/default/files/2025-06/Radley_2025_State_Scorecard_APPENDICES.pdf#page=13",
+    "underinsurance_definition": "https://www.commonwealthfund.org/publications/surveys/2024/nov/state-health-insurance-coverage-us-2024-biennial-survey"
   },
   "states": [
     {
@@ -32,7 +36,7 @@
       "benefits_source": "https://www.alseib.org/health",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 520,
+      "annual_deaths_averted": null,
       "working_age_2024": 2890000,
       "uninsured_working_age_2024": 361200,
       "benchmark": {
@@ -48,7 +52,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State employee PPO benchmark; personal enrollment and governor eligibility not verified.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 112.4,
+        "uninsured_burden": 639.9546144442196,
+        "underinsured_burden": 569.8860229470159,
+        "adequate_coverage_scenario": 1210,
+        "adequate_coverage_per_100k": 23.7,
+        "uninsured_only_scenario": 640,
+        "underinsured_component_scenario": 570
+      },
+      "previous_annual_deaths_averted": null,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 14,
+        "no_usual_source_of_care_pct_2023": 18,
+        "high_out_of_pocket_pct_2022_23": 11.6,
+        "employee_premium_deductible_pct_median_income_2023": 13,
+        "preventable_mortality_per_100k_2022_23": 243.3,
+        "hospital_30_day_mortality_pct_2020_23": 15.6
+      },
+      "retired_plan_scenario": {
         "central": 520,
         "low": 280,
         "high": 760,
@@ -57,15 +81,7 @@
         "underinsured_component": 160,
         "per_100k": 10.2
       },
-      "eligibility_note": "State employee PPO benchmark; personal enrollment and governor eligibility not verified.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 112.4,
-        "uninsured_burden": 639.9546144442196,
-        "underinsured_burden": 569.8860229470159,
-        "adequate_coverage_scenario": 1210,
-        "adequate_coverage_per_100k": 23.7
-      },
-      "previous_annual_deaths_averted": null
+      "retired_annual_deaths_averted": 520
     },
     {
       "fips": "02",
@@ -80,7 +96,7 @@
       "benefits_source": "https://doa.alaska.gov/dop/employeeOrientation/insuranceInfo/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 70,
+      "annual_deaths_averted": null,
       "working_age_2024": 412400,
       "uninsured_working_age_2024": 58400,
       "benchmark": {
@@ -96,7 +112,28 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_source": "https://law.justia.com/codes/alaska/title-39/chapter-20/article-1/section-39-20-060/",
+      "eligibility_note": "State law explicitly provides health insurance eligibility for the governor.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 81.5,
+        "uninsured_burden": 103.90666813582901,
+        "underinsured_burden": 57.84530059988067,
+        "adequate_coverage_scenario": 160,
+        "adequate_coverage_per_100k": 22.8,
+        "uninsured_only_scenario": 100,
+        "underinsured_component_scenario": 60
+      },
+      "previous_annual_deaths_averted": 80,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 11,
+        "no_usual_source_of_care_pct_2023": 21,
+        "high_out_of_pocket_pct_2022_23": 9.5,
+        "employee_premium_deductible_pct_median_income_2023": 7.7,
+        "preventable_mortality_per_100k_2022_23": 245.5,
+        "hospital_30_day_mortality_pct_2020_23": 15.3
+      },
+      "retired_plan_scenario": {
         "central": 70,
         "low": 40,
         "high": 100,
@@ -105,16 +142,7 @@
         "underinsured_component": 20,
         "per_100k": 9.9
       },
-      "eligibility_source": "https://law.justia.com/codes/alaska/title-39/chapter-20/article-1/section-39-20-060/",
-      "eligibility_note": "State law explicitly provides health insurance eligibility for the governor.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 81.5,
-        "uninsured_burden": 103.90666813582901,
-        "underinsured_burden": 57.84530059988067,
-        "adequate_coverage_scenario": 160,
-        "adequate_coverage_per_100k": 22.8
-      },
-      "previous_annual_deaths_averted": 80
+      "retired_annual_deaths_averted": 70
     },
     {
       "fips": "04",
@@ -129,7 +157,7 @@
       "benefits_source": "https://benefitoptions.az.gov/eligibility",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 1100,
+      "annual_deaths_averted": null,
       "working_age_2024": 4284500,
       "uninsured_working_age_2024": 592200,
       "benchmark": {
@@ -145,7 +173,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 83.2,
+        "uninsured_burden": 975.1843184390275,
+        "underinsured_burden": 615.9245545489224,
+        "adequate_coverage_scenario": 1590,
+        "adequate_coverage_per_100k": 21.2,
+        "uninsured_only_scenario": 980,
+        "underinsured_component_scenario": 620
+      },
+      "previous_annual_deaths_averted": 1180,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 12,
+        "no_usual_source_of_care_pct_2023": 20,
+        "high_out_of_pocket_pct_2022_23": 12.5,
+        "employee_premium_deductible_pct_median_income_2023": 12,
+        "preventable_mortality_per_100k_2022_23": 212.6,
+        "hospital_30_day_mortality_pct_2020_23": 14.3
+      },
+      "retired_plan_scenario": {
         "central": 1100,
         "low": 790,
         "high": 1410,
@@ -154,15 +202,7 @@
         "underinsured_component": 370,
         "per_100k": 14.6
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 83.2,
-        "uninsured_burden": 975.1843184390275,
-        "underinsured_burden": 615.9245545489224,
-        "adequate_coverage_scenario": 1590,
-        "adequate_coverage_per_100k": 21.2
-      },
-      "previous_annual_deaths_averted": 1180
+      "retired_annual_deaths_averted": 1100
     },
     {
       "fips": "05",
@@ -177,7 +217,7 @@
       "benefits_source": "https://auditor.ar.gov/wp-content/uploads/2026-ASE-New-Hire-Benefit-Book.pdf#page=4",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 350,
+      "annual_deaths_averted": null,
       "working_age_2024": 1725500,
       "uninsured_working_age_2024": 225200,
       "benchmark": {
@@ -193,7 +233,28 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_source": "https://law.justia.com/codes/arkansas/title-21/chapter-5/subchapter-4/section-21-5-410/",
+      "eligibility_note": "The statute extends coverage eligibility to elected constitutional officers.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 133.2,
+        "uninsured_burden": 493.96522640316874,
+        "underinsured_burden": 400.67250903151114,
+        "adequate_coverage_scenario": 890,
+        "adequate_coverage_per_100k": 29.3,
+        "uninsured_only_scenario": 490,
+        "underinsured_component_scenario": 400
+      },
+      "previous_annual_deaths_averted": 240,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 14,
+        "no_usual_source_of_care_pct_2023": 15,
+        "high_out_of_pocket_pct_2022_23": 12.2,
+        "employee_premium_deductible_pct_median_income_2023": 12.2,
+        "preventable_mortality_per_100k_2022_23": 259.6,
+        "hospital_30_day_mortality_pct_2020_23": 15.6
+      },
+      "retired_plan_scenario": {
         "central": 350,
         "low": 190,
         "high": 530,
@@ -202,16 +263,7 @@
         "underinsured_component": 90,
         "per_100k": 11.4
       },
-      "eligibility_source": "https://law.justia.com/codes/arkansas/title-21/chapter-5/subchapter-4/section-21-5-410/",
-      "eligibility_note": "The statute extends coverage eligibility to elected constitutional officers.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 133.2,
-        "uninsured_burden": 493.96522640316874,
-        "underinsured_burden": 400.67250903151114,
-        "adequate_coverage_scenario": 890,
-        "adequate_coverage_per_100k": 29.3
-      },
-      "previous_annual_deaths_averted": 240
+      "retired_annual_deaths_averted": 350
     },
     {
       "fips": "06",
@@ -226,7 +278,7 @@
       "benefits_source": "https://benefits.calhr.ca.gov/state-employees/general-benefits/health/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 2740,
+      "annual_deaths_averted": null,
       "working_age_2024": 23441700,
       "uninsured_working_age_2024": 1951600,
       "benchmark": {
@@ -243,7 +295,28 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_source": "https://www.calhr.ca.gov/california-citizens-compensation-commission/cccc-2025-summary-of-constitutional-and-legislative-officer-benefits/",
+      "eligibility_note": "Constitutional officers receive managerial employee benefits.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 73.7,
+        "uninsured_burden": 2310.9652128301436,
+        "underinsured_burden": 3175.507448575933,
+        "adequate_coverage_scenario": 5490,
+        "adequate_coverage_per_100k": 14.1,
+        "uninsured_only_scenario": 2310,
+        "underinsured_component_scenario": 3180
+      },
+      "previous_annual_deaths_averted": 3280,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 11,
+        "no_usual_source_of_care_pct_2023": 19,
+        "high_out_of_pocket_pct_2022_23": 10.1,
+        "employee_premium_deductible_pct_median_income_2023": 10.8,
+        "preventable_mortality_per_100k_2022_23": 159.1,
+        "hospital_30_day_mortality_pct_2020_23": 13.6
+      },
+      "retired_plan_scenario": {
         "central": 2740,
         "low": 1580,
         "high": 3890,
@@ -252,16 +325,7 @@
         "underinsured_component": 1290,
         "per_100k": 7
       },
-      "eligibility_source": "https://www.calhr.ca.gov/california-citizens-compensation-commission/cccc-2025-summary-of-constitutional-and-legislative-officer-benefits/",
-      "eligibility_note": "Constitutional officers receive managerial employee benefits.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 73.7,
-        "uninsured_burden": 2310.9652128301436,
-        "underinsured_burden": 3175.507448575933,
-        "adequate_coverage_scenario": 5490,
-        "adequate_coverage_per_100k": 14.1
-      },
-      "previous_annual_deaths_averted": 3280
+      "retired_annual_deaths_averted": 2740
     },
     {
       "fips": "08",
@@ -276,7 +340,7 @@
       "benefits_source": "https://dhr.colorado.gov/sites/dhr/files/documents/SOC_Benefits-Guide-NAV_2024_25_POSTING%201.pdf#page=5",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 450,
+      "annual_deaths_averted": null,
       "working_age_2024": 3588800,
       "uninsured_working_age_2024": 367200,
       "benchmark": {
@@ -292,7 +356,28 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_source": "https://content.leg.colorado.gov/sites/default/files/documents/audits/2073employeebenefitsnov2010.pdf#page=16",
+      "eligibility_note": "State audit cites statutory elected-official eligibility.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 65.1,
+        "uninsured_burden": 447.22807504604793,
+        "underinsured_burden": 420.4940129929177,
+        "adequate_coverage_scenario": 870,
+        "adequate_coverage_per_100k": 14.7,
+        "uninsured_only_scenario": 450,
+        "underinsured_component_scenario": 420
+      },
+      "previous_annual_deaths_averted": 620,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 12,
+        "no_usual_source_of_care_pct_2023": 19,
+        "high_out_of_pocket_pct_2022_23": 9.7,
+        "employee_premium_deductible_pct_median_income_2023": 8.4,
+        "preventable_mortality_per_100k_2022_23": 180.4,
+        "hospital_30_day_mortality_pct_2020_23": 13.7
+      },
+      "retired_plan_scenario": {
         "central": 450,
         "low": 280,
         "high": 630,
@@ -301,16 +386,7 @@
         "underinsured_component": 170,
         "per_100k": 7.6
       },
-      "eligibility_source": "https://content.leg.colorado.gov/sites/default/files/documents/audits/2073employeebenefitsnov2010.pdf#page=16",
-      "eligibility_note": "State audit cites statutory elected-official eligibility.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 65.1,
-        "uninsured_burden": 447.22807504604793,
-        "underinsured_burden": 420.4940129929177,
-        "adequate_coverage_scenario": 870,
-        "adequate_coverage_per_100k": 14.7
-      },
-      "previous_annual_deaths_averted": 620
+      "retired_annual_deaths_averted": 450
     },
     {
       "fips": "09",
@@ -325,7 +401,7 @@
       "benefits_source": "https://portal.ct.gov/das/knowledge-base/articles/services-for-state-employees/hr-policies-and-general-letters/ct-state-employee-health-coverage-eligibility",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 150,
+      "annual_deaths_averted": null,
       "working_age_2024": 2119700,
       "uninsured_working_age_2024": 180700,
       "benchmark": {
@@ -341,7 +417,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 63,
+        "uninsured_burden": 157.68755784967348,
+        "underinsured_burden": 244.9207440081669,
+        "adequate_coverage_scenario": 400,
+        "adequate_coverage_per_100k": 11.1,
+        "uninsured_only_scenario": 160,
+        "underinsured_component_scenario": 240
+      },
+      "previous_annual_deaths_averted": 210,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 9,
+        "no_usual_source_of_care_pct_2023": 13,
+        "high_out_of_pocket_pct_2022_23": 8.2,
+        "employee_premium_deductible_pct_median_income_2023": 9.1,
+        "preventable_mortality_per_100k_2022_23": 152.8,
+        "hospital_30_day_mortality_pct_2020_23": 13.6
+      },
+      "retired_plan_scenario": {
         "central": 150,
         "low": 60,
         "high": 230,
@@ -350,15 +446,7 @@
         "underinsured_component": 60,
         "per_100k": 4.1
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 63,
-        "uninsured_burden": 157.68755784967348,
-        "underinsured_burden": 244.9207440081669,
-        "adequate_coverage_scenario": 400,
-        "adequate_coverage_per_100k": 11.1
-      },
-      "previous_annual_deaths_averted": 210
+      "retired_annual_deaths_averted": 150
     },
     {
       "fips": "10",
@@ -373,7 +461,7 @@
       "benefits_source": "https://dhr.delaware.gov/benefits/sebc/documents/2026/0420-ghip-eligibility-and-enrollment-rules.pdf#page=1",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 110,
+      "annual_deaths_averted": null,
       "working_age_2024": 578800,
       "uninsured_working_age_2024": 54300,
       "benchmark": {
@@ -389,7 +477,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 87.6,
+        "uninsured_burden": 92.9156988703098,
+        "underinsured_burden": 92.12061108530857,
+        "adequate_coverage_scenario": 190,
+        "adequate_coverage_per_100k": 17.7,
+        "uninsured_only_scenario": 90,
+        "underinsured_component_scenario": 90
+      },
+      "previous_annual_deaths_averted": 110,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 9,
+        "no_usual_source_of_care_pct_2023": 13,
+        "high_out_of_pocket_pct_2022_23": 8.6,
+        "employee_premium_deductible_pct_median_income_2023": 11.1,
+        "preventable_mortality_per_100k_2022_23": 212,
+        "hospital_30_day_mortality_pct_2020_23": 13.5
+      },
+      "retired_plan_scenario": {
         "central": 110,
         "low": 80,
         "high": 150,
@@ -398,15 +506,7 @@
         "underinsured_component": 50,
         "per_100k": 10.5
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 87.6,
-        "uninsured_burden": 92.9156988703098,
-        "underinsured_burden": 92.12061108530857,
-        "adequate_coverage_scenario": 190,
-        "adequate_coverage_per_100k": 17.7
-      },
-      "previous_annual_deaths_averted": 110
+      "retired_annual_deaths_averted": 110
     },
     {
       "fips": "12",
@@ -433,7 +533,7 @@
         ]
       },
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 2960,
+      "annual_deaths_averted": null,
       "working_age_2024": 13191200,
       "uninsured_working_age_2024": 2042200,
       "benchmark": {
@@ -449,7 +549,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 82.4,
+        "uninsured_burden": 2648.273641222879,
+        "underinsured_burden": 1841.9181978571605,
+        "adequate_coverage_scenario": 4490,
+        "adequate_coverage_per_100k": 19.4,
+        "uninsured_only_scenario": 2650,
+        "underinsured_component_scenario": 1840
+      },
+      "previous_annual_deaths_averted": 3200,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 13,
+        "no_usual_source_of_care_pct_2023": 20,
+        "high_out_of_pocket_pct_2022_23": 11.1,
+        "employee_premium_deductible_pct_median_income_2023": 12.6,
+        "preventable_mortality_per_100k_2022_23": 187.5,
+        "hospital_30_day_mortality_pct_2020_23": 13.6
+      },
+      "retired_plan_scenario": {
         "central": 2960,
         "low": 2080,
         "high": 3830,
@@ -458,14 +577,7 @@
         "underinsured_component": 1040,
         "per_100k": 12.8
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 82.4,
-        "uninsured_burden": 2648.273641222879,
-        "underinsured_burden": 1841.9181978571605,
-        "adequate_coverage_scenario": 4490,
-        "adequate_coverage_per_100k": 19.4
-      },
-      "previous_annual_deaths_averted": 3200
+      "retired_annual_deaths_averted": 2960
     },
     {
       "fips": "13",
@@ -480,7 +592,7 @@
       "benefits_source": "https://shbp.georgia.gov/about-us/whos-eligible",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 650,
+      "annual_deaths_averted": null,
       "working_age_2024": 6506000,
       "uninsured_working_age_2024": 1073800,
       "benchmark": {
@@ -496,7 +608,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 99.8,
+        "uninsured_burden": 1721.7413579571503,
+        "underinsured_burden": 1086.959853851979,
+        "adequate_coverage_scenario": 2810,
+        "adequate_coverage_per_100k": 25.3,
+        "uninsured_only_scenario": 1720,
+        "underinsured_component_scenario": 1090
+      },
+      "previous_annual_deaths_averted": 590,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 16,
+        "no_usual_source_of_care_pct_2023": 19,
+        "high_out_of_pocket_pct_2022_23": 11.8,
+        "employee_premium_deductible_pct_median_income_2023": 11.7,
+        "preventable_mortality_per_100k_2022_23": 198.8,
+        "hospital_30_day_mortality_pct_2020_23": 14.6
+      },
+      "retired_plan_scenario": {
         "central": 650,
         "low": 650,
         "high": 1190,
@@ -505,15 +637,7 @@
         "underinsured_component": 0,
         "per_100k": 5.9
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 99.8,
-        "uninsured_burden": 1721.7413579571503,
-        "underinsured_burden": 1086.959853851979,
-        "adequate_coverage_scenario": 2810,
-        "adequate_coverage_per_100k": 25.3
-      },
-      "previous_annual_deaths_averted": 590
+      "retired_annual_deaths_averted": 650
     },
     {
       "fips": "15",
@@ -528,7 +652,7 @@
       "benefits_source": "https://dhrd.hawaii.gov/state-employees/employee-benefits/health-and-life-insurance-benefits/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 100,
+      "annual_deaths_averted": null,
       "working_age_2024": 770400,
       "uninsured_working_age_2024": 36100,
       "benchmark": {
@@ -544,7 +668,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 81.3,
+        "uninsured_burden": 60.259046617138296,
+        "underinsured_burden": 119.6936981019386,
+        "adequate_coverage_scenario": 180,
+        "adequate_coverage_per_100k": 13.1,
+        "uninsured_only_scenario": 60,
+        "underinsured_component_scenario": 120
+      },
+      "previous_annual_deaths_averted": 110,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 7,
+        "no_usual_source_of_care_pct_2023": 13,
+        "high_out_of_pocket_pct_2022_23": 8.4,
+        "employee_premium_deductible_pct_median_income_2023": 7.9,
+        "preventable_mortality_per_100k_2022_23": 143.1,
+        "hospital_30_day_mortality_pct_2020_23": 14.4
+      },
+      "retired_plan_scenario": {
         "central": 100,
         "low": 60,
         "high": 140,
@@ -553,15 +697,7 @@
         "underinsured_component": 60,
         "per_100k": 7.3
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 81.3,
-        "uninsured_burden": 60.259046617138296,
-        "underinsured_burden": 119.6936981019386,
-        "adequate_coverage_scenario": 180,
-        "adequate_coverage_per_100k": 13.1
-      },
-      "previous_annual_deaths_averted": 110
+      "retired_annual_deaths_averted": 100
     },
     {
       "fips": "16",
@@ -578,7 +714,7 @@
       "eligibility_note": "Plan document includes elected state officials meeting the relevant work requirements.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 170,
+      "annual_deaths_averted": null,
       "working_age_2024": 1113600,
       "uninsured_working_age_2024": 135500,
       "benchmark": {
@@ -594,7 +730,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 65.7,
+        "uninsured_burden": 165.86626411786602,
+        "underinsured_burden": 128.8415200703627,
+        "adequate_coverage_scenario": 290,
+        "adequate_coverage_per_100k": 14.7,
+        "uninsured_only_scenario": 170,
+        "underinsured_component_scenario": 130
+      },
+      "previous_annual_deaths_averted": 240,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 11,
+        "no_usual_source_of_care_pct_2023": 17,
+        "high_out_of_pocket_pct_2022_23": 8.7,
+        "employee_premium_deductible_pct_median_income_2023": 9.7,
+        "preventable_mortality_per_100k_2022_23": 167.4,
+        "hospital_30_day_mortality_pct_2020_23": 15.2
+      },
+      "retired_plan_scenario": {
         "central": 170,
         "low": 120,
         "high": 230,
@@ -603,14 +758,7 @@
         "underinsured_component": 60,
         "per_100k": 8.5
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 65.7,
-        "uninsured_burden": 165.86626411786602,
-        "underinsured_burden": 128.8415200703627,
-        "adequate_coverage_scenario": 290,
-        "adequate_coverage_per_100k": 14.7
-      },
-      "previous_annual_deaths_averted": 240
+      "retired_annual_deaths_averted": 170
     },
     {
       "fips": "17",
@@ -627,7 +775,7 @@
       "eligibility_note": "The state group insurance program includes sitting elected state officials; health, dental and life coverage are listed.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 380,
+      "annual_deaths_averted": null,
       "working_age_2024": 7411100,
       "uninsured_working_age_2024": 731100,
       "benchmark": {
@@ -643,7 +791,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 83.9,
+        "uninsured_burden": 1004.6201151633238,
+        "underinsured_burden": 1123.6877200722445,
+        "adequate_coverage_scenario": 2130,
+        "adequate_coverage_per_100k": 17,
+        "uninsured_only_scenario": 1000,
+        "underinsured_component_scenario": 1120
+      },
+      "previous_annual_deaths_averted": 410,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 11,
+        "no_usual_source_of_care_pct_2023": 17,
+        "high_out_of_pocket_pct_2022_23": 7.1,
+        "employee_premium_deductible_pct_median_income_2023": 9.3,
+        "preventable_mortality_per_100k_2022_23": 178.2,
+        "hospital_30_day_mortality_pct_2020_23": 14
+      },
+      "retired_plan_scenario": {
         "central": 380,
         "low": 380,
         "high": 810,
@@ -652,14 +819,7 @@
         "underinsured_component": 0,
         "per_100k": 3
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 83.9,
-        "uninsured_burden": 1004.6201151633238,
-        "underinsured_burden": 1123.6877200722445,
-        "adequate_coverage_scenario": 2130,
-        "adequate_coverage_per_100k": 17
-      },
-      "previous_annual_deaths_averted": 410
+      "retired_annual_deaths_averted": 380
     },
     {
       "fips": "18",
@@ -676,7 +836,7 @@
       "eligibility_note": "The state personnel department explicitly includes elected and appointed officials in group benefit eligibility.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 270,
+      "annual_deaths_averted": null,
       "working_age_2024": 3923300,
       "uninsured_working_age_2024": 391500,
       "benchmark": {
@@ -692,7 +852,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 97.6,
+        "uninsured_burden": 719.6577092462559,
+        "underinsured_burden": 691.1194754942662,
+        "adequate_coverage_scenario": 1410,
+        "adequate_coverage_per_100k": 20.5,
+        "uninsured_only_scenario": 720,
+        "underinsured_component_scenario": 690
+      },
+      "previous_annual_deaths_averted": 250,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 10,
+        "no_usual_source_of_care_pct_2023": 14,
+        "high_out_of_pocket_pct_2022_23": 10,
+        "employee_premium_deductible_pct_median_income_2023": 10.3,
+        "preventable_mortality_per_100k_2022_23": 231,
+        "hospital_30_day_mortality_pct_2020_23": 14.7
+      },
+      "retired_plan_scenario": {
         "central": 270,
         "low": 270,
         "high": 560,
@@ -701,14 +880,7 @@
         "underinsured_component": 0,
         "per_100k": 3.9
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 97.6,
-        "uninsured_burden": 719.6577092462559,
-        "underinsured_burden": 691.1194754942662,
-        "adequate_coverage_scenario": 1410,
-        "adequate_coverage_per_100k": 20.5
-      },
-      "previous_annual_deaths_averted": 250
+      "retired_annual_deaths_averted": 270
     },
     {
       "fips": "19",
@@ -723,7 +895,7 @@
       "benefits_source": "https://das.iowa.gov/state-employees/human-resources/employee-benefits-programs/health-insurance",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 290,
+      "annual_deaths_averted": null,
       "working_age_2024": 1804600,
       "uninsured_working_age_2024": 146300,
       "benchmark": {
@@ -739,7 +911,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 83.5,
+        "uninsured_burden": 200.00949720147656,
+        "underinsured_burden": 277.6238596835225,
+        "adequate_coverage_scenario": 480,
+        "adequate_coverage_per_100k": 15,
+        "uninsured_only_scenario": 200,
+        "underinsured_component_scenario": 280
+      },
+      "previous_annual_deaths_averted": 300,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 7,
+        "no_usual_source_of_care_pct_2023": 18,
+        "high_out_of_pocket_pct_2022_23": 7.1,
+        "employee_premium_deductible_pct_median_income_2023": 10.3,
+        "preventable_mortality_per_100k_2022_23": 177.6,
+        "hospital_30_day_mortality_pct_2020_23": 16.1
+      },
+      "retired_plan_scenario": {
         "central": 290,
         "low": 190,
         "high": 390,
@@ -748,15 +940,7 @@
         "underinsured_component": 150,
         "per_100k": 9.1
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 83.5,
-        "uninsured_burden": 200.00949720147656,
-        "underinsured_burden": 277.6238596835225,
-        "adequate_coverage_scenario": 480,
-        "adequate_coverage_per_100k": 15
-      },
-      "previous_annual_deaths_averted": 300
+      "retired_annual_deaths_averted": 290
     },
     {
       "fips": "20",
@@ -771,7 +955,7 @@
       "benefits_source": "https://healthbenefitsprogram.ks.gov/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 130,
+      "annual_deaths_averted": null,
       "working_age_2024": 1642300,
       "uninsured_working_age_2024": 194100,
       "benchmark": {
@@ -787,7 +971,28 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_source": "https://budget.kansas.gov/wp-content/uploads/173-Administration-Narrative-FY-2027.pdf#page=50",
+      "eligibility_note": "Budget eligibility includes elected officials.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 90.3,
+        "uninsured_burden": 337.0971909765664,
+        "underinsured_burden": 262.1944563060508,
+        "adequate_coverage_scenario": 600,
+        "adequate_coverage_per_100k": 20.6,
+        "uninsured_only_scenario": 340,
+        "underinsured_component_scenario": 260
+      },
+      "previous_annual_deaths_averted": 130,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 11,
+        "no_usual_source_of_care_pct_2023": 15,
+        "high_out_of_pocket_pct_2022_23": 12.6,
+        "employee_premium_deductible_pct_median_income_2023": 10.1,
+        "preventable_mortality_per_100k_2022_23": 207.5,
+        "hospital_30_day_mortality_pct_2020_23": 16
+      },
+      "retired_plan_scenario": {
         "central": 130,
         "low": 130,
         "high": 240,
@@ -796,16 +1001,7 @@
         "underinsured_component": 0,
         "per_100k": 4.5
       },
-      "eligibility_source": "https://budget.kansas.gov/wp-content/uploads/173-Administration-Narrative-FY-2027.pdf#page=50",
-      "eligibility_note": "Budget eligibility includes elected officials.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 90.3,
-        "uninsured_burden": 337.0971909765664,
-        "underinsured_burden": 262.1944563060508,
-        "adequate_coverage_scenario": 600,
-        "adequate_coverage_per_100k": 20.6
-      },
-      "previous_annual_deaths_averted": 130
+      "retired_annual_deaths_averted": 130
     },
     {
       "fips": "21",
@@ -820,7 +1016,7 @@
       "benefits_source": "https://personnel.ky.gov/kentucky-employees-health-plan",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 430,
+      "annual_deaths_averted": null,
       "working_age_2024": 2595400,
       "uninsured_working_age_2024": 251000,
       "benchmark": {
@@ -836,7 +1032,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 117,
+        "uninsured_burden": 507.1376830325643,
+        "underinsured_burden": 549.9520002420766,
+        "adequate_coverage_scenario": 1060,
+        "adequate_coverage_per_100k": 23.4,
+        "uninsured_only_scenario": 510,
+        "underinsured_component_scenario": 550
+      },
+      "previous_annual_deaths_averted": 330,
+      "context": {
+        "cost_related_forgone_care_pct_2023": null,
+        "no_usual_source_of_care_pct_2023": null,
+        "high_out_of_pocket_pct_2022_23": 11.6,
+        "employee_premium_deductible_pct_median_income_2023": 11.8,
+        "preventable_mortality_per_100k_2022_23": 278.9,
+        "hospital_30_day_mortality_pct_2020_23": 15.4
+      },
+      "retired_plan_scenario": {
         "central": 430,
         "low": 220,
         "high": 650,
@@ -845,15 +1061,7 @@
         "underinsured_component": 150,
         "per_100k": 9.5
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 117,
-        "uninsured_burden": 507.1376830325643,
-        "underinsured_burden": 549.9520002420766,
-        "adequate_coverage_scenario": 1060,
-        "adequate_coverage_per_100k": 23.4
-      },
-      "previous_annual_deaths_averted": 330
+      "retired_annual_deaths_averted": 430
     },
     {
       "fips": "22",
@@ -868,7 +1076,7 @@
       "benefits_source": "https://ogb.la.gov/Benefits",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 220,
+      "annual_deaths_averted": null,
       "working_age_2024": 2561000,
       "uninsured_working_age_2024": 293600,
       "benchmark": {
@@ -884,22 +1092,16 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
-        "central": 220,
-        "low": 220,
-        "high": 440,
-        "adequacy_fraction": 0,
-        "uninsured_component": 220,
-        "underinsured_component": 0,
-        "per_100k": 4.9
-      },
+      "scenario": null,
       "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
       "outcomes": {
         "treatable_mortality_per_100k": 118.7,
         "uninsured_burden": 575.4450250194992,
         "underinsured_burden": 539.617558651905,
         "adequate_coverage_scenario": 1120,
-        "adequate_coverage_per_100k": 24.7
+        "adequate_coverage_per_100k": 24.7,
+        "uninsured_only_scenario": 580,
+        "underinsured_component_scenario": 540
       },
       "previous_annual_deaths_averted": 170,
       "alternative_benchmark": {
@@ -912,7 +1114,7 @@
           "https://annualenrollment.groupbenefits.org/docs/2026AEGuideAllMembersFINAL100225.pdf#page=88",
           "https://annualenrollment.groupbenefits.org/docs/2026/2026AEGuideAllMembersNoMAplansFINAL09022025.pdf#page=21"
         ],
-        "scenario": {
+        "retired_plan_scenario": {
           "central": 300,
           "low": 220,
           "high": 530,
@@ -920,7 +1122,25 @@
           "uninsured_component": 250,
           "underinsured_component": 50
         }
-      }
+      },
+      "context": {
+        "cost_related_forgone_care_pct_2023": 12,
+        "no_usual_source_of_care_pct_2023": 14,
+        "high_out_of_pocket_pct_2022_23": 11.3,
+        "employee_premium_deductible_pct_median_income_2023": 15.8,
+        "preventable_mortality_per_100k_2022_23": 264.1,
+        "hospital_30_day_mortality_pct_2020_23": 15.4
+      },
+      "retired_plan_scenario": {
+        "central": 220,
+        "low": 220,
+        "high": 440,
+        "adequacy_fraction": 0,
+        "uninsured_component": 220,
+        "underinsured_component": 0,
+        "per_100k": 4.9
+      },
+      "retired_annual_deaths_averted": 220
     },
     {
       "fips": "23",
@@ -937,7 +1157,7 @@
       "eligibility_note": "State law includes elective state officers who satisfy the retirement-system eligibility conditions.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 50,
+      "annual_deaths_averted": null,
       "working_age_2024": 789700,
       "uninsured_working_age_2024": 63900,
       "benchmark": {
@@ -952,7 +1172,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 72.3,
+        "uninsured_burden": 90.90725701745204,
+        "underinsured_burden": 105.21132079931172,
+        "adequate_coverage_scenario": 200,
+        "adequate_coverage_per_100k": 14.1,
+        "uninsured_only_scenario": 90,
+        "underinsured_component_scenario": 110
+      },
+      "previous_annual_deaths_averted": 60,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 9,
+        "no_usual_source_of_care_pct_2023": 10,
+        "high_out_of_pocket_pct_2022_23": 5.8,
+        "employee_premium_deductible_pct_median_income_2023": 10.2,
+        "preventable_mortality_per_100k_2022_23": 213.4,
+        "hospital_30_day_mortality_pct_2020_23": 15.4
+      },
+      "retired_plan_scenario": {
         "central": 50,
         "low": 30,
         "high": 90,
@@ -961,14 +1200,7 @@
         "underinsured_component": 10,
         "per_100k": 3.6
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 72.3,
-        "uninsured_burden": 90.90725701745204,
-        "underinsured_burden": 105.21132079931172,
-        "adequate_coverage_scenario": 200,
-        "adequate_coverage_per_100k": 14.1
-      },
-      "previous_annual_deaths_averted": 60
+      "retired_annual_deaths_averted": 50
     },
     {
       "fips": "24",
@@ -995,7 +1227,7 @@
         ]
       },
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 340,
+      "annual_deaths_averted": null,
       "working_age_2024": 3612700,
       "uninsured_working_age_2024": 306800,
       "benchmark": {
@@ -1011,7 +1243,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 82.6,
+        "uninsured_burden": 445.99763864088106,
+        "underinsured_burden": 547.4909835468378,
+        "adequate_coverage_scenario": 990,
+        "adequate_coverage_per_100k": 16.1,
+        "uninsured_only_scenario": 450,
+        "underinsured_component_scenario": 550
+      },
+      "previous_annual_deaths_averted": 360,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 10,
+        "no_usual_source_of_care_pct_2023": 11,
+        "high_out_of_pocket_pct_2022_23": 7.3,
+        "employee_premium_deductible_pct_median_income_2023": 9.7,
+        "preventable_mortality_per_100k_2022_23": 177.8,
+        "hospital_30_day_mortality_pct_2020_23": 13.8
+      },
+      "retired_plan_scenario": {
         "central": 340,
         "low": 170,
         "high": 540,
@@ -1020,14 +1271,7 @@
         "underinsured_component": 110,
         "per_100k": 5.5
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 82.6,
-        "uninsured_burden": 445.99763864088106,
-        "underinsured_burden": 547.4909835468378,
-        "adequate_coverage_scenario": 990,
-        "adequate_coverage_per_100k": 16.1
-      },
-      "previous_annual_deaths_averted": 360
+      "retired_annual_deaths_averted": 340
     },
     {
       "fips": "25",
@@ -1044,7 +1288,7 @@
       "eligibility_source": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIV/Chapter32a/Section2",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 50,
+      "annual_deaths_averted": null,
       "working_age_2024": 4194400,
       "uninsured_working_age_2024": 154700,
       "benchmark": {
@@ -1059,7 +1303,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 56.6,
+        "uninsured_burden": 146.14235718105914,
+        "underinsured_burden": 458.42971138494084,
+        "adequate_coverage_scenario": 600,
+        "adequate_coverage_per_100k": 8.5,
+        "uninsured_only_scenario": 150,
+        "underinsured_component_scenario": 460
+      },
+      "previous_annual_deaths_averted": 90,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 7,
+        "no_usual_source_of_care_pct_2023": 9,
+        "high_out_of_pocket_pct_2022_23": 6.8,
+        "employee_premium_deductible_pct_median_income_2023": 7.8,
+        "preventable_mortality_per_100k_2022_23": 144.5,
+        "hospital_30_day_mortality_pct_2020_23": 12.8
+      },
+      "retired_plan_scenario": {
         "central": 50,
         "low": 50,
         "high": 190,
@@ -1068,14 +1331,7 @@
         "underinsured_component": 0,
         "per_100k": 0.7
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 56.6,
-        "uninsured_burden": 146.14235718105914,
-        "underinsured_burden": 458.42971138494084,
-        "adequate_coverage_scenario": 600,
-        "adequate_coverage_per_100k": 8.5
-      },
-      "previous_annual_deaths_averted": 90
+      "retired_annual_deaths_averted": 50
     },
     {
       "fips": "26",
@@ -1090,7 +1346,7 @@
       "benefits_source": "https://www.michigan.gov/mdcs/employeebenefits/insurance-info/benefit-plan-information",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 530,
+      "annual_deaths_averted": null,
       "working_age_2024": 5799500,
       "uninsured_working_age_2024": 414200,
       "benchmark": {
@@ -1106,7 +1362,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 92.6,
+        "uninsured_burden": 681.567231995994,
+        "underinsured_burden": 999.8344574497163,
+        "adequate_coverage_scenario": 1680,
+        "adequate_coverage_per_100k": 16.8,
+        "uninsured_only_scenario": 680,
+        "underinsured_component_scenario": 1000
+      },
+      "previous_annual_deaths_averted": 510,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 9,
+        "no_usual_source_of_care_pct_2023": 12,
+        "high_out_of_pocket_pct_2022_23": 9.1,
+        "employee_premium_deductible_pct_median_income_2023": 9,
+        "preventable_mortality_per_100k_2022_23": 201.5,
+        "hospital_30_day_mortality_pct_2020_23": 14.4
+      },
+      "retired_plan_scenario": {
         "central": 530,
         "low": 260,
         "high": 890,
@@ -1115,15 +1391,7 @@
         "underinsured_component": 200,
         "per_100k": 5.3
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 92.6,
-        "uninsured_burden": 681.567231995994,
-        "underinsured_burden": 999.8344574497163,
-        "adequate_coverage_scenario": 1680,
-        "adequate_coverage_per_100k": 16.8
-      },
-      "previous_annual_deaths_averted": 510
+      "retired_annual_deaths_averted": 530
     },
     {
       "fips": "27",
@@ -1138,7 +1406,7 @@
       "benefits_source": "https://www.revisor.mn.gov/statutes/cite/43A.24",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 380,
+      "annual_deaths_averted": null,
       "working_age_2024": 3323700,
       "uninsured_working_age_2024": 242500,
       "benchmark": {
@@ -1154,7 +1422,28 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_source": "https://www.house.mn.gov/hrd/pubs/ss/ssebcomp.pdf",
+      "eligibility_note": "House Research identifies managerial-plan benefits for constitutional officers.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 60.6,
+        "uninsured_burden": 259.7910303237857,
+        "underinsured_burden": 374.3688668200808,
+        "adequate_coverage_scenario": 630,
+        "adequate_coverage_per_100k": 11,
+        "uninsured_only_scenario": 260,
+        "underinsured_component_scenario": 370
+      },
+      "previous_annual_deaths_averted": 560,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 9,
+        "no_usual_source_of_care_pct_2023": 17,
+        "high_out_of_pocket_pct_2022_23": 8.3,
+        "employee_premium_deductible_pct_median_income_2023": 8.8,
+        "preventable_mortality_per_100k_2022_23": 154.6,
+        "hospital_30_day_mortality_pct_2020_23": 13.8
+      },
+      "retired_plan_scenario": {
         "central": 380,
         "low": 250,
         "high": 520,
@@ -1163,16 +1452,7 @@
         "underinsured_component": 200,
         "per_100k": 6.6
       },
-      "eligibility_source": "https://www.house.mn.gov/hrd/pubs/ss/ssebcomp.pdf",
-      "eligibility_note": "House Research identifies managerial-plan benefits for constitutional officers.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 60.6,
-        "uninsured_burden": 259.7910303237857,
-        "underinsured_burden": 374.3688668200808,
-        "adequate_coverage_scenario": 630,
-        "adequate_coverage_per_100k": 11
-      },
-      "previous_annual_deaths_averted": 560
+      "retired_annual_deaths_averted": 380
     },
     {
       "fips": "28",
@@ -1189,7 +1469,7 @@
       "eligibility_source": "https://www.legislature.ms.gov/media/1228/0996_001.pdf#page=60",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 360,
+      "annual_deaths_averted": null,
       "working_age_2024": 1628400,
       "uninsured_working_age_2024": 230600,
       "benchmark": {
@@ -1205,7 +1485,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 140.7,
+        "uninsured_burden": 550.1939219846886,
+        "underinsured_burden": 394.31776637956426,
+        "adequate_coverage_scenario": 940,
+        "adequate_coverage_per_100k": 32.7,
+        "uninsured_only_scenario": 550,
+        "underinsured_component_scenario": 390
+      },
+      "previous_annual_deaths_averted": 230,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 14,
+        "no_usual_source_of_care_pct_2023": 18,
+        "high_out_of_pocket_pct_2022_23": 12.7,
+        "employee_premium_deductible_pct_median_income_2023": 13.9,
+        "preventable_mortality_per_100k_2022_23": 289.2,
+        "hospital_30_day_mortality_pct_2020_23": 16.5
+      },
+      "retired_plan_scenario": {
         "central": 360,
         "low": 210,
         "high": 550,
@@ -1214,14 +1513,7 @@
         "underinsured_component": 80,
         "per_100k": 12.5
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 140.7,
-        "uninsured_burden": 550.1939219846886,
-        "underinsured_burden": 394.31776637956426,
-        "adequate_coverage_scenario": 940,
-        "adequate_coverage_per_100k": 32.7
-      },
-      "previous_annual_deaths_averted": 230
+      "retired_annual_deaths_averted": 360
     },
     {
       "fips": "29",
@@ -1238,7 +1530,7 @@
       "eligibility_source": "https://www.sos.mo.gov/cmsimages/bluebook/2025-2026/9_Information.pdf#page=74",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 470,
+      "annual_deaths_averted": null,
       "working_age_2024": 3526900,
       "uninsured_working_age_2024": 366600,
       "benchmark": {
@@ -1254,7 +1546,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 102,
+        "uninsured_burden": 660.0623164191209,
+        "underinsured_burden": 646.3022895411561,
+        "adequate_coverage_scenario": 1310,
+        "adequate_coverage_per_100k": 21.2,
+        "uninsured_only_scenario": 660,
+        "underinsured_component_scenario": 650
+      },
+      "previous_annual_deaths_averted": 410,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 12,
+        "no_usual_source_of_care_pct_2023": 16,
+        "high_out_of_pocket_pct_2022_23": 10.6,
+        "employee_premium_deductible_pct_median_income_2023": 11.3,
+        "preventable_mortality_per_100k_2022_23": 236.7,
+        "hospital_30_day_mortality_pct_2020_23": 15
+      },
+      "retired_plan_scenario": {
         "central": 470,
         "low": 250,
         "high": 730,
@@ -1263,14 +1574,7 @@
         "underinsured_component": 140,
         "per_100k": 7.6
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 102,
-        "uninsured_burden": 660.0623164191209,
-        "underinsured_burden": 646.3022895411561,
-        "adequate_coverage_scenario": 1310,
-        "adequate_coverage_per_100k": 21.2
-      },
-      "previous_annual_deaths_averted": 410
+      "retired_annual_deaths_averted": 470
     },
     {
       "fips": "30",
@@ -1287,7 +1591,7 @@
       "eligibility_source": "https://archive.legmt.gov/content/Publications/fiscal/interim/Dec-2017/Green-sheets-Dec-2017.pdf#page=34",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 110,
+      "annual_deaths_averted": null,
       "working_age_2024": 636100,
       "uninsured_working_age_2024": 77200,
       "benchmark": {
@@ -1303,7 +1607,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 76.7,
+        "uninsured_burden": 124.25938456607385,
+        "underinsured_burden": 85.94818007536871,
+        "adequate_coverage_scenario": 210,
+        "adequate_coverage_per_100k": 18.7,
+        "uninsured_only_scenario": 120,
+        "underinsured_component_scenario": 90
+      },
+      "previous_annual_deaths_averted": 120,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 10,
+        "no_usual_source_of_care_pct_2023": 19,
+        "high_out_of_pocket_pct_2022_23": 9.2,
+        "employee_premium_deductible_pct_median_income_2023": 8.7,
+        "preventable_mortality_per_100k_2022_23": 198.9,
+        "hospital_30_day_mortality_pct_2020_23": 15
+      },
+      "retired_plan_scenario": {
         "central": 110,
         "low": 70,
         "high": 150,
@@ -1312,14 +1635,7 @@
         "underinsured_component": 30,
         "per_100k": 9.8
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 76.7,
-        "uninsured_burden": 124.25938456607385,
-        "underinsured_burden": 85.94818007536871,
-        "adequate_coverage_scenario": 210,
-        "adequate_coverage_per_100k": 18.7
-      },
-      "previous_annual_deaths_averted": 120
+      "retired_annual_deaths_averted": 110
     },
     {
       "fips": "31",
@@ -1336,7 +1652,7 @@
       "eligibility_note": "The plan document includes designated elected officials during their terms; confirmation that this governor is enrolled is unavailable.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 60,
+      "annual_deaths_averted": null,
       "working_age_2024": 1118300,
       "uninsured_working_age_2024": 120000,
       "benchmark": {
@@ -1352,7 +1668,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 74.6,
+        "uninsured_burden": 146.81943322425568,
+        "underinsured_burden": 149.31626230387235,
+        "adequate_coverage_scenario": 300,
+        "adequate_coverage_per_100k": 14.9,
+        "uninsured_only_scenario": 150,
+        "underinsured_component_scenario": 150
+      },
+      "previous_annual_deaths_averted": 70,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 9,
+        "no_usual_source_of_care_pct_2023": 20,
+        "high_out_of_pocket_pct_2022_23": 10.2,
+        "employee_premium_deductible_pct_median_income_2023": 10.1,
+        "preventable_mortality_per_100k_2022_23": 161.3,
+        "hospital_30_day_mortality_pct_2020_23": 15.7
+      },
+      "retired_plan_scenario": {
         "central": 60,
         "low": 60,
         "high": 120,
@@ -1361,14 +1696,7 @@
         "underinsured_component": 0,
         "per_100k": 3
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 74.6,
-        "uninsured_burden": 146.81943322425568,
-        "underinsured_burden": 149.31626230387235,
-        "adequate_coverage_scenario": 300,
-        "adequate_coverage_per_100k": 14.9
-      },
-      "previous_annual_deaths_averted": 70
+      "retired_annual_deaths_averted": 60
     },
     {
       "fips": "32",
@@ -1383,7 +1711,7 @@
       "benefits_source": "https://www.pebp.nv.gov/siteassets/content/plans/2026/PY26PEBPBenefitGuide.pdf#page=21",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 320,
+      "annual_deaths_averted": null,
       "working_age_2024": 1931400,
       "uninsured_working_age_2024": 298800,
       "benchmark": {
@@ -1398,7 +1726,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 90.7,
+        "uninsured_burden": 450.6165655549971,
+        "underinsured_burden": 296.8891256724004,
+        "adequate_coverage_scenario": 750,
+        "adequate_coverage_per_100k": 23,
+        "uninsured_only_scenario": 450,
+        "underinsured_component_scenario": 300
+      },
+      "previous_annual_deaths_averted": 320,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 15,
+        "no_usual_source_of_care_pct_2023": 27,
+        "high_out_of_pocket_pct_2022_23": 10.8,
+        "employee_premium_deductible_pct_median_income_2023": 11.6,
+        "preventable_mortality_per_100k_2022_23": 216.1,
+        "hospital_30_day_mortality_pct_2020_23": 14.1
+      },
+      "retired_plan_scenario": {
         "central": 320,
         "low": 170,
         "high": 460,
@@ -1407,15 +1755,7 @@
         "underinsured_component": 80,
         "per_100k": 9.9
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 90.7,
-        "uninsured_burden": 450.6165655549971,
-        "underinsured_burden": 296.8891256724004,
-        "adequate_coverage_scenario": 750,
-        "adequate_coverage_per_100k": 23
-      },
-      "previous_annual_deaths_averted": 320
+      "retired_annual_deaths_averted": 320
     },
     {
       "fips": "33",
@@ -1441,9 +1781,21 @@
         "uninsured_burden": 62.86861290899082,
         "underinsured_burden": 97.16711282215996,
         "adequate_coverage_scenario": 160,
-        "adequate_coverage_per_100k": 11.4
+        "adequate_coverage_per_100k": 11.4,
+        "uninsured_only_scenario": 60,
+        "underinsured_component_scenario": 100
       },
-      "previous_annual_deaths_averted": null
+      "previous_annual_deaths_averted": null,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 8,
+        "no_usual_source_of_care_pct_2023": 8,
+        "high_out_of_pocket_pct_2022_23": 6.6,
+        "employee_premium_deductible_pct_median_income_2023": 8.2,
+        "preventable_mortality_per_100k_2022_23": 168,
+        "hospital_30_day_mortality_pct_2020_23": 14.5
+      },
+      "retired_plan_scenario": null,
+      "retired_annual_deaths_averted": null
     },
     {
       "fips": "34",
@@ -1471,9 +1823,21 @@
         "uninsured_burden": 653.9052886469984,
         "underinsured_burden": 672.3905181067354,
         "adequate_coverage_scenario": 1330,
-        "adequate_coverage_per_100k": 14
+        "adequate_coverage_per_100k": 14,
+        "uninsured_only_scenario": 650,
+        "underinsured_component_scenario": 670
       },
-      "previous_annual_deaths_averted": null
+      "previous_annual_deaths_averted": null,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 11,
+        "no_usual_source_of_care_pct_2023": 15,
+        "high_out_of_pocket_pct_2022_23": 6.1,
+        "employee_premium_deductible_pct_median_income_2023": 9,
+        "preventable_mortality_per_100k_2022_23": 134.6,
+        "hospital_30_day_mortality_pct_2020_23": 13.7
+      },
+      "retired_plan_scenario": null,
+      "retired_annual_deaths_averted": null
     },
     {
       "fips": "35",
@@ -1490,7 +1854,7 @@
       "eligibility_note": "The benefits guide identifies elected state officials as eligible without the usual 20-hour work schedule.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 210,
+      "annual_deaths_averted": null,
       "working_age_2024": 1190000,
       "uninsured_working_age_2024": 178600,
       "benchmark": {
@@ -1506,7 +1870,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 97.1,
+        "uninsured_burden": 282.1471121739095,
+        "underinsured_burden": 196.90166598365553,
+        "adequate_coverage_scenario": 480,
+        "adequate_coverage_per_100k": 22.9,
+        "uninsured_only_scenario": 280,
+        "underinsured_component_scenario": 200
+      },
+      "previous_annual_deaths_averted": 190,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 11,
+        "no_usual_source_of_care_pct_2023": 26,
+        "high_out_of_pocket_pct_2022_23": 12.5,
+        "employee_premium_deductible_pct_median_income_2023": 14,
+        "preventable_mortality_per_100k_2022_23": 282,
+        "hospital_30_day_mortality_pct_2020_23": 15.5
+      },
+      "retired_plan_scenario": {
         "central": 210,
         "low": 110,
         "high": 300,
@@ -1515,14 +1898,7 @@
         "underinsured_component": 50,
         "per_100k": 10.1
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 97.1,
-        "uninsured_burden": 282.1471121739095,
-        "underinsured_burden": 196.90166598365553,
-        "adequate_coverage_scenario": 480,
-        "adequate_coverage_per_100k": 22.9
-      },
-      "previous_annual_deaths_averted": 190
+      "retired_annual_deaths_averted": 210
     },
     {
       "fips": "36",
@@ -1539,7 +1915,7 @@
       "eligibility_note": "NYSHIP eligibility includes elected state positions, subject to employee-group rules.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 880,
+      "annual_deaths_averted": null,
       "working_age_2024": 11596400,
       "uninsured_working_age_2024": 822200,
       "benchmark": {
@@ -1555,7 +1931,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 74.9,
+        "uninsured_burden": 917.9058366694356,
+        "underinsured_burden": 1617.9834024980157,
+        "adequate_coverage_scenario": 2540,
+        "adequate_coverage_per_100k": 12.8,
+        "uninsured_only_scenario": 920,
+        "underinsured_component_scenario": 1620
+      },
+      "previous_annual_deaths_averted": 1040,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 10,
+        "no_usual_source_of_care_pct_2023": 13,
+        "high_out_of_pocket_pct_2022_23": 8.6,
+        "employee_premium_deductible_pct_median_income_2023": 11.5,
+        "preventable_mortality_per_100k_2022_23": 148.9,
+        "hospital_30_day_mortality_pct_2020_23": 13.6
+      },
+      "retired_plan_scenario": {
         "central": 880,
         "low": 340,
         "high": 1430,
@@ -1564,14 +1959,7 @@
         "underinsured_component": 400,
         "per_100k": 4.4
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 74.9,
-        "uninsured_burden": 917.9058366694356,
-        "underinsured_burden": 1617.9834024980157,
-        "adequate_coverage_scenario": 2540,
-        "adequate_coverage_per_100k": 12.8
-      },
-      "previous_annual_deaths_averted": 1040
+      "retired_annual_deaths_averted": 880
     },
     {
       "fips": "37",
@@ -1586,7 +1974,7 @@
       "benefits_source": "https://www.ncdhhs.gov/about/administrative-offices/dhhs-human-resources/benefits-and-wellness",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 430,
+      "annual_deaths_averted": null,
       "working_age_2024": 6323700,
       "uninsured_working_age_2024": 771500,
       "benchmark": {
@@ -1602,7 +1990,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 94.4,
+        "uninsured_burden": 1151.3719518840915,
+        "underinsured_burden": 1050.8586600921308,
+        "adequate_coverage_scenario": 2200,
+        "adequate_coverage_per_100k": 20,
+        "uninsured_only_scenario": 1150,
+        "underinsured_component_scenario": 1050
+      },
+      "previous_annual_deaths_averted": 420,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 11,
+        "no_usual_source_of_care_pct_2023": 17,
+        "high_out_of_pocket_pct_2022_23": 11.9,
+        "employee_premium_deductible_pct_median_income_2023": 13,
+        "preventable_mortality_per_100k_2022_23": 213.4,
+        "hospital_30_day_mortality_pct_2020_23": 14.6
+      },
+      "retired_plan_scenario": {
         "central": 430,
         "low": 430,
         "high": 870,
@@ -1611,15 +2019,7 @@
         "underinsured_component": 0,
         "per_100k": 3.9
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 94.4,
-        "uninsured_burden": 1151.3719518840915,
-        "underinsured_burden": 1050.8586600921308,
-        "adequate_coverage_scenario": 2200,
-        "adequate_coverage_per_100k": 20
-      },
-      "previous_annual_deaths_averted": 420
+      "retired_annual_deaths_averted": 430
     },
     {
       "fips": "38",
@@ -1634,7 +2034,7 @@
       "benefits_source": "https://www.ndpers.nd.gov/active-members/annual-enrollment/health-insurance-ae",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 90,
+      "annual_deaths_averted": null,
       "working_age_2024": 443700,
       "uninsured_working_age_2024": 34500,
       "benchmark": {
@@ -1650,7 +2050,28 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_source": "https://www.ndpers.nd.gov/sites/www/files/documents/about/board/board-book-january-13-2026.pdf#page=73",
+      "eligibility_note": "NDPERS materials identify elective state officers in plan eligibility.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 75.1,
+        "uninsured_burden": 61.99607497222015,
+        "underinsured_burden": 61.61447801153807,
+        "adequate_coverage_scenario": 120,
+        "adequate_coverage_per_100k": 15.9,
+        "uninsured_only_scenario": 60,
+        "underinsured_component_scenario": 60
+      },
+      "previous_annual_deaths_averted": 100,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 8,
+        "no_usual_source_of_care_pct_2023": 16,
+        "high_out_of_pocket_pct_2022_23": 7.5,
+        "employee_premium_deductible_pct_median_income_2023": 8.7,
+        "preventable_mortality_per_100k_2022_23": 183,
+        "hospital_30_day_mortality_pct_2020_23": 15.2
+      },
+      "retired_plan_scenario": {
         "central": 90,
         "low": 60,
         "high": 110,
@@ -1659,16 +2080,7 @@
         "underinsured_component": 40,
         "per_100k": 11.5
       },
-      "eligibility_source": "https://www.ndpers.nd.gov/sites/www/files/documents/about/board/board-book-january-13-2026.pdf#page=73",
-      "eligibility_note": "NDPERS materials identify elective state officers in plan eligibility.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 75.1,
-        "uninsured_burden": 61.99607497222015,
-        "underinsured_burden": 61.61447801153807,
-        "adequate_coverage_scenario": 120,
-        "adequate_coverage_per_100k": 15.9
-      },
-      "previous_annual_deaths_averted": 100
+      "retired_annual_deaths_averted": 90
     },
     {
       "fips": "39",
@@ -1685,7 +2097,7 @@
       "eligibility_note": "Administrative rules include qualifying elected and appointed officials in the state health benefit fund.",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 820,
+      "annual_deaths_averted": null,
       "working_age_2024": 6721100,
       "uninsured_working_age_2024": 620000,
       "benchmark": {
@@ -1701,7 +2113,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 95.8,
+        "uninsured_burden": 1061.7092323272154,
+        "underinsured_burden": 1171.8738519405042,
+        "adequate_coverage_scenario": 2230,
+        "adequate_coverage_per_100k": 19,
+        "uninsured_only_scenario": 1060,
+        "underinsured_component_scenario": 1170
+      },
+      "previous_annual_deaths_averted": 770,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 10,
+        "no_usual_source_of_care_pct_2023": 13,
+        "high_out_of_pocket_pct_2022_23": 8.4,
+        "employee_premium_deductible_pct_median_income_2023": 9.5,
+        "preventable_mortality_per_100k_2022_23": 225.4,
+        "hospital_30_day_mortality_pct_2020_23": 13.9
+      },
+      "retired_plan_scenario": {
         "central": 820,
         "low": 400,
         "high": 1280,
@@ -1710,14 +2141,7 @@
         "underinsured_component": 270,
         "per_100k": 7
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 95.8,
-        "uninsured_burden": 1061.7092323272154,
-        "underinsured_burden": 1171.8738519405042,
-        "adequate_coverage_scenario": 2230,
-        "adequate_coverage_per_100k": 19
-      },
-      "previous_annual_deaths_averted": 770
+      "retired_annual_deaths_averted": 820
     },
     {
       "fips": "40",
@@ -1732,7 +2156,7 @@
       "benefits_source": "https://oklahoma.gov/omes/divisions/human-capital-management/employee-benefits/health-insurance.html",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 900,
+      "annual_deaths_averted": null,
       "working_age_2024": 2303400,
       "uninsured_working_age_2024": 371500,
       "benchmark": {
@@ -1749,7 +2173,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 124.6,
+        "uninsured_burden": 838.5950630325468,
+        "underinsured_burden": 482.6250907809823,
+        "adequate_coverage_scenario": 1320,
+        "adequate_coverage_per_100k": 32.7,
+        "uninsured_only_scenario": 840,
+        "underinsured_component_scenario": 480
+      },
+      "previous_annual_deaths_averted": 650,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 13,
+        "no_usual_source_of_care_pct_2023": 19,
+        "high_out_of_pocket_pct_2022_23": 8.4,
+        "employee_premium_deductible_pct_median_income_2023": 14.4,
+        "preventable_mortality_per_100k_2022_23": 284.9,
+        "hospital_30_day_mortality_pct_2020_23": 15
+      },
+      "retired_plan_scenario": {
         "central": 900,
         "low": 650,
         "high": 1150,
@@ -1758,15 +2202,7 @@
         "underinsured_component": 280,
         "per_100k": 22.3
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 124.6,
-        "uninsured_burden": 838.5950630325468,
-        "underinsured_burden": 482.6250907809823,
-        "adequate_coverage_scenario": 1320,
-        "adequate_coverage_per_100k": 32.7
-      },
-      "previous_annual_deaths_averted": 650
+      "retired_annual_deaths_averted": 900
     },
     {
       "fips": "41",
@@ -1781,7 +2217,7 @@
       "benefits_source": "https://www.oregon.gov/oha/PEBB/Documents/SPD-summary-plan-description.pdf#page=32",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 390,
+      "annual_deaths_averted": null,
       "working_age_2024": 2498800,
       "uninsured_working_age_2024": 192000,
       "benchmark": {
@@ -1797,7 +2233,28 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_source": "https://www.oregon.gov/oha/PEBB/Documents/SPD-summary-plan-description.pdf#page=6",
+      "eligibility_note": "Plan document includes elected officials.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 70.5,
+        "uninsured_burden": 213.8433007539693,
+        "underinsured_burden": 326.0665671684945,
+        "adequate_coverage_scenario": 540,
+        "adequate_coverage_per_100k": 12.8,
+        "uninsured_only_scenario": 210,
+        "underinsured_component_scenario": 330
+      },
+      "previous_annual_deaths_averted": 480,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 10,
+        "no_usual_source_of_care_pct_2023": 16,
+        "high_out_of_pocket_pct_2022_23": 10,
+        "employee_premium_deductible_pct_median_income_2023": 7.2,
+        "preventable_mortality_per_100k_2022_23": 194.8,
+        "hospital_30_day_mortality_pct_2020_23": 15
+      },
+      "retired_plan_scenario": {
         "central": 390,
         "low": 270,
         "high": 500,
@@ -1806,16 +2263,7 @@
         "underinsured_component": 220,
         "per_100k": 9.2
       },
-      "eligibility_source": "https://www.oregon.gov/oha/PEBB/Documents/SPD-summary-plan-description.pdf#page=6",
-      "eligibility_note": "Plan document includes elected officials.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 70.5,
-        "uninsured_burden": 213.8433007539693,
-        "underinsured_burden": 326.0665671684945,
-        "adequate_coverage_scenario": 540,
-        "adequate_coverage_per_100k": 12.8
-      },
-      "previous_annual_deaths_averted": 480
+      "retired_annual_deaths_averted": 390
     },
     {
       "fips": "42",
@@ -1841,9 +2289,21 @@
         "uninsured_burden": 869.8849337659076,
         "underinsured_burden": 1111.985129155417,
         "adequate_coverage_scenario": 1980,
-        "adequate_coverage_per_100k": 15.4
+        "adequate_coverage_per_100k": 15.4,
+        "uninsured_only_scenario": 870,
+        "underinsured_component_scenario": 1110
       },
-      "previous_annual_deaths_averted": null
+      "previous_annual_deaths_averted": null,
+      "context": {
+        "cost_related_forgone_care_pct_2023": null,
+        "no_usual_source_of_care_pct_2023": null,
+        "high_out_of_pocket_pct_2022_23": 7.8,
+        "employee_premium_deductible_pct_median_income_2023": 8.4,
+        "preventable_mortality_per_100k_2022_23": 186.8,
+        "hospital_30_day_mortality_pct_2020_23": 13.8
+      },
+      "retired_plan_scenario": null,
+      "retired_annual_deaths_averted": null
     },
     {
       "fips": "44",
@@ -1858,7 +2318,7 @@
       "benefits_source": "https://employeebenefits.ri.gov/benefit-programs/active-employees/health-benefits/medical",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 10,
+      "annual_deaths_averted": null,
       "working_age_2024": 646700,
       "uninsured_working_age_2024": 42500,
       "benchmark": {
@@ -1874,7 +2334,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 65.8,
+        "uninsured_burden": 39.819187626626395,
+        "underinsured_burden": 79.71018664715511,
+        "adequate_coverage_scenario": 120,
+        "adequate_coverage_per_100k": 10.9,
+        "uninsured_only_scenario": 40,
+        "underinsured_component_scenario": 80
+      },
+      "previous_annual_deaths_averted": 20,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 8,
+        "no_usual_source_of_care_pct_2023": 12,
+        "high_out_of_pocket_pct_2022_23": 5.6,
+        "employee_premium_deductible_pct_median_income_2023": 9.2,
+        "preventable_mortality_per_100k_2022_23": 166.3,
+        "hospital_30_day_mortality_pct_2020_23": 14
+      },
+      "retired_plan_scenario": {
         "central": 10,
         "low": 10,
         "high": 40,
@@ -1883,15 +2363,7 @@
         "underinsured_component": 0,
         "per_100k": 0.9
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 65.8,
-        "uninsured_burden": 39.819187626626395,
-        "underinsured_burden": 79.71018664715511,
-        "adequate_coverage_scenario": 120,
-        "adequate_coverage_per_100k": 10.9
-      },
-      "previous_annual_deaths_averted": 20
+      "retired_annual_deaths_averted": 10
     },
     {
       "fips": "45",
@@ -1916,7 +2388,7 @@
         ]
       },
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 650,
+      "annual_deaths_averted": null,
       "working_age_2024": 3060300,
       "uninsured_working_age_2024": 404600,
       "benchmark": {
@@ -1932,7 +2404,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 100.2,
+        "uninsured_burden": 738.4728975578641,
+        "underinsured_burden": 533.5239829909165,
+        "adequate_coverage_scenario": 1270,
+        "adequate_coverage_per_100k": 23.3,
+        "uninsured_only_scenario": 740,
+        "underinsured_component_scenario": 530
+      },
+      "previous_annual_deaths_averted": 580,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 13,
+        "no_usual_source_of_care_pct_2023": 18,
+        "high_out_of_pocket_pct_2022_23": 10,
+        "employee_premium_deductible_pct_median_income_2023": 12,
+        "preventable_mortality_per_100k_2022_23": 238,
+        "hospital_30_day_mortality_pct_2020_23": 14.9
+      },
+      "retired_plan_scenario": {
         "central": 650,
         "low": 400,
         "high": 900,
@@ -1941,15 +2433,7 @@
         "underinsured_component": 200,
         "per_100k": 11.9
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 100.2,
-        "uninsured_burden": 738.4728975578641,
-        "underinsured_burden": 533.5239829909165,
-        "adequate_coverage_scenario": 1270,
-        "adequate_coverage_per_100k": 23.3
-      },
-      "previous_annual_deaths_averted": 580
+      "retired_annual_deaths_averted": 650
     },
     {
       "fips": "46",
@@ -1964,7 +2448,7 @@
       "benefits_source": "https://www.sd.gov/bhra?id=kb_article_view&sys_kb_id=19c371fd1b419b106cbca93be54bcbc4",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 80,
+      "annual_deaths_averted": null,
       "working_age_2024": 504000,
       "uninsured_working_age_2024": 55300,
       "benchmark": {
@@ -1980,7 +2464,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 81.1,
+        "uninsured_burden": 84.30308021759711,
+        "underinsured_burden": 72.95988407162315,
+        "adequate_coverage_scenario": 160,
+        "adequate_coverage_per_100k": 17.2,
+        "uninsured_only_scenario": 80,
+        "underinsured_component_scenario": 70
+      },
+      "previous_annual_deaths_averted": 90,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 11,
+        "no_usual_source_of_care_pct_2023": 14,
+        "high_out_of_pocket_pct_2022_23": 9,
+        "employee_premium_deductible_pct_median_income_2023": 10.9,
+        "preventable_mortality_per_100k_2022_23": 197.2,
+        "hospital_30_day_mortality_pct_2020_23": 14.9
+      },
+      "retired_plan_scenario": {
         "central": 80,
         "low": 50,
         "high": 110,
@@ -1989,15 +2493,7 @@
         "underinsured_component": 30,
         "per_100k": 8.7
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 81.1,
-        "uninsured_burden": 84.30308021759711,
-        "underinsured_burden": 72.95988407162315,
-        "adequate_coverage_scenario": 160,
-        "adequate_coverage_per_100k": 17.2
-      },
-      "previous_annual_deaths_averted": 90
+      "retired_annual_deaths_averted": 80
     },
     {
       "fips": "47",
@@ -2012,7 +2508,7 @@
       "benefits_source": "https://www.tn.gov/content/dam/tn/hr/documents/EmployeeHandbook.pdf#page=9",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 660,
+      "annual_deaths_averted": null,
       "working_age_2024": 4183300,
       "uninsured_working_age_2024": 569700,
       "benchmark": {
@@ -2028,7 +2524,28 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_source": "https://law.justia.com/codes/tennessee/title-8/chapter-27/part-2/section-8-27-204/",
+      "eligibility_note": "State law includes state officials.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 115.4,
+        "uninsured_burden": 1105.0891512219637,
+        "underinsured_burden": 836.0901323970713,
+        "adequate_coverage_scenario": 1940,
+        "adequate_coverage_per_100k": 26.9,
+        "uninsured_only_scenario": 1110,
+        "underinsured_component_scenario": 840
+      },
+      "previous_annual_deaths_averted": 510,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 15,
+        "no_usual_source_of_care_pct_2023": 17,
+        "high_out_of_pocket_pct_2022_23": 9.9,
+        "employee_premium_deductible_pct_median_income_2023": 13.1,
+        "preventable_mortality_per_100k_2022_23": 278.5,
+        "hospital_30_day_mortality_pct_2020_23": 15.1
+      },
+      "retired_plan_scenario": {
         "central": 660,
         "low": 410,
         "high": 1040,
@@ -2037,16 +2554,7 @@
         "underinsured_component": 130,
         "per_100k": 9.1
       },
-      "eligibility_source": "https://law.justia.com/codes/tennessee/title-8/chapter-27/part-2/section-8-27-204/",
-      "eligibility_note": "State law includes state officials.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 115.4,
-        "uninsured_burden": 1105.0891512219637,
-        "underinsured_burden": 836.0901323970713,
-        "adequate_coverage_scenario": 1940,
-        "adequate_coverage_per_100k": 26.9
-      },
-      "previous_annual_deaths_averted": 510
+      "retired_annual_deaths_averted": 660
     },
     {
       "fips": "48",
@@ -2077,7 +2585,7 @@
         ]
       },
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 7390,
+      "annual_deaths_averted": null,
       "working_age_2024": 18328300,
       "uninsured_working_age_2024": 3966100,
       "benchmark": {
@@ -2093,7 +2601,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 93.1,
+        "uninsured_burden": 6372.3251242318565,
+        "underinsured_burden": 2680.88301172434,
+        "adequate_coverage_scenario": 9050,
+        "adequate_coverage_per_100k": 29,
+        "uninsured_only_scenario": 6370,
+        "underinsured_component_scenario": 2680
+      },
+      "previous_annual_deaths_averted": 7100,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 18,
+        "no_usual_source_of_care_pct_2023": 25,
+        "high_out_of_pocket_pct_2022_23": 12.1,
+        "employee_premium_deductible_pct_median_income_2023": 13.2,
+        "preventable_mortality_per_100k_2022_23": 182,
+        "hospital_30_day_mortality_pct_2020_23": 14.2
+      },
+      "retired_plan_scenario": {
         "central": 7390,
         "low": 5720,
         "high": 9050,
@@ -2102,14 +2629,7 @@
         "underinsured_component": 2010,
         "per_100k": 23.7
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 93.1,
-        "uninsured_burden": 6372.3251242318565,
-        "underinsured_burden": 2680.88301172434,
-        "adequate_coverage_scenario": 9050,
-        "adequate_coverage_per_100k": 29
-      },
-      "previous_annual_deaths_averted": 7100
+      "retired_annual_deaths_averted": 7390
     },
     {
       "fips": "49",
@@ -2136,7 +2656,7 @@
         ]
       },
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 320,
+      "annual_deaths_averted": null,
       "working_age_2024": 2040900,
       "uninsured_working_age_2024": 216200,
       "benchmark": {
@@ -2151,7 +2671,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 66.2,
+        "uninsured_burden": 266.47291539373344,
+        "underinsured_burden": 242.1902597589224,
+        "adequate_coverage_scenario": 510,
+        "adequate_coverage_per_100k": 14.5,
+        "uninsured_only_scenario": 270,
+        "underinsured_component_scenario": 240
+      },
+      "previous_annual_deaths_averted": 420,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 12,
+        "no_usual_source_of_care_pct_2023": 21,
+        "high_out_of_pocket_pct_2022_23": 9.8,
+        "employee_premium_deductible_pct_median_income_2023": 9.1,
+        "preventable_mortality_per_100k_2022_23": 142.2,
+        "hospital_30_day_mortality_pct_2020_23": 13.8
+      },
+      "retired_plan_scenario": {
         "central": 320,
         "low": 210,
         "high": 420,
@@ -2160,14 +2699,7 @@
         "underinsured_component": 130,
         "per_100k": 9.1
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 66.2,
-        "uninsured_burden": 266.47291539373344,
-        "underinsured_burden": 242.1902597589224,
-        "adequate_coverage_scenario": 510,
-        "adequate_coverage_per_100k": 14.5
-      },
-      "previous_annual_deaths_averted": 420
+      "retired_annual_deaths_averted": 320
     },
     {
       "fips": "50",
@@ -2182,7 +2714,7 @@
       "benefits_source": "https://humanresources.vermont.gov/content/state-employee-medical-insurance",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 10,
+      "annual_deaths_averted": null,
       "working_age_2024": 363300,
       "uninsured_working_age_2024": 23700,
       "benchmark": {
@@ -2198,7 +2730,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 65.8,
+        "uninsured_burden": 21.228176398429763,
+        "underinsured_burden": 44.80234919790446,
+        "adequate_coverage_scenario": 70,
+        "adequate_coverage_per_100k": 10.3,
+        "uninsured_only_scenario": 20,
+        "underinsured_component_scenario": 40
+      },
+      "previous_annual_deaths_averted": 10,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 7,
+        "no_usual_source_of_care_pct_2023": 8,
+        "high_out_of_pocket_pct_2022_23": 7.5,
+        "employee_premium_deductible_pct_median_income_2023": 10.8,
+        "preventable_mortality_per_100k_2022_23": 186.5,
+        "hospital_30_day_mortality_pct_2020_23": 15.4
+      },
+      "retired_plan_scenario": {
         "central": 10,
         "low": 10,
         "high": 20,
@@ -2207,15 +2759,7 @@
         "underinsured_component": 0,
         "per_100k": 1.6
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 65.8,
-        "uninsured_burden": 21.228176398429763,
-        "underinsured_burden": 44.80234919790446,
-        "adequate_coverage_scenario": 70,
-        "adequate_coverage_per_100k": 10.3
-      },
-      "previous_annual_deaths_averted": 10
+      "retired_annual_deaths_averted": 10
     },
     {
       "fips": "51",
@@ -2230,7 +2774,7 @@
       "benefits_source": "https://www.dhrm.virginia.gov/employeebenefits/health-benefits/eligibility-for-coverage",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 660,
+      "annual_deaths_averted": null,
       "working_age_2024": 4997100,
       "uninsured_working_age_2024": 466600,
       "benchmark": {
@@ -2246,7 +2790,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 83.4,
+        "uninsured_burden": 658.6154972239566,
+        "underinsured_burden": 757.5641193120216,
+        "adequate_coverage_scenario": 1420,
+        "adequate_coverage_per_100k": 16.4,
+        "uninsured_only_scenario": 660,
+        "underinsured_component_scenario": 760
+      },
+      "previous_annual_deaths_averted": 710,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 9,
+        "no_usual_source_of_care_pct_2023": 16,
+        "high_out_of_pocket_pct_2022_23": 8,
+        "employee_premium_deductible_pct_median_income_2023": 9.4,
+        "preventable_mortality_per_100k_2022_23": 176.7,
+        "hospital_30_day_mortality_pct_2020_23": 14.1
+      },
+      "retired_plan_scenario": {
         "central": 660,
         "low": 370,
         "high": 960,
@@ -2255,15 +2819,7 @@
         "underinsured_component": 270,
         "per_100k": 7.6
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 83.4,
-        "uninsured_burden": 658.6154972239566,
-        "underinsured_burden": 757.5641193120216,
-        "adequate_coverage_scenario": 1420,
-        "adequate_coverage_per_100k": 16.4
-      },
-      "previous_annual_deaths_averted": 710
+      "retired_annual_deaths_averted": 660
     },
     {
       "fips": "53",
@@ -2294,7 +2850,7 @@
         ]
       },
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 480,
+      "annual_deaths_averted": null,
       "working_age_2024": 4717000,
       "uninsured_working_age_2024": 431300,
       "benchmark": {
@@ -2310,7 +2866,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 71.2,
+        "uninsured_burden": 518.8189278624963,
+        "underinsured_burden": 611.7992950123286,
+        "adequate_coverage_scenario": 1130,
+        "adequate_coverage_per_100k": 14.3,
+        "uninsured_only_scenario": 520,
+        "underinsured_component_scenario": 610
+      },
+      "previous_annual_deaths_averted": 600,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 10,
+        "no_usual_source_of_care_pct_2023": 15,
+        "high_out_of_pocket_pct_2022_23": 8.4,
+        "employee_premium_deductible_pct_median_income_2023": 9.6,
+        "preventable_mortality_per_100k_2022_23": 181.6,
+        "hospital_30_day_mortality_pct_2020_23": 14.9
+      },
+      "retired_plan_scenario": {
         "central": 480,
         "low": 250,
         "high": 720,
@@ -2319,14 +2894,7 @@
         "underinsured_component": 190,
         "per_100k": 6.1
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 71.2,
-        "uninsured_burden": 518.8189278624963,
-        "underinsured_burden": 611.7992950123286,
-        "adequate_coverage_scenario": 1130,
-        "adequate_coverage_per_100k": 14.3
-      },
-      "previous_annual_deaths_averted": 600
+      "retired_annual_deaths_averted": 480
     },
     {
       "fips": "54",
@@ -2341,7 +2909,7 @@
       "benefits_source": "https://personnel.wv.gov/employee-benefits",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 80,
+      "annual_deaths_averted": null,
       "working_age_2024": 976300,
       "uninsured_working_age_2024": 88800,
       "benchmark": {
@@ -2356,7 +2924,27 @@
         ],
         "scope": "state_employee_proxy"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 126.6,
+        "uninsured_burden": 200.921560783689,
+        "underinsured_burden": 225.2730706786972,
+        "adequate_coverage_scenario": 430,
+        "adequate_coverage_per_100k": 24.6,
+        "uninsured_only_scenario": 200,
+        "underinsured_component_scenario": 230
+      },
+      "previous_annual_deaths_averted": 50,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 12,
+        "no_usual_source_of_care_pct_2023": 13,
+        "high_out_of_pocket_pct_2022_23": 11,
+        "employee_premium_deductible_pct_median_income_2023": 12.7,
+        "preventable_mortality_per_100k_2022_23": 318.6,
+        "hospital_30_day_mortality_pct_2020_23": 15
+      },
+      "retired_plan_scenario": {
         "central": 80,
         "low": 80,
         "high": 160,
@@ -2365,15 +2953,7 @@
         "underinsured_component": 0,
         "per_100k": 4.6
       },
-      "eligibility_note": "State-employee benchmark; governor's eligibility for this plan and premium category has not been established.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 126.6,
-        "uninsured_burden": 200.921560783689,
-        "underinsured_burden": 225.2730706786972,
-        "adequate_coverage_scenario": 430,
-        "adequate_coverage_per_100k": 24.6
-      },
-      "previous_annual_deaths_averted": 50
+      "retired_annual_deaths_averted": 80
     },
     {
       "fips": "55",
@@ -2388,7 +2968,7 @@
       "benefits_source": "https://dpm.wi.gov/Pages/Employees/Health.aspx",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 360,
+      "annual_deaths_averted": null,
       "working_age_2024": 3408900,
       "uninsured_working_age_2024": 255700,
       "benchmark": {
@@ -2404,7 +2984,28 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "eligibility_source": "https://etf.wi.gov/insurance/health-benefits/state-member-eligibility-faqs",
+      "eligibility_note": "ETF FAQ explicitly includes elected state officials.",
+      "outcomes": {
+        "treatable_mortality_per_100k": 71.8,
+        "uninsured_burden": 333.9133606615327,
+        "underinsured_burden": 453.92402942500576,
+        "adequate_coverage_scenario": 790,
+        "adequate_coverage_per_100k": 13.3,
+        "uninsured_only_scenario": 330,
+        "underinsured_component_scenario": 450
+      },
+      "previous_annual_deaths_averted": 440,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 9,
+        "no_usual_source_of_care_pct_2023": 15,
+        "high_out_of_pocket_pct_2022_23": 7.5,
+        "employee_premium_deductible_pct_median_income_2023": 8.8,
+        "preventable_mortality_per_100k_2022_23": 177.6,
+        "hospital_30_day_mortality_pct_2020_23": 14.4
+      },
+      "retired_plan_scenario": {
         "central": 360,
         "low": 190,
         "high": 530,
@@ -2413,16 +3014,7 @@
         "underinsured_component": 160,
         "per_100k": 6.1
       },
-      "eligibility_source": "https://etf.wi.gov/insurance/health-benefits/state-member-eligibility-faqs",
-      "eligibility_note": "ETF FAQ explicitly includes elected state officials.",
-      "outcomes": {
-        "treatable_mortality_per_100k": 71.8,
-        "uninsured_burden": 333.9133606615327,
-        "underinsured_burden": 453.92402942500576,
-        "adequate_coverage_scenario": 790,
-        "adequate_coverage_per_100k": 13.3
-      },
-      "previous_annual_deaths_averted": 440
+      "retired_annual_deaths_averted": 360
     },
     {
       "fips": "56",
@@ -2439,7 +3031,7 @@
       "eligibility_source": "https://codes.findlaw.com/wy/title-9-administration-of-the-government/wy-st-sect-9-3-201/",
       "governor_plan": null,
       "governor_enrollment": "Not established",
-      "annual_deaths_averted": 30,
+      "annual_deaths_averted": null,
       "working_age_2024": 327300,
       "uninsured_working_age_2024": 45400,
       "benchmark": {
@@ -2455,7 +3047,26 @@
         ],
         "scope": "elected_office"
       },
-      "scenario": {
+      "scenario": null,
+      "outcomes": {
+        "treatable_mortality_per_100k": 80.9,
+        "uninsured_burden": 59.520674203520976,
+        "underinsured_burden": 45.72469412996793,
+        "adequate_coverage_scenario": 110,
+        "adequate_coverage_per_100k": 18.2,
+        "uninsured_only_scenario": 60,
+        "underinsured_component_scenario": 50
+      },
+      "previous_annual_deaths_averted": 40,
+      "context": {
+        "cost_related_forgone_care_pct_2023": 12,
+        "no_usual_source_of_care_pct_2023": 24,
+        "high_out_of_pocket_pct_2022_23": 12.6,
+        "employee_premium_deductible_pct_median_income_2023": 9.5,
+        "preventable_mortality_per_100k_2022_23": 207.9,
+        "hospital_30_day_mortality_pct_2020_23": 15.6
+      },
+      "retired_plan_scenario": {
         "central": 30,
         "low": 20,
         "high": 50,
@@ -2464,14 +3075,7 @@
         "underinsured_component": 10,
         "per_100k": 5.2
       },
-      "outcomes": {
-        "treatable_mortality_per_100k": 80.9,
-        "uninsured_burden": 59.520674203520976,
-        "underinsured_burden": 45.72469412996793,
-        "adequate_coverage_scenario": 110,
-        "adequate_coverage_per_100k": 18.2
-      },
-      "previous_annual_deaths_averted": 40
+      "retired_annual_deaths_averted": 30
     }
   ],
   "governor_roster_as_of": "2026-12-28",
@@ -2480,16 +3084,29 @@
     "underinsured_annual_burden": 29631,
     "national_uninsured_2024": 27500000,
     "national_insured_working_age_2024": 173713900,
-    "insured_cost_proxy": 3392.4,
     "uninsured_hazard_ratio": 1.4,
     "underinsured_hazard_ratio": 1.25,
-    "adequacy_factor": 0.75,
-    "sensitivity_delta": 0.25,
     "round_to": 10,
     "treatable_mortality_period": "2022–23",
     "national_treatable_mortality_per_100k": 85.7,
     "uninsured_weight_denominator": 2506589342,
     "insured_working_age_weight_denominator": 14778797450,
-    "allocation": "National study burdens distributed across 50 states by uninsured counts and insured working-age counts multiplied by age-adjusted healthcare-treatable mortality rates; normalized separately to preserve national study totals. DC and territories omitted; no independent state causal estimates."
-  }
+    "allocation": "National study burdens distributed across 50 states by uninsured counts and insured working-age counts multiplied by age-adjusted healthcare-treatable mortality rates; normalized separately to preserve national study totals. DC and territories omitted; no independent state causal estimates.",
+    "retired_affordability_model": {
+      "insured_cost_proxy": 3392.4,
+      "adequacy_factor": 0.75,
+      "sensitivity_delta": 0.25,
+      "reason": "No empirical calibration of plan premiums/deductibles to mortality reduction; retained for reproducibility only."
+    },
+    "design": "Show the conditional scenario for universal adequate coverage, plus the uninsured-only contribution. No claim that a specific plan achieves the scenario. Observed care access, affordability, preventable mortality and hospital quality measures are not independent causal multipliers; do not double-count mortality.",
+    "context_national": {
+      "cost_related_forgone_care_pct_2023": 12,
+      "no_usual_source_of_care_pct_2023": 17,
+      "high_out_of_pocket_pct_2022_23": 9.7,
+      "employee_premium_deductible_pct_median_income_2023": 10.8,
+      "preventable_mortality_per_100k_2022_23": 191.8,
+      "hospital_30_day_mortality_pct_2020_23": 14.4
+    }
+  },
+  "model_revision": "2026-12-31: retired unsupported plan-specific discounts, verified published state outcome/access context, no change to conditional national burden allocation."
 }
