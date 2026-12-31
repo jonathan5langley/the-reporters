@@ -17,8 +17,11 @@ const long=report("Congress approves a major new bill to improve rural healthcar
 assert.equal(selectDominantHeadline([long],now),null);
 assert.equal(selectHeadlineWithFallback([long],now),null,"Unshortenable source titles are ineligible");
 assert.equal(selectHeadlineWithFallback([],now,[],{a:long}),null,"Long cache rejected");
-const old=report("Trump signs sweeping bipartisan health package into law",15);
-assert.equal(selectHeadlineWithFallback([old,long],now).a,old,"A still-fresh short headline beats an unshortenable title");
+const old=report("Trump signs sweeping bipartisan health package into law",4.1);
+assert.equal(selectHeadlineWithFallback([old,long],now),null,"Expired short article is never displayed");
+assert.equal(selectHeadlineWithFallback([],now,[],{a:major}),null,"A cached article cannot replace a missing feed");
+assert.equal(newerFeedSnapshot(new Date(now-60000).toISOString(),new Date(now).toISOString(),now),false,"Reject older feed snapshots");
+assert.equal(freshHeadlineFeed(new Date(now-91*60000).toISOString(),now),false,"Old feed snapshots cannot support the banner");
 const market=report("S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus",.2,"Business","https://stocktwits.com/news/stock-market");
 const epstein=report("‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",.8,"U.S. News","https://theguardian.com/us-news/report");
 assert.equal(dominantNewsImpact(market),-Infinity);
@@ -33,6 +36,10 @@ for(const a of [report(long.title,25),report(long.title,-2),report(long.title,1,
  assert.equal(selectHeadlineWithFallback([a],now),null,a.title);
 }
 assert.equal(selectHeadlineWithFallback([],now,[],{a:report(long.title,25)}),null,"Expired cached headline rejected");
+lastFeedSnapshot=new Date(now).toISOString();
+all=[major];renderDominantHeadline(true);assert.equal(link.textContent,"Trump Signs Bipartisan Health Package");
+lastFeedSnapshot=new Date(now-91*60000).toISOString();renderDominantHeadline(true);assert.equal(panel.dataset.headlineState,"unavailable","Feed outage must clear headline");
+lastFeedSnapshot=new Date(now).toISOString();
 all=[long];renderDominantHeadline(true);assert.equal(panel.hidden,false);assert.equal(link.textContent,"Browse The Latest U.S. News");assert.equal(panel.dataset.headlineState,"unavailable");
 all=[];renderDominantHeadline(true);assert.equal(panel.hidden,false);assert.equal(panel.dataset.headlineState,"unavailable");assert.ok(link.textContent);assert.equal(link.href,"/category/us-news/");
 renderDominantHeadline(false);assert.equal(panel.hidden,true,"Category/search hides homepage headline");
