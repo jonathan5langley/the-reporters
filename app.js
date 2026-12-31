@@ -266,6 +266,8 @@ function fitDominantHeadline(){
  const el=document.querySelector("#dominant-headline");if(!el||el.hidden)return;
  const heading=el.querySelector("h2");
  heading.style.fontSize="";heading.style.webkitLineClamp="unset";
+ // Rare verbatim source fallback must remain fully readable, never clipped.
+ if(el.dataset.headlineState==="source-fallback"){heading.style.fontSize=window.matchMedia("(max-width:700px)").matches?"clamp(23px,6vw,32px)":"clamp(30px,4vw,52px)";return;}
  if(window.matchMedia("(max-width:700px)").matches){
   let size=parseFloat(getComputedStyle(heading).fontSize);
   // Preserve the entire headline; prefer two lines without making text unreadably small.
@@ -293,6 +295,14 @@ function shortHeadline(title){
  // Faithful editorial rewrites for clearly identified, recurring news patterns.
  // Preserve uncertainty, attribution and the subject; never mechanically truncate.
  const rewrites=[
+  [/^Trump raises (?:U\.S\. )?tariffs on Canadian cars and auto parts to 35%/i,"Trump Sets Canadian Auto Tariffs: 35%"],
+  [/^White House lowers Canadian auto tariffs, backing off 50 percent threat/i,"White House Lowers Canadian Auto Tariffs"],
+  [/^Cuban military increases Havana presence days after Trump ordered strikes/i,"Cuba Increases Havana Military Presence"],
+  [/^Trump says US working to get stranded Americans out of Cuba/i,"Trump: U.S. Seeking Cuba Evacuations"],
+  [/^Key Republicans condemn Trump[’']s latest vetoes, eye overrides/i,"Republicans Condemn Trump Vetoes"],
+  [/^Trump names Zeldin acting UN ambassador in addition to EPA role/i,"Trump Names Zeldin Acting UN Ambassador"],
+  [/^These 5 states have declared emergencies over AI-driven cyberattacks/i,"Five States Declare Cyberattack Emergencies"],
+  [/^Virginia is 5th state to declare emergency over cyberattacks/i,"Virginia Declares Cyberattack Emergency"],
   [/^Trump bans money transfers to Somalia in latest crackdown/i,"Trump Bans Somalia Money Transfers"],
   [/^Trump levels 15 percent tariffs on refined copper imports/i,"Trump Imposes 15% Copper Tariffs"],
   [/^Trump signs bill banning Chinese autos from US for at least 15 years/i,"Trump Signs Chinese Car Ban"],
@@ -352,6 +362,8 @@ function dominantGeography(a){
  const foreign=/\b(?:Ukraine|Ukrainian|Kyiv|Kiev|Zaporizhzhia|Crimea|Russia|Russian|Moscow|Putin|China|Chinese|Beijing|Hong Kong|Taiwan|Taiwanese|Israel|Israeli|Gaza|Palestine|Palestinian|Iran|Iranian|Tehran|Syria|Syrian|Lebanon|Lebanese|Iraq|Iraqi|Afghanistan|Afghan|Pakistan|Pakistani|India|Indian|Japan|Japanese|Tokyo|Korea|Korean|Europe|European|Britain|British|UK|U\.K\.|London|France|French|Paris|Germany|German|Berlin|Canada|Canadian|Ottawa|Mexico|Mexican|Mexico City|Australia|Australian|New Zealand|Brazil|Brazilian|Argentina|Argentine|Venezuela|Venezuelan|Colombia|Colombian|South Africa|Sudan|Nigeria|Somalia|Indonesia|Philippines|Thailand|Vietnam|Myanmar|Saudi Arabia|Turkey|Turkish)\b/i;
  const foreignText=s=>foreign.test(s.replace(/\bNew Mexico\b/gi,""))||/\b(?:South America|Latin America|Central America)\b/i.test(s);
  const foreignFocus=foreignText(h)||a.category==="International";
+ // U.S. tariffs are domestic economic policy regardless of the affected country.
+ if(/^(?:Trump|White House|U\.S\.|US|United States)\s+(?:raises?|lowers?|cuts?|sets?|imposes?|levels?|levies|announces?)\b.{0,50}\btariffs?\b/i.test(h))return "domestic";
  const explicitDomestic=usPlace(h)||usName(h)||usInstitution(h);
  const majorWorld=/\b(?:global financial crisis|global markets crash|world markets plunge|nuclear war|nuclear attack|world war|global pandemic)\b/i.test(h)||
  /\b(?:British|UK|U\.K\.|Canadian|French|German|Australian|Japanese)\s+(?:prime minister|PM|president|chancellor)\b.{0,65}\b(?:resigns|resigned|resignation|dies|dead|ousted|overthrown|assassinated)\b/i.test(h)||
@@ -598,6 +610,7 @@ let lastHeadlineSlot=-1,rotationMemory=null;
 function rotationRead(){try{return JSON.parse(localStorage.getItem(HEADLINE_ROTATION_KEY)||"null")||rotationMemory;}catch{return rotationMemory;}}
 function rotationWrite(best,now){
  if(!best||best.mode==="cached"||best.mode==="editorial")return;
+ const prior=rotationRead();if(prior?.a&&time(prior.a)>time(best.a))return;
  rotationMemory={slot:headlineSlot(now),a:best.a,pinned:!!best.pinned};
  try{localStorage.setItem(HEADLINE_ROTATION_KEY,JSON.stringify(rotationMemory));}catch{}
 }
@@ -678,6 +691,27 @@ function selectRotatingHeadline(rows,now,history=[],cached=null,state=null){
  return best;
 }
 
+ // Availability safety net: if a saved watermark or narrow editorial rules
+ // exclude every current compact headline, promote a real fresh news report.
+ // Source headlines are retained verbatim when no faithful compact rewrite exists.
+function selectResilientHeadline(rows,now,state=null){
+ const pool=headlinePool(rows,now);
+ const normal=selectRotatingHeadline(pool,now,[],null,state);
+ if(normal&&validBannerHeadline(normal.headline))return normal;
+ const fresh=selectHeadlineWithFallback(pool,now);
+ if(fresh&&validBannerHeadline(fresh.headline))return {...fresh,mode:"fresh-recovery"};
+ const candidates=pool.filter(a=>["Top Stories","U.S. News","Politics","Business","Health","Technology","International"].includes(a.category)&&dominantGeography(a)&&
+ !/\b(?:stock market today|market update|stock futures|ticker|stocks to buy|in focus|new year[’']s celebrations|what to know|how to|where to travel)\b/i.test(a.title));
+ // Prefer news of material impact, then freshness and established front-page ranking.
+ for(const hours of [1,2,4]){
+  const tier=candidates.filter(a=>freshFrontPage(a,now,hours));
+  const impact=a=>Number.isFinite(dominantNewsImpact(a))?dominantNewsImpact(a):0;
+  tier.sort((a,b)=>(impact(b)+leadScore(b)*.35)-(impact(a)+leadScore(a)*.35)||time(b)-time(a));
+  if(tier.length){const a=tier[0],compact=shortHeadline(a.title);return {a,headline:compact||String(a.title).trim(),mode:compact?"fresh-recovery":"source-fallback"};}
+ }
+ return null;
+}
+
 function renderDominantHeadline(show){
  const el=document.querySelector("#dominant-headline");if(!el)return;
  featuredStory=null;featuredUrgent=false;
@@ -685,16 +719,15 @@ function renderDominantHeadline(show){
  const now=Date.now(),link=document.querySelector("#dominant-link"),source=document.querySelector("#dominant-source");
  let best=null;
  lastHeadlineSlot=headlineSlot(now);
- try{if(freshHeadlineFeed(lastFeedSnapshot,now))best=selectRotatingHeadline(all,now,[],null,rotationRead());}catch(e){console.warn("Headline selection unavailable",e);}
- if(best&&freshFrontPage(best.a,now,HEADLINE_MAX_AGE/3600000)&&validBannerHeadline(best.headline)){
+ try{if(freshHeadlineFeed(lastFeedSnapshot,now))best=selectResilientHeadline(all,now,rotationRead());}catch(e){console.warn("Headline selection unavailable",e);}
+ if(best&&freshFrontPage(best.a,now,HEADLINE_MAX_AGE/3600000)&&(validBannerHeadline(best.headline)||(best.mode==="source-fallback"&&best.headline===String(best.a.title).trim()))){
   link.href=best.a.link;link.textContent=best.headline;link.title=best.a.title;
   featuredStory=best.a;featuredUrgent=!!best.urgent;
   source.textContent=best.a.source+" · "+(best.mode==="cached"?"Last available report · ":"")+new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date(time(best.a)));
   el.dataset.headlineState=best.mode;el.dataset.headlinePriority=best.pinned?"major":"rotation";rotationWrite(best,now);
  }else{
-  link.href="/category/us-news/";link.textContent="Browse The Latest U.S. News";link.title="Browse U.S. news";
-  source.textContent=freshHeadlineFeed(lastFeedSnapshot,now)?"No eligible fresh headline is available":"Awaiting a current news feed update";
-  el.dataset.headlineState="unavailable";delete el.dataset.headlinePriority;
+  link.removeAttribute?.("href");link.textContent="";link.title="";source.textContent="";
+  el.dataset.headlineState="unavailable";delete el.dataset.headlinePriority;el.hidden=true;return null;
  }
  el.hidden=false;
  fitDominantHeadline();
