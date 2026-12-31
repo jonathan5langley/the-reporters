@@ -601,19 +601,20 @@
       "verified_at": "2026-12-31T17:53:05.054161+00:00"
     },
     "nursing-home-staffing-enforcement": {
-      "state": "published",
+      "state": "deployment_verified",
       "path": "original/nursing-home-staffing-enforcement.html",
       "commit_sha": "3c97d56675d09bb98db366d7c2f145308e44e96d",
       "published_local_date": "2026-12-31",
       "local_hour": 15,
       "article_url": "https://the-reporters.pages.dev/original/nursing-home-staffing-enforcement.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/nursing-home-staffing-enforcement.webp",
-      "verification": "Live deployment pending",
-      "backup_branch": "backup/main-originals-20261231-nursing-home-staffing-enforcement-963c88fd"
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+      "backup_branch": "backup/main-originals-20261231-nursing-home-staffing-enforcement-963c88fd",
+      "verified_at": "2026-12-31T21:46:47.903708+00:00"
     }
   },
   "last_run": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 15,
     "published_today": 2,
     "hours": [
@@ -627,7 +628,7 @@
     "reserve_ready": 5,
     "slug": "nursing-home-staffing-enforcement",
     "commit": "3c97d56675d09bb98db366d7c2f145308e44e96d",
-    "checked_at": "2026-12-31T21:46:24.733838+00:00",
+    "checked_at": "2026-12-31T21:46:48.277920+00:00",
     "local_date": "2026-12-31"
   }
 }
