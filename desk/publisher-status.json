@@ -554,19 +554,20 @@
       "verified_at": "2026-12-30T22:50:49.872126+00:00"
     },
     "moviegoing-affordability": {
-      "state": "published",
+      "state": "deployment_verified",
       "path": "original/moviegoing-affordability.html",
       "commit_sha": "faf33029b297f868a8d2c98fca7932ed59f4250c",
       "published_local_date": "2026-12-30",
       "local_hour": 20,
       "article_url": "https://the-reporters.pages.dev/original/moviegoing-affordability.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/moviegoing-affordability.webp",
-      "verification": "Live deployment pending",
-      "backup_branch": "backup/main-originals-20261230-moviegoing-affordability-8d5c2402"
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+      "backup_branch": "backup/main-originals-20261230-moviegoing-affordability-8d5c2402",
+      "verified_at": "2026-12-31T02:07:45.121496+00:00"
     }
   },
   "last_run": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 20,
     "published_today": 5,
     "hours": [
@@ -582,7 +583,7 @@
     "reserve_ready": 8,
     "slug": "moviegoing-affordability",
     "commit": "faf33029b297f868a8d2c98fca7932ed59f4250c",
-    "checked_at": "2026-12-31T02:07:01.759515+00:00",
+    "checked_at": "2026-12-31T02:07:45.466202+00:00",
     "local_date": "2026-12-30"
   }
 }
