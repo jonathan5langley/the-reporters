@@ -293,6 +293,7 @@ function shortHeadline(title){
  // Faithful editorial rewrites for clearly identified, recurring news patterns.
  // Preserve uncertainty, attribution and the subject; never mechanically truncate.
  const rewrites=[
+  [/^Major earthquake hits California(?:,| and triggers emergency response)/i,"Major Earthquake Hits California"],
   [/landmark report condemns failures to investigate abuse at Epstein[’']s New Mexico ranch/i,"Epstein Report Exposes Investigative Failures"],
   [/^Trump has formally notified Congress of Cuba strikes\b/i,"Trump Notifies Congress of Cuba Strikes"],
   [/^Trump calls Cuba strikes .*formal notification to Congress/i,"Trump Notifies Congress of Cuba Strikes"],
@@ -373,7 +374,7 @@ function dominantGeography(a){
 function dominantNewsImpact(a){
  const h=String(a.title||"").trim(),geo=dominantGeography(a);
  // Keep routine market wraps and ticker lists in Business, not the national banner.
- if(a.category==="Business"&&/\b(?:S&P 500|Nasdaq|Dow Jones|stocks?|Wall Street|markets?|equity futures)\b/i.test(h)&&/\b(?:drop(?:s|ped)?|fall(?:s|en)?|fell|rise(?:s|n)?|rose|gain(?:s|ed)?|slip(?:s|ped)?|close(?:s|d)?|session|trading|in focus|ticker|wrap|seesaw|rally)\b/i.test(h)&&!/\b(?:crash(?:es|ed)?|plunge(?:s|d)?|recession|bank failure|circuit breaker|record (?:low|loss|high)|historic)\b/i.test(h))return -Infinity;
+ if(/\b(?:S&P 500|Nasdaq|Dow Jones|stocks?|Wall Street|markets?|equity futures)\b/i.test(h)&&/\b(?:drop(?:s|ped)?|fall(?:s|en)?|fell|rise(?:s|n)?|rose|gain(?:s|ed)?|slip(?:s|ped)?|close(?:s|d)?|session|trading|in focus|ticker|wrap|seesaw|rally)\b/i.test(h)&&!/\b(?:crash(?:es|ed)?|plunge(?:s|d)?|recession|bank failure|circuit breaker|record (?:low|loss|high)|historic)\b/i.test(h))return -Infinity;
  if(!geo||!h||/\b(?:recipe|gift guide|celebrity|horoscope|review|opinion|op-ed|shopping|sports betting|should you buy|stocks to buy|best stocks|post mortem|show schedule|correspondents? panel|correspondents? share|roundtable|full interview|full episode|watch the full|transcript|face the nation|meet the press|sunday morning|year in (?:review|slang)|biggest stories of|notable deaths|what's ahead|what history says|could be a smart buy|what to know|what are the|what to expect|week ahead|where to watch|how to watch)\b/i.test(h)||/\?$/.test(h)||/^\s*\d{1,2}\/\d{1,2}:/i.test(h))return -Infinity;
  const institution=/\b(?:White House|Trump|Biden|president|Congress|lawmakers|Senate|Supreme Court|federal court|Federal Reserve|Pentagon|DOJ|FBI|CDC|FDA|DHS|ICE)\b/i.test(h);
  const governmentAction=/\b(?:signs?|signing|veto(?:es|ed)?|passes|votes?|approves?|blocks?|orders?|rules?|issues?|authorizes?|bans?|sanctions?|imposes?|deploys?|withdraws?|sues?|resigns?|impeach(?:es|ed|ment)?|indict(?:s|ed|ment)?|subpoena(?:s|ed)?|investigat(?:es|ed|ion|ing)|warns?|threatens?|plans?|announces?|declares?|repeals?|halts?|suspends?|cuts?|raises?)\b/i.test(h);
@@ -642,7 +643,10 @@ function rotationCandidates(pool,now,history=[]){
    remaining=next;
   }
   // Never add stale alternatives solely to force a rotation.
-  if(choices.length)return choices;
+  if(choices.length){
+   const strongest=Math.max(...choices.map(c=>dominantNewsImpact(c.a)));
+   return choices.filter(c=>c.urgent||isMajorHeadline(c,pool,now)||dominantNewsImpact(c.a)>=strongest-45);
+  }
  }
  return [];
 }
@@ -656,11 +660,7 @@ function selectRotatingHeadline(rows,now,history=[],cached=null,state=null){
   const a={title:"New Mexico Epstein report exposes missed chances to investigate abuse",category:"U.S. News",source:"Reuters",published:"2026-12-30T21:47:07Z",link:"https://www.reuters.com/legal/government/new-mexico-epstein-report-exposes-missed-chances-investigate-abuse-2026-12-30/",summary:"New Mexico's truth commission documented missed investigative opportunities and questioned law enforcement's handling of reported abuse."};
   return {a,headline:"Epstein Report Exposes Investigative Failures",mode:"editorial",pinned:true};
  }
- const rankedChoices=rotationCandidates(pool,now,history);
- // Only rotate between comparably important developments.
- const impact=c=>dominantNewsImpact(c.a);
- const strongest=Math.max(...rankedChoices.map(impact));
- const choices=rankedChoices.filter(c=>c.urgent||impact(c)>=strongest-12);
+ const choices=rotationCandidates(pool,now,history);
  if(!choices.length)return selectHeadlineWithFallback(rows,now,history,cached);
  // A broadly covered consequential story takes precedence over ordinary
  // rotation. Recompute the independent-source evidence on every refresh.
