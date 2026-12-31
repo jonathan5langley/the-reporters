@@ -2494,7 +2494,7 @@
     {
       "slug": "psychology-of-decluttering",
       "category": "Lifestyle",
-      "stage": "published",
+      "stage": "deployment_verified",
       "title": "The Psychology of Decluttering",
       "angle": "Explore possessions, habits, decision fatigue and well-being; review reputable peer-reviewed evidence, distinguish ordinary clutter from clinical conditions, avoid overclaiming treatment benefits.",
       "sources": [
@@ -2539,15 +2539,16 @@
       },
       "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/psychology-of-decluttering.html",
         "commit_sha": "7a90202c421d5ca619fca8672960ac9857e9e95f",
         "published_local_date": "2026-12-30",
         "local_hour": 22,
         "article_url": "https://the-reporters.pages.dev/original/psychology-of-decluttering.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/psychology-of-decluttering.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261230-psychology-of-decluttering-76c88973"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261230-psychology-of-decluttering-76c88973",
+        "verified_at": "2026-12-31T04:00:39.384281+00:00"
       }
     },
     {
@@ -3290,7 +3291,7 @@
     "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 22,
     "published_today": 6,
     "hours": [
@@ -3306,7 +3307,7 @@
     "reserve_ready": 7,
     "slug": "psychology-of-decluttering",
     "commit": "7a90202c421d5ca619fca8672960ac9857e9e95f",
-    "checked_at": "2026-12-31T04:00:06.257364+00:00",
+    "checked_at": "2026-12-31T04:00:39.747794+00:00",
     "local_date": "2026-12-30"
   },
   "last_image_check": {
