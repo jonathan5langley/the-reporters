@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedOn": "2026-12-30",
+  "updatedOn": "2026-12-31",
   "period": {
     "start": "2025-01-01",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
   "purpose": "Date-indexed historical audit backlog; not a count of all public events or a measure of complete coverage. No-records does not mean no falsehoods. Claim records can be updated independently, so recalculate counts from trump-accountability.json on every run.",
   "sourceDiscovery": [
@@ -5931,10 +5931,24 @@
     {
       "date": "2026-12-29",
       "status": "partial-or-unreviewed",
-      "claimRecords": 2,
-      "flaggedRecords": 1,
+      "claimRecords": 4,
+      "flaggedRecords": 2,
       "unverifiedRecords": 1,
-      "recordCoverage": "represented"
+      "recordCoverage": "represented",
+      "auditedEvents": [
+        {
+          "channel": "Truth Social",
+          "statementUrl": "https://www.trumpstruth.org/statuses/44117",
+          "evidenceUrl": "https://www.iranintl.news/en/202612296287",
+          "scope": "Original post text checked for national inflation; other rhetoric and predictions not rated; not a comprehensive day review."
+        },
+        {
+          "channel": "Truth Social",
+          "statementUrl": "https://www.trumpstruth.org/statuses/44116",
+          "evidenceUrl": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
+          "scope": "Original post and contemporaneous reporting; verified the already-negotiated exchange agreement and diplomatic context; prospective statements excluded."
+        }
+      ]
     },
     {
       "date": "2026-12-30",
@@ -5943,6 +5957,22 @@
       "flaggedRecords": 0,
       "unverifiedRecords": 0,
       "recordCoverage": "represented"
+    },
+    {
+      "date": "2026-12-31",
+      "status": "partial-or-unreviewed",
+      "claimRecords": 2,
+      "flaggedRecords": 0,
+      "unverifiedRecords": 0,
+      "recordCoverage": "represented",
+      "auditedEvents": [
+        {
+          "channel": "Truth Social",
+          "statementUrl": "https://www.trumpstruth.org/statuses/44133",
+          "evidenceUrl": "https://www.va.gov/opa/vetsday/docs/2022-Veterans-Day-Teachers-Guide.pdf#page=13",
+          "scope": "Original image description checked against primary VA figures for two historical propositions; other entries and full daily corpus not yet verified."
+        }
+      ]
     }
   ],
   "socialCorpusAudit": {
