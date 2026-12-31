@@ -38,6 +38,7 @@ if(input){
  for(let i=0;i<3;i++){
   const t=now+i*HEADLINE_ROTATION_MS,pick=selectRotatingHeadline(articles,t,input.headline_evidence||[],null,prior);
   assert.ok(pick?.headline,"Current snapshot must select a headline");
+  assert.ok(validBannerHeadline(pick.headline),"Every selected headline must fit editorial length limit");
   if(prior&&!pick.pinned&&rotationCandidates(headlinePool(articles,t),t).some(c=>!rotationRelated(c.a,prior.a)))assert.ok(!rotationRelated(pick.a,prior.a),"Snapshot must rotate distinct eligible stories");
   console.log(new Date(t).toISOString(),pick.pinned?"major":"rotation",pick.headline,pick.a.source);
   prior={slot:headlineSlot(t),a:pick.a,pinned:!!pick.pinned};
