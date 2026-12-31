@@ -2554,7 +2554,7 @@
     {
       "slug": "american-movie-star",
       "category": "Entertainment",
-      "stage": "published",
+      "stage": "deployment_verified",
       "title": "The Movie Star Is Not Dead. The Business Has Changed.",
       "angle": "Test shifts from star-led marketing to franchise/streaming brands with verifiable box-office and studio examples; distinguish the thesis from literal death or unsupported industry-wide claims.",
       "sources": [
@@ -2599,15 +2599,16 @@
       },
       "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/american-movie-star.html",
         "commit_sha": "db5a1ee9c40eb8c808722eea383657f9503b666c",
         "published_local_date": "2026-12-31",
         "local_hour": 11,
         "article_url": "https://the-reporters.pages.dev/original/american-movie-star.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/american-movie-star.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261231-american-movie-star-172936f5"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261231-american-movie-star-172936f5",
+        "verified_at": "2026-12-31T17:53:05.054161+00:00"
       }
     },
     {
@@ -3314,7 +3315,7 @@
     "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 11,
     "published_today": 1,
     "hours": [
@@ -3328,7 +3329,7 @@
     "reserve_ready": 6,
     "slug": "american-movie-star",
     "commit": "db5a1ee9c40eb8c808722eea383657f9503b666c",
-    "checked_at": "2026-12-31T17:52:40.474354+00:00",
+    "checked_at": "2026-12-31T17:53:05.351578+00:00",
     "local_date": "2026-12-31"
   },
   "last_image_check": {
