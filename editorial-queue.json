@@ -3327,8 +3327,8 @@
     "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 15,
+    "status": "nonselected_hour",
+    "hour": 16,
     "published_today": 2,
     "hours": [
       11,
@@ -3338,10 +3338,8 @@
       21,
       23
     ],
-    "reserve_ready": 5,
-    "slug": "nursing-home-staffing-enforcement",
-    "commit": "3c97d56675d09bb98db366d7c2f145308e44e96d",
-    "checked_at": "2026-12-31T21:46:48.277920+00:00",
+    "reserve_ready": 4,
+    "checked_at": "2026-12-31T22:46:32.030211+00:00",
     "local_date": "2026-12-31"
   },
   "last_image_check": {
