@@ -45,7 +45,7 @@ if(input){
   const t=now+i*HEADLINE_ROTATION_MS,pick=selectResilientHeadline(articles,t,prior);
   if(!pick){assert.ok(i>0,"Current snapshot must select a headline");continue;}
   assert.ok(validBannerHeadline(pick.headline)||(pick.mode==="source-fallback"&&pick.headline===pick.a.title.trim()),"Banner must be compact or faithfully reproduce a source headline");
-  assert.ok(freshFrontPage(pick.a,t,HEADLINE_MAX_AGE/3600000),"Snapshot headline cannot expire");
+  assert.ok(freshFrontPage(pick.a,t,HEADLINE_MAX_AGE/3600000),"Snapshot headline cannot expire");assert.ok(nationalSignificance(pick.a),"Every rotating headline must be nationally significant");
   if(prior&&pick.mode!=="fresh-recovery"&&pick.mode!=="source-fallback")assert.ok(time(pick.a)>=time(prior.a),"Ordinary snapshot cannot regress to earlier publication");
   console.log(new Date(t).toISOString(),pick.pinned?"major":"rotation",pick.headline,pick.a.source);
   prior={slot:headlineSlot(t),a:pick.a,pinned:!!pick.pinned};

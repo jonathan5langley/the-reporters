@@ -51,11 +51,30 @@ assert.equal(selectResilientHeadline([cuba,tariffs],now,{a:newer,slot:headlineSl
 assert.equal(selectResilientHeadline([old],now),null,"Never promote an expired article");
 assert.equal(selectResilientHeadline([market],now),null,"No ticker roundup in recovery");
 all=[cuba,tariffs];renderDominantHeadline(true);assert.equal(panel.hidden,false);assert.equal(link.textContent,"Trump Sets Canadian Auto Tariffs: 35%");
+// National significance is mandatory in both normal and recovery routes.
+const lowImpact=[
+ report("Investigation into killing of unarmed woman by police officer turned over to DA",.1,"U.S. News","https://abcnews.com/local/story"),
+ report("California supreme court blocks Newsom’s mass commutations for death row inmates",.1,"U.S. News","https://theguardian.com/us-news/state-court"),
+ report("At least 8 injured after box truck explodes in New York City, FDNY says",.1,"Top Stories","https://cbsnews.com/local/story"),
+ report("Governor commutes prisoner’s life sentence",.1,"U.S. News","https://example.org/state"),
+ report("Trump sends New Year holiday message",.1),
+ report("Every major Wall Street S&P 500 price target for 2027",.1,"Business","https://example.org/market"),
+ report("Congress renames local post office in new bill",.1)
+];
+for(const a of lowImpact){assert.equal(nationalSignificance(a),"",a.title);assert.equal(selectResilientHeadline([a],now),null,"No low-impact recovery: "+a.title);}
+const china=report("China vows to retaliate after U.S. bans Chinese cars until 2042",.2,"International","https://cbsnews.com/world/china");
+const cyber=report("These 5 states have declared emergencies over AI-driven cyberattacks",.3,"Technology","https://thehill.com/cybersecurity");
+assert.ok(nationalSignificance(china));assert.ok(nationalSignificance(cyber));
+assert.ok(nationalSignificance(major));assert.ok(nationalSignificance(tariffs));
+assert.equal(selectResilientHeadline([...lowImpact,tariffs],now).a,tariffs);
+assert.equal(selectResilientHeadline([...lowImpact,china],now).a,china);
+all=lowImpact;renderDominantHeadline(true);assert.equal(panel.hidden,true,"Never use minor stories as banner recovery");
+all=[...lowImpact,tariffs];renderDominantHeadline(true);assert.ok(panel.dataset.nationalSignificance);
 renderDominantHeadline(false);assert.equal(panel.hidden,true,"Category/search hides homepage headline");
 if(input){
  const articles=input.articles.map(a=>({...a,category:a.category==="World"?"International":a.category,link:safeExternalURL(a.link)}));
  const best=selectResilientHeadline(articles,now);
- assert.ok(best?.headline,"Actual snapshot must provide a current eligible lead");
+ assert.ok(best?.headline,"Actual snapshot must provide a current eligible lead");assert.ok(nationalSignificance(best.a),"Actual snapshot must meet national significance");
  console.log("Snapshot:",best.mode,best.headline,best.a.source,best.a.published);
 }
 console.log("Headline fallback, cache freshness, invalid link, no-feed and display tests passed.");

@@ -295,6 +295,10 @@ function shortHeadline(title){
  // Faithful editorial rewrites for clearly identified, recurring news patterns.
  // Preserve uncertainty, attribution and the subject; never mechanically truncate.
  const rewrites=[
+  [/^China vows to retaliate after U\.S\. bans Chinese cars until 2042/i,"China Vows U.S. Auto Ban Retaliation"],
+  [/^Trump[’']s New Canada Tariffs Spark a Backlash on Both Sides of the Border/i,"Trump Tariffs Spark U.S.-Canada Backlash"],
+  [/^US intel officials say Cuba is ['‘]moving forward rapidly['’] with drone capabilities/i,"U.S. Officials Warn of Cuban Drones"],
+  [/^UK withdraws embassy staff from Iran as Trump weighs major military strikes/i,"UK Withdraws Embassy Staff From Iran"],
   [/^Trump raises (?:U\.S\. )?tariffs on Canadian cars and auto parts to 35%/i,"Trump Sets Canadian Auto Tariffs: 35%"],
   [/^White House lowers Canadian auto tariffs, backing off 50 percent threat/i,"White House Lowers Canadian Auto Tariffs"],
   [/^Cuban military increases Havana presence days after Trump ordered strikes/i,"Cuba Increases Havana Military Presence"],
@@ -583,8 +587,37 @@ let lastFeedSnapshot="";
 function feedTimestamp(value,now=Date.now()){const t=Date.parse(value||"");return Number.isFinite(t)&&t<=now+300000?t:0;}
 function freshHeadlineFeed(value,now){const t=feedTimestamp(value,now);return t>0&&now-t<HEADLINE_FEED_MAX_AGE;}
 function newerFeedSnapshot(value,previous,now){const next=feedTimestamp(value,now),prior=feedTimestamp(previous,now);return next>0&&next>=prior;}
+// Editorial gate: national impact must be shown by the development, not
+// inferred from a publisher, famous person, U.S. location or mere popularity.
+// Its reason is exposed on the rendered banner for monitoring.
+function nationalSignificance(a){
+ const h=String(a?.title||"").trim();
+ if(!h||!frontPageNews(a)||/\b(?:look back|retrospective|year in review|year-end|top \d+|most viewed|celebrity|box office|horoscope|personal finance|price targets?|stocks? to buy|millionaire|what to watch|what to know|shopping|travel deals|recipe|opinion|commentary)\b/i.test(h))return "";
+ // Verified major crises and direct military actions already have an independent
+ // corroboration requirement in the breaking-news selector.
+ if(urgentDirectEvent(a))return "major-emergency-or-security";
+ const federal=/\b(?:Trump|Biden|White House|Congress|U\.S Congress|US Congress|U\.S Senate|Senate|House of Representatives|federal (?:government|judge|court|appeals court|agency|officials?|prosecutors?)|U\.S Supreme Court|Supreme Court|Pentagon|Federal Reserve|the Fed|DOJ|FBI|CDC|FDA|DHS|EPA|IRS|FCC|State Department)\b/i.test(h);
+ const action=/\b(?:signs?|passes?|votes?|approves?|blocks?|orders?|rules?|issues?|authorizes?|bans?|sanctions?|imposes?|raises?|lowers?|cuts?|sets?|levels?|levies|veto(?:es|ed)?|deploys?|withdraws?|extends?|repeals?|halts?|suspends?|names?|appoints?|resigns?|indict(?:s|ed|ment)?|convict(?:s|ed|ion)?|investigat(?:es|ed|ion|ing)|announces?|declares?|notifies|briefs|defunds?|funds?)\b/i.test(h);
+ const majorPolicy=/\b(?:tariffs?|trade (?:deal|agreement|war)|federal (?:law|bill|program|budget|funding|benefits?|policy|regulation|ban|tax|minimum wage)|government shutdown|national debt|debt ceiling|tax(?:es)?|budget|spending|appropriations?|legislation|bill|law|immigration|deportation|border policy|voting rights|election|Medicare|Medicaid|Social Security|health (?:insurance|care|package|policy)|healthcare|unemployment|interest rates?|cash transfers|money transfers|export controls?|military|war|national security|defense|troops|sanctions?|ambassador|national emergency|aviation safety|nationwide)\b/i.test(h);
+ // State/city courts, ordinary crimes, and individual personnel stories do not
+ // become national merely because a public figure or federal agency is mentioned.
+ const stateCourt=/\b(?:state supreme court|(?:California|Texas|Florida|Wisconsin|New York|Georgia|Ohio|Arizona|Pennsylvania|Michigan|Illinois|Virginia|Alabama|Louisiana|Mississippi|Oklahoma|Oregon|Washington|Colorado|New Jersey|Massachusetts|Nevada|Indiana|Tennessee|Iowa|Kansas|Kentucky|Utah|Idaho|Minnesota|Missouri|Montana|Nebraska|Arkansas|Maryland|Delaware|Connecticut|Hawaii|Alaska|Maine|Vermont|New Hampshire|Rhode Island|South Carolina|North Carolina|North Dakota|South Dakota|West Virginia|Wyoming|New Mexico)\s+supreme court)\b/i.test(h);
+ const isolated=/\b(?:local police|police officer|district attorney|turned over to DA|box truck|governor.{0,45}(?:commut|pardons?)|life sentence commuted|city council|mayor|local school|school board|individual lawsuit|renames? (?:a |the )?(?:street|post office|building)|ceremonial resolution|honorary resolution|holiday message)\b/i.test(h);
+ const wide=/\b(?:nationwide|across (?:the (?:U\.S|US|United States|country|nation)|multiple states)|multi[- ]state|(?:millions|tens of millions) of Americans|national emergency|federal (?:law|policy|program|regulation)|constitutional (?:right|crisis)|interstate)\b/i.test(h);
+ if((stateCourt||isolated)&&!wide)return "";
+ if(federal&&action&&majorPolicy)return "federal-policy";
+ if(/\b(?:Trump|White House|Congress|Supreme Court|federal prosecutors?|DOJ|FBI)\b/i.test(h)&&/\b(?:presidential|congressional|constitutional|federal|government|Epstein)\b/i.test(h)&&/\b(?:impeachment|indictment|indicted|corruption|criminal investigation|investigative failures|report|commission|subpoena|convicted|ruling)\b/i.test(h))return "national-accountability";
+ if(/\b(?:U\.S|US|American|Trump|Pentagon|White House)\b/i.test(h)&&/\b(?:Cuba|Iran|China|Russia|Ukraine|Taiwan|NATO|foreign|embassy|hostages?|tariffs?)\b/i.test(h)&&/\b(?:strikes?|attack(?:s|ed)?|retaliat(?:es|ion|ory)|evacuat(?:es|ion|e)|stranded Americans|military|war|sanctions?|tariffs?|trade|bans?|intelligence|intel officials|nuclear|drones?|embassy staff)\b/i.test(h)&&!/\b(?:come at the end|whirlwind year|look back|timeline)\b/i.test(h))return "direct-us-international-impact";
+ if(/\b(?:inflation|unemployment|jobs report|GDP|consumer prices|interest rates?|recession|market crash|banking crisis|national debt)\b/i.test(h)&&(/\b(?:U\.S|US|American|Federal Reserve|the Fed|Treasury|national|economy)\b/i.test(h)||wide)&&/\b(?:rises?|falls?|drops?|surges?|cuts?|raises?|hits?|reports?|reaches?|contracts?|expands?|crash(?:es)?|warns?|declares?)\b/i.test(h))return "national-economy";
+ if(/\b(?:outbreak|epidemic|pandemic|public health emergency|measles|mass evacuation|wildfire|hurricane|major storm|severe storm|cyberattacks?|cybersecurity emergency|national emergency)\b/i.test(h)&&(/\b(?:CDC|FDA|FEMA|WHO|national|nationwide|multi[- ]state|several states|\d+ states|five states|millions|major|catastrophic|mass evacuation)\b/i.test(h)||wide))return "large-scale-public-risk";
+ // A state development needs explicit nationwide/federal ramifications; a mere
+ // state location or generic summary mentioning the U.S. is not enough.
+ if(wide&&/\b(?:law|policy|court|ruling|rights|emergency|health|security|economy|election|funding|tax|education|schools|cyberattack)\b/i.test(h)&&action)return "documented-national-reach";
+ if(/\b(?:Epstein|federal agency|government commission)\b/i.test(h)&&/\b(?:report|inquiry|investigation|commission)\b/i.test(h)&&/\b(?:failures?|failed|exposes?|condemns?|finds?|documents?)\b/i.test(h))return "national-accountability";
+ return "";
+}
 function headlinePool(rows,now){
- return rows.filter(a=>a&&["U.S. News","Politics","Business","International","Health","Technology","Top Stories"].includes(a.category)&&freshFrontPage(a,now,HEADLINE_MAX_AGE/3600000)&&frontPageNews(a));
+ return rows.filter(a=>a&&["U.S. News","Politics","Business","International","Health","Technology","Top Stories"].includes(a.category)&&freshFrontPage(a,now,HEADLINE_MAX_AGE/3600000)&&frontPageNews(a)&&nationalSignificance(a));
 }
 function selectHeadlineWithFallback(rows,now,history=[],cached=null){
  // Search recent windows, but never fall back to a long raw headline.
@@ -700,7 +733,7 @@ function selectResilientHeadline(rows,now,state=null){
  if(normal&&validBannerHeadline(normal.headline))return normal;
  const fresh=selectHeadlineWithFallback(pool,now);
  if(fresh&&validBannerHeadline(fresh.headline))return {...fresh,mode:"fresh-recovery"};
- const candidates=pool.filter(a=>["Top Stories","U.S. News","Politics","Business","Health","Technology","International"].includes(a.category)&&dominantGeography(a)&&
+ const candidates=pool.filter(a=>["Top Stories","U.S. News","Politics","Business","Health","Technology","International"].includes(a.category)&&nationalSignificance(a)&&
  !/\b(?:stock market today|market update|stock futures|ticker|stocks to buy|in focus|new year[’']s celebrations|what to know|how to|where to travel)\b/i.test(a.title));
  // Prefer news of material impact, then freshness and established front-page ranking.
  for(const hours of [1,2,4]){
@@ -720,14 +753,14 @@ function renderDominantHeadline(show){
  let best=null;
  lastHeadlineSlot=headlineSlot(now);
  try{if(freshHeadlineFeed(lastFeedSnapshot,now))best=selectResilientHeadline(all,now,rotationRead());}catch(e){console.warn("Headline selection unavailable",e);}
- if(best&&freshFrontPage(best.a,now,HEADLINE_MAX_AGE/3600000)&&(validBannerHeadline(best.headline)||(best.mode==="source-fallback"&&best.headline===String(best.a.title).trim()))){
+ if(best&&nationalSignificance(best.a)&&freshFrontPage(best.a,now,HEADLINE_MAX_AGE/3600000)&&(validBannerHeadline(best.headline)||(best.mode==="source-fallback"&&best.headline===String(best.a.title).trim()))){
   link.href=best.a.link;link.textContent=best.headline;link.title=best.a.title;
   featuredStory=best.a;featuredUrgent=!!best.urgent;
   source.textContent=best.a.source+" · "+(best.mode==="cached"?"Last available report · ":"")+new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"}).format(new Date(time(best.a)));
-  el.dataset.headlineState=best.mode;el.dataset.headlinePriority=best.pinned?"major":"rotation";rotationWrite(best,now);
+  el.dataset.headlineState=best.mode;el.dataset.nationalSignificance=nationalSignificance(best.a);el.dataset.headlinePriority=best.pinned?"major":"rotation";rotationWrite(best,now);
  }else{
   link.removeAttribute?.("href");link.textContent="";link.title="";source.textContent="";
-  el.dataset.headlineState="unavailable";delete el.dataset.headlinePriority;el.hidden=true;return null;
+  el.dataset.headlineState="unavailable";delete el.dataset.nationalSignificance;delete el.dataset.headlinePriority;el.hidden=true;return null;
  }
  el.hidden=false;
  fitDominantHeadline();
