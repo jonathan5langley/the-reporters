@@ -2959,7 +2959,7 @@
     {
       "slug": "repairability-consumer-costs",
       "category": "Technology",
-      "stage": "published",
+      "stage": "deployment_verified",
       "sources": [
         {
           "url": "https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-report-congress-examines-anti-competitive-repair-restrictions-recommends-ways-expand-consumers",
@@ -3002,15 +3002,16 @@
       },
       "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/repairability-consumer-costs.html",
         "commit_sha": "0fecac941aff1b28f694b8ba0cd46fcc42b6f374",
         "published_local_date": "2026-12-31",
         "local_hour": 23,
         "article_url": "https://the-reporters.pages.dev/original/repairability-consumer-costs.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/repairability-consumer-costs.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261231-repairability-consumer-costs-be78cf03"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261231-repairability-consumer-costs-be78cf03",
+        "verified_at": "2027-01-01T05:09:02.660495+00:00"
       }
     },
     {
@@ -3362,7 +3363,7 @@
     "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 23,
     "published_today": 5,
     "hours": [
@@ -3376,7 +3377,7 @@
     "reserve_ready": 2,
     "slug": "repairability-consumer-costs",
     "commit": "0fecac941aff1b28f694b8ba0cd46fcc42b6f374",
-    "checked_at": "2027-01-01T05:08:19.882398+00:00",
+    "checked_at": "2027-01-01T05:09:03.009021+00:00",
     "local_date": "2026-12-31"
   },
   "last_image_check": {
