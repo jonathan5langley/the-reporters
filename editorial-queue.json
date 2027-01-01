@@ -3385,8 +3385,8 @@
     "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 13,
+    "status": "nonselected_hour",
+    "hour": 14,
     "published_today": 1,
     "hours": [
       13,
@@ -3394,10 +3394,8 @@
       19,
       21
     ],
-    "reserve_ready": 1,
-    "slug": "local-news-coverage-democracy",
-    "commit": "886b3bb07b7192462a6f2082aee72a3fb06e5b56",
-    "checked_at": "2027-01-01T19:52:25.022598+00:00",
+    "reserve_ready": 0,
+    "checked_at": "2027-01-01T20:24:21.309515+00:00",
     "local_date": "2027-01-01"
   },
   "last_image_check": {
