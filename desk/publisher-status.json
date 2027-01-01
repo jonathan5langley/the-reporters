@@ -658,19 +658,20 @@
       "verified_at": "2027-01-01T05:09:02.660495+00:00"
     },
     "local-news-coverage-democracy": {
-      "state": "published",
+      "state": "deployment_verified",
       "path": "original/local-news-coverage-democracy.html",
       "commit_sha": "886b3bb07b7192462a6f2082aee72a3fb06e5b56",
       "published_local_date": "2027-01-01",
       "local_hour": 13,
       "article_url": "https://the-reporters.pages.dev/original/local-news-coverage-democracy.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/local-news-coverage-democracy.webp",
-      "verification": "Live deployment pending",
-      "backup_branch": "backup/main-originals-20270101-local-news-coverage-democracy-6c737093"
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+      "backup_branch": "backup/main-originals-20270101-local-news-coverage-democracy-6c737093",
+      "verified_at": "2027-01-01T19:52:24.709235+00:00"
     }
   },
   "last_run": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 13,
     "published_today": 1,
     "hours": [
@@ -682,7 +683,7 @@
     "reserve_ready": 1,
     "slug": "local-news-coverage-democracy",
     "commit": "886b3bb07b7192462a6f2082aee72a3fb06e5b56",
-    "checked_at": "2027-01-01T19:52:01.424146+00:00",
+    "checked_at": "2027-01-01T19:52:25.022598+00:00",
     "local_date": "2027-01-01"
   }
 }
