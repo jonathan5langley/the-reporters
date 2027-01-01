@@ -3351,8 +3351,8 @@
     "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 19,
+    "status": "nonselected_hour",
+    "hour": 20,
     "published_today": 4,
     "hours": [
       11,
@@ -3362,10 +3362,8 @@
       21,
       23
     ],
-    "reserve_ready": 3,
-    "slug": "electricity-rate-fixed-charges",
-    "commit": "76b8a03ba95a9285ee8783e173f8f3132e9a37c1",
-    "checked_at": "2027-01-01T01:18:27.618518+00:00",
+    "reserve_ready": 2,
+    "checked_at": "2027-01-01T02:57:36.606778+00:00",
     "local_date": "2026-12-31"
   },
   "last_image_check": {
