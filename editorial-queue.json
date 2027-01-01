@@ -2805,7 +2805,7 @@
     {
       "slug": "electricity-rate-fixed-charges",
       "category": "Business",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "sources": [
         {
           "url": "https://www.naruc.org/commissioners-desk-reference-manual/3-ratemaking-fundamentals-and-principles/",
@@ -2851,7 +2851,18 @@
         "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
         "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
       },
-      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
+      "publication": {
+        "state": "published",
+        "path": "original/electricity-rate-fixed-charges.html",
+        "commit_sha": "76b8a03ba95a9285ee8783e173f8f3132e9a37c1",
+        "published_local_date": "2026-12-31",
+        "local_hour": 19,
+        "article_url": "https://the-reporters.pages.dev/original/electricity-rate-fixed-charges.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/electricity-rate-fixed-charges.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261231-electricity-rate-fixed-charges-603fc499"
+      }
     },
     {
       "slug": "auto-insurance-premium-costs",
@@ -3222,7 +3233,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 3
+      "published_count_observed": 4
     }
   },
   "last_check": {
@@ -3316,7 +3327,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 3,
+    "reserve_ready_count": 2,
     "reserve_verified_as_of": "2026-12-31",
     "queued_subjects": 10,
     "editorial_balance": {
@@ -3339,9 +3350,9 @@
     "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
-    "status": "deployment_verified",
-    "hour": 17,
-    "published_today": 3,
+    "status": "published",
+    "hour": 19,
+    "published_today": 4,
     "hours": [
       11,
       15,
@@ -3350,10 +3361,10 @@
       21,
       23
     ],
-    "reserve_ready": 4,
-    "slug": "fiscal-tax-expenditures-sunset",
-    "commit": "edba4137394e471800c767b73b9b6f6bffa2ad64",
-    "checked_at": "2026-12-31T23:44:22.556030+00:00",
+    "reserve_ready": 3,
+    "slug": "electricity-rate-fixed-charges",
+    "commit": "76b8a03ba95a9285ee8783e173f8f3132e9a37c1",
+    "checked_at": "2027-01-01T01:18:04.586486+00:00",
     "local_date": "2026-12-31"
   },
   "last_image_check": {

@@ -623,12 +623,23 @@
       "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
       "backup_branch": "backup/main-originals-20261231-fiscal-tax-expenditures-sunset-938e71a6",
       "verified_at": "2026-12-31T23:44:22.294198+00:00"
+    },
+    "electricity-rate-fixed-charges": {
+      "state": "published",
+      "path": "original/electricity-rate-fixed-charges.html",
+      "commit_sha": "76b8a03ba95a9285ee8783e173f8f3132e9a37c1",
+      "published_local_date": "2026-12-31",
+      "local_hour": 19,
+      "article_url": "https://the-reporters.pages.dev/original/electricity-rate-fixed-charges.html",
+      "image_url": "https://the-reporters.pages.dev/assets/originals/electricity-rate-fixed-charges.webp",
+      "verification": "Live deployment pending",
+      "backup_branch": "backup/main-originals-20261231-electricity-rate-fixed-charges-603fc499"
     }
   },
   "last_run": {
-    "status": "deployment_verified",
-    "hour": 17,
-    "published_today": 3,
+    "status": "published",
+    "hour": 19,
+    "published_today": 4,
     "hours": [
       11,
       15,
@@ -637,10 +648,10 @@
       21,
       23
     ],
-    "reserve_ready": 4,
-    "slug": "fiscal-tax-expenditures-sunset",
-    "commit": "edba4137394e471800c767b73b9b6f6bffa2ad64",
-    "checked_at": "2026-12-31T23:44:22.556030+00:00",
+    "reserve_ready": 3,
+    "slug": "electricity-rate-fixed-charges",
+    "commit": "76b8a03ba95a9285ee8783e173f8f3132e9a37c1",
+    "checked_at": "2027-01-01T01:18:04.586486+00:00",
     "local_date": "2026-12-31"
   }
 }
