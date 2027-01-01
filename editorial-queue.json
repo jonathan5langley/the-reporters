@@ -2959,7 +2959,7 @@
     {
       "slug": "repairability-consumer-costs",
       "category": "Technology",
-      "stage": "thumbnail_ready",
+      "stage": "published",
       "sources": [
         {
           "url": "https://www.ftc.gov/news-events/news/press-releases/2021/05/ftc-report-congress-examines-anti-competitive-repair-restrictions-recommends-ways-expand-consumers",
@@ -3000,7 +3000,18 @@
         "review": "Verified cited dated public evidence; original analysis distinguishes measured outcomes from illustrations, hypotheses, opinion and limitations. Source links and claim notes retained; no fabricated interviews.",
         "limitation": "No representation of independent human review. Illustrative numerical examples are explicitly identified. Recheck material developments before release if needed."
       },
-      "next": "Ready for unchanged scheduled GitHub Actions publisher; do not publish directly."
+      "next": "Do not republish. Retry live verification if deployment is not yet verified.",
+      "publication": {
+        "state": "published",
+        "path": "original/repairability-consumer-costs.html",
+        "commit_sha": "0fecac941aff1b28f694b8ba0cd46fcc42b6f374",
+        "published_local_date": "2026-12-31",
+        "local_hour": 23,
+        "article_url": "https://the-reporters.pages.dev/original/repairability-consumer-costs.html",
+        "image_url": "https://the-reporters.pages.dev/assets/originals/repairability-consumer-costs.webp",
+        "verification": "Live deployment pending",
+        "backup_branch": "backup/main-originals-20261231-repairability-consumer-costs-be78cf03"
+      }
     },
     {
       "slug": "local-news-coverage-democracy",
@@ -3234,7 +3245,7 @@
         23
       ],
       "timezone": "America/Chicago",
-      "published_count_observed": 4
+      "published_count_observed": 5
     }
   },
   "last_check": {
@@ -3328,7 +3339,7 @@
     },
     "diagnostic": "Cloud browser verified archive. Use live direct HTTP/browser if allowed; if unavailable use GitHub deployment checks and record live_unverified; never block preparation.",
     "schedule_mode": "GitHub Actions hourly at :17; reproducible random 4–8 non-adjacent local hours per day; preparation and image phases independent in existing hourly desk task",
-    "reserve_ready_count": 2,
+    "reserve_ready_count": 1,
     "reserve_verified_as_of": "2026-12-31",
     "queued_subjects": 10,
     "editorial_balance": {
@@ -3351,9 +3362,9 @@
     "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
-    "status": "nonselected_hour",
-    "hour": 22,
-    "published_today": 4,
+    "status": "published",
+    "hour": 23,
+    "published_today": 5,
     "hours": [
       11,
       15,
@@ -3363,7 +3374,9 @@
       23
     ],
     "reserve_ready": 2,
-    "checked_at": "2027-01-01T04:02:02.750222+00:00",
+    "slug": "repairability-consumer-costs",
+    "commit": "0fecac941aff1b28f694b8ba0cd46fcc42b6f374",
+    "checked_at": "2027-01-01T05:08:19.882398+00:00",
     "local_date": "2026-12-31"
   },
   "last_image_check": {
