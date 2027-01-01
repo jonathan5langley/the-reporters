@@ -2805,7 +2805,7 @@
     {
       "slug": "electricity-rate-fixed-charges",
       "category": "Business",
-      "stage": "published",
+      "stage": "deployment_verified",
       "sources": [
         {
           "url": "https://www.naruc.org/commissioners-desk-reference-manual/3-ratemaking-fundamentals-and-principles/",
@@ -2853,15 +2853,16 @@
       },
       "next": "Do not republish. Retry live verification if deployment is not yet verified.",
       "publication": {
-        "state": "published",
+        "state": "deployment_verified",
         "path": "original/electricity-rate-fixed-charges.html",
         "commit_sha": "76b8a03ba95a9285ee8783e173f8f3132e9a37c1",
         "published_local_date": "2026-12-31",
         "local_hour": 19,
         "article_url": "https://the-reporters.pages.dev/original/electricity-rate-fixed-charges.html",
         "image_url": "https://the-reporters.pages.dev/assets/originals/electricity-rate-fixed-charges.webp",
-        "verification": "Live deployment pending",
-        "backup_branch": "backup/main-originals-20261231-electricity-rate-fixed-charges-603fc499"
+        "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+        "backup_branch": "backup/main-originals-20261231-electricity-rate-fixed-charges-603fc499",
+        "verified_at": "2027-01-01T01:18:27.323872+00:00"
       }
     },
     {
@@ -3350,7 +3351,7 @@
     "notes": "Verified four dated sources; manuscript and illustration remain unfinished. Six prior reserve items have been published. No ready addition this run."
   },
   "last_publisher_check": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 19,
     "published_today": 4,
     "hours": [
@@ -3364,7 +3365,7 @@
     "reserve_ready": 3,
     "slug": "electricity-rate-fixed-charges",
     "commit": "76b8a03ba95a9285ee8783e173f8f3132e9a37c1",
-    "checked_at": "2027-01-01T01:18:04.586486+00:00",
+    "checked_at": "2027-01-01T01:18:27.618518+00:00",
     "local_date": "2026-12-31"
   },
   "last_image_check": {

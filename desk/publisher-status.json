@@ -625,19 +625,20 @@
       "verified_at": "2026-12-31T23:44:22.294198+00:00"
     },
     "electricity-rate-fixed-charges": {
-      "state": "published",
+      "state": "deployment_verified",
       "path": "original/electricity-rate-fixed-charges.html",
       "commit_sha": "76b8a03ba95a9285ee8783e173f8f3132e9a37c1",
       "published_local_date": "2026-12-31",
       "local_hour": 19,
       "article_url": "https://the-reporters.pages.dev/original/electricity-rate-fixed-charges.html",
       "image_url": "https://the-reporters.pages.dev/assets/originals/electricity-rate-fixed-charges.webp",
-      "verification": "Live deployment pending",
-      "backup_branch": "backup/main-originals-20261231-electricity-rate-fixed-charges-603fc499"
+      "verification": "Live direct article/title, image hash and decode, homepage, archive, category and signature feature verified.",
+      "backup_branch": "backup/main-originals-20261231-electricity-rate-fixed-charges-603fc499",
+      "verified_at": "2027-01-01T01:18:27.323872+00:00"
     }
   },
   "last_run": {
-    "status": "published",
+    "status": "deployment_verified",
     "hour": 19,
     "published_today": 4,
     "hours": [
@@ -651,7 +652,7 @@
     "reserve_ready": 3,
     "slug": "electricity-rate-fixed-charges",
     "commit": "76b8a03ba95a9285ee8783e173f8f3132e9a37c1",
-    "checked_at": "2027-01-01T01:18:04.586486+00:00",
+    "checked_at": "2027-01-01T01:18:27.618518+00:00",
     "local_date": "2026-12-31"
   }
 }
