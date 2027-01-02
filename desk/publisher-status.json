@@ -159,6 +159,15 @@
         21
       ],
       "timezone": "America/Chicago"
+    },
+    "2027-01-02": {
+      "hours": [
+        8,
+        12,
+        15,
+        19
+      ],
+      "timezone": "America/Chicago"
     }
   },
   "publications": {
@@ -672,16 +681,16 @@
   },
   "last_run": {
     "status": "nonselected_hour",
-    "hour": 23,
-    "published_today": 1,
+    "hour": 1,
+    "published_today": 0,
     "hours": [
-      13,
+      8,
+      12,
       15,
-      19,
-      21
+      19
     ],
     "reserve_ready": 0,
-    "checked_at": "2027-01-02T05:50:56.174018+00:00",
-    "local_date": "2027-01-01"
+    "checked_at": "2027-01-02T07:04:54.618550+00:00",
+    "local_date": "2027-01-02"
   }
 }
